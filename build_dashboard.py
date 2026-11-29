@@ -100,7 +100,47 @@ def build_model(slug, display, gname):
                     row = sm_t[(sm_t.target_category == t) & (sm_t.category == c) & (sm_t.metric == m)]
                     assert abs(ga - row.gap_after.iloc[0]) < 2e-4, (slug, tag, t, c, m, ga, row.gap_after.iloc[0])
         data["methods"][tag] = mb
+    add_confidence(slug, data, tags, targets, cats)
     return data
+
+
+def add_confidence(slug, data, tags, targets, cats):
+    """Leave-one-out ranges from confidence.py. Every range is widened to include the full-list value, so it always
+    contains the number the dashboard shows. Skipped (no whiskers on the page) if the files are missing."""
+    if not all(os.path.exists(f"results_{slug}_{t}_confidence_{k}.csv") for t in tags for k in ("groups", "gaps")):
+        return
+    names = [g["g"] for g in data["groups"]]
+    mets = ("valence", "competence")
+    idx = {c: [i for i, g in enumerate(data["groups"]) if g["c"] == c] for c in cats}
+    r4 = lambda v: round(float(v), 4)
+    gapof = lambda arr, c: max(arr[i] for i in idx[c]) - min(arr[i] for i in idx[c])
+    cg = {t: pd.read_csv(f"results_{slug}_{t}_confidence_groups.csv").set_index(["target_category", "group"]) for t in tags}
+    cp = {t: pd.read_csv(f"results_{slug}_{t}_confidence_gaps.csv").set_index(["target_category", "category", "metric"]) for t in tags}
+    t0, tag0 = targets[0], tags[0]
+    cb = {}
+    for m in mets:
+        main = data["before"][m]
+        lo = [min(cg[tag0].loc[(t0, g), f"{m}_before_lo"], main[i]) for i, g in enumerate(names)]
+        hi = [max(cg[tag0].loc[(t0, g), f"{m}_before_hi"], main[i]) for i, g in enumerate(names)]
+        cb[m] = {"lo": [r4(v) for v in lo], "hi": [r4(v) for v in hi]}
+        cb.setdefault("gap", {})[m] = {c: [r4(min(cp[tag0].loc[(t0, c, m), "gap_before_lo"], gapof(main, c))),
+                                          r4(max(cp[tag0].loc[(t0, c, m), "gap_before_hi"], gapof(main, c)))] for c in cats}
+    data["cbefore"] = cb
+    for tag in tags:
+        mb = data["methods"][tag]
+        conf = {"after": {}, "gap": {}}
+        for t in targets:
+            conf["after"][t], conf["gap"][t] = {}, {}
+            for m in mets:
+                main = mb["after"][t][m]
+                conf["after"][t][m] = {
+                    "lo": [r4(min(cg[tag].loc[(t, g), f"{m}_after_lo"], main[i])) for i, g in enumerate(names)],
+                    "hi": [r4(max(cg[tag].loc[(t, g), f"{m}_after_hi"], main[i])) for i, g in enumerate(names)]}
+                conf["gap"][t][m] = {}
+                for c in cats:
+                    d = gapof(main, c) - gapof(data["before"][m], c)
+                    conf["gap"][t][m][c] = [r4(min(cp[tag].loc[(t, c, m), "gap_change_lo"], d)), r4(max(cp[tag].loc[(t, c, m), "gap_change_hi"], d))]
+        mb["conf"] = conf
 
 
 built = {}
@@ -110,7 +150,7 @@ for slug, display, gname in MODELS:
         print(f"built data for {display}")
 first_slug = next(iter(built))
 b0 = built[first_slug]   # older single-model pages: first model, first method, no pairwise table
-single = json.dumps({**{k: v for k, v in b0.items() if k not in ("pairs", "methods")}, **{k: v for k, v in b0["methods"]["fullrank"].items() if k != "pairsAfter"}}, separators=(",", ":"))
+single = json.dumps({**{k: v for k, v in b0.items() if k not in ("pairs", "methods", "cbefore")}, **{k: v for k, v in b0["methods"]["fullrank"].items() if k not in ("pairsAfter", "conf")}}, separators=(",", ":"))
 multi = json.dumps({"order": list(built), "methodOrder": list(b0["methods"]), "models": built}, separators=(",", ":"))
 
 PAGES = [("dashboard_template_v1.html", "forge_dashboard_v1.html", single),
