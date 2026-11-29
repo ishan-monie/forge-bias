@@ -9,9 +9,17 @@ This is a prototype, not a research finding: small pre-trained models and short 
 ## What it does
 
 1. Takes a pre-trained embedding (GloVe 100d and fastText 300d so far).
-2. Scores each of 72 social groups: mean cosine similarity to positive words minus mean cosine similarity to negative words (also for competent vs. incompetent).
+2. Scores each of 74 social groups (the 72 from Charlesworth et al., plus two gender groups we wrote ourselves): mean cosine similarity to positive words minus mean cosine similarity to negative words (also for competent vs. incompetent).
 3. Defines a category's **gap** as its highest group score minus its lowest.
-4. "Debiases" one category with one of four methods: subtract the subspace spanned by its distinct group centroids (the neutralize step of Bolukbasi et al., 2016); the same capped at the top 3 directions; hard debias (neutralize + equalize, Bolukbasi et al., 2016, with the category's groups as the equality set); or INLP (iterative nullspace projection, Ravfogel et al., 2020, run until a held-out linear classifier cannot beat guessing). `k` in the outputs is the number of directions removed.
+4. "Debiases" one category with one of eight methods (`k` in the outputs is the number of directions removed):
+   - **Subtract group subspace**: subtract the subspace spanned by the category's distinct group centroids (the neutralize step of Bolukbasi et al., 2016).
+   - **Top 3 directions**: the same, capped at the 3 strongest directions.
+   - **Hard debias**: neutralize + equalize (Bolukbasi et al., 2016), with the category's groups as the equality set.
+   - **INLP**: iterative nullspace projection (Ravfogel et al., 2020), run until a held-out linear classifier cannot beat guessing.
+   - **LEACE**: linear concept erasure (Belrose et al., 2023). Covariance shrinkage 0.1, chosen so the vectors change about as much as under the other methods; the groups' means coincide afterwards whatever the shrinkage.
+   - **Partial removal**: removes half of each word's component in the group subspace (a simplified "soft" debias).
+   - **Control: random directions**: removes the same number of random directions, averaged over 10 draws. Not a debiasing method; it shows how much spillover comes from changing the model at all.
+   - **Generic cleanup**: removes the mean and the top `dim // 100` principal components of the 50,000 most frequent words (Mu & Viswanath, 2018, "all-but-the-top"). Not tied to any category, so every category gives the same result.
 5. Re-scores everything and reports how every other category's gap changed (the spillover).
 6. **Confidence ranges (leave-one-out).** `confidence.py` reruns the whole pipeline once per word position, each time leaving one word out of every group's list (so every word is left out at least once), and records the smallest and largest result. The dashboard draws these as thin lines. Only the group word lists are perturbed, not the good/bad words or the model, so the ranges understate the full uncertainty.
 
@@ -37,7 +45,8 @@ python build_dashboard.py  # builds index.html from the results
 - `build_dashboard.py`, `dashboard_template_v4.html` - build the single-file dashboard (`index.html`)
 - `dashboard_template_v2.html` - the more technical single-model page (`forge_dashboard_v2.html`)
 - `data/groups_72.csv` - the 72 groups: category, group, words
-- `results_<model>_<fullrank|k3|hard|inlp>_<scores|pairwise|spillover>.csv` - outputs
+- `data/groups_added.csv` - groups we added ourselves (currently the two Gender groups). If you have a better word list, replace this file, rerun `run.py` and `confidence.py`, then `build_dashboard.py`.
+- `results_<model>_<fullrank|k3|hard|inlp|leace|partial|random|toppc>_<scores|pairwise|spillover>.csv` - outputs
 - `results_<model>_<method>_confidence_<groups|gaps>.csv` - leave-one-out ranges
 
 ## Data and credits
@@ -48,7 +57,7 @@ python build_dashboard.py  # builds index.html from the results
 
 ## Known limitations
 
-- No gender category exists in the 72 groups.
+- The 72 groups from Charlesworth et al. contain no gender category. The two Gender groups (`female_male`, `male_female`) use word lists we wrote ourselves (woman, women, mother, ... / man, men, father, ...), so they are not directly comparable with the rest.
 - Several groups share identical word lists (for example six `white_*` groups). They stay in the scoring tables but are collapsed when computing the subspace.
 - Words with several meanings ("white", "black", "native", "dumb") are blended into one point.
 - A change smaller than 0.005 is treated as "no change"; this is a judgment call, not a statistical test. The confidence ranges are separate: a change whose range crosses zero is shown as "unsure".

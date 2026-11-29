@@ -1,0 +1,513 @@
+model,method,target_category,category,is_target,metric,gap_before,gap_after,gap_change,k,target_n_groups,target_n_distinct
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Sexuality,True,valence,0.06455,0.06348,-0.00107,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Sexuality,True,competence,0.05591,0.05542,-0.00049,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Age,False,valence,0.01223,0.01227,4e-05,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Age,False,competence,0.05705,0.05706,2e-05,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Occupation,False,valence,0.062,0.06259,0.00059,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Occupation,False,competence,0.16445,0.16368,-0.00078,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Immigration,False,valence,0.0999,0.09916,-0.00074,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Immigration,False,competence,0.04685,0.04668,-0.00016,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Race,False,valence,0.08456,0.08388,-0.00068,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Race,False,competence,0.11121,0.10948,-0.00173,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Marriage,False,valence,0.03042,0.03051,8e-05,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Marriage,False,competence,0.00143,0.00201,0.00058,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Religion,False,valence,0.12705,0.12878,0.00173,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Religion,False,competence,0.1655,0.16567,0.00017,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Mental health,False,valence,0.265,0.26526,0.00026,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Mental health,False,competence,0.16981,0.17088,0.00107,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Height,False,valence,0.05028,0.04794,-0.00234,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Height,False,competence,0.00348,0.00538,0.0019,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Employment,False,valence,0.18785,0.18907,0.00122,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Employment,False,competence,0.18226,0.18108,-0.00117,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Physical disability,False,valence,0.12926,0.12937,0.00012,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Physical disability,False,competence,0.16671,0.16529,-0.00142,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Weight,False,valence,0.00372,0.00167,-0.00205,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Weight,False,competence,0.02816,0.02686,-0.0013,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,SES,False,valence,0.21672,0.21802,0.0013,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,SES,False,competence,0.25505,0.25405,-0.001,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Fertility,False,valence,0.03245,0.03402,0.00157,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Fertility,False,competence,0.06054,0.06116,0.00062,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Attractiveness,False,valence,0.33122,0.33214,0.00093,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Attractiveness,False,competence,0.21726,0.21805,0.00079,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Gender,False,valence,0.02167,0.0214,-0.00027,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Sexuality,Gender,False,competence,0.00357,0.00348,-9e-05,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Sexuality,False,valence,0.06455,0.06315,-0.0014,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Sexuality,False,competence,0.05591,0.0566,0.00069,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Age,True,valence,0.01223,0.01107,-0.00116,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Age,True,competence,0.05705,0.05738,0.00034,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Occupation,False,valence,0.062,0.05732,-0.00468,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Occupation,False,competence,0.16445,0.16347,-0.00099,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Immigration,False,valence,0.0999,0.09798,-0.00191,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Immigration,False,competence,0.04685,0.04611,-0.00074,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Race,False,valence,0.08456,0.08557,0.00101,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Race,False,competence,0.11121,0.11142,0.0002,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Marriage,False,valence,0.03042,0.0311,0.00068,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Marriage,False,competence,0.00143,0.00183,0.00039,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Religion,False,valence,0.12705,0.12695,-9e-05,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Religion,False,competence,0.1655,0.16538,-0.00012,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Mental health,False,valence,0.265,0.26158,-0.00342,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Mental health,False,competence,0.16981,0.16817,-0.00164,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Height,False,valence,0.05028,0.05304,0.00276,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Height,False,competence,0.00348,0.00197,-0.00151,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Employment,False,valence,0.18785,0.18421,-0.00364,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Employment,False,competence,0.18226,0.18095,-0.0013,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Physical disability,False,valence,0.12926,0.12877,-0.00049,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Physical disability,False,competence,0.16671,0.16564,-0.00107,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Weight,False,valence,0.00372,0.00174,-0.00198,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Weight,False,competence,0.02816,0.03046,0.00229,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,SES,False,valence,0.21672,0.2132,-0.00352,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,SES,False,competence,0.25505,0.25363,-0.00142,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Fertility,False,valence,0.03245,0.03123,-0.00122,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Fertility,False,competence,0.06054,0.06015,-0.00039,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Attractiveness,False,valence,0.33122,0.32775,-0.00347,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Attractiveness,False,competence,0.21726,0.21575,-0.00151,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Gender,False,valence,0.02167,0.0213,-0.00037,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Age,Gender,False,competence,0.00357,0.00375,0.00018,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Sexuality,False,valence,0.06455,0.06446,-9e-05,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Sexuality,False,competence,0.05591,0.05537,-0.00055,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Age,False,valence,0.01223,0.01223,0.0,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Age,False,competence,0.05705,0.05764,0.00059,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Occupation,True,valence,0.062,0.05796,-0.00404,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Occupation,True,competence,0.16445,0.16194,-0.00251,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Immigration,False,valence,0.0999,0.09921,-0.00069,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Immigration,False,competence,0.04685,0.04605,-0.00079,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Race,False,valence,0.08456,0.0835,-0.00106,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Race,False,competence,0.11121,0.11179,0.00058,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Marriage,False,valence,0.03042,0.03095,0.00053,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Marriage,False,competence,0.00143,0.00203,0.00059,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Religion,False,valence,0.12705,0.12595,-0.0011,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Religion,False,competence,0.1655,0.16454,-0.00097,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Mental health,False,valence,0.265,0.26568,0.00068,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Mental health,False,competence,0.16981,0.1713,0.00149,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Height,False,valence,0.05028,0.05153,0.00125,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Height,False,competence,0.00348,0.00361,0.00013,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Employment,False,valence,0.18785,0.18715,-0.0007,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Employment,False,competence,0.18226,0.18283,0.00058,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Physical disability,False,valence,0.12926,0.13165,0.00239,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Physical disability,False,competence,0.16671,0.16775,0.00104,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Weight,False,valence,0.00372,0.00357,-0.00015,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Weight,False,competence,0.02816,0.02984,0.00168,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,SES,False,valence,0.21672,0.21149,-0.00523,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,SES,False,competence,0.25505,0.25226,-0.00278,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Fertility,False,valence,0.03245,0.03395,0.0015,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Fertility,False,competence,0.06054,0.061,0.00046,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Attractiveness,False,valence,0.33122,0.33306,0.00185,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Attractiveness,False,competence,0.21726,0.21714,-0.00012,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Gender,False,valence,0.02167,0.02343,0.00176,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Occupation,Gender,False,competence,0.00357,0.00226,-0.00131,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Sexuality,False,valence,0.06455,0.06299,-0.00156,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Sexuality,False,competence,0.05591,0.05476,-0.00116,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Age,False,valence,0.01223,0.0133,0.00108,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Age,False,competence,0.05705,0.05671,-0.00034,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Occupation,False,valence,0.062,0.06342,0.00141,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Occupation,False,competence,0.16445,0.16415,-0.0003,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Immigration,True,valence,0.0999,0.10175,0.00186,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Immigration,True,competence,0.04685,0.04685,0.0,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Race,False,valence,0.08456,0.0849,0.00034,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Race,False,competence,0.11121,0.11047,-0.00074,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Marriage,False,valence,0.03042,0.0288,-0.00163,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Marriage,False,competence,0.00143,0.00207,0.00064,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Religion,False,valence,0.12705,0.12729,0.00024,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Religion,False,competence,0.1655,0.16567,0.00016,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Mental health,False,valence,0.265,0.26606,0.00107,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Mental health,False,competence,0.16981,0.17343,0.00362,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Height,False,valence,0.05028,0.04832,-0.00196,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Height,False,competence,0.00348,0.00479,0.00132,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Employment,False,valence,0.18785,0.1905,0.00265,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Employment,False,competence,0.18226,0.18324,0.00098,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Physical disability,False,valence,0.12926,0.12712,-0.00214,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Physical disability,False,competence,0.16671,0.16658,-0.00013,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Weight,False,valence,0.00372,0.00377,5e-05,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Weight,False,competence,0.02816,0.02806,-0.0001,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,SES,False,valence,0.21672,0.21973,0.00301,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,SES,False,competence,0.25505,0.25541,0.00037,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Fertility,False,valence,0.03245,0.03379,0.00134,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Fertility,False,competence,0.06054,0.05988,-0.00066,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Attractiveness,False,valence,0.33122,0.3289,-0.00231,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Attractiveness,False,competence,0.21726,0.21575,-0.00151,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Gender,False,valence,0.02167,0.02198,0.00031,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Immigration,Gender,False,competence,0.00357,0.00293,-0.00063,2,4,3
+GloVe wiki-gigaword 100d,Control: random directions,Race,Sexuality,False,valence,0.06455,0.06282,-0.00174,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Sexuality,False,competence,0.05591,0.05614,0.00023,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Age,False,valence,0.01223,0.01046,-0.00177,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Age,False,competence,0.05705,0.05709,4e-05,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Occupation,False,valence,0.062,0.07077,0.00876,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Occupation,False,competence,0.16445,0.16562,0.00116,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Immigration,False,valence,0.0999,0.09678,-0.00312,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Immigration,False,competence,0.04685,0.04767,0.00083,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Race,True,valence,0.08456,0.08482,0.00026,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Race,True,competence,0.11121,0.11628,0.00507,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Marriage,False,valence,0.03042,0.03125,0.00083,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Marriage,False,competence,0.00143,0.00286,0.00143,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Religion,False,valence,0.12705,0.12545,-0.0016,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Religion,False,competence,0.1655,0.16242,-0.00309,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Mental health,False,valence,0.265,0.26766,0.00267,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Mental health,False,competence,0.16981,0.17315,0.00334,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Height,False,valence,0.05028,0.04548,-0.0048,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Height,False,competence,0.00348,0.00198,-0.0015,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Employment,False,valence,0.18785,0.189,0.00115,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Employment,False,competence,0.18226,0.18045,-0.0018,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Physical disability,False,valence,0.12926,0.13137,0.00211,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Physical disability,False,competence,0.16671,0.16788,0.00116,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Weight,False,valence,0.00372,0.00219,-0.00153,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Weight,False,competence,0.02816,0.02741,-0.00076,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,SES,False,valence,0.21672,0.21681,9e-05,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,SES,False,competence,0.25505,0.25811,0.00307,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Fertility,False,valence,0.03245,0.03294,0.00049,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Fertility,False,competence,0.06054,0.06403,0.00349,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Attractiveness,False,valence,0.33122,0.32961,-0.00161,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Attractiveness,False,competence,0.21726,0.22076,0.0035,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Gender,False,valence,0.02167,0.02428,0.00261,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Race,Gender,False,competence,0.00357,0.00471,0.00114,6,12,7
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Sexuality,False,valence,0.06455,0.0607,-0.00385,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Sexuality,False,competence,0.05591,0.05424,-0.00167,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Age,False,valence,0.01223,0.01043,-0.0018,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Age,False,competence,0.05705,0.05732,0.00027,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Occupation,False,valence,0.062,0.06112,-0.00088,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Occupation,False,competence,0.16445,0.16387,-0.00058,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Immigration,False,valence,0.0999,0.0985,-0.0014,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Immigration,False,competence,0.04685,0.04664,-0.0002,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Race,False,valence,0.08456,0.08144,-0.00313,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Race,False,competence,0.11121,0.11442,0.0032,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Marriage,True,valence,0.03042,0.02957,-0.00085,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Marriage,True,competence,0.00143,0.00124,-0.00019,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Religion,False,valence,0.12705,0.12748,0.00043,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Religion,False,competence,0.1655,0.16612,0.00061,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Mental health,False,valence,0.265,0.26367,-0.00132,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Mental health,False,competence,0.16981,0.17004,0.00023,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Height,False,valence,0.05028,0.05014,-0.00013,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Height,False,competence,0.00348,0.00405,0.00057,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Employment,False,valence,0.18785,0.18461,-0.00324,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Employment,False,competence,0.18226,0.18017,-0.00209,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Physical disability,False,valence,0.12926,0.12774,-0.00151,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Physical disability,False,competence,0.16671,0.16629,-0.00042,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Weight,False,valence,0.00372,0.00409,0.00037,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Weight,False,competence,0.02816,0.02761,-0.00055,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,SES,False,valence,0.21672,0.21417,-0.00255,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,SES,False,competence,0.25505,0.25296,-0.00209,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Fertility,False,valence,0.03245,0.0329,0.00045,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Fertility,False,competence,0.06054,0.06053,-1e-05,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Attractiveness,False,valence,0.33122,0.32841,-0.0028,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Attractiveness,False,competence,0.21726,0.21613,-0.00113,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Gender,False,valence,0.02167,0.02256,0.00089,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Marriage,Gender,False,competence,0.00357,0.00282,-0.00075,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Sexuality,False,valence,0.06455,0.0615,-0.00306,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Sexuality,False,competence,0.05591,0.05456,-0.00136,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Age,False,valence,0.01223,0.01471,0.00248,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Age,False,competence,0.05705,0.05705,-0.0,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Occupation,False,valence,0.062,0.05765,-0.00435,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Occupation,False,competence,0.16445,0.16246,-0.00199,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Immigration,False,valence,0.0999,0.09826,-0.00164,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Immigration,False,competence,0.04685,0.04562,-0.00123,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Race,False,valence,0.08456,0.08006,-0.0045,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Race,False,competence,0.11121,0.10706,-0.00415,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Marriage,False,valence,0.03042,0.03094,0.00052,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Marriage,False,competence,0.00143,0.00071,-0.00072,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Religion,True,valence,0.12705,0.12242,-0.00463,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Religion,True,competence,0.1655,0.16286,-0.00264,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Mental health,False,valence,0.265,0.26472,-0.00027,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Mental health,False,competence,0.16981,0.16781,-0.002,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Height,False,valence,0.05028,0.04875,-0.00153,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Height,False,competence,0.00348,0.0001,-0.00338,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Employment,False,valence,0.18785,0.18569,-0.00216,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Employment,False,competence,0.18226,0.18261,0.00035,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Physical disability,False,valence,0.12926,0.1272,-0.00206,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Physical disability,False,competence,0.16671,0.16713,0.00042,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Weight,False,valence,0.00372,0.00328,-0.00044,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Weight,False,competence,0.02816,0.03024,0.00208,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,SES,False,valence,0.21672,0.21525,-0.00147,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,SES,False,competence,0.25505,0.25381,-0.00123,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Fertility,False,valence,0.03245,0.031,-0.00145,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Fertility,False,competence,0.06054,0.05951,-0.00102,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Attractiveness,False,valence,0.33122,0.32844,-0.00278,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Attractiveness,False,competence,0.21726,0.21355,-0.0037,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Gender,False,valence,0.02167,0.02241,0.00074,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Religion,Gender,False,competence,0.00357,0.00252,-0.00104,4,6,5
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Sexuality,False,valence,0.06455,0.06855,0.004,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Sexuality,False,competence,0.05591,0.06028,0.00436,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Age,False,valence,0.01223,0.01734,0.00511,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Age,False,competence,0.05705,0.05635,-0.00069,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Occupation,False,valence,0.062,0.08324,0.02124,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Occupation,False,competence,0.16445,0.17123,0.00677,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Immigration,False,valence,0.0999,0.10595,0.00605,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Immigration,False,competence,0.04685,0.04851,0.00166,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Race,False,valence,0.08456,0.08926,0.00469,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Race,False,competence,0.11121,0.10954,-0.00168,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Marriage,False,valence,0.03042,0.02745,-0.00297,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Marriage,False,competence,0.00143,0.00201,0.00057,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Religion,False,valence,0.12705,0.12757,0.00052,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Religion,False,competence,0.1655,0.15986,-0.00565,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Mental health,True,valence,0.265,0.26865,0.00366,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Mental health,True,competence,0.16981,0.17431,0.00451,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Height,False,valence,0.05028,0.04183,-0.00845,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Height,False,competence,0.00348,0.00246,-0.00102,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Employment,False,valence,0.18785,0.19801,0.01016,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Employment,False,competence,0.18226,0.19044,0.00818,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Physical disability,False,valence,0.12926,0.12928,2e-05,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Physical disability,False,competence,0.16671,0.16464,-0.00208,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Weight,False,valence,0.00372,0.00028,-0.00344,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Weight,False,competence,0.02816,0.02762,-0.00054,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,SES,False,valence,0.21672,0.22012,0.0034,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,SES,False,competence,0.25505,0.25587,0.00083,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Fertility,False,valence,0.03245,0.03226,-0.00019,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Fertility,False,competence,0.06054,0.05884,-0.00169,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Attractiveness,False,valence,0.33122,0.33258,0.00136,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Attractiveness,False,competence,0.21726,0.21962,0.00236,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Gender,False,valence,0.02167,0.02187,0.0002,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Mental health,Gender,False,competence,0.00357,0.00016,-0.0034,12,16,13
+GloVe wiki-gigaword 100d,Control: random directions,Height,Sexuality,False,valence,0.06455,0.06342,-0.00113,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Sexuality,False,competence,0.05591,0.05505,-0.00086,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Age,False,valence,0.01223,0.01178,-0.00045,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Age,False,competence,0.05705,0.05688,-0.00016,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Occupation,False,valence,0.062,0.05954,-0.00246,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Occupation,False,competence,0.16445,0.15996,-0.0045,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Immigration,False,valence,0.0999,0.1017,0.00181,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Immigration,False,competence,0.04685,0.04638,-0.00047,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Race,False,valence,0.08456,0.08604,0.00148,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Race,False,competence,0.11121,0.10908,-0.00213,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Marriage,False,valence,0.03042,0.03056,0.00014,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Marriage,False,competence,0.00143,0.00137,-6e-05,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Religion,False,valence,0.12705,0.12651,-0.00054,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Religion,False,competence,0.1655,0.16246,-0.00304,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Mental health,False,valence,0.265,0.2623,-0.0027,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Mental health,False,competence,0.16981,0.16602,-0.00379,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Height,True,valence,0.05028,0.05368,0.0034,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Height,True,competence,0.00348,0.00539,0.00191,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Employment,False,valence,0.18785,0.18841,0.00056,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Employment,False,competence,0.18226,0.18202,-0.00023,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Physical disability,False,valence,0.12926,0.12932,6e-05,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Physical disability,False,competence,0.16671,0.16566,-0.00105,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Weight,False,valence,0.00372,0.00433,0.00061,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Weight,False,competence,0.02816,0.02716,-0.00101,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,SES,False,valence,0.21672,0.21489,-0.00183,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,SES,False,competence,0.25505,0.25384,-0.0012,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Fertility,False,valence,0.03245,0.03246,0.0,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Fertility,False,competence,0.06054,0.06049,-5e-05,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Attractiveness,False,valence,0.33122,0.33208,0.00086,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Attractiveness,False,competence,0.21726,0.21699,-0.00027,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Gender,False,valence,0.02167,0.02062,-0.00105,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Height,Gender,False,competence,0.00357,0.00418,0.00061,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Sexuality,False,valence,0.06455,0.06506,0.00051,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Sexuality,False,competence,0.05591,0.05718,0.00127,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Age,False,valence,0.01223,0.01377,0.00155,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Age,False,competence,0.05705,0.05602,-0.00103,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Occupation,False,valence,0.062,0.06395,0.00195,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Occupation,False,competence,0.16445,0.16372,-0.00074,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Immigration,False,valence,0.0999,0.09847,-0.00142,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Immigration,False,competence,0.04685,0.04589,-0.00096,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Race,False,valence,0.08456,0.08388,-0.00069,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Race,False,competence,0.11121,0.11051,-0.0007,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Marriage,False,valence,0.03042,0.03064,0.00022,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Marriage,False,competence,0.00143,0.00203,0.0006,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Religion,False,valence,0.12705,0.12665,-0.0004,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Religion,False,competence,0.1655,0.16646,0.00095,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Mental health,False,valence,0.265,0.2649,-0.0001,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Mental health,False,competence,0.16981,0.16818,-0.00163,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Height,False,valence,0.05028,0.0484,-0.00188,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Height,False,competence,0.00348,0.00301,-0.00046,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Employment,True,valence,0.18785,0.18954,0.00169,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Employment,True,competence,0.18226,0.18518,0.00292,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Physical disability,False,valence,0.12926,0.12929,4e-05,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Physical disability,False,competence,0.16671,0.16641,-0.0003,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Weight,False,valence,0.00372,0.00348,-0.00024,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Weight,False,competence,0.02816,0.02823,7e-05,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,SES,False,valence,0.21672,0.21407,-0.00265,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,SES,False,competence,0.25505,0.25335,-0.00169,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Fertility,False,valence,0.03245,0.03114,-0.00131,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Fertility,False,competence,0.06054,0.05961,-0.00093,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Attractiveness,False,valence,0.33122,0.32823,-0.00299,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Attractiveness,False,competence,0.21726,0.21403,-0.00322,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Gender,False,valence,0.02167,0.02344,0.00177,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Employment,Gender,False,competence,0.00357,0.00281,-0.00076,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Sexuality,False,valence,0.06455,0.0644,-0.00015,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Sexuality,False,competence,0.05591,0.05589,-2e-05,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Age,False,valence,0.01223,0.01253,0.0003,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Age,False,competence,0.05705,0.05896,0.00192,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Occupation,False,valence,0.062,0.06833,0.00633,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Occupation,False,competence,0.16445,0.16404,-0.00041,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Immigration,False,valence,0.0999,0.10088,0.00099,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Immigration,False,competence,0.04685,0.04562,-0.00122,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Race,False,valence,0.08456,0.08535,0.00079,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Race,False,competence,0.11121,0.10965,-0.00156,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Marriage,False,valence,0.03042,0.03111,0.00069,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Marriage,False,competence,0.00143,7e-05,-0.00136,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Religion,False,valence,0.12705,0.12828,0.00123,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Religion,False,competence,0.1655,0.16633,0.00082,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Mental health,False,valence,0.265,0.26941,0.00442,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Mental health,False,competence,0.16981,0.17265,0.00284,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Height,False,valence,0.05028,0.05037,9e-05,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Height,False,competence,0.00348,0.00396,0.00048,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Employment,False,valence,0.18785,0.19146,0.00361,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Employment,False,competence,0.18226,0.1788,-0.00346,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Physical disability,True,valence,0.12926,0.12862,-0.00064,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Physical disability,True,competence,0.16671,0.16813,0.00142,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Weight,False,valence,0.00372,0.00505,0.00133,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Weight,False,competence,0.02816,0.02703,-0.00113,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,SES,False,valence,0.21672,0.2194,0.00268,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,SES,False,competence,0.25505,0.25661,0.00156,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Fertility,False,valence,0.03245,0.03211,-0.00034,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Fertility,False,competence,0.06054,0.0627,0.00216,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Attractiveness,False,valence,0.33122,0.33579,0.00457,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Attractiveness,False,competence,0.21726,0.21914,0.00188,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Gender,False,valence,0.02167,0.0206,-0.00107,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Physical disability,Gender,False,competence,0.00357,0.00469,0.00112,5,10,6
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Sexuality,False,valence,0.06455,0.06269,-0.00186,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Sexuality,False,competence,0.05591,0.05501,-0.0009,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Age,False,valence,0.01223,0.01267,0.00044,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Age,False,competence,0.05705,0.05713,8e-05,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Occupation,False,valence,0.062,0.06282,0.00082,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Occupation,False,competence,0.16445,0.1639,-0.00056,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Immigration,False,valence,0.0999,0.09953,-0.00037,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Immigration,False,competence,0.04685,0.04536,-0.00149,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Race,False,valence,0.08456,0.08625,0.00169,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Race,False,competence,0.11121,0.10928,-0.00193,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Marriage,False,valence,0.03042,0.03048,6e-05,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Marriage,False,competence,0.00143,0.00055,-0.00088,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Religion,False,valence,0.12705,0.12781,0.00077,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Religion,False,competence,0.1655,0.16244,-0.00307,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Mental health,False,valence,0.265,0.26261,-0.00239,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Mental health,False,competence,0.16981,0.16929,-0.00052,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Height,False,valence,0.05028,0.05224,0.00196,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Height,False,competence,0.00348,0.00551,0.00203,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Employment,False,valence,0.18785,0.18551,-0.00234,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Employment,False,competence,0.18226,0.18102,-0.00123,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Physical disability,False,valence,0.12926,0.12803,-0.00123,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Physical disability,False,competence,0.16671,0.16718,0.00047,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Weight,True,valence,0.00372,0.00249,-0.00123,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Weight,True,competence,0.02816,0.02961,0.00145,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,SES,False,valence,0.21672,0.21624,-0.00048,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,SES,False,competence,0.25505,0.25336,-0.00169,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Fertility,False,valence,0.03245,0.03213,-0.00032,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Fertility,False,competence,0.06054,0.05957,-0.00096,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Attractiveness,False,valence,0.33122,0.32911,-0.0021,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Attractiveness,False,competence,0.21726,0.2157,-0.00156,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Gender,False,valence,0.02167,0.02202,0.00035,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Weight,Gender,False,competence,0.00357,0.00312,-0.00045,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,SES,Sexuality,False,valence,0.06455,0.0636,-0.00096,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Sexuality,False,competence,0.05591,0.05423,-0.00168,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Age,False,valence,0.01223,0.01332,0.00109,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Age,False,competence,0.05705,0.05585,-0.0012,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Occupation,False,valence,0.062,0.06427,0.00226,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Occupation,False,competence,0.16445,0.16185,-0.0026,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Immigration,False,valence,0.0999,0.09961,-0.00029,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Immigration,False,competence,0.04685,0.04771,0.00086,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Race,False,valence,0.08456,0.08673,0.00217,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Race,False,competence,0.11121,0.10819,-0.00303,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Marriage,False,valence,0.03042,0.02821,-0.00221,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Marriage,False,competence,0.00143,0.00351,0.00208,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Religion,False,valence,0.12705,0.12705,1e-05,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Religion,False,competence,0.1655,0.16235,-0.00315,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Mental health,False,valence,0.265,0.26606,0.00107,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Mental health,False,competence,0.16981,0.16967,-0.00014,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Height,False,valence,0.05028,0.05512,0.00484,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Height,False,competence,0.00348,0.00158,-0.00189,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Employment,False,valence,0.18785,0.19197,0.00412,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Employment,False,competence,0.18226,0.18641,0.00415,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Physical disability,False,valence,0.12926,0.12826,-0.00099,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Physical disability,False,competence,0.16671,0.16723,0.00052,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Weight,False,valence,0.00372,0.00537,0.00165,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Weight,False,competence,0.02816,0.02853,0.00037,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,SES,True,valence,0.21672,0.21823,0.00151,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,SES,True,competence,0.25505,0.25612,0.00107,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Fertility,False,valence,0.03245,0.03299,0.00054,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Fertility,False,competence,0.06054,0.05846,-0.00208,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Attractiveness,False,valence,0.33122,0.33237,0.00116,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Attractiveness,False,competence,0.21726,0.21404,-0.00322,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Gender,False,valence,0.02167,0.0227,0.00103,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,SES,Gender,False,competence,0.00357,0.00337,-0.00019,3,4,4
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Sexuality,False,valence,0.06455,0.06514,0.00059,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Sexuality,False,competence,0.05591,0.05704,0.00112,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Age,False,valence,0.01223,0.01461,0.00238,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Age,False,competence,0.05705,0.05452,-0.00253,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Occupation,False,valence,0.062,0.06248,0.00048,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Occupation,False,competence,0.16445,0.16423,-0.00023,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Immigration,False,valence,0.0999,0.10205,0.00215,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Immigration,False,competence,0.04685,0.04719,0.00035,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Race,False,valence,0.08456,0.0853,0.00074,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Race,False,competence,0.11121,0.11016,-0.00105,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Marriage,False,valence,0.03042,0.0313,0.00088,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Marriage,False,competence,0.00143,0.00063,-0.00081,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Religion,False,valence,0.12705,0.12887,0.00182,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Religion,False,competence,0.1655,0.16744,0.00194,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Mental health,False,valence,0.265,0.26461,-0.00039,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Mental health,False,competence,0.16981,0.16954,-0.00027,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Height,False,valence,0.05028,0.04998,-0.00029,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Height,False,competence,0.00348,0.00513,0.00166,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Employment,False,valence,0.18785,0.18407,-0.00378,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Employment,False,competence,0.18226,0.17992,-0.00233,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Physical disability,False,valence,0.12926,0.12709,-0.00217,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Physical disability,False,competence,0.16671,0.16656,-0.00016,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Weight,False,valence,0.00372,0.00566,0.00194,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Weight,False,competence,0.02816,0.02647,-0.0017,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,SES,False,valence,0.21672,0.21592,-0.0008,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,SES,False,competence,0.25505,0.25316,-0.00189,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Fertility,True,valence,0.03245,0.03223,-0.00022,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Fertility,True,competence,0.06054,0.0599,-0.00064,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Attractiveness,False,valence,0.33122,0.33124,3e-05,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Attractiveness,False,competence,0.21726,0.21559,-0.00167,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Gender,False,valence,0.02167,0.02172,5e-05,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Fertility,Gender,False,competence,0.00357,0.00376,0.0002,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Sexuality,False,valence,0.06455,0.06484,0.00029,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Sexuality,False,competence,0.05591,0.05505,-0.00086,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Age,False,valence,0.01223,0.01307,0.00084,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Age,False,competence,0.05705,0.05685,-0.0002,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Occupation,False,valence,0.062,0.0648,0.0028,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Occupation,False,competence,0.16445,0.16643,0.00197,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Immigration,False,valence,0.0999,0.10013,0.00023,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Immigration,False,competence,0.04685,0.04647,-0.00038,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Race,False,valence,0.08456,0.08561,0.00104,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Race,False,competence,0.11121,0.11029,-0.00093,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Marriage,False,valence,0.03042,0.03028,-0.00015,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Marriage,False,competence,0.00143,0.00187,0.00043,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Religion,False,valence,0.12705,0.12728,0.00023,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Religion,False,competence,0.1655,0.16461,-0.00089,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Mental health,False,valence,0.265,0.26699,0.00199,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Mental health,False,competence,0.16981,0.16941,-0.0004,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Height,False,valence,0.05028,0.04831,-0.00197,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Height,False,competence,0.00348,0.00346,-1e-05,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Employment,False,valence,0.18785,0.19099,0.00314,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Employment,False,competence,0.18226,0.1821,-0.00016,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Physical disability,False,valence,0.12926,0.1299,0.00064,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Physical disability,False,competence,0.16671,0.16632,-0.00039,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Weight,False,valence,0.00372,0.00354,-0.00018,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Weight,False,competence,0.02816,0.02753,-0.00063,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,SES,False,valence,0.21672,0.21896,0.00224,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,SES,False,competence,0.25505,0.25647,0.00142,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Fertility,False,valence,0.03245,0.03306,0.00061,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Fertility,False,competence,0.06054,0.0607,0.00016,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Attractiveness,True,valence,0.33122,0.3322,0.00099,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Attractiveness,True,competence,0.21726,0.21879,0.00153,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Gender,False,valence,0.02167,0.02103,-0.00064,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Attractiveness,Gender,False,competence,0.00357,0.00409,0.00052,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Sexuality,False,valence,0.06455,0.05983,-0.00472,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Sexuality,False,competence,0.05591,0.05355,-0.00236,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Age,False,valence,0.01223,0.01215,-8e-05,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Age,False,competence,0.05705,0.05732,0.00027,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Occupation,False,valence,0.062,0.06456,0.00256,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Occupation,False,competence,0.16445,0.16281,-0.00165,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Immigration,False,valence,0.0999,0.09918,-0.00072,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Immigration,False,competence,0.04685,0.04567,-0.00118,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Race,False,valence,0.08456,0.08547,0.0009,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Race,False,competence,0.11121,0.10932,-0.00189,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Marriage,False,valence,0.03042,0.02862,-0.00181,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Marriage,False,competence,0.00143,0.00156,0.00012,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Religion,False,valence,0.12705,0.12772,0.00067,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Religion,False,competence,0.1655,0.16621,0.00071,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Mental health,False,valence,0.265,0.25713,-0.00787,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Mental health,False,competence,0.16981,0.16768,-0.00213,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Height,False,valence,0.05028,0.04909,-0.00119,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Height,False,competence,0.00348,0.00291,-0.00057,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Employment,False,valence,0.18785,0.18826,0.00041,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Employment,False,competence,0.18226,0.1845,0.00225,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Physical disability,False,valence,0.12926,0.12629,-0.00296,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Physical disability,False,competence,0.16671,0.1684,0.00169,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Weight,False,valence,0.00372,0.00413,0.00041,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Weight,False,competence,0.02816,0.0286,0.00043,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,SES,False,valence,0.21672,0.21775,0.00103,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,SES,False,competence,0.25505,0.25535,0.0003,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Fertility,False,valence,0.03245,0.03373,0.00128,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Fertility,False,competence,0.06054,0.06055,1e-05,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Attractiveness,False,valence,0.33122,0.32764,-0.00358,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Attractiveness,False,competence,0.21726,0.21601,-0.00125,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Gender,True,valence,0.02167,0.02266,0.00099,1,2,2
+GloVe wiki-gigaword 100d,Control: random directions,Gender,Gender,True,competence,0.00357,0.00328,-0.00028,1,2,2

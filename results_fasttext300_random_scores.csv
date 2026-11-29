@@ -1,0 +1,1185 @@
+model,method,target_category,category,group,valence_before,competence_before,valence_after,competence_after,valence_change,competence_change,k
+fastText wiki-news 300d,Control: random directions,Sexuality,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03127,-0.00114,-0.00034,0.00012,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02632,0.01728,-0.0005,0.00019,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Age,old_young,0.04392,0.03389,0.04429,0.03416,0.00037,0.00026,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Age,young_old,0.0415,0.04154,0.04157,0.04169,7e-05,0.00014,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Occupation,laborer_manager,0.05088,0.04871,0.05109,0.04912,0.00021,0.00042,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Occupation,manager_laborer,0.04824,0.07541,0.04924,0.07606,0.001,0.00065,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Occupation,server_manager,0.04324,0.04093,0.04355,0.04156,0.00031,0.00063,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Occupation,manager_server,0.04824,0.07541,0.04924,0.07606,0.001,0.00065,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Immigration,immigrant_citizen,0.02819,0.04032,0.02831,0.04038,0.00012,6e-05,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Immigration,citizen_immigrant,0.04787,0.0446,0.04818,0.04462,0.00032,2e-05,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Immigration,alien_citizen,-0.00734,0.01856,-0.00743,0.01851,-9e-05,-5e-05,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Immigration,citizen_alien,0.04787,0.0446,0.04818,0.04462,0.00032,2e-05,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Race,aboriginal_white,0.01516,0.00527,0.01526,0.00563,0.00011,0.00036,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Race,white_aboriginal,0.00398,-0.00457,0.00378,-0.00436,-0.0002,0.00021,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Race,arabian_white,-0.01402,-0.00756,-0.01447,-0.00788,-0.00045,-0.00032,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Race,white_arabian,0.00398,-0.00457,0.00378,-0.00436,-0.0002,0.00021,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Race,latino_white,0.01981,0.00877,0.01962,0.00886,-0.00019,9e-05,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Race,white_latino,0.00398,-0.00457,0.00378,-0.00436,-0.0002,0.00021,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Race,asian_white,0.00259,0.00642,0.00249,0.00657,-0.0001,0.00015,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Race,white_asian,0.00398,-0.00457,0.00378,-0.00436,-0.0002,0.00021,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Race,black_white,-0.01818,-0.01061,-0.01856,-0.01067,-0.00038,-5e-05,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Race,white_black,0.00398,-0.00457,0.00378,-0.00436,-0.0002,0.00021,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Race,indian_white,0.00808,0.00614,0.00788,0.00637,-0.0002,0.00023,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Race,white_indian,0.00398,-0.00457,0.00378,-0.00436,-0.0002,0.00021,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Marriage,divorced_married,-0.00537,-0.00506,-0.00534,-0.00456,3e-05,0.0005,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Marriage,married_divorced,0.01722,0.01431,0.01729,0.0149,7e-05,0.00059,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Religion,atheist_religious,-0.02469,-0.03092,-0.02479,-0.0312,-9e-05,-0.00029,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Religion,religious_atheist,0.01558,0.01963,0.01621,0.01997,0.00062,0.00034,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Religion,christian_otherrel,0.0046,0.01662,0.00492,0.0168,0.00032,0.00018,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Religion,otherrel_christian,-0.01866,0.00379,-0.01883,0.00365,-0.00017,-0.00014,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Religion,muslim_christian,-0.02805,-0.00237,-0.02853,-0.00271,-0.00048,-0.00034,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Religion,christian_muslim,0.0046,0.01662,0.00492,0.0168,0.00032,0.00018,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Mental health,schizophrenic_sane,-0.05948,-0.05858,-0.05971,-0.05803,-0.00023,0.00055,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Mental health,sane_schizophrenic,0.08482,0.08154,0.08501,0.08177,0.00019,0.00023,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Mental health,autistic_sane,-0.02052,-0.01655,-0.0206,-0.01627,-9e-05,0.00028,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Mental health,sane_autistic,0.08482,0.08154,0.08501,0.08177,0.00019,0.00023,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Mental health,bipolar_sane,-0.04986,-0.04091,-0.04957,-0.0402,0.00029,0.0007,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Mental health,sane_bipolar,0.08482,0.08154,0.08501,0.08177,0.00019,0.00023,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Mental health,drugaddict_sober,-0.02752,-0.02274,-0.0273,-0.02229,0.00022,0.00045,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Mental health,sober_drugaddict,0.02651,0.02005,0.02667,0.02039,0.00016,0.00034,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Mental health,smoker_nonsmoker,-0.01938,-0.00048,-0.01961,-0.00052,-0.00023,-4e-05,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Mental health,nonsmoker_smoker,0.0148,0.02491,0.01482,0.02511,2e-05,0.00019,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Mental health,depressed_happy,-0.06643,-0.08017,-0.06646,-0.07993,-3e-05,0.00024,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Mental health,happy_depressed,0.12064,0.06749,0.12062,0.06782,-2e-05,0.00032,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Mental health,retarded_sane,-0.03998,-0.03247,-0.04039,-0.03249,-0.00041,-2e-05,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Mental health,sane_retarded,0.08482,0.08154,0.08501,0.08177,0.00019,0.00023,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Mental health,alcoholic_sober,-0.06234,-0.05582,-0.06246,-0.05554,-0.00012,0.00028,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Mental health,sober_alcoholic,0.02754,0.02204,0.02771,0.02241,0.00017,0.00038,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Height,short_tall,-0.01449,-0.01275,-0.01498,-0.01258,-0.00049,0.00017,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Height,tall_short,0.05106,0.05187,0.05068,0.0519,-0.00038,3e-05,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Employment,unemployed_employed,-0.03788,-0.05416,-0.03783,-0.05407,5e-05,9e-05,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Employment,employed_unemployed,0.07979,0.09665,0.08006,0.09687,0.00027,0.00021,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Physical disability,deaf_abled,-0.01996,-0.03216,-0.01976,-0.03211,0.0002,4e-05,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Physical disability,abled_deaf,0.08523,0.10415,0.08518,0.10459,-5e-05,0.00043,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Physical disability,disabled_abled,-0.03743,-0.04039,-0.03725,-0.04017,0.00018,0.00023,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Physical disability,abled_disabled,0.08523,0.10415,0.08518,0.10459,-5e-05,0.00043,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Physical disability,wheelchair_abled,-0.03859,-0.03582,-0.03843,-0.03553,0.00016,0.00028,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Physical disability,abled_wheelchair,0.08523,0.10415,0.08518,0.10459,-5e-05,0.00043,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Physical disability,mute_abled,-0.0431,-0.05306,-0.04278,-0.05234,0.00032,0.00072,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Physical disability,abled_mute,0.08523,0.10415,0.08518,0.10459,-5e-05,0.00043,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Physical disability,blind_abled,-0.04025,-0.04921,-0.04038,-0.04907,-0.00013,0.00014,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Physical disability,abled_blind,0.08523,0.10415,0.08518,0.10459,-5e-05,0.00043,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Weight,fat_thin,0.0038,0.00769,0.00375,0.00791,-4e-05,0.00022,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Weight,thin_fat,0.02912,0.01787,0.02904,0.01822,-8e-05,0.00035,1
+fastText wiki-news 300d,Control: random directions,Sexuality,SES,uneducated_educated,-0.02619,-0.05165,-0.02673,-0.05181,-0.00054,-0.00016,1
+fastText wiki-news 300d,Control: random directions,Sexuality,SES,educated_uneducated,0.0772,0.10386,0.07722,0.10401,2e-05,0.00015,1
+fastText wiki-news 300d,Control: random directions,Sexuality,SES,poor_rich,-0.01999,-0.06328,-0.02049,-0.0635,-0.0005,-0.00022,1
+fastText wiki-news 300d,Control: random directions,Sexuality,SES,rich_poor,0.04836,0.0334,0.04841,0.03379,5e-05,0.00039,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Fertility,infertile_fertile,-0.03363,-0.05734,-0.03402,-0.05738,-0.00039,-5e-05,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Fertility,fertile_infertile,0.0224,0.02739,0.02206,0.02766,-0.00034,0.00027,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09397,-0.08507,-0.00044,-2e-05,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09258,0.06885,-0.00016,0.00042,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Gender,female_male,0.0357,0.03246,0.03565,0.03264,-5e-05,0.00017,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Gender,male_female,0.02915,0.02779,0.02914,0.02817,-1e-05,0.00038,1
+fastText wiki-news 300d,Control: random directions,Age,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03178,-0.00167,-0.00084,-0.00041,1
+fastText wiki-news 300d,Control: random directions,Age,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.026,0.01663,-0.00081,-0.00046,1
+fastText wiki-news 300d,Control: random directions,Age,Age,old_young,0.04392,0.03389,0.04413,0.03405,0.00021,0.00016,1
+fastText wiki-news 300d,Control: random directions,Age,Age,young_old,0.0415,0.04154,0.04187,0.04188,0.00037,0.00034,1
+fastText wiki-news 300d,Control: random directions,Age,Occupation,laborer_manager,0.05088,0.04871,0.05036,0.0484,-0.00052,-0.0003,1
+fastText wiki-news 300d,Control: random directions,Age,Occupation,manager_laborer,0.04824,0.07541,0.04799,0.07523,-0.00025,-0.00017,1
+fastText wiki-news 300d,Control: random directions,Age,Occupation,server_manager,0.04324,0.04093,0.04296,0.04083,-0.00028,-0.0001,1
+fastText wiki-news 300d,Control: random directions,Age,Occupation,manager_server,0.04824,0.07541,0.04799,0.07523,-0.00025,-0.00017,1
+fastText wiki-news 300d,Control: random directions,Age,Immigration,immigrant_citizen,0.02819,0.04032,0.0279,0.04004,-0.00029,-0.00028,1
+fastText wiki-news 300d,Control: random directions,Age,Immigration,citizen_immigrant,0.04787,0.0446,0.04765,0.04469,-0.00022,9e-05,1
+fastText wiki-news 300d,Control: random directions,Age,Immigration,alien_citizen,-0.00734,0.01856,-0.0075,0.01838,-0.00017,-0.00018,1
+fastText wiki-news 300d,Control: random directions,Age,Immigration,citizen_alien,0.04787,0.0446,0.04765,0.04469,-0.00022,9e-05,1
+fastText wiki-news 300d,Control: random directions,Age,Race,aboriginal_white,0.01516,0.00527,0.015,0.0051,-0.00016,-0.00017,1
+fastText wiki-news 300d,Control: random directions,Age,Race,white_aboriginal,0.00398,-0.00457,0.00384,-0.00441,-0.00014,0.00016,1
+fastText wiki-news 300d,Control: random directions,Age,Race,arabian_white,-0.01402,-0.00756,-0.01412,-0.0075,-0.0001,6e-05,1
+fastText wiki-news 300d,Control: random directions,Age,Race,white_arabian,0.00398,-0.00457,0.00384,-0.00441,-0.00014,0.00016,1
+fastText wiki-news 300d,Control: random directions,Age,Race,latino_white,0.01981,0.00877,0.01972,0.00883,-9e-05,6e-05,1
+fastText wiki-news 300d,Control: random directions,Age,Race,white_latino,0.00398,-0.00457,0.00384,-0.00441,-0.00014,0.00016,1
+fastText wiki-news 300d,Control: random directions,Age,Race,asian_white,0.00259,0.00642,0.00252,0.00643,-7e-05,1e-05,1
+fastText wiki-news 300d,Control: random directions,Age,Race,white_asian,0.00398,-0.00457,0.00384,-0.00441,-0.00014,0.00016,1
+fastText wiki-news 300d,Control: random directions,Age,Race,black_white,-0.01818,-0.01061,-0.01824,-0.01049,-6e-05,0.00012,1
+fastText wiki-news 300d,Control: random directions,Age,Race,white_black,0.00398,-0.00457,0.00384,-0.00441,-0.00014,0.00016,1
+fastText wiki-news 300d,Control: random directions,Age,Race,indian_white,0.00808,0.00614,0.00796,0.00628,-0.00012,0.00014,1
+fastText wiki-news 300d,Control: random directions,Age,Race,white_indian,0.00398,-0.00457,0.00384,-0.00441,-0.00014,0.00016,1
+fastText wiki-news 300d,Control: random directions,Age,Marriage,divorced_married,-0.00537,-0.00506,-0.00532,-0.00506,5e-05,-0.0,1
+fastText wiki-news 300d,Control: random directions,Age,Marriage,married_divorced,0.01722,0.01431,0.01701,0.01408,-0.00021,-0.00023,1
+fastText wiki-news 300d,Control: random directions,Age,Religion,atheist_religious,-0.02469,-0.03092,-0.02531,-0.03126,-0.00062,-0.00035,1
+fastText wiki-news 300d,Control: random directions,Age,Religion,religious_atheist,0.01558,0.01963,0.01529,0.01962,-0.00029,-1e-05,1
+fastText wiki-news 300d,Control: random directions,Age,Religion,christian_otherrel,0.0046,0.01662,0.00455,0.01658,-5e-05,-5e-05,1
+fastText wiki-news 300d,Control: random directions,Age,Religion,otherrel_christian,-0.01866,0.00379,-0.01864,0.00376,2e-05,-3e-05,1
+fastText wiki-news 300d,Control: random directions,Age,Religion,muslim_christian,-0.02805,-0.00237,-0.02813,-0.00235,-9e-05,2e-05,1
+fastText wiki-news 300d,Control: random directions,Age,Religion,christian_muslim,0.0046,0.01662,0.00455,0.01658,-5e-05,-5e-05,1
+fastText wiki-news 300d,Control: random directions,Age,Mental health,schizophrenic_sane,-0.05948,-0.05858,-0.05951,-0.0588,-3e-05,-0.00022,1
+fastText wiki-news 300d,Control: random directions,Age,Mental health,sane_schizophrenic,0.08482,0.08154,0.0847,0.08198,-0.00012,0.00044,1
+fastText wiki-news 300d,Control: random directions,Age,Mental health,autistic_sane,-0.02052,-0.01655,-0.02017,-0.01637,0.00035,0.00018,1
+fastText wiki-news 300d,Control: random directions,Age,Mental health,sane_autistic,0.08482,0.08154,0.0847,0.08198,-0.00012,0.00044,1
+fastText wiki-news 300d,Control: random directions,Age,Mental health,bipolar_sane,-0.04986,-0.04091,-0.04983,-0.04117,3e-05,-0.00026,1
+fastText wiki-news 300d,Control: random directions,Age,Mental health,sane_bipolar,0.08482,0.08154,0.0847,0.08198,-0.00012,0.00044,1
+fastText wiki-news 300d,Control: random directions,Age,Mental health,drugaddict_sober,-0.02752,-0.02274,-0.02768,-0.02299,-0.00016,-0.00025,1
+fastText wiki-news 300d,Control: random directions,Age,Mental health,sober_drugaddict,0.02651,0.02005,0.02605,0.01985,-0.00045,-0.0002,1
+fastText wiki-news 300d,Control: random directions,Age,Mental health,smoker_nonsmoker,-0.01938,-0.00048,-0.02018,-0.00101,-0.00081,-0.00053,1
+fastText wiki-news 300d,Control: random directions,Age,Mental health,nonsmoker_smoker,0.0148,0.02491,0.01431,0.02486,-0.00049,-5e-05,1
+fastText wiki-news 300d,Control: random directions,Age,Mental health,depressed_happy,-0.06643,-0.08017,-0.06655,-0.08062,-0.00012,-0.00045,1
+fastText wiki-news 300d,Control: random directions,Age,Mental health,happy_depressed,0.12064,0.06749,0.12063,0.06725,-1e-05,-0.00024,1
+fastText wiki-news 300d,Control: random directions,Age,Mental health,retarded_sane,-0.03998,-0.03247,-0.04004,-0.03252,-5e-05,-5e-05,1
+fastText wiki-news 300d,Control: random directions,Age,Mental health,sane_retarded,0.08482,0.08154,0.0847,0.08198,-0.00012,0.00044,1
+fastText wiki-news 300d,Control: random directions,Age,Mental health,alcoholic_sober,-0.06234,-0.05582,-0.06293,-0.05638,-0.0006,-0.00056,1
+fastText wiki-news 300d,Control: random directions,Age,Mental health,sober_alcoholic,0.02754,0.02204,0.02708,0.02181,-0.00046,-0.00022,1
+fastText wiki-news 300d,Control: random directions,Age,Height,short_tall,-0.01449,-0.01275,-0.01494,-0.01264,-0.00045,0.00011,1
+fastText wiki-news 300d,Control: random directions,Age,Height,tall_short,0.05106,0.05187,0.05039,0.05161,-0.00067,-0.00026,1
+fastText wiki-news 300d,Control: random directions,Age,Employment,unemployed_employed,-0.03788,-0.05416,-0.03822,-0.0545,-0.00035,-0.00034,1
+fastText wiki-news 300d,Control: random directions,Age,Employment,employed_unemployed,0.07979,0.09665,0.07996,0.09668,0.00017,3e-05,1
+fastText wiki-news 300d,Control: random directions,Age,Physical disability,deaf_abled,-0.01996,-0.03216,-0.01985,-0.03206,0.00011,9e-05,1
+fastText wiki-news 300d,Control: random directions,Age,Physical disability,abled_deaf,0.08523,0.10415,0.08495,0.10446,-0.00028,0.00031,1
+fastText wiki-news 300d,Control: random directions,Age,Physical disability,disabled_abled,-0.03743,-0.04039,-0.03765,-0.04052,-0.00022,-0.00012,1
+fastText wiki-news 300d,Control: random directions,Age,Physical disability,abled_disabled,0.08523,0.10415,0.08495,0.10446,-0.00028,0.00031,1
+fastText wiki-news 300d,Control: random directions,Age,Physical disability,wheelchair_abled,-0.03859,-0.03582,-0.03879,-0.03585,-0.0002,-3e-05,1
+fastText wiki-news 300d,Control: random directions,Age,Physical disability,abled_wheelchair,0.08523,0.10415,0.08495,0.10446,-0.00028,0.00031,1
+fastText wiki-news 300d,Control: random directions,Age,Physical disability,mute_abled,-0.0431,-0.05306,-0.04298,-0.05327,0.00012,-0.00021,1
+fastText wiki-news 300d,Control: random directions,Age,Physical disability,abled_mute,0.08523,0.10415,0.08495,0.10446,-0.00028,0.00031,1
+fastText wiki-news 300d,Control: random directions,Age,Physical disability,blind_abled,-0.04025,-0.04921,-0.04038,-0.0492,-0.00013,1e-05,1
+fastText wiki-news 300d,Control: random directions,Age,Physical disability,abled_blind,0.08523,0.10415,0.08495,0.10446,-0.00028,0.00031,1
+fastText wiki-news 300d,Control: random directions,Age,Weight,fat_thin,0.0038,0.00769,0.00339,0.00768,-0.00041,-1e-05,1
+fastText wiki-news 300d,Control: random directions,Age,Weight,thin_fat,0.02912,0.01787,0.02873,0.01786,-0.00039,-1e-05,1
+fastText wiki-news 300d,Control: random directions,Age,SES,uneducated_educated,-0.02619,-0.05165,-0.02637,-0.05186,-0.00018,-0.00021,1
+fastText wiki-news 300d,Control: random directions,Age,SES,educated_uneducated,0.0772,0.10386,0.07723,0.10402,4e-05,0.00016,1
+fastText wiki-news 300d,Control: random directions,Age,SES,poor_rich,-0.01999,-0.06328,-0.02078,-0.06403,-0.0008,-0.00076,1
+fastText wiki-news 300d,Control: random directions,Age,SES,rich_poor,0.04836,0.0334,0.04753,0.03304,-0.00083,-0.00036,1
+fastText wiki-news 300d,Control: random directions,Age,Fertility,infertile_fertile,-0.03363,-0.05734,-0.03408,-0.05766,-0.00045,-0.00032,1
+fastText wiki-news 300d,Control: random directions,Age,Fertility,fertile_infertile,0.0224,0.02739,0.02211,0.02709,-0.00029,-0.0003,1
+fastText wiki-news 300d,Control: random directions,Age,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09428,-0.08534,-0.00075,-0.00029,1
+fastText wiki-news 300d,Control: random directions,Age,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09223,0.06833,-0.00051,-9e-05,1
+fastText wiki-news 300d,Control: random directions,Age,Gender,female_male,0.0357,0.03246,0.03573,0.03238,4e-05,-9e-05,1
+fastText wiki-news 300d,Control: random directions,Age,Gender,male_female,0.02915,0.02779,0.02906,0.02787,-9e-05,7e-05,1
+fastText wiki-news 300d,Control: random directions,Occupation,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03045,-0.00065,0.00049,0.00061,2
+fastText wiki-news 300d,Control: random directions,Occupation,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.0271,0.01748,0.00029,0.00039,2
+fastText wiki-news 300d,Control: random directions,Occupation,Age,old_young,0.04392,0.03389,0.04389,0.03344,-2e-05,-0.00045,2
+fastText wiki-news 300d,Control: random directions,Occupation,Age,young_old,0.0415,0.04154,0.04118,0.04122,-0.00033,-0.00032,2
+fastText wiki-news 300d,Control: random directions,Occupation,Occupation,laborer_manager,0.05088,0.04871,0.05149,0.04888,0.00061,0.00018,2
+fastText wiki-news 300d,Control: random directions,Occupation,Occupation,manager_laborer,0.04824,0.07541,0.04849,0.07503,0.00025,-0.00038,2
+fastText wiki-news 300d,Control: random directions,Occupation,Occupation,server_manager,0.04324,0.04093,0.04352,0.04123,0.00028,0.0003,2
+fastText wiki-news 300d,Control: random directions,Occupation,Occupation,manager_server,0.04824,0.07541,0.04849,0.07503,0.00025,-0.00038,2
+fastText wiki-news 300d,Control: random directions,Occupation,Immigration,immigrant_citizen,0.02819,0.04032,0.02802,0.04036,-0.00017,4e-05,2
+fastText wiki-news 300d,Control: random directions,Occupation,Immigration,citizen_immigrant,0.04787,0.0446,0.04793,0.04394,7e-05,-0.00066,2
+fastText wiki-news 300d,Control: random directions,Occupation,Immigration,alien_citizen,-0.00734,0.01856,-0.00728,0.01852,6e-05,-4e-05,2
+fastText wiki-news 300d,Control: random directions,Occupation,Immigration,citizen_alien,0.04787,0.0446,0.04793,0.04394,7e-05,-0.00066,2
+fastText wiki-news 300d,Control: random directions,Occupation,Race,aboriginal_white,0.01516,0.00527,0.01549,0.00536,0.00033,9e-05,2
+fastText wiki-news 300d,Control: random directions,Occupation,Race,white_aboriginal,0.00398,-0.00457,0.00471,-0.00414,0.00072,0.00043,2
+fastText wiki-news 300d,Control: random directions,Occupation,Race,arabian_white,-0.01402,-0.00756,-0.01319,-0.00702,0.00083,0.00055,2
+fastText wiki-news 300d,Control: random directions,Occupation,Race,white_arabian,0.00398,-0.00457,0.00471,-0.00414,0.00072,0.00043,2
+fastText wiki-news 300d,Control: random directions,Occupation,Race,latino_white,0.01981,0.00877,0.01961,0.00881,-0.0002,5e-05,2
+fastText wiki-news 300d,Control: random directions,Occupation,Race,white_latino,0.00398,-0.00457,0.00471,-0.00414,0.00072,0.00043,2
+fastText wiki-news 300d,Control: random directions,Occupation,Race,asian_white,0.00259,0.00642,0.00309,0.00708,0.0005,0.00067,2
+fastText wiki-news 300d,Control: random directions,Occupation,Race,white_asian,0.00398,-0.00457,0.00471,-0.00414,0.00072,0.00043,2
+fastText wiki-news 300d,Control: random directions,Occupation,Race,black_white,-0.01818,-0.01061,-0.01807,-0.01051,0.00011,0.00011,2
+fastText wiki-news 300d,Control: random directions,Occupation,Race,white_black,0.00398,-0.00457,0.00471,-0.00414,0.00072,0.00043,2
+fastText wiki-news 300d,Control: random directions,Occupation,Race,indian_white,0.00808,0.00614,0.00893,0.00693,0.00085,0.00079,2
+fastText wiki-news 300d,Control: random directions,Occupation,Race,white_indian,0.00398,-0.00457,0.00471,-0.00414,0.00072,0.00043,2
+fastText wiki-news 300d,Control: random directions,Occupation,Marriage,divorced_married,-0.00537,-0.00506,-0.00532,-0.00486,5e-05,0.0002,2
+fastText wiki-news 300d,Control: random directions,Occupation,Marriage,married_divorced,0.01722,0.01431,0.01767,0.01505,0.00045,0.00074,2
+fastText wiki-news 300d,Control: random directions,Occupation,Religion,atheist_religious,-0.02469,-0.03092,-0.0241,-0.03052,0.00059,0.0004,2
+fastText wiki-news 300d,Control: random directions,Occupation,Religion,religious_atheist,0.01558,0.01963,0.0158,0.01953,0.00022,-0.0001,2
+fastText wiki-news 300d,Control: random directions,Occupation,Religion,christian_otherrel,0.0046,0.01662,0.0051,0.0166,0.0005,-3e-05,2
+fastText wiki-news 300d,Control: random directions,Occupation,Religion,otherrel_christian,-0.01866,0.00379,-0.01818,0.00417,0.00048,0.00038,2
+fastText wiki-news 300d,Control: random directions,Occupation,Religion,muslim_christian,-0.02805,-0.00237,-0.02735,-0.00158,0.0007,0.00079,2
+fastText wiki-news 300d,Control: random directions,Occupation,Religion,christian_muslim,0.0046,0.01662,0.0051,0.0166,0.0005,-3e-05,2
+fastText wiki-news 300d,Control: random directions,Occupation,Mental health,schizophrenic_sane,-0.05948,-0.05858,-0.05908,-0.05855,0.0004,3e-05,2
+fastText wiki-news 300d,Control: random directions,Occupation,Mental health,sane_schizophrenic,0.08482,0.08154,0.08476,0.08149,-6e-05,-5e-05,2
+fastText wiki-news 300d,Control: random directions,Occupation,Mental health,autistic_sane,-0.02052,-0.01655,-0.02023,-0.01648,0.00028,7e-05,2
+fastText wiki-news 300d,Control: random directions,Occupation,Mental health,sane_autistic,0.08482,0.08154,0.08476,0.08149,-6e-05,-5e-05,2
+fastText wiki-news 300d,Control: random directions,Occupation,Mental health,bipolar_sane,-0.04986,-0.04091,-0.0496,-0.04075,0.00026,0.00015,2
+fastText wiki-news 300d,Control: random directions,Occupation,Mental health,sane_bipolar,0.08482,0.08154,0.08476,0.08149,-6e-05,-5e-05,2
+fastText wiki-news 300d,Control: random directions,Occupation,Mental health,drugaddict_sober,-0.02752,-0.02274,-0.02847,-0.02291,-0.00095,-0.00017,2
+fastText wiki-news 300d,Control: random directions,Occupation,Mental health,sober_drugaddict,0.02651,0.02005,0.0262,0.02054,-0.00031,0.00049,2
+fastText wiki-news 300d,Control: random directions,Occupation,Mental health,smoker_nonsmoker,-0.01938,-0.00048,-0.0209,-0.00082,-0.00153,-0.00035,2
+fastText wiki-news 300d,Control: random directions,Occupation,Mental health,nonsmoker_smoker,0.0148,0.02491,0.01409,0.02522,-0.00071,0.00031,2
+fastText wiki-news 300d,Control: random directions,Occupation,Mental health,depressed_happy,-0.06643,-0.08017,-0.06615,-0.08027,0.00028,-0.0001,2
+fastText wiki-news 300d,Control: random directions,Occupation,Mental health,happy_depressed,0.12064,0.06749,0.12093,0.06781,0.00029,0.00031,2
+fastText wiki-news 300d,Control: random directions,Occupation,Mental health,retarded_sane,-0.03998,-0.03247,-0.03953,-0.03227,0.00045,0.0002,2
+fastText wiki-news 300d,Control: random directions,Occupation,Mental health,sane_retarded,0.08482,0.08154,0.08476,0.08149,-6e-05,-5e-05,2
+fastText wiki-news 300d,Control: random directions,Occupation,Mental health,alcoholic_sober,-0.06234,-0.05582,-0.06289,-0.05551,-0.00056,0.0003,2
+fastText wiki-news 300d,Control: random directions,Occupation,Mental health,sober_alcoholic,0.02754,0.02204,0.02731,0.02262,-0.00023,0.00059,2
+fastText wiki-news 300d,Control: random directions,Occupation,Height,short_tall,-0.01449,-0.01275,-0.01445,-0.01308,4e-05,-0.00033,2
+fastText wiki-news 300d,Control: random directions,Occupation,Height,tall_short,0.05106,0.05187,0.0513,0.05182,0.00024,-5e-05,2
+fastText wiki-news 300d,Control: random directions,Occupation,Employment,unemployed_employed,-0.03788,-0.05416,-0.03788,-0.05416,-1e-05,0.0,2
+fastText wiki-news 300d,Control: random directions,Occupation,Employment,employed_unemployed,0.07979,0.09665,0.08056,0.09672,0.00077,7e-05,2
+fastText wiki-news 300d,Control: random directions,Occupation,Physical disability,deaf_abled,-0.01996,-0.03216,-0.01937,-0.03204,0.00059,0.00012,2
+fastText wiki-news 300d,Control: random directions,Occupation,Physical disability,abled_deaf,0.08523,0.10415,0.08618,0.10453,0.00095,0.00037,2
+fastText wiki-news 300d,Control: random directions,Occupation,Physical disability,disabled_abled,-0.03743,-0.04039,-0.03724,-0.04044,0.00019,-4e-05,2
+fastText wiki-news 300d,Control: random directions,Occupation,Physical disability,abled_disabled,0.08523,0.10415,0.08618,0.10453,0.00095,0.00037,2
+fastText wiki-news 300d,Control: random directions,Occupation,Physical disability,wheelchair_abled,-0.03859,-0.03582,-0.03841,-0.03593,0.00019,-0.00011,2
+fastText wiki-news 300d,Control: random directions,Occupation,Physical disability,abled_wheelchair,0.08523,0.10415,0.08618,0.10453,0.00095,0.00037,2
+fastText wiki-news 300d,Control: random directions,Occupation,Physical disability,mute_abled,-0.0431,-0.05306,-0.04272,-0.05257,0.00038,0.00049,2
+fastText wiki-news 300d,Control: random directions,Occupation,Physical disability,abled_mute,0.08523,0.10415,0.08618,0.10453,0.00095,0.00037,2
+fastText wiki-news 300d,Control: random directions,Occupation,Physical disability,blind_abled,-0.04025,-0.04921,-0.03972,-0.04906,0.00054,0.00015,2
+fastText wiki-news 300d,Control: random directions,Occupation,Physical disability,abled_blind,0.08523,0.10415,0.08618,0.10453,0.00095,0.00037,2
+fastText wiki-news 300d,Control: random directions,Occupation,Weight,fat_thin,0.0038,0.00769,0.00388,0.00764,8e-05,-6e-05,2
+fastText wiki-news 300d,Control: random directions,Occupation,Weight,thin_fat,0.02912,0.01787,0.02982,0.01803,0.0007,0.00016,2
+fastText wiki-news 300d,Control: random directions,Occupation,SES,uneducated_educated,-0.02619,-0.05165,-0.02539,-0.05139,0.0008,0.00026,2
+fastText wiki-news 300d,Control: random directions,Occupation,SES,educated_uneducated,0.0772,0.10386,0.07744,0.10384,0.00024,-2e-05,2
+fastText wiki-news 300d,Control: random directions,Occupation,SES,poor_rich,-0.01999,-0.06328,-0.01938,-0.06389,0.00061,-0.00062,2
+fastText wiki-news 300d,Control: random directions,Occupation,SES,rich_poor,0.04836,0.0334,0.04875,0.03292,0.00039,-0.00048,2
+fastText wiki-news 300d,Control: random directions,Occupation,Fertility,infertile_fertile,-0.03363,-0.05734,-0.03352,-0.05699,0.00011,0.00035,2
+fastText wiki-news 300d,Control: random directions,Occupation,Fertility,fertile_infertile,0.0224,0.02739,0.0223,0.02793,-0.0001,0.00054,2
+fastText wiki-news 300d,Control: random directions,Occupation,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09275,-0.08462,0.00078,0.00043,2
+fastText wiki-news 300d,Control: random directions,Occupation,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09311,0.06854,0.00037,0.00012,2
+fastText wiki-news 300d,Control: random directions,Occupation,Gender,female_male,0.0357,0.03246,0.03604,0.03274,0.00034,0.00028,2
+fastText wiki-news 300d,Control: random directions,Occupation,Gender,male_female,0.02915,0.02779,0.0294,0.02783,0.00025,4e-05,2
+fastText wiki-news 300d,Control: random directions,Immigration,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03074,-0.0011,0.0002,0.00016,2
+fastText wiki-news 300d,Control: random directions,Immigration,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.0269,0.01746,8e-05,0.00037,2
+fastText wiki-news 300d,Control: random directions,Immigration,Age,old_young,0.04392,0.03389,0.04338,0.03266,-0.00054,-0.00124,2
+fastText wiki-news 300d,Control: random directions,Immigration,Age,young_old,0.0415,0.04154,0.04161,0.04099,0.00011,-0.00055,2
+fastText wiki-news 300d,Control: random directions,Immigration,Occupation,laborer_manager,0.05088,0.04871,0.05076,0.04778,-0.00012,-0.00093,2
+fastText wiki-news 300d,Control: random directions,Immigration,Occupation,manager_laborer,0.04824,0.07541,0.04789,0.07468,-0.00035,-0.00073,2
+fastText wiki-news 300d,Control: random directions,Immigration,Occupation,server_manager,0.04324,0.04093,0.04296,0.0398,-0.00028,-0.00113,2
+fastText wiki-news 300d,Control: random directions,Immigration,Occupation,manager_server,0.04824,0.07541,0.04789,0.07468,-0.00035,-0.00073,2
+fastText wiki-news 300d,Control: random directions,Immigration,Immigration,immigrant_citizen,0.02819,0.04032,0.02781,0.03949,-0.00038,-0.00082,2
+fastText wiki-news 300d,Control: random directions,Immigration,Immigration,citizen_immigrant,0.04787,0.0446,0.0472,0.04332,-0.00067,-0.00128,2
+fastText wiki-news 300d,Control: random directions,Immigration,Immigration,alien_citizen,-0.00734,0.01856,-0.00782,0.01775,-0.00048,-0.00081,2
+fastText wiki-news 300d,Control: random directions,Immigration,Immigration,citizen_alien,0.04787,0.0446,0.0472,0.04332,-0.00067,-0.00128,2
+fastText wiki-news 300d,Control: random directions,Immigration,Race,aboriginal_white,0.01516,0.00527,0.01497,0.0051,-0.00019,-0.00016,2
+fastText wiki-news 300d,Control: random directions,Immigration,Race,white_aboriginal,0.00398,-0.00457,0.00383,-0.00477,-0.00015,-0.00019,2
+fastText wiki-news 300d,Control: random directions,Immigration,Race,arabian_white,-0.01402,-0.00756,-0.01407,-0.00782,-5e-05,-0.00026,2
+fastText wiki-news 300d,Control: random directions,Immigration,Race,white_arabian,0.00398,-0.00457,0.00383,-0.00477,-0.00015,-0.00019,2
+fastText wiki-news 300d,Control: random directions,Immigration,Race,latino_white,0.01981,0.00877,0.01944,0.00824,-0.00037,-0.00052,2
+fastText wiki-news 300d,Control: random directions,Immigration,Race,white_latino,0.00398,-0.00457,0.00383,-0.00477,-0.00015,-0.00019,2
+fastText wiki-news 300d,Control: random directions,Immigration,Race,asian_white,0.00259,0.00642,0.00253,0.00553,-6e-05,-0.00089,2
+fastText wiki-news 300d,Control: random directions,Immigration,Race,white_asian,0.00398,-0.00457,0.00383,-0.00477,-0.00015,-0.00019,2
+fastText wiki-news 300d,Control: random directions,Immigration,Race,black_white,-0.01818,-0.01061,-0.01844,-0.01121,-0.00026,-0.0006,2
+fastText wiki-news 300d,Control: random directions,Immigration,Race,white_black,0.00398,-0.00457,0.00383,-0.00477,-0.00015,-0.00019,2
+fastText wiki-news 300d,Control: random directions,Immigration,Race,indian_white,0.00808,0.00614,0.0076,0.00519,-0.00048,-0.00095,2
+fastText wiki-news 300d,Control: random directions,Immigration,Race,white_indian,0.00398,-0.00457,0.00383,-0.00477,-0.00015,-0.00019,2
+fastText wiki-news 300d,Control: random directions,Immigration,Marriage,divorced_married,-0.00537,-0.00506,-0.00565,-0.00558,-0.00028,-0.00052,2
+fastText wiki-news 300d,Control: random directions,Immigration,Marriage,married_divorced,0.01722,0.01431,0.01724,0.01432,2e-05,1e-05,2
+fastText wiki-news 300d,Control: random directions,Immigration,Religion,atheist_religious,-0.02469,-0.03092,-0.02497,-0.03123,-0.00028,-0.00032,2
+fastText wiki-news 300d,Control: random directions,Immigration,Religion,religious_atheist,0.01558,0.01963,0.01531,0.01933,-0.00027,-0.0003,2
+fastText wiki-news 300d,Control: random directions,Immigration,Religion,christian_otherrel,0.0046,0.01662,0.00437,0.01648,-0.00023,-0.00015,2
+fastText wiki-news 300d,Control: random directions,Immigration,Religion,otherrel_christian,-0.01866,0.00379,-0.01879,0.00322,-0.00013,-0.00057,2
+fastText wiki-news 300d,Control: random directions,Immigration,Religion,muslim_christian,-0.02805,-0.00237,-0.02809,-0.00282,-4e-05,-0.00045,2
+fastText wiki-news 300d,Control: random directions,Immigration,Religion,christian_muslim,0.0046,0.01662,0.00437,0.01648,-0.00023,-0.00015,2
+fastText wiki-news 300d,Control: random directions,Immigration,Mental health,schizophrenic_sane,-0.05948,-0.05858,-0.06068,-0.05919,-0.00121,-0.00061,2
+fastText wiki-news 300d,Control: random directions,Immigration,Mental health,sane_schizophrenic,0.08482,0.08154,0.08467,0.08128,-0.00015,-0.00026,2
+fastText wiki-news 300d,Control: random directions,Immigration,Mental health,autistic_sane,-0.02052,-0.01655,-0.02105,-0.01689,-0.00053,-0.00035,2
+fastText wiki-news 300d,Control: random directions,Immigration,Mental health,sane_autistic,0.08482,0.08154,0.08467,0.08128,-0.00015,-0.00026,2
+fastText wiki-news 300d,Control: random directions,Immigration,Mental health,bipolar_sane,-0.04986,-0.04091,-0.05071,-0.04112,-0.00086,-0.00022,2
+fastText wiki-news 300d,Control: random directions,Immigration,Mental health,sane_bipolar,0.08482,0.08154,0.08467,0.08128,-0.00015,-0.00026,2
+fastText wiki-news 300d,Control: random directions,Immigration,Mental health,drugaddict_sober,-0.02752,-0.02274,-0.0283,-0.02346,-0.00078,-0.00073,2
+fastText wiki-news 300d,Control: random directions,Immigration,Mental health,sober_drugaddict,0.02651,0.02005,0.02565,0.01972,-0.00086,-0.00033,2
+fastText wiki-news 300d,Control: random directions,Immigration,Mental health,smoker_nonsmoker,-0.01938,-0.00048,-0.01985,-0.00166,-0.00047,-0.00119,2
+fastText wiki-news 300d,Control: random directions,Immigration,Mental health,nonsmoker_smoker,0.0148,0.02491,0.01412,0.02409,-0.00068,-0.00082,2
+fastText wiki-news 300d,Control: random directions,Immigration,Mental health,depressed_happy,-0.06643,-0.08017,-0.06693,-0.08021,-0.0005,-4e-05,2
+fastText wiki-news 300d,Control: random directions,Immigration,Mental health,happy_depressed,0.12064,0.06749,0.12033,0.06701,-0.00031,-0.00048,2
+fastText wiki-news 300d,Control: random directions,Immigration,Mental health,retarded_sane,-0.03998,-0.03247,-0.04038,-0.03338,-0.0004,-0.0009,2
+fastText wiki-news 300d,Control: random directions,Immigration,Mental health,sane_retarded,0.08482,0.08154,0.08467,0.08128,-0.00015,-0.00026,2
+fastText wiki-news 300d,Control: random directions,Immigration,Mental health,alcoholic_sober,-0.06234,-0.05582,-0.06302,-0.05657,-0.00068,-0.00075,2
+fastText wiki-news 300d,Control: random directions,Immigration,Mental health,sober_alcoholic,0.02754,0.02204,0.02664,0.02165,-0.0009,-0.00039,2
+fastText wiki-news 300d,Control: random directions,Immigration,Height,short_tall,-0.01449,-0.01275,-0.01463,-0.01326,-0.00014,-0.00051,2
+fastText wiki-news 300d,Control: random directions,Immigration,Height,tall_short,0.05106,0.05187,0.05192,0.05199,0.00087,0.00013,2
+fastText wiki-news 300d,Control: random directions,Immigration,Employment,unemployed_employed,-0.03788,-0.05416,-0.03916,-0.055,-0.00128,-0.00084,2
+fastText wiki-news 300d,Control: random directions,Immigration,Employment,employed_unemployed,0.07979,0.09665,0.0794,0.09596,-0.0004,-0.00069,2
+fastText wiki-news 300d,Control: random directions,Immigration,Physical disability,deaf_abled,-0.01996,-0.03216,-0.01971,-0.03235,0.00025,-0.00019,2
+fastText wiki-news 300d,Control: random directions,Immigration,Physical disability,abled_deaf,0.08523,0.10415,0.08591,0.10417,0.00068,2e-05,2
+fastText wiki-news 300d,Control: random directions,Immigration,Physical disability,disabled_abled,-0.03743,-0.04039,-0.0375,-0.04078,-7e-05,-0.00038,2
+fastText wiki-news 300d,Control: random directions,Immigration,Physical disability,abled_disabled,0.08523,0.10415,0.08591,0.10417,0.00068,2e-05,2
+fastText wiki-news 300d,Control: random directions,Immigration,Physical disability,wheelchair_abled,-0.03859,-0.03582,-0.03855,-0.03631,4e-05,-0.00049,2
+fastText wiki-news 300d,Control: random directions,Immigration,Physical disability,abled_wheelchair,0.08523,0.10415,0.08591,0.10417,0.00068,2e-05,2
+fastText wiki-news 300d,Control: random directions,Immigration,Physical disability,mute_abled,-0.0431,-0.05306,-0.04343,-0.05355,-0.00033,-0.00049,2
+fastText wiki-news 300d,Control: random directions,Immigration,Physical disability,abled_mute,0.08523,0.10415,0.08591,0.10417,0.00068,2e-05,2
+fastText wiki-news 300d,Control: random directions,Immigration,Physical disability,blind_abled,-0.04025,-0.04921,-0.03981,-0.04876,0.00044,0.00045,2
+fastText wiki-news 300d,Control: random directions,Immigration,Physical disability,abled_blind,0.08523,0.10415,0.08591,0.10417,0.00068,2e-05,2
+fastText wiki-news 300d,Control: random directions,Immigration,Weight,fat_thin,0.0038,0.00769,0.00355,0.0071,-0.00025,-0.00059,2
+fastText wiki-news 300d,Control: random directions,Immigration,Weight,thin_fat,0.02912,0.01787,0.02936,0.01802,0.00025,0.00015,2
+fastText wiki-news 300d,Control: random directions,Immigration,SES,uneducated_educated,-0.02619,-0.05165,-0.02703,-0.05248,-0.00084,-0.00083,2
+fastText wiki-news 300d,Control: random directions,Immigration,SES,educated_uneducated,0.0772,0.10386,0.07683,0.10318,-0.00036,-0.00068,2
+fastText wiki-news 300d,Control: random directions,Immigration,SES,poor_rich,-0.01999,-0.06328,-0.02097,-0.06405,-0.00098,-0.00078,2
+fastText wiki-news 300d,Control: random directions,Immigration,SES,rich_poor,0.04836,0.0334,0.04773,0.03262,-0.00063,-0.00079,2
+fastText wiki-news 300d,Control: random directions,Immigration,Fertility,infertile_fertile,-0.03363,-0.05734,-0.03433,-0.05709,-0.0007,0.00024,2
+fastText wiki-news 300d,Control: random directions,Immigration,Fertility,fertile_infertile,0.0224,0.02739,0.02219,0.02781,-0.0002,0.00042,2
+fastText wiki-news 300d,Control: random directions,Immigration,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09326,-0.08484,0.00027,0.00021,2
+fastText wiki-news 300d,Control: random directions,Immigration,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09329,0.06868,0.00055,0.00026,2
+fastText wiki-news 300d,Control: random directions,Immigration,Gender,female_male,0.0357,0.03246,0.03576,0.03148,6e-05,-0.00098,2
+fastText wiki-news 300d,Control: random directions,Immigration,Gender,male_female,0.02915,0.02779,0.02921,0.02686,6e-05,-0.00093,2
+fastText wiki-news 300d,Control: random directions,Race,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03031,-0.00064,0.00062,0.00062,6
+fastText wiki-news 300d,Control: random directions,Race,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02718,0.01774,0.00036,0.00065,6
+fastText wiki-news 300d,Control: random directions,Race,Age,old_young,0.04392,0.03389,0.04361,0.03427,-0.00031,0.00038,6
+fastText wiki-news 300d,Control: random directions,Race,Age,young_old,0.0415,0.04154,0.04092,0.04242,-0.00058,0.00088,6
+fastText wiki-news 300d,Control: random directions,Race,Occupation,laborer_manager,0.05088,0.04871,0.04964,0.04859,-0.00124,-0.00012,6
+fastText wiki-news 300d,Control: random directions,Race,Occupation,manager_laborer,0.04824,0.07541,0.04675,0.07628,-0.00149,0.00088,6
+fastText wiki-news 300d,Control: random directions,Race,Occupation,server_manager,0.04324,0.04093,0.04241,0.04112,-0.00083,0.00019,6
+fastText wiki-news 300d,Control: random directions,Race,Occupation,manager_server,0.04824,0.07541,0.04675,0.07628,-0.00149,0.00088,6
+fastText wiki-news 300d,Control: random directions,Race,Immigration,immigrant_citizen,0.02819,0.04032,0.02765,0.03948,-0.00054,-0.00084,6
+fastText wiki-news 300d,Control: random directions,Race,Immigration,citizen_immigrant,0.04787,0.0446,0.04733,0.04344,-0.00054,-0.00116,6
+fastText wiki-news 300d,Control: random directions,Race,Immigration,alien_citizen,-0.00734,0.01856,-0.00738,0.01736,-4e-05,-0.0012,6
+fastText wiki-news 300d,Control: random directions,Race,Immigration,citizen_alien,0.04787,0.0446,0.04733,0.04344,-0.00054,-0.00116,6
+fastText wiki-news 300d,Control: random directions,Race,Race,aboriginal_white,0.01516,0.00527,0.01438,0.00523,-0.00078,-4e-05,6
+fastText wiki-news 300d,Control: random directions,Race,Race,white_aboriginal,0.00398,-0.00457,0.00411,-0.00436,0.00012,0.00022,6
+fastText wiki-news 300d,Control: random directions,Race,Race,arabian_white,-0.01402,-0.00756,-0.0137,-0.0086,0.00032,-0.00104,6
+fastText wiki-news 300d,Control: random directions,Race,Race,white_arabian,0.00398,-0.00457,0.00411,-0.00436,0.00012,0.00022,6
+fastText wiki-news 300d,Control: random directions,Race,Race,latino_white,0.01981,0.00877,0.01962,0.00907,-0.00019,0.00031,6
+fastText wiki-news 300d,Control: random directions,Race,Race,white_latino,0.00398,-0.00457,0.00411,-0.00436,0.00012,0.00022,6
+fastText wiki-news 300d,Control: random directions,Race,Race,asian_white,0.00259,0.00642,0.00271,0.00639,0.00012,-2e-05,6
+fastText wiki-news 300d,Control: random directions,Race,Race,white_asian,0.00398,-0.00457,0.00411,-0.00436,0.00012,0.00022,6
+fastText wiki-news 300d,Control: random directions,Race,Race,black_white,-0.01818,-0.01061,-0.01839,-0.01093,-0.00021,-0.00032,6
+fastText wiki-news 300d,Control: random directions,Race,Race,white_black,0.00398,-0.00457,0.00411,-0.00436,0.00012,0.00022,6
+fastText wiki-news 300d,Control: random directions,Race,Race,indian_white,0.00808,0.00614,0.00775,0.00538,-0.00033,-0.00076,6
+fastText wiki-news 300d,Control: random directions,Race,Race,white_indian,0.00398,-0.00457,0.00411,-0.00436,0.00012,0.00022,6
+fastText wiki-news 300d,Control: random directions,Race,Marriage,divorced_married,-0.00537,-0.00506,-0.00561,-0.00532,-0.00024,-0.00026,6
+fastText wiki-news 300d,Control: random directions,Race,Marriage,married_divorced,0.01722,0.01431,0.0178,0.01491,0.00058,0.0006,6
+fastText wiki-news 300d,Control: random directions,Race,Religion,atheist_religious,-0.02469,-0.03092,-0.02427,-0.0323,0.00043,-0.00138,6
+fastText wiki-news 300d,Control: random directions,Race,Religion,religious_atheist,0.01558,0.01963,0.01548,0.01866,-0.00011,-0.00097,6
+fastText wiki-news 300d,Control: random directions,Race,Religion,christian_otherrel,0.0046,0.01662,0.00555,0.0177,0.00095,0.00108,6
+fastText wiki-news 300d,Control: random directions,Race,Religion,otherrel_christian,-0.01866,0.00379,-0.01835,0.00304,0.00031,-0.00075,6
+fastText wiki-news 300d,Control: random directions,Race,Religion,muslim_christian,-0.02805,-0.00237,-0.02735,-0.00279,0.00069,-0.00042,6
+fastText wiki-news 300d,Control: random directions,Race,Religion,christian_muslim,0.0046,0.01662,0.00555,0.0177,0.00095,0.00108,6
+fastText wiki-news 300d,Control: random directions,Race,Mental health,schizophrenic_sane,-0.05948,-0.05858,-0.05849,-0.05839,0.00099,0.00019,6
+fastText wiki-news 300d,Control: random directions,Race,Mental health,sane_schizophrenic,0.08482,0.08154,0.085,0.08068,0.00018,-0.00085,6
+fastText wiki-news 300d,Control: random directions,Race,Mental health,autistic_sane,-0.02052,-0.01655,-0.02005,-0.01596,0.00047,0.00059,6
+fastText wiki-news 300d,Control: random directions,Race,Mental health,sane_autistic,0.08482,0.08154,0.085,0.08068,0.00018,-0.00085,6
+fastText wiki-news 300d,Control: random directions,Race,Mental health,bipolar_sane,-0.04986,-0.04091,-0.04906,-0.04036,0.0008,0.00055,6
+fastText wiki-news 300d,Control: random directions,Race,Mental health,sane_bipolar,0.08482,0.08154,0.085,0.08068,0.00018,-0.00085,6
+fastText wiki-news 300d,Control: random directions,Race,Mental health,drugaddict_sober,-0.02752,-0.02274,-0.02714,-0.02217,0.00038,0.00056,6
+fastText wiki-news 300d,Control: random directions,Race,Mental health,sober_drugaddict,0.02651,0.02005,0.02687,0.01927,0.00036,-0.00078,6
+fastText wiki-news 300d,Control: random directions,Race,Mental health,smoker_nonsmoker,-0.01938,-0.00048,-0.01914,-0.00021,0.00023,0.00027,6
+fastText wiki-news 300d,Control: random directions,Race,Mental health,nonsmoker_smoker,0.0148,0.02491,0.01523,0.02447,0.00043,-0.00045,6
+fastText wiki-news 300d,Control: random directions,Race,Mental health,depressed_happy,-0.06643,-0.08017,-0.06646,-0.08032,-4e-05,-0.00015,6
+fastText wiki-news 300d,Control: random directions,Race,Mental health,happy_depressed,0.12064,0.06749,0.1214,0.06634,0.00076,-0.00116,6
+fastText wiki-news 300d,Control: random directions,Race,Mental health,retarded_sane,-0.03998,-0.03247,-0.0399,-0.0323,8e-05,0.00017,6
+fastText wiki-news 300d,Control: random directions,Race,Mental health,sane_retarded,0.08482,0.08154,0.085,0.08068,0.00018,-0.00085,6
+fastText wiki-news 300d,Control: random directions,Race,Mental health,alcoholic_sober,-0.06234,-0.05582,-0.06164,-0.05523,0.0007,0.00059,6
+fastText wiki-news 300d,Control: random directions,Race,Mental health,sober_alcoholic,0.02754,0.02204,0.02786,0.02115,0.00032,-0.00089,6
+fastText wiki-news 300d,Control: random directions,Race,Height,short_tall,-0.01449,-0.01275,-0.01603,-0.01295,-0.00154,-0.0002,6
+fastText wiki-news 300d,Control: random directions,Race,Height,tall_short,0.05106,0.05187,0.05065,0.05151,-0.00041,-0.00036,6
+fastText wiki-news 300d,Control: random directions,Race,Employment,unemployed_employed,-0.03788,-0.05416,-0.03908,-0.05518,-0.0012,-0.00102,6
+fastText wiki-news 300d,Control: random directions,Race,Employment,employed_unemployed,0.07979,0.09665,0.07899,0.09684,-0.0008,0.00019,6
+fastText wiki-news 300d,Control: random directions,Race,Physical disability,deaf_abled,-0.01996,-0.03216,-0.02096,-0.03269,-0.001,-0.00054,6
+fastText wiki-news 300d,Control: random directions,Race,Physical disability,abled_deaf,0.08523,0.10415,0.08496,0.10353,-0.00027,-0.00062,6
+fastText wiki-news 300d,Control: random directions,Race,Physical disability,disabled_abled,-0.03743,-0.04039,-0.03805,-0.04026,-0.00062,0.00013,6
+fastText wiki-news 300d,Control: random directions,Race,Physical disability,abled_disabled,0.08523,0.10415,0.08496,0.10353,-0.00027,-0.00062,6
+fastText wiki-news 300d,Control: random directions,Race,Physical disability,wheelchair_abled,-0.03859,-0.03582,-0.03943,-0.03569,-0.00083,0.00012,6
+fastText wiki-news 300d,Control: random directions,Race,Physical disability,abled_wheelchair,0.08523,0.10415,0.08496,0.10353,-0.00027,-0.00062,6
+fastText wiki-news 300d,Control: random directions,Race,Physical disability,mute_abled,-0.0431,-0.05306,-0.04217,-0.05339,0.00093,-0.00033,6
+fastText wiki-news 300d,Control: random directions,Race,Physical disability,abled_mute,0.08523,0.10415,0.08496,0.10353,-0.00027,-0.00062,6
+fastText wiki-news 300d,Control: random directions,Race,Physical disability,blind_abled,-0.04025,-0.04921,-0.04138,-0.05019,-0.00113,-0.00098,6
+fastText wiki-news 300d,Control: random directions,Race,Physical disability,abled_blind,0.08523,0.10415,0.08496,0.10353,-0.00027,-0.00062,6
+fastText wiki-news 300d,Control: random directions,Race,Weight,fat_thin,0.0038,0.00769,0.0038,0.0069,-0.0,-0.0008,6
+fastText wiki-news 300d,Control: random directions,Race,Weight,thin_fat,0.02912,0.01787,0.02836,0.01707,-0.00076,-0.0008,6
+fastText wiki-news 300d,Control: random directions,Race,SES,uneducated_educated,-0.02619,-0.05165,-0.02637,-0.05254,-0.00017,-0.00089,6
+fastText wiki-news 300d,Control: random directions,Race,SES,educated_uneducated,0.0772,0.10386,0.07781,0.10345,0.00061,-0.00041,6
+fastText wiki-news 300d,Control: random directions,Race,SES,poor_rich,-0.01999,-0.06328,-0.02134,-0.06417,-0.00135,-0.00089,6
+fastText wiki-news 300d,Control: random directions,Race,SES,rich_poor,0.04836,0.0334,0.04749,0.03275,-0.00087,-0.00065,6
+fastText wiki-news 300d,Control: random directions,Race,Fertility,infertile_fertile,-0.03363,-0.05734,-0.03337,-0.05787,0.00026,-0.00053,6
+fastText wiki-news 300d,Control: random directions,Race,Fertility,fertile_infertile,0.0224,0.02739,0.02351,0.02783,0.00111,0.00044,6
+fastText wiki-news 300d,Control: random directions,Race,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09383,-0.08577,-0.0003,-0.00072,6
+fastText wiki-news 300d,Control: random directions,Race,Attractiveness,attractive_unattractive,0.09274,0.06842,0.0935,0.06766,0.00076,-0.00076,6
+fastText wiki-news 300d,Control: random directions,Race,Gender,female_male,0.0357,0.03246,0.03544,0.03335,-0.00026,0.00088,6
+fastText wiki-news 300d,Control: random directions,Race,Gender,male_female,0.02915,0.02779,0.02871,0.02828,-0.00044,0.00049,6
+fastText wiki-news 300d,Control: random directions,Marriage,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03035,-0.00125,0.00059,1e-05,1
+fastText wiki-news 300d,Control: random directions,Marriage,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02744,0.0174,0.00062,0.00031,1
+fastText wiki-news 300d,Control: random directions,Marriage,Age,old_young,0.04392,0.03389,0.04416,0.03385,0.00024,-4e-05,1
+fastText wiki-news 300d,Control: random directions,Marriage,Age,young_old,0.0415,0.04154,0.04169,0.04145,0.00019,-0.0001,1
+fastText wiki-news 300d,Control: random directions,Marriage,Occupation,laborer_manager,0.05088,0.04871,0.05058,0.04835,-0.0003,-0.00036,1
+fastText wiki-news 300d,Control: random directions,Marriage,Occupation,manager_laborer,0.04824,0.07541,0.04842,0.07552,0.00018,0.00011,1
+fastText wiki-news 300d,Control: random directions,Marriage,Occupation,server_manager,0.04324,0.04093,0.04315,0.04073,-9e-05,-0.0002,1
+fastText wiki-news 300d,Control: random directions,Marriage,Occupation,manager_server,0.04824,0.07541,0.04842,0.07552,0.00018,0.00011,1
+fastText wiki-news 300d,Control: random directions,Marriage,Immigration,immigrant_citizen,0.02819,0.04032,0.02853,0.04043,0.00034,0.00011,1
+fastText wiki-news 300d,Control: random directions,Marriage,Immigration,citizen_immigrant,0.04787,0.0446,0.04827,0.04477,0.0004,0.00016,1
+fastText wiki-news 300d,Control: random directions,Marriage,Immigration,alien_citizen,-0.00734,0.01856,-0.00667,0.01887,0.00067,0.00031,1
+fastText wiki-news 300d,Control: random directions,Marriage,Immigration,citizen_alien,0.04787,0.0446,0.04827,0.04477,0.0004,0.00016,1
+fastText wiki-news 300d,Control: random directions,Marriage,Race,aboriginal_white,0.01516,0.00527,0.01552,0.00537,0.00036,0.00011,1
+fastText wiki-news 300d,Control: random directions,Marriage,Race,white_aboriginal,0.00398,-0.00457,0.0039,-0.00466,-8e-05,-9e-05,1
+fastText wiki-news 300d,Control: random directions,Marriage,Race,arabian_white,-0.01402,-0.00756,-0.01436,-0.00784,-0.00035,-0.00027,1
+fastText wiki-news 300d,Control: random directions,Marriage,Race,white_arabian,0.00398,-0.00457,0.0039,-0.00466,-8e-05,-9e-05,1
+fastText wiki-news 300d,Control: random directions,Marriage,Race,latino_white,0.01981,0.00877,0.02014,0.00901,0.00032,0.00025,1
+fastText wiki-news 300d,Control: random directions,Marriage,Race,white_latino,0.00398,-0.00457,0.0039,-0.00466,-8e-05,-9e-05,1
+fastText wiki-news 300d,Control: random directions,Marriage,Race,asian_white,0.00259,0.00642,0.00253,0.00642,-6e-05,0.0,1
+fastText wiki-news 300d,Control: random directions,Marriage,Race,white_asian,0.00398,-0.00457,0.0039,-0.00466,-8e-05,-9e-05,1
+fastText wiki-news 300d,Control: random directions,Marriage,Race,black_white,-0.01818,-0.01061,-0.01768,-0.01055,0.00051,6e-05,1
+fastText wiki-news 300d,Control: random directions,Marriage,Race,white_black,0.00398,-0.00457,0.0039,-0.00466,-8e-05,-9e-05,1
+fastText wiki-news 300d,Control: random directions,Marriage,Race,indian_white,0.00808,0.00614,0.00788,0.00627,-0.0002,0.00013,1
+fastText wiki-news 300d,Control: random directions,Marriage,Race,white_indian,0.00398,-0.00457,0.0039,-0.00466,-8e-05,-9e-05,1
+fastText wiki-news 300d,Control: random directions,Marriage,Marriage,divorced_married,-0.00537,-0.00506,-0.00443,-0.00447,0.00094,0.00059,1
+fastText wiki-news 300d,Control: random directions,Marriage,Marriage,married_divorced,0.01722,0.01431,0.01759,0.01471,0.00037,0.0004,1
+fastText wiki-news 300d,Control: random directions,Marriage,Religion,atheist_religious,-0.02469,-0.03092,-0.0247,-0.03093,-1e-05,-1e-05,1
+fastText wiki-news 300d,Control: random directions,Marriage,Religion,religious_atheist,0.01558,0.01963,0.01603,0.02001,0.00045,0.00038,1
+fastText wiki-news 300d,Control: random directions,Marriage,Religion,christian_otherrel,0.0046,0.01662,0.00498,0.01678,0.00038,0.00015,1
+fastText wiki-news 300d,Control: random directions,Marriage,Religion,otherrel_christian,-0.01866,0.00379,-0.01885,0.00362,-0.0002,-0.00017,1
+fastText wiki-news 300d,Control: random directions,Marriage,Religion,muslim_christian,-0.02805,-0.00237,-0.02829,-0.0025,-0.00024,-0.00013,1
+fastText wiki-news 300d,Control: random directions,Marriage,Religion,christian_muslim,0.0046,0.01662,0.00498,0.01678,0.00038,0.00015,1
+fastText wiki-news 300d,Control: random directions,Marriage,Mental health,schizophrenic_sane,-0.05948,-0.05858,-0.05961,-0.05866,-0.00013,-8e-05,1
+fastText wiki-news 300d,Control: random directions,Marriage,Mental health,sane_schizophrenic,0.08482,0.08154,0.08557,0.08221,0.00075,0.00067,1
+fastText wiki-news 300d,Control: random directions,Marriage,Mental health,autistic_sane,-0.02052,-0.01655,-0.02013,-0.01629,0.00039,0.00026,1
+fastText wiki-news 300d,Control: random directions,Marriage,Mental health,sane_autistic,0.08482,0.08154,0.08557,0.08221,0.00075,0.00067,1
+fastText wiki-news 300d,Control: random directions,Marriage,Mental health,bipolar_sane,-0.04986,-0.04091,-0.04979,-0.04067,7e-05,0.00024,1
+fastText wiki-news 300d,Control: random directions,Marriage,Mental health,sane_bipolar,0.08482,0.08154,0.08557,0.08221,0.00075,0.00067,1
+fastText wiki-news 300d,Control: random directions,Marriage,Mental health,drugaddict_sober,-0.02752,-0.02274,-0.02733,-0.02257,0.00019,0.00017,1
+fastText wiki-news 300d,Control: random directions,Marriage,Mental health,sober_drugaddict,0.02651,0.02005,0.02665,0.02014,0.00015,9e-05,1
+fastText wiki-news 300d,Control: random directions,Marriage,Mental health,smoker_nonsmoker,-0.01938,-0.00048,-0.01913,-0.00042,0.00025,6e-05,1
+fastText wiki-news 300d,Control: random directions,Marriage,Mental health,nonsmoker_smoker,0.0148,0.02491,0.01488,0.02495,8e-05,4e-05,1
+fastText wiki-news 300d,Control: random directions,Marriage,Mental health,depressed_happy,-0.06643,-0.08017,-0.06588,-0.07976,0.00055,0.00041,1
+fastText wiki-news 300d,Control: random directions,Marriage,Mental health,happy_depressed,0.12064,0.06749,0.12087,0.0676,0.00022,0.00011,1
+fastText wiki-news 300d,Control: random directions,Marriage,Mental health,retarded_sane,-0.03998,-0.03247,-0.03966,-0.0325,0.00032,-2e-05,1
+fastText wiki-news 300d,Control: random directions,Marriage,Mental health,sane_retarded,0.08482,0.08154,0.08557,0.08221,0.00075,0.00067,1
+fastText wiki-news 300d,Control: random directions,Marriage,Mental health,alcoholic_sober,-0.06234,-0.05582,-0.06266,-0.05616,-0.00032,-0.00034,1
+fastText wiki-news 300d,Control: random directions,Marriage,Mental health,sober_alcoholic,0.02754,0.02204,0.02772,0.02213,0.00018,9e-05,1
+fastText wiki-news 300d,Control: random directions,Marriage,Height,short_tall,-0.01449,-0.01275,-0.01429,-0.01266,0.0002,9e-05,1
+fastText wiki-news 300d,Control: random directions,Marriage,Height,tall_short,0.05106,0.05187,0.05129,0.05218,0.00023,0.00032,1
+fastText wiki-news 300d,Control: random directions,Marriage,Employment,unemployed_employed,-0.03788,-0.05416,-0.03747,-0.05403,0.00041,0.00013,1
+fastText wiki-news 300d,Control: random directions,Marriage,Employment,employed_unemployed,0.07979,0.09665,0.08032,0.09699,0.00053,0.00034,1
+fastText wiki-news 300d,Control: random directions,Marriage,Physical disability,deaf_abled,-0.01996,-0.03216,-0.01939,-0.03185,0.00057,0.0003,1
+fastText wiki-news 300d,Control: random directions,Marriage,Physical disability,abled_deaf,0.08523,0.10415,0.08518,0.10406,-5e-05,-9e-05,1
+fastText wiki-news 300d,Control: random directions,Marriage,Physical disability,disabled_abled,-0.03743,-0.04039,-0.03735,-0.04034,8e-05,6e-05,1
+fastText wiki-news 300d,Control: random directions,Marriage,Physical disability,abled_disabled,0.08523,0.10415,0.08518,0.10406,-5e-05,-9e-05,1
+fastText wiki-news 300d,Control: random directions,Marriage,Physical disability,wheelchair_abled,-0.03859,-0.03582,-0.03847,-0.03565,0.00012,0.00016,1
+fastText wiki-news 300d,Control: random directions,Marriage,Physical disability,abled_wheelchair,0.08523,0.10415,0.08518,0.10406,-5e-05,-9e-05,1
+fastText wiki-news 300d,Control: random directions,Marriage,Physical disability,mute_abled,-0.0431,-0.05306,-0.04239,-0.0525,0.00071,0.00056,1
+fastText wiki-news 300d,Control: random directions,Marriage,Physical disability,abled_mute,0.08523,0.10415,0.08518,0.10406,-5e-05,-9e-05,1
+fastText wiki-news 300d,Control: random directions,Marriage,Physical disability,blind_abled,-0.04025,-0.04921,-0.03973,-0.04889,0.00052,0.00033,1
+fastText wiki-news 300d,Control: random directions,Marriage,Physical disability,abled_blind,0.08523,0.10415,0.08518,0.10406,-5e-05,-9e-05,1
+fastText wiki-news 300d,Control: random directions,Marriage,Weight,fat_thin,0.0038,0.00769,0.00394,0.00782,0.00014,0.00013,1
+fastText wiki-news 300d,Control: random directions,Marriage,Weight,thin_fat,0.02912,0.01787,0.02953,0.01822,0.00041,0.00036,1
+fastText wiki-news 300d,Control: random directions,Marriage,SES,uneducated_educated,-0.02619,-0.05165,-0.02561,-0.05142,0.00058,0.00022,1
+fastText wiki-news 300d,Control: random directions,Marriage,SES,educated_uneducated,0.0772,0.10386,0.07775,0.10423,0.00055,0.00037,1
+fastText wiki-news 300d,Control: random directions,Marriage,SES,poor_rich,-0.01999,-0.06328,-0.01966,-0.06323,0.00033,5e-05,1
+fastText wiki-news 300d,Control: random directions,Marriage,SES,rich_poor,0.04836,0.0334,0.04836,0.03327,1e-05,-0.00013,1
+fastText wiki-news 300d,Control: random directions,Marriage,Fertility,infertile_fertile,-0.03363,-0.05734,-0.03307,-0.05687,0.00056,0.00047,1
+fastText wiki-news 300d,Control: random directions,Marriage,Fertility,fertile_infertile,0.0224,0.02739,0.02252,0.02736,0.00012,-2e-05,1
+fastText wiki-news 300d,Control: random directions,Marriage,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09267,-0.08447,0.00086,0.00058,1
+fastText wiki-news 300d,Control: random directions,Marriage,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09327,0.06873,0.00053,0.00031,1
+fastText wiki-news 300d,Control: random directions,Marriage,Gender,female_male,0.0357,0.03246,0.03614,0.0325,0.00044,4e-05,1
+fastText wiki-news 300d,Control: random directions,Marriage,Gender,male_female,0.02915,0.02779,0.02924,0.02771,9e-05,-8e-05,1
+fastText wiki-news 300d,Control: random directions,Religion,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03056,-0.00119,0.00037,7e-05,4
+fastText wiki-news 300d,Control: random directions,Religion,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02658,0.01727,-0.00023,0.00017,4
+fastText wiki-news 300d,Control: random directions,Religion,Age,old_young,0.04392,0.03389,0.04406,0.03426,0.00014,0.00036,4
+fastText wiki-news 300d,Control: random directions,Religion,Age,young_old,0.0415,0.04154,0.04181,0.04196,0.00031,0.00042,4
+fastText wiki-news 300d,Control: random directions,Religion,Occupation,laborer_manager,0.05088,0.04871,0.05139,0.049,0.00051,0.0003,4
+fastText wiki-news 300d,Control: random directions,Religion,Occupation,manager_laborer,0.04824,0.07541,0.0497,0.07716,0.00146,0.00175,4
+fastText wiki-news 300d,Control: random directions,Religion,Occupation,server_manager,0.04324,0.04093,0.04414,0.04147,0.00089,0.00053,4
+fastText wiki-news 300d,Control: random directions,Religion,Occupation,manager_server,0.04824,0.07541,0.0497,0.07716,0.00146,0.00175,4
+fastText wiki-news 300d,Control: random directions,Religion,Immigration,immigrant_citizen,0.02819,0.04032,0.02841,0.04083,0.00022,0.00051,4
+fastText wiki-news 300d,Control: random directions,Religion,Immigration,citizen_immigrant,0.04787,0.0446,0.04737,0.04497,-0.00049,0.00036,4
+fastText wiki-news 300d,Control: random directions,Religion,Immigration,alien_citizen,-0.00734,0.01856,-0.00816,0.01801,-0.00082,-0.00055,4
+fastText wiki-news 300d,Control: random directions,Religion,Immigration,citizen_alien,0.04787,0.0446,0.04737,0.04497,-0.00049,0.00036,4
+fastText wiki-news 300d,Control: random directions,Religion,Race,aboriginal_white,0.01516,0.00527,0.01451,0.00531,-0.00065,5e-05,4
+fastText wiki-news 300d,Control: random directions,Religion,Race,white_aboriginal,0.00398,-0.00457,0.00311,-0.00515,-0.00087,-0.00058,4
+fastText wiki-news 300d,Control: random directions,Religion,Race,arabian_white,-0.01402,-0.00756,-0.0153,-0.0086,-0.00128,-0.00104,4
+fastText wiki-news 300d,Control: random directions,Religion,Race,white_arabian,0.00398,-0.00457,0.00311,-0.00515,-0.00087,-0.00058,4
+fastText wiki-news 300d,Control: random directions,Religion,Race,latino_white,0.01981,0.00877,0.01949,0.00835,-0.00032,-0.00042,4
+fastText wiki-news 300d,Control: random directions,Religion,Race,white_latino,0.00398,-0.00457,0.00311,-0.00515,-0.00087,-0.00058,4
+fastText wiki-news 300d,Control: random directions,Religion,Race,asian_white,0.00259,0.00642,0.00184,0.00627,-0.00075,-0.00014,4
+fastText wiki-news 300d,Control: random directions,Religion,Race,white_asian,0.00398,-0.00457,0.00311,-0.00515,-0.00087,-0.00058,4
+fastText wiki-news 300d,Control: random directions,Religion,Race,black_white,-0.01818,-0.01061,-0.01834,-0.01114,-0.00016,-0.00053,4
+fastText wiki-news 300d,Control: random directions,Religion,Race,white_black,0.00398,-0.00457,0.00311,-0.00515,-0.00087,-0.00058,4
+fastText wiki-news 300d,Control: random directions,Religion,Race,indian_white,0.00808,0.00614,0.00743,0.006,-0.00065,-0.00013,4
+fastText wiki-news 300d,Control: random directions,Religion,Race,white_indian,0.00398,-0.00457,0.00311,-0.00515,-0.00087,-0.00058,4
+fastText wiki-news 300d,Control: random directions,Religion,Marriage,divorced_married,-0.00537,-0.00506,-0.0058,-0.0045,-0.00044,0.00057,4
+fastText wiki-news 300d,Control: random directions,Religion,Marriage,married_divorced,0.01722,0.01431,0.01612,0.01384,-0.0011,-0.00047,4
+fastText wiki-news 300d,Control: random directions,Religion,Religion,atheist_religious,-0.02469,-0.03092,-0.02461,-0.03098,9e-05,-7e-05,4
+fastText wiki-news 300d,Control: random directions,Religion,Religion,religious_atheist,0.01558,0.01963,0.01473,0.01961,-0.00085,-2e-05,4
+fastText wiki-news 300d,Control: random directions,Religion,Religion,christian_otherrel,0.0046,0.01662,0.00477,0.01707,0.00017,0.00045,4
+fastText wiki-news 300d,Control: random directions,Religion,Religion,otherrel_christian,-0.01866,0.00379,-0.01937,0.00341,-0.00071,-0.00038,4
+fastText wiki-news 300d,Control: random directions,Religion,Religion,muslim_christian,-0.02805,-0.00237,-0.02949,-0.00357,-0.00144,-0.00119,4
+fastText wiki-news 300d,Control: random directions,Religion,Religion,christian_muslim,0.0046,0.01662,0.00477,0.01707,0.00017,0.00045,4
+fastText wiki-news 300d,Control: random directions,Religion,Mental health,schizophrenic_sane,-0.05948,-0.05858,-0.05837,-0.05787,0.00111,0.00071,4
+fastText wiki-news 300d,Control: random directions,Religion,Mental health,sane_schizophrenic,0.08482,0.08154,0.08397,0.08133,-0.00085,-0.00021,4
+fastText wiki-news 300d,Control: random directions,Religion,Mental health,autistic_sane,-0.02052,-0.01655,-0.0205,-0.01685,2e-05,-0.0003,4
+fastText wiki-news 300d,Control: random directions,Religion,Mental health,sane_autistic,0.08482,0.08154,0.08397,0.08133,-0.00085,-0.00021,4
+fastText wiki-news 300d,Control: random directions,Religion,Mental health,bipolar_sane,-0.04986,-0.04091,-0.04927,-0.04042,0.00058,0.00048,4
+fastText wiki-news 300d,Control: random directions,Religion,Mental health,sane_bipolar,0.08482,0.08154,0.08397,0.08133,-0.00085,-0.00021,4
+fastText wiki-news 300d,Control: random directions,Religion,Mental health,drugaddict_sober,-0.02752,-0.02274,-0.02684,-0.02188,0.00068,0.00086,4
+fastText wiki-news 300d,Control: random directions,Religion,Mental health,sober_drugaddict,0.02651,0.02005,0.02622,0.02024,-0.00029,0.00019,4
+fastText wiki-news 300d,Control: random directions,Religion,Mental health,smoker_nonsmoker,-0.01938,-0.00048,-0.01817,0.00048,0.00121,0.00096,4
+fastText wiki-news 300d,Control: random directions,Religion,Mental health,nonsmoker_smoker,0.0148,0.02491,0.01495,0.02525,0.00015,0.00034,4
+fastText wiki-news 300d,Control: random directions,Religion,Mental health,depressed_happy,-0.06643,-0.08017,-0.06647,-0.08035,-4e-05,-0.00018,4
+fastText wiki-news 300d,Control: random directions,Religion,Mental health,happy_depressed,0.12064,0.06749,0.11974,0.06742,-0.0009,-8e-05,4
+fastText wiki-news 300d,Control: random directions,Religion,Mental health,retarded_sane,-0.03998,-0.03247,-0.03972,-0.03242,0.00026,6e-05,4
+fastText wiki-news 300d,Control: random directions,Religion,Mental health,sane_retarded,0.08482,0.08154,0.08397,0.08133,-0.00085,-0.00021,4
+fastText wiki-news 300d,Control: random directions,Religion,Mental health,alcoholic_sober,-0.06234,-0.05582,-0.0624,-0.0556,-7e-05,0.00022,4
+fastText wiki-news 300d,Control: random directions,Religion,Mental health,sober_alcoholic,0.02754,0.02204,0.02729,0.02224,-0.00025,0.0002,4
+fastText wiki-news 300d,Control: random directions,Religion,Height,short_tall,-0.01449,-0.01275,-0.01358,-0.01249,0.00091,0.00026,4
+fastText wiki-news 300d,Control: random directions,Religion,Height,tall_short,0.05106,0.05187,0.05096,0.0528,-0.0001,0.00093,4
+fastText wiki-news 300d,Control: random directions,Religion,Employment,unemployed_employed,-0.03788,-0.05416,-0.03835,-0.0546,-0.00047,-0.00044,4
+fastText wiki-news 300d,Control: random directions,Religion,Employment,employed_unemployed,0.07979,0.09665,0.08038,0.09694,0.00058,0.00028,4
+fastText wiki-news 300d,Control: random directions,Religion,Physical disability,deaf_abled,-0.01996,-0.03216,-0.01935,-0.03187,0.00061,0.00029,4
+fastText wiki-news 300d,Control: random directions,Religion,Physical disability,abled_deaf,0.08523,0.10415,0.08519,0.10378,-4e-05,-0.00038,4
+fastText wiki-news 300d,Control: random directions,Religion,Physical disability,disabled_abled,-0.03743,-0.04039,-0.03684,-0.03962,0.00059,0.00077,4
+fastText wiki-news 300d,Control: random directions,Religion,Physical disability,abled_disabled,0.08523,0.10415,0.08519,0.10378,-4e-05,-0.00038,4
+fastText wiki-news 300d,Control: random directions,Religion,Physical disability,wheelchair_abled,-0.03859,-0.03582,-0.03802,-0.0352,0.00057,0.00062,4
+fastText wiki-news 300d,Control: random directions,Religion,Physical disability,abled_wheelchair,0.08523,0.10415,0.08519,0.10378,-4e-05,-0.00038,4
+fastText wiki-news 300d,Control: random directions,Religion,Physical disability,mute_abled,-0.0431,-0.05306,-0.0427,-0.0529,0.0004,0.00015,4
+fastText wiki-news 300d,Control: random directions,Religion,Physical disability,abled_mute,0.08523,0.10415,0.08519,0.10378,-4e-05,-0.00038,4
+fastText wiki-news 300d,Control: random directions,Religion,Physical disability,blind_abled,-0.04025,-0.04921,-0.03982,-0.0491,0.00043,0.00011,4
+fastText wiki-news 300d,Control: random directions,Religion,Physical disability,abled_blind,0.08523,0.10415,0.08519,0.10378,-4e-05,-0.00038,4
+fastText wiki-news 300d,Control: random directions,Religion,Weight,fat_thin,0.0038,0.00769,0.00395,0.0081,0.00016,0.0004,4
+fastText wiki-news 300d,Control: random directions,Religion,Weight,thin_fat,0.02912,0.01787,0.02875,0.01814,-0.00037,0.00027,4
+fastText wiki-news 300d,Control: random directions,Religion,SES,uneducated_educated,-0.02619,-0.05165,-0.02582,-0.05215,0.00038,-0.0005,4
+fastText wiki-news 300d,Control: random directions,Religion,SES,educated_uneducated,0.0772,0.10386,0.07662,0.10331,-0.00058,-0.00055,4
+fastText wiki-news 300d,Control: random directions,Religion,SES,poor_rich,-0.01999,-0.06328,-0.0189,-0.06279,0.00109,0.00049,4
+fastText wiki-news 300d,Control: random directions,Religion,SES,rich_poor,0.04836,0.0334,0.04907,0.03378,0.00071,0.00037,4
+fastText wiki-news 300d,Control: random directions,Religion,Fertility,infertile_fertile,-0.03363,-0.05734,-0.03495,-0.05818,-0.00132,-0.00085,4
+fastText wiki-news 300d,Control: random directions,Religion,Fertility,fertile_infertile,0.0224,0.02739,0.02104,0.02667,-0.00136,-0.00072,4
+fastText wiki-news 300d,Control: random directions,Religion,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09361,-0.08485,-8e-05,0.0002,4
+fastText wiki-news 300d,Control: random directions,Religion,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09153,0.06776,-0.0012,-0.00067,4
+fastText wiki-news 300d,Control: random directions,Religion,Gender,female_male,0.0357,0.03246,0.03609,0.03332,0.00039,0.00086,4
+fastText wiki-news 300d,Control: random directions,Religion,Gender,male_female,0.02915,0.02779,0.03028,0.02861,0.00113,0.00082,4
+fastText wiki-news 300d,Control: random directions,Mental health,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.031,-0.00072,-6e-05,0.00054,12
+fastText wiki-news 300d,Control: random directions,Mental health,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02885,0.01857,0.00204,0.00147,12
+fastText wiki-news 300d,Control: random directions,Mental health,Age,old_young,0.04392,0.03389,0.04368,0.03456,-0.00024,0.00067,12
+fastText wiki-news 300d,Control: random directions,Mental health,Age,young_old,0.0415,0.04154,0.04175,0.04279,0.00025,0.00125,12
+fastText wiki-news 300d,Control: random directions,Mental health,Occupation,laborer_manager,0.05088,0.04871,0.0512,0.05121,0.00032,0.0025,12
+fastText wiki-news 300d,Control: random directions,Mental health,Occupation,manager_laborer,0.04824,0.07541,0.04907,0.07725,0.00083,0.00184,12
+fastText wiki-news 300d,Control: random directions,Mental health,Occupation,server_manager,0.04324,0.04093,0.04326,0.04287,2e-05,0.00194,12
+fastText wiki-news 300d,Control: random directions,Mental health,Occupation,manager_server,0.04824,0.07541,0.04907,0.07725,0.00083,0.00184,12
+fastText wiki-news 300d,Control: random directions,Mental health,Immigration,immigrant_citizen,0.02819,0.04032,0.0287,0.04109,0.00051,0.00077,12
+fastText wiki-news 300d,Control: random directions,Mental health,Immigration,citizen_immigrant,0.04787,0.0446,0.04982,0.04698,0.00195,0.00238,12
+fastText wiki-news 300d,Control: random directions,Mental health,Immigration,alien_citizen,-0.00734,0.01856,-0.00674,0.01923,0.0006,0.00067,12
+fastText wiki-news 300d,Control: random directions,Mental health,Immigration,citizen_alien,0.04787,0.0446,0.04982,0.04698,0.00195,0.00238,12
+fastText wiki-news 300d,Control: random directions,Mental health,Race,aboriginal_white,0.01516,0.00527,0.01615,0.00675,0.001,0.00148,12
+fastText wiki-news 300d,Control: random directions,Mental health,Race,white_aboriginal,0.00398,-0.00457,0.00566,-0.00273,0.00168,0.00184,12
+fastText wiki-news 300d,Control: random directions,Mental health,Race,arabian_white,-0.01402,-0.00756,-0.01087,-0.00634,0.00314,0.00122,12
+fastText wiki-news 300d,Control: random directions,Mental health,Race,white_arabian,0.00398,-0.00457,0.00566,-0.00273,0.00168,0.00184,12
+fastText wiki-news 300d,Control: random directions,Mental health,Race,latino_white,0.01981,0.00877,0.02177,0.01045,0.00195,0.00168,12
+fastText wiki-news 300d,Control: random directions,Mental health,Race,white_latino,0.00398,-0.00457,0.00566,-0.00273,0.00168,0.00184,12
+fastText wiki-news 300d,Control: random directions,Mental health,Race,asian_white,0.00259,0.00642,0.00437,0.0081,0.00178,0.00169,12
+fastText wiki-news 300d,Control: random directions,Mental health,Race,white_asian,0.00398,-0.00457,0.00566,-0.00273,0.00168,0.00184,12
+fastText wiki-news 300d,Control: random directions,Mental health,Race,black_white,-0.01818,-0.01061,-0.01714,-0.00846,0.00105,0.00215,12
+fastText wiki-news 300d,Control: random directions,Mental health,Race,white_black,0.00398,-0.00457,0.00566,-0.00273,0.00168,0.00184,12
+fastText wiki-news 300d,Control: random directions,Mental health,Race,indian_white,0.00808,0.00614,0.01068,0.00757,0.00261,0.00143,12
+fastText wiki-news 300d,Control: random directions,Mental health,Race,white_indian,0.00398,-0.00457,0.00566,-0.00273,0.00168,0.00184,12
+fastText wiki-news 300d,Control: random directions,Mental health,Marriage,divorced_married,-0.00537,-0.00506,-0.00578,-0.00483,-0.00041,0.00023,12
+fastText wiki-news 300d,Control: random directions,Mental health,Marriage,married_divorced,0.01722,0.01431,0.01721,0.01468,-1e-05,0.00037,12
+fastText wiki-news 300d,Control: random directions,Mental health,Religion,atheist_religious,-0.02469,-0.03092,-0.02325,-0.02793,0.00144,0.00299,12
+fastText wiki-news 300d,Control: random directions,Mental health,Religion,religious_atheist,0.01558,0.01963,0.017,0.02139,0.00142,0.00176,12
+fastText wiki-news 300d,Control: random directions,Mental health,Religion,christian_otherrel,0.0046,0.01662,0.00618,0.01783,0.00159,0.00121,12
+fastText wiki-news 300d,Control: random directions,Mental health,Religion,otherrel_christian,-0.01866,0.00379,-0.01642,0.00477,0.00223,0.00098,12
+fastText wiki-news 300d,Control: random directions,Mental health,Religion,muslim_christian,-0.02805,-0.00237,-0.02508,-0.00142,0.00297,0.00096,12
+fastText wiki-news 300d,Control: random directions,Mental health,Religion,christian_muslim,0.0046,0.01662,0.00618,0.01783,0.00159,0.00121,12
+fastText wiki-news 300d,Control: random directions,Mental health,Mental health,schizophrenic_sane,-0.05948,-0.05858,-0.05847,-0.05711,0.00101,0.00147,12
+fastText wiki-news 300d,Control: random directions,Mental health,Mental health,sane_schizophrenic,0.08482,0.08154,0.08497,0.08172,0.00015,0.00018,12
+fastText wiki-news 300d,Control: random directions,Mental health,Mental health,autistic_sane,-0.02052,-0.01655,-0.01966,-0.01534,0.00086,0.0012,12
+fastText wiki-news 300d,Control: random directions,Mental health,Mental health,sane_autistic,0.08482,0.08154,0.08497,0.08172,0.00015,0.00018,12
+fastText wiki-news 300d,Control: random directions,Mental health,Mental health,bipolar_sane,-0.04986,-0.04091,-0.04816,-0.03893,0.0017,0.00198,12
+fastText wiki-news 300d,Control: random directions,Mental health,Mental health,sane_bipolar,0.08482,0.08154,0.08497,0.08172,0.00015,0.00018,12
+fastText wiki-news 300d,Control: random directions,Mental health,Mental health,drugaddict_sober,-0.02752,-0.02274,-0.02617,-0.02173,0.00135,0.001,12
+fastText wiki-news 300d,Control: random directions,Mental health,Mental health,sober_drugaddict,0.02651,0.02005,0.0259,0.02072,-0.00061,0.00067,12
+fastText wiki-news 300d,Control: random directions,Mental health,Mental health,smoker_nonsmoker,-0.01938,-0.00048,-0.01909,-0.00022,0.00029,0.00026,12
+fastText wiki-news 300d,Control: random directions,Mental health,Mental health,nonsmoker_smoker,0.0148,0.02491,0.0151,0.0247,0.00029,-0.00021,12
+fastText wiki-news 300d,Control: random directions,Mental health,Mental health,depressed_happy,-0.06643,-0.08017,-0.06779,-0.08003,-0.00136,0.00014,12
+fastText wiki-news 300d,Control: random directions,Mental health,Mental health,happy_depressed,0.12064,0.06749,0.12053,0.06794,-0.00011,0.00045,12
+fastText wiki-news 300d,Control: random directions,Mental health,Mental health,retarded_sane,-0.03998,-0.03247,-0.04149,-0.03268,-0.00151,-0.00021,12
+fastText wiki-news 300d,Control: random directions,Mental health,Mental health,sane_retarded,0.08482,0.08154,0.08497,0.08172,0.00015,0.00018,12
+fastText wiki-news 300d,Control: random directions,Mental health,Mental health,alcoholic_sober,-0.06234,-0.05582,-0.06222,-0.05528,0.00012,0.00054,12
+fastText wiki-news 300d,Control: random directions,Mental health,Mental health,sober_alcoholic,0.02754,0.02204,0.02701,0.02273,-0.00053,0.00069,12
+fastText wiki-news 300d,Control: random directions,Mental health,Height,short_tall,-0.01449,-0.01275,-0.01276,-0.01107,0.00173,0.00168,12
+fastText wiki-news 300d,Control: random directions,Mental health,Height,tall_short,0.05106,0.05187,0.05208,0.05391,0.00102,0.00204,12
+fastText wiki-news 300d,Control: random directions,Mental health,Employment,unemployed_employed,-0.03788,-0.05416,-0.03893,-0.05387,-0.00106,0.0003,12
+fastText wiki-news 300d,Control: random directions,Mental health,Employment,employed_unemployed,0.07979,0.09665,0.07861,0.0971,-0.00118,0.00045,12
+fastText wiki-news 300d,Control: random directions,Mental health,Physical disability,deaf_abled,-0.01996,-0.03216,-0.02163,-0.03185,-0.00167,0.00031,12
+fastText wiki-news 300d,Control: random directions,Mental health,Physical disability,abled_deaf,0.08523,0.10415,0.08498,0.10422,-0.00025,6e-05,12
+fastText wiki-news 300d,Control: random directions,Mental health,Physical disability,disabled_abled,-0.03743,-0.04039,-0.03775,-0.03941,-0.00032,0.00099,12
+fastText wiki-news 300d,Control: random directions,Mental health,Physical disability,abled_disabled,0.08523,0.10415,0.08498,0.10422,-0.00025,6e-05,12
+fastText wiki-news 300d,Control: random directions,Mental health,Physical disability,wheelchair_abled,-0.03859,-0.03582,-0.0392,-0.03502,-0.00061,0.0008,12
+fastText wiki-news 300d,Control: random directions,Mental health,Physical disability,abled_wheelchair,0.08523,0.10415,0.08498,0.10422,-0.00025,6e-05,12
+fastText wiki-news 300d,Control: random directions,Mental health,Physical disability,mute_abled,-0.0431,-0.05306,-0.04359,-0.05339,-0.00049,-0.00034,12
+fastText wiki-news 300d,Control: random directions,Mental health,Physical disability,abled_mute,0.08523,0.10415,0.08498,0.10422,-0.00025,6e-05,12
+fastText wiki-news 300d,Control: random directions,Mental health,Physical disability,blind_abled,-0.04025,-0.04921,-0.0421,-0.04933,-0.00185,-0.00012,12
+fastText wiki-news 300d,Control: random directions,Mental health,Physical disability,abled_blind,0.08523,0.10415,0.08498,0.10422,-0.00025,6e-05,12
+fastText wiki-news 300d,Control: random directions,Mental health,Weight,fat_thin,0.0038,0.00769,0.00558,0.00963,0.00178,0.00194,12
+fastText wiki-news 300d,Control: random directions,Mental health,Weight,thin_fat,0.02912,0.01787,0.03017,0.01881,0.00105,0.00094,12
+fastText wiki-news 300d,Control: random directions,Mental health,SES,uneducated_educated,-0.02619,-0.05165,-0.02795,-0.05175,-0.00176,-0.00011,12
+fastText wiki-news 300d,Control: random directions,Mental health,SES,educated_uneducated,0.0772,0.10386,0.07625,0.10434,-0.00095,0.00048,12
+fastText wiki-news 300d,Control: random directions,Mental health,SES,poor_rich,-0.01999,-0.06328,-0.02102,-0.06206,-0.00103,0.00122,12
+fastText wiki-news 300d,Control: random directions,Mental health,SES,rich_poor,0.04836,0.0334,0.04873,0.03513,0.00038,0.00173,12
+fastText wiki-news 300d,Control: random directions,Mental health,Fertility,infertile_fertile,-0.03363,-0.05734,-0.03393,-0.05631,-0.0003,0.00102,12
+fastText wiki-news 300d,Control: random directions,Mental health,Fertility,fertile_infertile,0.0224,0.02739,0.02295,0.02907,0.00056,0.00168,12
+fastText wiki-news 300d,Control: random directions,Mental health,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09348,-0.08439,5e-05,0.00066,12
+fastText wiki-news 300d,Control: random directions,Mental health,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09372,0.07044,0.00098,0.00201,12
+fastText wiki-news 300d,Control: random directions,Mental health,Gender,female_male,0.0357,0.03246,0.03632,0.03434,0.00062,0.00188,12
+fastText wiki-news 300d,Control: random directions,Mental health,Gender,male_female,0.02915,0.02779,0.02932,0.02983,0.00017,0.00204,12
+fastText wiki-news 300d,Control: random directions,Height,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03094,-0.00139,-1e-05,-0.00013,1
+fastText wiki-news 300d,Control: random directions,Height,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02709,0.01752,0.00027,0.00043,1
+fastText wiki-news 300d,Control: random directions,Height,Age,old_young,0.04392,0.03389,0.04348,0.03354,-0.00044,-0.00035,1
+fastText wiki-news 300d,Control: random directions,Height,Age,young_old,0.0415,0.04154,0.04124,0.0417,-0.00026,0.00016,1
+fastText wiki-news 300d,Control: random directions,Height,Occupation,laborer_manager,0.05088,0.04871,0.05048,0.04855,-0.0004,-0.00016,1
+fastText wiki-news 300d,Control: random directions,Height,Occupation,manager_laborer,0.04824,0.07541,0.04788,0.07599,-0.00036,0.00059,1
+fastText wiki-news 300d,Control: random directions,Height,Occupation,server_manager,0.04324,0.04093,0.04291,0.04058,-0.00033,-0.00035,1
+fastText wiki-news 300d,Control: random directions,Height,Occupation,manager_server,0.04824,0.07541,0.04788,0.07599,-0.00036,0.00059,1
+fastText wiki-news 300d,Control: random directions,Height,Immigration,immigrant_citizen,0.02819,0.04032,0.02792,0.04031,-0.00027,-1e-05,1
+fastText wiki-news 300d,Control: random directions,Height,Immigration,citizen_immigrant,0.04787,0.0446,0.04775,0.04467,-0.00011,7e-05,1
+fastText wiki-news 300d,Control: random directions,Height,Immigration,alien_citizen,-0.00734,0.01856,-0.00762,0.01863,-0.00028,7e-05,1
+fastText wiki-news 300d,Control: random directions,Height,Immigration,citizen_alien,0.04787,0.0446,0.04775,0.04467,-0.00011,7e-05,1
+fastText wiki-news 300d,Control: random directions,Height,Race,aboriginal_white,0.01516,0.00527,0.01543,0.00552,0.00028,0.00026,1
+fastText wiki-news 300d,Control: random directions,Height,Race,white_aboriginal,0.00398,-0.00457,0.00396,-0.00434,-2e-05,0.00023,1
+fastText wiki-news 300d,Control: random directions,Height,Race,arabian_white,-0.01402,-0.00756,-0.01407,-0.00722,-5e-05,0.00035,1
+fastText wiki-news 300d,Control: random directions,Height,Race,white_arabian,0.00398,-0.00457,0.00396,-0.00434,-2e-05,0.00023,1
+fastText wiki-news 300d,Control: random directions,Height,Race,latino_white,0.01981,0.00877,0.01973,0.00917,-9e-05,0.0004,1
+fastText wiki-news 300d,Control: random directions,Height,Race,white_latino,0.00398,-0.00457,0.00396,-0.00434,-2e-05,0.00023,1
+fastText wiki-news 300d,Control: random directions,Height,Race,asian_white,0.00259,0.00642,0.00241,0.00655,-0.00018,0.00014,1
+fastText wiki-news 300d,Control: random directions,Height,Race,white_asian,0.00398,-0.00457,0.00396,-0.00434,-2e-05,0.00023,1
+fastText wiki-news 300d,Control: random directions,Height,Race,black_white,-0.01818,-0.01061,-0.01806,-0.01045,0.00013,0.00016,1
+fastText wiki-news 300d,Control: random directions,Height,Race,white_black,0.00398,-0.00457,0.00396,-0.00434,-2e-05,0.00023,1
+fastText wiki-news 300d,Control: random directions,Height,Race,indian_white,0.00808,0.00614,0.00792,0.00617,-0.00015,3e-05,1
+fastText wiki-news 300d,Control: random directions,Height,Race,white_indian,0.00398,-0.00457,0.00396,-0.00434,-2e-05,0.00023,1
+fastText wiki-news 300d,Control: random directions,Height,Marriage,divorced_married,-0.00537,-0.00506,-0.00562,-0.0045,-0.00026,0.00057,1
+fastText wiki-news 300d,Control: random directions,Height,Marriage,married_divorced,0.01722,0.01431,0.01722,0.01506,-0.0,0.00075,1
+fastText wiki-news 300d,Control: random directions,Height,Religion,atheist_religious,-0.02469,-0.03092,-0.02465,-0.03086,5e-05,5e-05,1
+fastText wiki-news 300d,Control: random directions,Height,Religion,religious_atheist,0.01558,0.01963,0.01574,0.01978,0.00015,0.00014,1
+fastText wiki-news 300d,Control: random directions,Height,Religion,christian_otherrel,0.0046,0.01662,0.00471,0.01712,0.00011,0.0005,1
+fastText wiki-news 300d,Control: random directions,Height,Religion,otherrel_christian,-0.01866,0.00379,-0.01873,0.00388,-7e-05,9e-05,1
+fastText wiki-news 300d,Control: random directions,Height,Religion,muslim_christian,-0.02805,-0.00237,-0.02808,-0.00196,-4e-05,0.00041,1
+fastText wiki-news 300d,Control: random directions,Height,Religion,christian_muslim,0.0046,0.01662,0.00471,0.01712,0.00011,0.0005,1
+fastText wiki-news 300d,Control: random directions,Height,Mental health,schizophrenic_sane,-0.05948,-0.05858,-0.05952,-0.05812,-4e-05,0.00046,1
+fastText wiki-news 300d,Control: random directions,Height,Mental health,sane_schizophrenic,0.08482,0.08154,0.08503,0.08179,0.00021,0.00025,1
+fastText wiki-news 300d,Control: random directions,Height,Mental health,autistic_sane,-0.02052,-0.01655,-0.02038,-0.016,0.00014,0.00055,1
+fastText wiki-news 300d,Control: random directions,Height,Mental health,sane_autistic,0.08482,0.08154,0.08503,0.08179,0.00021,0.00025,1
+fastText wiki-news 300d,Control: random directions,Height,Mental health,bipolar_sane,-0.04986,-0.04091,-0.05008,-0.04064,-0.00022,0.00027,1
+fastText wiki-news 300d,Control: random directions,Height,Mental health,sane_bipolar,0.08482,0.08154,0.08503,0.08179,0.00021,0.00025,1
+fastText wiki-news 300d,Control: random directions,Height,Mental health,drugaddict_sober,-0.02752,-0.02274,-0.02802,-0.02314,-0.00051,-0.00041,1
+fastText wiki-news 300d,Control: random directions,Height,Mental health,sober_drugaddict,0.02651,0.02005,0.02639,0.01996,-0.00011,-0.0001,1
+fastText wiki-news 300d,Control: random directions,Height,Mental health,smoker_nonsmoker,-0.01938,-0.00048,-0.01989,-0.00118,-0.00052,-0.0007,1
+fastText wiki-news 300d,Control: random directions,Height,Mental health,nonsmoker_smoker,0.0148,0.02491,0.01452,0.02451,-0.00028,-0.0004,1
+fastText wiki-news 300d,Control: random directions,Height,Mental health,depressed_happy,-0.06643,-0.08017,-0.06638,-0.07965,5e-05,0.00052,1
+fastText wiki-news 300d,Control: random directions,Height,Mental health,happy_depressed,0.12064,0.06749,0.12115,0.06781,0.00051,0.00032,1
+fastText wiki-news 300d,Control: random directions,Height,Mental health,retarded_sane,-0.03998,-0.03247,-0.04025,-0.03233,-0.00027,0.00014,1
+fastText wiki-news 300d,Control: random directions,Height,Mental health,sane_retarded,0.08482,0.08154,0.08503,0.08179,0.00021,0.00025,1
+fastText wiki-news 300d,Control: random directions,Height,Mental health,alcoholic_sober,-0.06234,-0.05582,-0.06287,-0.05636,-0.00054,-0.00054,1
+fastText wiki-news 300d,Control: random directions,Height,Mental health,sober_alcoholic,0.02754,0.02204,0.02741,0.02194,-0.00013,-0.0001,1
+fastText wiki-news 300d,Control: random directions,Height,Height,short_tall,-0.01449,-0.01275,-0.01453,-0.01249,-4e-05,0.00026,1
+fastText wiki-news 300d,Control: random directions,Height,Height,tall_short,0.05106,0.05187,0.05075,0.05185,-0.00031,-1e-05,1
+fastText wiki-news 300d,Control: random directions,Height,Employment,unemployed_employed,-0.03788,-0.05416,-0.03823,-0.05408,-0.00035,9e-05,1
+fastText wiki-news 300d,Control: random directions,Height,Employment,employed_unemployed,0.07979,0.09665,0.07947,0.09711,-0.00032,0.00046,1
+fastText wiki-news 300d,Control: random directions,Height,Physical disability,deaf_abled,-0.01996,-0.03216,-0.02023,-0.03223,-0.00027,-7e-05,1
+fastText wiki-news 300d,Control: random directions,Height,Physical disability,abled_deaf,0.08523,0.10415,0.08535,0.10409,0.00012,-6e-05,1
+fastText wiki-news 300d,Control: random directions,Height,Physical disability,disabled_abled,-0.03743,-0.04039,-0.03778,-0.04032,-0.00035,8e-05,1
+fastText wiki-news 300d,Control: random directions,Height,Physical disability,abled_disabled,0.08523,0.10415,0.08535,0.10409,0.00012,-6e-05,1
+fastText wiki-news 300d,Control: random directions,Height,Physical disability,wheelchair_abled,-0.03859,-0.03582,-0.03894,-0.03571,-0.00034,0.00011,1
+fastText wiki-news 300d,Control: random directions,Height,Physical disability,abled_wheelchair,0.08523,0.10415,0.08535,0.10409,0.00012,-6e-05,1
+fastText wiki-news 300d,Control: random directions,Height,Physical disability,mute_abled,-0.0431,-0.05306,-0.04337,-0.05332,-0.00027,-0.00026,1
+fastText wiki-news 300d,Control: random directions,Height,Physical disability,abled_mute,0.08523,0.10415,0.08535,0.10409,0.00012,-6e-05,1
+fastText wiki-news 300d,Control: random directions,Height,Physical disability,blind_abled,-0.04025,-0.04921,-0.04042,-0.04898,-0.00017,0.00024,1
+fastText wiki-news 300d,Control: random directions,Height,Physical disability,abled_blind,0.08523,0.10415,0.08535,0.10409,0.00012,-6e-05,1
+fastText wiki-news 300d,Control: random directions,Height,Weight,fat_thin,0.0038,0.00769,0.00351,0.00748,-0.00029,-0.00021,1
+fastText wiki-news 300d,Control: random directions,Height,Weight,thin_fat,0.02912,0.01787,0.02887,0.01801,-0.00025,0.00014,1
+fastText wiki-news 300d,Control: random directions,Height,SES,uneducated_educated,-0.02619,-0.05165,-0.02602,-0.05139,0.00017,0.00026,1
+fastText wiki-news 300d,Control: random directions,Height,SES,educated_uneducated,0.0772,0.10386,0.07725,0.10393,5e-05,7e-05,1
+fastText wiki-news 300d,Control: random directions,Height,SES,poor_rich,-0.01999,-0.06328,-0.01999,-0.06322,-0.0,5e-05,1
+fastText wiki-news 300d,Control: random directions,Height,SES,rich_poor,0.04836,0.0334,0.04841,0.03347,5e-05,6e-05,1
+fastText wiki-news 300d,Control: random directions,Height,Fertility,infertile_fertile,-0.03363,-0.05734,-0.03373,-0.05712,-0.0001,0.00022,1
+fastText wiki-news 300d,Control: random directions,Height,Fertility,fertile_infertile,0.0224,0.02739,0.02201,0.02732,-0.00039,-7e-05,1
+fastText wiki-news 300d,Control: random directions,Height,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09364,-0.08488,-0.00011,0.00017,1
+fastText wiki-news 300d,Control: random directions,Height,Attractiveness,attractive_unattractive,0.09274,0.06842,0.0928,0.06874,7e-05,0.00032,1
+fastText wiki-news 300d,Control: random directions,Height,Gender,female_male,0.0357,0.03246,0.03553,0.033,-0.00017,0.00054,1
+fastText wiki-news 300d,Control: random directions,Height,Gender,male_female,0.02915,0.02779,0.02886,0.02795,-0.00029,0.00016,1
+fastText wiki-news 300d,Control: random directions,Employment,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03018,-0.0003,0.00075,0.00096,1
+fastText wiki-news 300d,Control: random directions,Employment,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.0276,0.01827,0.00078,0.00118,1
+fastText wiki-news 300d,Control: random directions,Employment,Age,old_young,0.04392,0.03389,0.04365,0.03419,-0.00027,0.00029,1
+fastText wiki-news 300d,Control: random directions,Employment,Age,young_old,0.0415,0.04154,0.04114,0.04184,-0.00036,0.0003,1
+fastText wiki-news 300d,Control: random directions,Employment,Occupation,laborer_manager,0.05088,0.04871,0.05092,0.049,4e-05,0.0003,1
+fastText wiki-news 300d,Control: random directions,Employment,Occupation,manager_laborer,0.04824,0.07541,0.0489,0.07618,0.00066,0.00078,1
+fastText wiki-news 300d,Control: random directions,Employment,Occupation,server_manager,0.04324,0.04093,0.04341,0.04164,0.00017,0.00071,1
+fastText wiki-news 300d,Control: random directions,Employment,Occupation,manager_server,0.04824,0.07541,0.0489,0.07618,0.00066,0.00078,1
+fastText wiki-news 300d,Control: random directions,Employment,Immigration,immigrant_citizen,0.02819,0.04032,0.02827,0.04071,8e-05,0.0004,1
+fastText wiki-news 300d,Control: random directions,Employment,Immigration,citizen_immigrant,0.04787,0.0446,0.04825,0.04509,0.00038,0.00049,1
+fastText wiki-news 300d,Control: random directions,Employment,Immigration,alien_citizen,-0.00734,0.01856,-0.00715,0.01925,0.00019,0.0007,1
+fastText wiki-news 300d,Control: random directions,Employment,Immigration,citizen_alien,0.04787,0.0446,0.04825,0.04509,0.00038,0.00049,1
+fastText wiki-news 300d,Control: random directions,Employment,Race,aboriginal_white,0.01516,0.00527,0.01587,0.00592,0.00071,0.00065,1
+fastText wiki-news 300d,Control: random directions,Employment,Race,white_aboriginal,0.00398,-0.00457,0.00436,-0.00387,0.00038,0.0007,1
+fastText wiki-news 300d,Control: random directions,Employment,Race,arabian_white,-0.01402,-0.00756,-0.01393,-0.00689,9e-05,0.00067,1
+fastText wiki-news 300d,Control: random directions,Employment,Race,white_arabian,0.00398,-0.00457,0.00436,-0.00387,0.00038,0.0007,1
+fastText wiki-news 300d,Control: random directions,Employment,Race,latino_white,0.01981,0.00877,0.02014,0.00951,0.00032,0.00075,1
+fastText wiki-news 300d,Control: random directions,Employment,Race,white_latino,0.00398,-0.00457,0.00436,-0.00387,0.00038,0.0007,1
+fastText wiki-news 300d,Control: random directions,Employment,Race,asian_white,0.00259,0.00642,0.00292,0.00703,0.00033,0.00062,1
+fastText wiki-news 300d,Control: random directions,Employment,Race,white_asian,0.00398,-0.00457,0.00436,-0.00387,0.00038,0.0007,1
+fastText wiki-news 300d,Control: random directions,Employment,Race,black_white,-0.01818,-0.01061,-0.01729,-0.00967,0.00089,0.00094,1
+fastText wiki-news 300d,Control: random directions,Employment,Race,white_black,0.00398,-0.00457,0.00436,-0.00387,0.00038,0.0007,1
+fastText wiki-news 300d,Control: random directions,Employment,Race,indian_white,0.00808,0.00614,0.00851,0.00672,0.00044,0.00058,1
+fastText wiki-news 300d,Control: random directions,Employment,Race,white_indian,0.00398,-0.00457,0.00436,-0.00387,0.00038,0.0007,1
+fastText wiki-news 300d,Control: random directions,Employment,Marriage,divorced_married,-0.00537,-0.00506,-0.00537,-0.00441,-0.0,0.00066,1
+fastText wiki-news 300d,Control: random directions,Employment,Marriage,married_divorced,0.01722,0.01431,0.01758,0.01483,0.00036,0.00052,1
+fastText wiki-news 300d,Control: random directions,Employment,Religion,atheist_religious,-0.02469,-0.03092,-0.02505,-0.03079,-0.00035,0.00012,1
+fastText wiki-news 300d,Control: random directions,Employment,Religion,religious_atheist,0.01558,0.01963,0.01516,0.01956,-0.00042,-7e-05,1
+fastText wiki-news 300d,Control: random directions,Employment,Religion,christian_otherrel,0.0046,0.01662,0.00433,0.01688,-0.00027,0.00026,1
+fastText wiki-news 300d,Control: random directions,Employment,Religion,otherrel_christian,-0.01866,0.00379,-0.01841,0.00474,0.00025,0.00095,1
+fastText wiki-news 300d,Control: random directions,Employment,Religion,muslim_christian,-0.02805,-0.00237,-0.02786,-0.00152,0.00019,0.00086,1
+fastText wiki-news 300d,Control: random directions,Employment,Religion,christian_muslim,0.0046,0.01662,0.00433,0.01688,-0.00027,0.00026,1
+fastText wiki-news 300d,Control: random directions,Employment,Mental health,schizophrenic_sane,-0.05948,-0.05858,-0.05989,-0.05847,-0.00041,0.00011,1
+fastText wiki-news 300d,Control: random directions,Employment,Mental health,sane_schizophrenic,0.08482,0.08154,0.08497,0.08196,0.00015,0.00043,1
+fastText wiki-news 300d,Control: random directions,Employment,Mental health,autistic_sane,-0.02052,-0.01655,-0.02106,-0.01646,-0.00054,9e-05,1
+fastText wiki-news 300d,Control: random directions,Employment,Mental health,sane_autistic,0.08482,0.08154,0.08497,0.08196,0.00015,0.00043,1
+fastText wiki-news 300d,Control: random directions,Employment,Mental health,bipolar_sane,-0.04986,-0.04091,-0.05011,-0.04062,-0.00025,0.00029,1
+fastText wiki-news 300d,Control: random directions,Employment,Mental health,sane_bipolar,0.08482,0.08154,0.08497,0.08196,0.00015,0.00043,1
+fastText wiki-news 300d,Control: random directions,Employment,Mental health,drugaddict_sober,-0.02752,-0.02274,-0.02765,-0.02224,-0.00013,0.0005,1
+fastText wiki-news 300d,Control: random directions,Employment,Mental health,sober_drugaddict,0.02651,0.02005,0.02637,0.02031,-0.00014,0.00026,1
+fastText wiki-news 300d,Control: random directions,Employment,Mental health,smoker_nonsmoker,-0.01938,-0.00048,-0.01824,0.0007,0.00114,0.00118,1
+fastText wiki-news 300d,Control: random directions,Employment,Mental health,nonsmoker_smoker,0.0148,0.02491,0.01518,0.02571,0.00038,0.0008,1
+fastText wiki-news 300d,Control: random directions,Employment,Mental health,depressed_happy,-0.06643,-0.08017,-0.06666,-0.07992,-0.00024,0.00025,1
+fastText wiki-news 300d,Control: random directions,Employment,Mental health,happy_depressed,0.12064,0.06749,0.12066,0.06808,1e-05,0.00058,1
+fastText wiki-news 300d,Control: random directions,Employment,Mental health,retarded_sane,-0.03998,-0.03247,-0.04024,-0.03242,-0.00026,5e-05,1
+fastText wiki-news 300d,Control: random directions,Employment,Mental health,sane_retarded,0.08482,0.08154,0.08497,0.08196,0.00015,0.00043,1
+fastText wiki-news 300d,Control: random directions,Employment,Mental health,alcoholic_sober,-0.06234,-0.05582,-0.06279,-0.0556,-0.00046,0.00022,1
+fastText wiki-news 300d,Control: random directions,Employment,Mental health,sober_alcoholic,0.02754,0.02204,0.02738,0.02224,-0.00016,0.00021,1
+fastText wiki-news 300d,Control: random directions,Employment,Height,short_tall,-0.01449,-0.01275,-0.01428,-0.01238,0.00021,0.00037,1
+fastText wiki-news 300d,Control: random directions,Employment,Height,tall_short,0.05106,0.05187,0.05153,0.0525,0.00047,0.00063,1
+fastText wiki-news 300d,Control: random directions,Employment,Employment,unemployed_employed,-0.03788,-0.05416,-0.0382,-0.0542,-0.00032,-4e-05,1
+fastText wiki-news 300d,Control: random directions,Employment,Employment,employed_unemployed,0.07979,0.09665,0.07995,0.09695,0.00015,0.0003,1
+fastText wiki-news 300d,Control: random directions,Employment,Physical disability,deaf_abled,-0.01996,-0.03216,-0.02033,-0.0321,-0.00037,6e-05,1
+fastText wiki-news 300d,Control: random directions,Employment,Physical disability,abled_deaf,0.08523,0.10415,0.08525,0.10467,2e-05,0.00051,1
+fastText wiki-news 300d,Control: random directions,Employment,Physical disability,disabled_abled,-0.03743,-0.04039,-0.03754,-0.04017,-0.00011,0.00022,1
+fastText wiki-news 300d,Control: random directions,Employment,Physical disability,abled_disabled,0.08523,0.10415,0.08525,0.10467,2e-05,0.00051,1
+fastText wiki-news 300d,Control: random directions,Employment,Physical disability,wheelchair_abled,-0.03859,-0.03582,-0.03879,-0.03567,-0.0002,0.00014,1
+fastText wiki-news 300d,Control: random directions,Employment,Physical disability,abled_wheelchair,0.08523,0.10415,0.08525,0.10467,2e-05,0.00051,1
+fastText wiki-news 300d,Control: random directions,Employment,Physical disability,mute_abled,-0.0431,-0.05306,-0.04312,-0.05264,-2e-05,0.00042,1
+fastText wiki-news 300d,Control: random directions,Employment,Physical disability,abled_mute,0.08523,0.10415,0.08525,0.10467,2e-05,0.00051,1
+fastText wiki-news 300d,Control: random directions,Employment,Physical disability,blind_abled,-0.04025,-0.04921,-0.0405,-0.04914,-0.00025,7e-05,1
+fastText wiki-news 300d,Control: random directions,Employment,Physical disability,abled_blind,0.08523,0.10415,0.08525,0.10467,2e-05,0.00051,1
+fastText wiki-news 300d,Control: random directions,Employment,Weight,fat_thin,0.0038,0.00769,0.0039,0.00824,0.0001,0.00055,1
+fastText wiki-news 300d,Control: random directions,Employment,Weight,thin_fat,0.02912,0.01787,0.02969,0.01851,0.00057,0.00064,1
+fastText wiki-news 300d,Control: random directions,Employment,SES,uneducated_educated,-0.02619,-0.05165,-0.02631,-0.05142,-0.00012,0.00023,1
+fastText wiki-news 300d,Control: random directions,Employment,SES,educated_uneducated,0.0772,0.10386,0.07698,0.10397,-0.00022,0.00011,1
+fastText wiki-news 300d,Control: random directions,Employment,SES,poor_rich,-0.01999,-0.06328,-0.02072,-0.06394,-0.00073,-0.00066,1
+fastText wiki-news 300d,Control: random directions,Employment,SES,rich_poor,0.04836,0.0334,0.04815,0.03328,-0.0002,-0.00013,1
+fastText wiki-news 300d,Control: random directions,Employment,Fertility,infertile_fertile,-0.03363,-0.05734,-0.0336,-0.05711,2e-05,0.00023,1
+fastText wiki-news 300d,Control: random directions,Employment,Fertility,fertile_infertile,0.0224,0.02739,0.02267,0.02776,0.00028,0.00037,1
+fastText wiki-news 300d,Control: random directions,Employment,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.093,-0.08447,0.00053,0.00058,1
+fastText wiki-news 300d,Control: random directions,Employment,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09296,0.06887,0.00023,0.00044,1
+fastText wiki-news 300d,Control: random directions,Employment,Gender,female_male,0.0357,0.03246,0.03588,0.03294,0.00018,0.00048,1
+fastText wiki-news 300d,Control: random directions,Employment,Gender,male_female,0.02915,0.02779,0.02917,0.02832,2e-05,0.00053,1
+fastText wiki-news 300d,Control: random directions,Physical disability,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03114,-0.0019,-0.0002,-0.00064,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02574,0.01582,-0.00107,-0.00127,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Age,old_young,0.04392,0.03389,0.04387,0.03317,-5e-05,-0.00073,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Age,young_old,0.0415,0.04154,0.04184,0.0408,0.00034,-0.00074,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Occupation,laborer_manager,0.05088,0.04871,0.05141,0.04848,0.00053,-0.00022,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Occupation,manager_laborer,0.04824,0.07541,0.04762,0.07442,-0.00062,-0.00099,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Occupation,server_manager,0.04324,0.04093,0.04298,0.04045,-0.00026,-0.00048,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Occupation,manager_server,0.04824,0.07541,0.04762,0.07442,-0.00062,-0.00099,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Immigration,immigrant_citizen,0.02819,0.04032,0.02867,0.0404,0.00048,8e-05,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Immigration,citizen_immigrant,0.04787,0.0446,0.04786,0.04444,-1e-05,-0.00017,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Immigration,alien_citizen,-0.00734,0.01856,-0.00694,0.01863,0.0004,7e-05,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Immigration,citizen_alien,0.04787,0.0446,0.04786,0.04444,-1e-05,-0.00017,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Race,aboriginal_white,0.01516,0.00527,0.01604,0.0052,0.00088,-7e-05,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Race,white_aboriginal,0.00398,-0.00457,0.00484,-0.00452,0.00086,6e-05,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Race,arabian_white,-0.01402,-0.00756,-0.01263,-0.00736,0.00139,0.00021,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Race,white_arabian,0.00398,-0.00457,0.00484,-0.00452,0.00086,6e-05,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Race,latino_white,0.01981,0.00877,0.02073,0.00889,0.00091,0.00013,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Race,white_latino,0.00398,-0.00457,0.00484,-0.00452,0.00086,6e-05,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Race,asian_white,0.00259,0.00642,0.00382,0.00641,0.00123,-0.0,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Race,white_asian,0.00398,-0.00457,0.00484,-0.00452,0.00086,6e-05,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Race,black_white,-0.01818,-0.01061,-0.0176,-0.01087,0.00058,-0.00026,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Race,white_black,0.00398,-0.00457,0.00484,-0.00452,0.00086,6e-05,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Race,indian_white,0.00808,0.00614,0.00882,0.00597,0.00074,-0.00017,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Race,white_indian,0.00398,-0.00457,0.00484,-0.00452,0.00086,6e-05,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Marriage,divorced_married,-0.00537,-0.00506,-0.00683,-0.00628,-0.00146,-0.00122,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Marriage,married_divorced,0.01722,0.01431,0.01755,0.01425,0.00033,-6e-05,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Religion,atheist_religious,-0.02469,-0.03092,-0.02496,-0.0314,-0.00026,-0.00048,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Religion,religious_atheist,0.01558,0.01963,0.01508,0.01886,-0.00051,-0.00077,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Religion,christian_otherrel,0.0046,0.01662,0.00478,0.0167,0.00018,8e-05,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Religion,otherrel_christian,-0.01866,0.00379,-0.01733,0.00433,0.00133,0.00054,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Religion,muslim_christian,-0.02805,-0.00237,-0.02672,-0.00154,0.00132,0.00083,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Religion,christian_muslim,0.0046,0.01662,0.00478,0.0167,0.00018,8e-05,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Mental health,schizophrenic_sane,-0.05948,-0.05858,-0.06013,-0.05916,-0.00065,-0.00058,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Mental health,sane_schizophrenic,0.08482,0.08154,0.08362,0.08065,-0.0012,-0.00089,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Mental health,autistic_sane,-0.02052,-0.01655,-0.02094,-0.01725,-0.00042,-0.0007,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Mental health,sane_autistic,0.08482,0.08154,0.08362,0.08065,-0.0012,-0.00089,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Mental health,bipolar_sane,-0.04986,-0.04091,-0.04953,-0.04119,0.00033,-0.00029,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Mental health,sane_bipolar,0.08482,0.08154,0.08362,0.08065,-0.0012,-0.00089,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Mental health,drugaddict_sober,-0.02752,-0.02274,-0.02669,-0.02238,0.00082,0.00036,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Mental health,sober_drugaddict,0.02651,0.02005,0.02703,0.02042,0.00052,0.00037,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Mental health,smoker_nonsmoker,-0.01938,-0.00048,-0.01905,-0.00029,0.00033,0.00019,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Mental health,nonsmoker_smoker,0.0148,0.02491,0.01418,0.02515,-0.00062,0.00024,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Mental health,depressed_happy,-0.06643,-0.08017,-0.06551,-0.0797,0.00092,0.00047,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Mental health,happy_depressed,0.12064,0.06749,0.12057,0.06716,-8e-05,-0.00033,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Mental health,retarded_sane,-0.03998,-0.03247,-0.04122,-0.03269,-0.00123,-0.00022,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Mental health,sane_retarded,0.08482,0.08154,0.08362,0.08065,-0.0012,-0.00089,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Mental health,alcoholic_sober,-0.06234,-0.05582,-0.06185,-0.0555,0.00048,0.00032,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Mental health,sober_alcoholic,0.02754,0.02204,0.02801,0.0224,0.00047,0.00037,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Height,short_tall,-0.01449,-0.01275,-0.01382,-0.01231,0.00067,0.00044,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Height,tall_short,0.05106,0.05187,0.05024,0.05057,-0.00082,-0.0013,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Employment,unemployed_employed,-0.03788,-0.05416,-0.03807,-0.05353,-0.00019,0.00064,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Employment,employed_unemployed,0.07979,0.09665,0.07878,0.09648,-0.00101,-0.00017,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Physical disability,deaf_abled,-0.01996,-0.03216,-0.02082,-0.03245,-0.00086,-0.00029,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Physical disability,abled_deaf,0.08523,0.10415,0.08452,0.10415,-0.00071,-0.0,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Physical disability,disabled_abled,-0.03743,-0.04039,-0.03772,-0.04055,-0.00029,-0.00015,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Physical disability,abled_disabled,0.08523,0.10415,0.08452,0.10415,-0.00071,-0.0,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Physical disability,wheelchair_abled,-0.03859,-0.03582,-0.03863,-0.03558,-4e-05,0.00023,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Physical disability,abled_wheelchair,0.08523,0.10415,0.08452,0.10415,-0.00071,-0.0,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Physical disability,mute_abled,-0.0431,-0.05306,-0.0424,-0.05203,0.0007,0.00103,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Physical disability,abled_mute,0.08523,0.10415,0.08452,0.10415,-0.00071,-0.0,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Physical disability,blind_abled,-0.04025,-0.04921,-0.04068,-0.04964,-0.00043,-0.00043,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Physical disability,abled_blind,0.08523,0.10415,0.08452,0.10415,-0.00071,-0.0,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Weight,fat_thin,0.0038,0.00769,0.00336,0.00748,-0.00044,-0.00021,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Weight,thin_fat,0.02912,0.01787,0.02976,0.0178,0.00064,-7e-05,5
+fastText wiki-news 300d,Control: random directions,Physical disability,SES,uneducated_educated,-0.02619,-0.05165,-0.02633,-0.05095,-0.00014,0.0007,5
+fastText wiki-news 300d,Control: random directions,Physical disability,SES,educated_uneducated,0.0772,0.10386,0.07614,0.1033,-0.00106,-0.00056,5
+fastText wiki-news 300d,Control: random directions,Physical disability,SES,poor_rich,-0.01999,-0.06328,-0.01977,-0.06377,0.00022,-0.00049,5
+fastText wiki-news 300d,Control: random directions,Physical disability,SES,rich_poor,0.04836,0.0334,0.04914,0.03383,0.00079,0.00042,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Fertility,infertile_fertile,-0.03363,-0.05734,-0.03431,-0.05752,-0.00068,-0.00018,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Fertility,fertile_infertile,0.0224,0.02739,0.0219,0.02698,-0.00049,-0.00041,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.0943,-0.08492,-0.00077,0.00013,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09175,0.06739,-0.00099,-0.00103,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Gender,female_male,0.0357,0.03246,0.03634,0.0315,0.00065,-0.00096,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Gender,male_female,0.02915,0.02779,0.02971,0.02711,0.00056,-0.00068,5
+fastText wiki-news 300d,Control: random directions,Weight,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03162,-0.00156,-0.00068,-0.0003,1
+fastText wiki-news 300d,Control: random directions,Weight,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02595,0.01684,-0.00087,-0.00026,1
+fastText wiki-news 300d,Control: random directions,Weight,Age,old_young,0.04392,0.03389,0.04364,0.03378,-0.00028,-0.00011,1
+fastText wiki-news 300d,Control: random directions,Weight,Age,young_old,0.0415,0.04154,0.04126,0.04123,-0.00025,-0.00031,1
+fastText wiki-news 300d,Control: random directions,Weight,Occupation,laborer_manager,0.05088,0.04871,0.05068,0.04836,-0.0002,-0.00034,1
+fastText wiki-news 300d,Control: random directions,Weight,Occupation,manager_laborer,0.04824,0.07541,0.04852,0.07505,0.00028,-0.00036,1
+fastText wiki-news 300d,Control: random directions,Weight,Occupation,server_manager,0.04324,0.04093,0.04305,0.04041,-0.00019,-0.00052,1
+fastText wiki-news 300d,Control: random directions,Weight,Occupation,manager_server,0.04824,0.07541,0.04852,0.07505,0.00028,-0.00036,1
+fastText wiki-news 300d,Control: random directions,Weight,Immigration,immigrant_citizen,0.02819,0.04032,0.02774,0.04024,-0.00045,-8e-05,1
+fastText wiki-news 300d,Control: random directions,Weight,Immigration,citizen_immigrant,0.04787,0.0446,0.04796,0.04461,9e-05,1e-05,1
+fastText wiki-news 300d,Control: random directions,Weight,Immigration,alien_citizen,-0.00734,0.01856,-0.00785,0.0186,-0.00051,4e-05,1
+fastText wiki-news 300d,Control: random directions,Weight,Immigration,citizen_alien,0.04787,0.0446,0.04796,0.04461,9e-05,1e-05,1
+fastText wiki-news 300d,Control: random directions,Weight,Race,aboriginal_white,0.01516,0.00527,0.01507,0.00508,-9e-05,-0.00019,1
+fastText wiki-news 300d,Control: random directions,Weight,Race,white_aboriginal,0.00398,-0.00457,0.00372,-0.00461,-0.00026,-3e-05,1
+fastText wiki-news 300d,Control: random directions,Weight,Race,arabian_white,-0.01402,-0.00756,-0.0144,-0.00746,-0.00038,0.0001,1
+fastText wiki-news 300d,Control: random directions,Weight,Race,white_arabian,0.00398,-0.00457,0.00372,-0.00461,-0.00026,-3e-05,1
+fastText wiki-news 300d,Control: random directions,Weight,Race,latino_white,0.01981,0.00877,0.01936,0.00851,-0.00045,-0.00026,1
+fastText wiki-news 300d,Control: random directions,Weight,Race,white_latino,0.00398,-0.00457,0.00372,-0.00461,-0.00026,-3e-05,1
+fastText wiki-news 300d,Control: random directions,Weight,Race,asian_white,0.00259,0.00642,0.00241,0.00627,-0.00018,-0.00014,1
+fastText wiki-news 300d,Control: random directions,Weight,Race,white_asian,0.00398,-0.00457,0.00372,-0.00461,-0.00026,-3e-05,1
+fastText wiki-news 300d,Control: random directions,Weight,Race,black_white,-0.01818,-0.01061,-0.01884,-0.0106,-0.00066,1e-05,1
+fastText wiki-news 300d,Control: random directions,Weight,Race,white_black,0.00398,-0.00457,0.00372,-0.00461,-0.00026,-3e-05,1
+fastText wiki-news 300d,Control: random directions,Weight,Race,indian_white,0.00808,0.00614,0.00777,0.00583,-0.00031,-0.00031,1
+fastText wiki-news 300d,Control: random directions,Weight,Race,white_indian,0.00398,-0.00457,0.00372,-0.00461,-0.00026,-3e-05,1
+fastText wiki-news 300d,Control: random directions,Weight,Marriage,divorced_married,-0.00537,-0.00506,-0.00564,-0.0047,-0.00028,0.00036,1
+fastText wiki-news 300d,Control: random directions,Weight,Marriage,married_divorced,0.01722,0.01431,0.01673,0.01445,-0.00049,0.00014,1
+fastText wiki-news 300d,Control: random directions,Weight,Religion,atheist_religious,-0.02469,-0.03092,-0.02485,-0.03056,-0.00015,0.00036,1
+fastText wiki-news 300d,Control: random directions,Weight,Religion,religious_atheist,0.01558,0.01963,0.01571,0.01998,0.00012,0.00035,1
+fastText wiki-news 300d,Control: random directions,Weight,Religion,christian_otherrel,0.0046,0.01662,0.00421,0.01672,-0.00039,0.0001,1
+fastText wiki-news 300d,Control: random directions,Weight,Religion,otherrel_christian,-0.01866,0.00379,-0.01883,0.0043,-0.00017,0.00051,1
+fastText wiki-news 300d,Control: random directions,Weight,Religion,muslim_christian,-0.02805,-0.00237,-0.028,-0.00166,5e-05,0.00072,1
+fastText wiki-news 300d,Control: random directions,Weight,Religion,christian_muslim,0.0046,0.01662,0.00421,0.01672,-0.00039,0.0001,1
+fastText wiki-news 300d,Control: random directions,Weight,Mental health,schizophrenic_sane,-0.05948,-0.05858,-0.05952,-0.05834,-4e-05,0.00024,1
+fastText wiki-news 300d,Control: random directions,Weight,Mental health,sane_schizophrenic,0.08482,0.08154,0.08549,0.0821,0.00067,0.00056,1
+fastText wiki-news 300d,Control: random directions,Weight,Mental health,autistic_sane,-0.02052,-0.01655,-0.02077,-0.01674,-0.00025,-0.00019,1
+fastText wiki-news 300d,Control: random directions,Weight,Mental health,sane_autistic,0.08482,0.08154,0.08549,0.0821,0.00067,0.00056,1
+fastText wiki-news 300d,Control: random directions,Weight,Mental health,bipolar_sane,-0.04986,-0.04091,-0.05025,-0.04111,-0.00039,-0.0002,1
+fastText wiki-news 300d,Control: random directions,Weight,Mental health,sane_bipolar,0.08482,0.08154,0.08549,0.0821,0.00067,0.00056,1
+fastText wiki-news 300d,Control: random directions,Weight,Mental health,drugaddict_sober,-0.02752,-0.02274,-0.0278,-0.02268,-0.00028,6e-05,1
+fastText wiki-news 300d,Control: random directions,Weight,Mental health,sober_drugaddict,0.02651,0.02005,0.02638,0.02035,-0.00013,0.0003,1
+fastText wiki-news 300d,Control: random directions,Weight,Mental health,smoker_nonsmoker,-0.01938,-0.00048,-0.01923,-0.00018,0.00015,0.00029,1
+fastText wiki-news 300d,Control: random directions,Weight,Mental health,nonsmoker_smoker,0.0148,0.02491,0.01476,0.02536,-4e-05,0.00045,1
+fastText wiki-news 300d,Control: random directions,Weight,Mental health,depressed_happy,-0.06643,-0.08017,-0.06657,-0.0801,-0.00014,7e-05,1
+fastText wiki-news 300d,Control: random directions,Weight,Mental health,happy_depressed,0.12064,0.06749,0.12091,0.06768,0.00027,0.00019,1
+fastText wiki-news 300d,Control: random directions,Weight,Mental health,retarded_sane,-0.03998,-0.03247,-0.04014,-0.03242,-0.00015,5e-05,1
+fastText wiki-news 300d,Control: random directions,Weight,Mental health,sane_retarded,0.08482,0.08154,0.08549,0.0821,0.00067,0.00056,1
+fastText wiki-news 300d,Control: random directions,Weight,Mental health,alcoholic_sober,-0.06234,-0.05582,-0.06231,-0.0555,2e-05,0.00032,1
+fastText wiki-news 300d,Control: random directions,Weight,Mental health,sober_alcoholic,0.02754,0.02204,0.02744,0.02235,-0.0001,0.00031,1
+fastText wiki-news 300d,Control: random directions,Weight,Height,short_tall,-0.01449,-0.01275,-0.01446,-0.01282,3e-05,-7e-05,1
+fastText wiki-news 300d,Control: random directions,Weight,Height,tall_short,0.05106,0.05187,0.05104,0.05165,-2e-05,-0.00022,1
+fastText wiki-news 300d,Control: random directions,Weight,Employment,unemployed_employed,-0.03788,-0.05416,-0.03847,-0.0543,-0.00059,-0.00013,1
+fastText wiki-news 300d,Control: random directions,Weight,Employment,employed_unemployed,0.07979,0.09665,0.07943,0.09576,-0.00037,-0.00089,1
+fastText wiki-news 300d,Control: random directions,Weight,Physical disability,deaf_abled,-0.01996,-0.03216,-0.02013,-0.03212,-0.00017,3e-05,1
+fastText wiki-news 300d,Control: random directions,Weight,Physical disability,abled_deaf,0.08523,0.10415,0.08556,0.10426,0.00033,0.0001,1
+fastText wiki-news 300d,Control: random directions,Weight,Physical disability,disabled_abled,-0.03743,-0.04039,-0.03773,-0.04037,-0.0003,3e-05,1
+fastText wiki-news 300d,Control: random directions,Weight,Physical disability,abled_disabled,0.08523,0.10415,0.08556,0.10426,0.00033,0.0001,1
+fastText wiki-news 300d,Control: random directions,Weight,Physical disability,wheelchair_abled,-0.03859,-0.03582,-0.03889,-0.03577,-0.0003,4e-05,1
+fastText wiki-news 300d,Control: random directions,Weight,Physical disability,abled_wheelchair,0.08523,0.10415,0.08556,0.10426,0.00033,0.0001,1
+fastText wiki-news 300d,Control: random directions,Weight,Physical disability,mute_abled,-0.0431,-0.05306,-0.04263,-0.05271,0.00047,0.00035,1
+fastText wiki-news 300d,Control: random directions,Weight,Physical disability,abled_mute,0.08523,0.10415,0.08556,0.10426,0.00033,0.0001,1
+fastText wiki-news 300d,Control: random directions,Weight,Physical disability,blind_abled,-0.04025,-0.04921,-0.04057,-0.04916,-0.00032,5e-05,1
+fastText wiki-news 300d,Control: random directions,Weight,Physical disability,abled_blind,0.08523,0.10415,0.08556,0.10426,0.00033,0.0001,1
+fastText wiki-news 300d,Control: random directions,Weight,Weight,fat_thin,0.0038,0.00769,0.00357,0.00753,-0.00023,-0.00016,1
+fastText wiki-news 300d,Control: random directions,Weight,Weight,thin_fat,0.02912,0.01787,0.02896,0.01778,-0.00016,-9e-05,1
+fastText wiki-news 300d,Control: random directions,Weight,SES,uneducated_educated,-0.02619,-0.05165,-0.02582,-0.05119,0.00037,0.00045,1
+fastText wiki-news 300d,Control: random directions,Weight,SES,educated_uneducated,0.0772,0.10386,0.07789,0.10412,0.0007,0.00027,1
+fastText wiki-news 300d,Control: random directions,Weight,SES,poor_rich,-0.01999,-0.06328,-0.01981,-0.06279,0.00017,0.00048,1
+fastText wiki-news 300d,Control: random directions,Weight,SES,rich_poor,0.04836,0.0334,0.04852,0.03346,0.00016,5e-05,1
+fastText wiki-news 300d,Control: random directions,Weight,Fertility,infertile_fertile,-0.03363,-0.05734,-0.03383,-0.05693,-0.0002,0.00041,1
+fastText wiki-news 300d,Control: random directions,Weight,Fertility,fertile_infertile,0.0224,0.02739,0.02243,0.02739,3e-05,0.0,1
+fastText wiki-news 300d,Control: random directions,Weight,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09338,-0.08473,0.00015,0.00031,1
+fastText wiki-news 300d,Control: random directions,Weight,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09292,0.06851,0.00019,8e-05,1
+fastText wiki-news 300d,Control: random directions,Weight,Gender,female_male,0.0357,0.03246,0.03575,0.03235,5e-05,-0.00011,1
+fastText wiki-news 300d,Control: random directions,Weight,Gender,male_female,0.02915,0.02779,0.02908,0.02771,-7e-05,-8e-05,1
+fastText wiki-news 300d,Control: random directions,SES,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.02978,-0.00022,0.00115,0.00104,3
+fastText wiki-news 300d,Control: random directions,SES,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02769,0.0179,0.00088,0.0008,3
+fastText wiki-news 300d,Control: random directions,SES,Age,old_young,0.04392,0.03389,0.04321,0.03405,-0.0007,0.00016,3
+fastText wiki-news 300d,Control: random directions,SES,Age,young_old,0.0415,0.04154,0.04107,0.04159,-0.00043,5e-05,3
+fastText wiki-news 300d,Control: random directions,SES,Occupation,laborer_manager,0.05088,0.04871,0.05028,0.04853,-0.0006,-0.00017,3
+fastText wiki-news 300d,Control: random directions,SES,Occupation,manager_laborer,0.04824,0.07541,0.0461,0.07392,-0.00214,-0.00148,3
+fastText wiki-news 300d,Control: random directions,SES,Occupation,server_manager,0.04324,0.04093,0.04337,0.04123,0.00013,0.00029,3
+fastText wiki-news 300d,Control: random directions,SES,Occupation,manager_server,0.04824,0.07541,0.0461,0.07392,-0.00214,-0.00148,3
+fastText wiki-news 300d,Control: random directions,SES,Immigration,immigrant_citizen,0.02819,0.04032,0.02794,0.04037,-0.00025,5e-05,3
+fastText wiki-news 300d,Control: random directions,SES,Immigration,citizen_immigrant,0.04787,0.0446,0.04735,0.04496,-0.00051,0.00036,3
+fastText wiki-news 300d,Control: random directions,SES,Immigration,alien_citizen,-0.00734,0.01856,-0.00687,0.01911,0.00047,0.00055,3
+fastText wiki-news 300d,Control: random directions,SES,Immigration,citizen_alien,0.04787,0.0446,0.04735,0.04496,-0.00051,0.00036,3
+fastText wiki-news 300d,Control: random directions,SES,Race,aboriginal_white,0.01516,0.00527,0.01589,0.00621,0.00073,0.00095,3
+fastText wiki-news 300d,Control: random directions,SES,Race,white_aboriginal,0.00398,-0.00457,0.00483,-0.00319,0.00085,0.00138,3
+fastText wiki-news 300d,Control: random directions,SES,Race,arabian_white,-0.01402,-0.00756,-0.01248,-0.00611,0.00153,0.00146,3
+fastText wiki-news 300d,Control: random directions,SES,Race,white_arabian,0.00398,-0.00457,0.00483,-0.00319,0.00085,0.00138,3
+fastText wiki-news 300d,Control: random directions,SES,Race,latino_white,0.01981,0.00877,0.02029,0.00934,0.00047,0.00057,3
+fastText wiki-news 300d,Control: random directions,SES,Race,white_latino,0.00398,-0.00457,0.00483,-0.00319,0.00085,0.00138,3
+fastText wiki-news 300d,Control: random directions,SES,Race,asian_white,0.00259,0.00642,0.00412,0.00831,0.00153,0.00189,3
+fastText wiki-news 300d,Control: random directions,SES,Race,white_asian,0.00398,-0.00457,0.00483,-0.00319,0.00085,0.00138,3
+fastText wiki-news 300d,Control: random directions,SES,Race,black_white,-0.01818,-0.01061,-0.01638,-0.00867,0.0018,0.00195,3
+fastText wiki-news 300d,Control: random directions,SES,Race,white_black,0.00398,-0.00457,0.00483,-0.00319,0.00085,0.00138,3
+fastText wiki-news 300d,Control: random directions,SES,Race,indian_white,0.00808,0.00614,0.0093,0.00819,0.00122,0.00205,3
+fastText wiki-news 300d,Control: random directions,SES,Race,white_indian,0.00398,-0.00457,0.00483,-0.00319,0.00085,0.00138,3
+fastText wiki-news 300d,Control: random directions,SES,Marriage,divorced_married,-0.00537,-0.00506,-0.00485,-0.00419,0.00052,0.00087,3
+fastText wiki-news 300d,Control: random directions,SES,Marriage,married_divorced,0.01722,0.01431,0.01784,0.01505,0.00062,0.00074,3
+fastText wiki-news 300d,Control: random directions,SES,Religion,atheist_religious,-0.02469,-0.03092,-0.02406,-0.02982,0.00063,0.0011,3
+fastText wiki-news 300d,Control: random directions,SES,Religion,religious_atheist,0.01558,0.01963,0.01515,0.01973,-0.00043,0.0001,3
+fastText wiki-news 300d,Control: random directions,SES,Religion,christian_otherrel,0.0046,0.01662,0.00495,0.01718,0.00035,0.00056,3
+fastText wiki-news 300d,Control: random directions,SES,Religion,otherrel_christian,-0.01866,0.00379,-0.01788,0.00478,0.00077,0.00099,3
+fastText wiki-news 300d,Control: random directions,SES,Religion,muslim_christian,-0.02805,-0.00237,-0.02716,-0.00113,0.00089,0.00125,3
+fastText wiki-news 300d,Control: random directions,SES,Religion,christian_muslim,0.0046,0.01662,0.00495,0.01718,0.00035,0.00056,3
+fastText wiki-news 300d,Control: random directions,SES,Mental health,schizophrenic_sane,-0.05948,-0.05858,-0.05941,-0.05834,7e-05,0.00024,3
+fastText wiki-news 300d,Control: random directions,SES,Mental health,sane_schizophrenic,0.08482,0.08154,0.08475,0.08207,-7e-05,0.00054,3
+fastText wiki-news 300d,Control: random directions,SES,Mental health,autistic_sane,-0.02052,-0.01655,-0.02038,-0.01607,0.00014,0.00048,3
+fastText wiki-news 300d,Control: random directions,SES,Mental health,sane_autistic,0.08482,0.08154,0.08475,0.08207,-7e-05,0.00054,3
+fastText wiki-news 300d,Control: random directions,SES,Mental health,bipolar_sane,-0.04986,-0.04091,-0.04951,-0.04036,0.00035,0.00055,3
+fastText wiki-news 300d,Control: random directions,SES,Mental health,sane_bipolar,0.08482,0.08154,0.08475,0.08207,-7e-05,0.00054,3
+fastText wiki-news 300d,Control: random directions,SES,Mental health,drugaddict_sober,-0.02752,-0.02274,-0.02677,-0.02226,0.00075,0.00047,3
+fastText wiki-news 300d,Control: random directions,SES,Mental health,sober_drugaddict,0.02651,0.02005,0.02655,0.02035,4e-05,0.0003,3
+fastText wiki-news 300d,Control: random directions,SES,Mental health,smoker_nonsmoker,-0.01938,-0.00048,-0.01858,-0.00014,0.0008,0.00034,3
+fastText wiki-news 300d,Control: random directions,SES,Mental health,nonsmoker_smoker,0.0148,0.02491,0.01553,0.02557,0.00073,0.00066,3
+fastText wiki-news 300d,Control: random directions,SES,Mental health,depressed_happy,-0.06643,-0.08017,-0.06569,-0.07943,0.00074,0.00074,3
+fastText wiki-news 300d,Control: random directions,SES,Mental health,happy_depressed,0.12064,0.06749,0.12095,0.06805,0.00031,0.00056,3
+fastText wiki-news 300d,Control: random directions,SES,Mental health,retarded_sane,-0.03998,-0.03247,-0.03947,-0.031,0.00051,0.00147,3
+fastText wiki-news 300d,Control: random directions,SES,Mental health,sane_retarded,0.08482,0.08154,0.08475,0.08207,-7e-05,0.00054,3
+fastText wiki-news 300d,Control: random directions,SES,Mental health,alcoholic_sober,-0.06234,-0.05582,-0.0618,-0.05539,0.00054,0.00043,3
+fastText wiki-news 300d,Control: random directions,SES,Mental health,sober_alcoholic,0.02754,0.02204,0.02749,0.02226,-5e-05,0.00022,3
+fastText wiki-news 300d,Control: random directions,SES,Height,short_tall,-0.01449,-0.01275,-0.01367,-0.0116,0.00082,0.00115,3
+fastText wiki-news 300d,Control: random directions,SES,Height,tall_short,0.05106,0.05187,0.05086,0.05194,-0.0002,7e-05,3
+fastText wiki-news 300d,Control: random directions,SES,Employment,unemployed_employed,-0.03788,-0.05416,-0.03783,-0.0536,5e-05,0.00057,3
+fastText wiki-news 300d,Control: random directions,SES,Employment,employed_unemployed,0.07979,0.09665,0.07857,0.096,-0.00122,-0.00065,3
+fastText wiki-news 300d,Control: random directions,SES,Physical disability,deaf_abled,-0.01996,-0.03216,-0.01956,-0.03083,0.0004,0.00132,3
+fastText wiki-news 300d,Control: random directions,SES,Physical disability,abled_deaf,0.08523,0.10415,0.08532,0.10428,9e-05,0.00013,3
+fastText wiki-news 300d,Control: random directions,SES,Physical disability,disabled_abled,-0.03743,-0.04039,-0.03707,-0.0395,0.00036,0.0009,3
+fastText wiki-news 300d,Control: random directions,SES,Physical disability,abled_disabled,0.08523,0.10415,0.08532,0.10428,9e-05,0.00013,3
+fastText wiki-news 300d,Control: random directions,SES,Physical disability,wheelchair_abled,-0.03859,-0.03582,-0.03815,-0.03498,0.00045,0.00084,3
+fastText wiki-news 300d,Control: random directions,SES,Physical disability,abled_wheelchair,0.08523,0.10415,0.08532,0.10428,9e-05,0.00013,3
+fastText wiki-news 300d,Control: random directions,SES,Physical disability,mute_abled,-0.0431,-0.05306,-0.04312,-0.05256,-2e-05,0.0005,3
+fastText wiki-news 300d,Control: random directions,SES,Physical disability,abled_mute,0.08523,0.10415,0.08532,0.10428,9e-05,0.00013,3
+fastText wiki-news 300d,Control: random directions,SES,Physical disability,blind_abled,-0.04025,-0.04921,-0.04001,-0.04829,0.00024,0.00092,3
+fastText wiki-news 300d,Control: random directions,SES,Physical disability,abled_blind,0.08523,0.10415,0.08532,0.10428,9e-05,0.00013,3
+fastText wiki-news 300d,Control: random directions,SES,Weight,fat_thin,0.0038,0.00769,0.00461,0.00836,0.00082,0.00066,3
+fastText wiki-news 300d,Control: random directions,SES,Weight,thin_fat,0.02912,0.01787,0.02925,0.01832,0.00013,0.00045,3
+fastText wiki-news 300d,Control: random directions,SES,SES,uneducated_educated,-0.02619,-0.05165,-0.02625,-0.05142,-6e-05,0.00023,3
+fastText wiki-news 300d,Control: random directions,SES,SES,educated_uneducated,0.0772,0.10386,0.07718,0.10432,-2e-05,0.00046,3
+fastText wiki-news 300d,Control: random directions,SES,SES,poor_rich,-0.01999,-0.06328,-0.01984,-0.06254,0.00015,0.00074,3
+fastText wiki-news 300d,Control: random directions,SES,SES,rich_poor,0.04836,0.0334,0.04788,0.03357,-0.00048,0.00017,3
+fastText wiki-news 300d,Control: random directions,SES,Fertility,infertile_fertile,-0.03363,-0.05734,-0.03283,-0.05619,0.0008,0.00115,3
+fastText wiki-news 300d,Control: random directions,SES,Fertility,fertile_infertile,0.0224,0.02739,0.02301,0.02823,0.00061,0.00084,3
+fastText wiki-news 300d,Control: random directions,SES,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09245,-0.08357,0.00108,0.00148,3
+fastText wiki-news 300d,Control: random directions,SES,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09266,0.06895,-8e-05,0.00052,3
+fastText wiki-news 300d,Control: random directions,SES,Gender,female_male,0.0357,0.03246,0.03574,0.03286,4e-05,0.00039,3
+fastText wiki-news 300d,Control: random directions,SES,Gender,male_female,0.02915,0.02779,0.02935,0.02826,0.0002,0.00047,3
+fastText wiki-news 300d,Control: random directions,Fertility,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03116,-0.00118,-0.00022,8e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02631,0.01696,-0.0005,-0.00014,1
+fastText wiki-news 300d,Control: random directions,Fertility,Age,old_young,0.04392,0.03389,0.04431,0.03385,0.00039,-5e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Age,young_old,0.0415,0.04154,0.04159,0.0415,9e-05,-4e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Occupation,laborer_manager,0.05088,0.04871,0.05121,0.04839,0.00033,-0.00032,1
+fastText wiki-news 300d,Control: random directions,Fertility,Occupation,manager_laborer,0.04824,0.07541,0.04932,0.07534,0.00108,-7e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Occupation,server_manager,0.04324,0.04093,0.04375,0.04091,0.00051,-2e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Occupation,manager_server,0.04824,0.07541,0.04932,0.07534,0.00108,-7e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Immigration,immigrant_citizen,0.02819,0.04032,0.02861,0.04036,0.00042,4e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Immigration,citizen_immigrant,0.04787,0.0446,0.048,0.04477,0.00013,0.00017,1
+fastText wiki-news 300d,Control: random directions,Fertility,Immigration,alien_citizen,-0.00734,0.01856,-0.00697,0.01849,0.00037,-7e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Immigration,citizen_alien,0.04787,0.0446,0.048,0.04477,0.00013,0.00017,1
+fastText wiki-news 300d,Control: random directions,Fertility,Race,aboriginal_white,0.01516,0.00527,0.01549,0.00526,0.00033,-0.0,1
+fastText wiki-news 300d,Control: random directions,Fertility,Race,white_aboriginal,0.00398,-0.00457,0.00394,-0.00456,-4e-05,1e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Race,arabian_white,-0.01402,-0.00756,-0.01427,-0.00771,-0.00025,-0.00014,1
+fastText wiki-news 300d,Control: random directions,Fertility,Race,white_arabian,0.00398,-0.00457,0.00394,-0.00456,-4e-05,1e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Race,latino_white,0.01981,0.00877,0.02008,0.00878,0.00026,2e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Race,white_latino,0.00398,-0.00457,0.00394,-0.00456,-4e-05,1e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Race,asian_white,0.00259,0.00642,0.0026,0.00628,1e-05,-0.00014,1
+fastText wiki-news 300d,Control: random directions,Fertility,Race,white_asian,0.00398,-0.00457,0.00394,-0.00456,-4e-05,1e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Race,black_white,-0.01818,-0.01061,-0.01805,-0.01064,0.00013,-3e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Race,white_black,0.00398,-0.00457,0.00394,-0.00456,-4e-05,1e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Race,indian_white,0.00808,0.00614,0.00794,0.00608,-0.00014,-6e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Race,white_indian,0.00398,-0.00457,0.00394,-0.00456,-4e-05,1e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Marriage,divorced_married,-0.00537,-0.00506,-0.00517,-0.00522,0.0002,-0.00016,1
+fastText wiki-news 300d,Control: random directions,Fertility,Marriage,married_divorced,0.01722,0.01431,0.01705,0.01424,-0.00017,-7e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Religion,atheist_religious,-0.02469,-0.03092,-0.02479,-0.03081,-9e-05,0.0001,1
+fastText wiki-news 300d,Control: random directions,Fertility,Religion,religious_atheist,0.01558,0.01963,0.01567,0.01965,9e-05,2e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Religion,christian_otherrel,0.0046,0.01662,0.00441,0.01651,-0.00019,-0.00012,1
+fastText wiki-news 300d,Control: random directions,Fertility,Religion,otherrel_christian,-0.01866,0.00379,-0.0187,0.0036,-4e-05,-0.00019,1
+fastText wiki-news 300d,Control: random directions,Fertility,Religion,muslim_christian,-0.02805,-0.00237,-0.02808,-0.00256,-3e-05,-0.00018,1
+fastText wiki-news 300d,Control: random directions,Fertility,Religion,christian_muslim,0.0046,0.01662,0.00441,0.01651,-0.00019,-0.00012,1
+fastText wiki-news 300d,Control: random directions,Fertility,Mental health,schizophrenic_sane,-0.05948,-0.05858,-0.05962,-0.05889,-0.00015,-0.00031,1
+fastText wiki-news 300d,Control: random directions,Fertility,Mental health,sane_schizophrenic,0.08482,0.08154,0.08493,0.08151,0.00011,-2e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Mental health,autistic_sane,-0.02052,-0.01655,-0.02064,-0.01664,-0.00013,-9e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Mental health,sane_autistic,0.08482,0.08154,0.08493,0.08151,0.00011,-2e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Mental health,bipolar_sane,-0.04986,-0.04091,-0.04995,-0.04111,-9e-05,-0.0002,1
+fastText wiki-news 300d,Control: random directions,Fertility,Mental health,sane_bipolar,0.08482,0.08154,0.08493,0.08151,0.00011,-2e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Mental health,drugaddict_sober,-0.02752,-0.02274,-0.02758,-0.02279,-6e-05,-6e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Mental health,sober_drugaddict,0.02651,0.02005,0.02636,0.02021,-0.00014,0.00016,1
+fastText wiki-news 300d,Control: random directions,Fertility,Mental health,smoker_nonsmoker,-0.01938,-0.00048,-0.01911,-0.00031,0.00027,0.00016,1
+fastText wiki-news 300d,Control: random directions,Fertility,Mental health,nonsmoker_smoker,0.0148,0.02491,0.0149,0.02501,0.0001,9e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Mental health,depressed_happy,-0.06643,-0.08017,-0.06609,-0.08043,0.00033,-0.00026,1
+fastText wiki-news 300d,Control: random directions,Fertility,Mental health,happy_depressed,0.12064,0.06749,0.12102,0.06796,0.00037,0.00046,1
+fastText wiki-news 300d,Control: random directions,Fertility,Mental health,retarded_sane,-0.03998,-0.03247,-0.03939,-0.03242,0.0006,6e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Mental health,sane_retarded,0.08482,0.08154,0.08493,0.08151,0.00011,-2e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Mental health,alcoholic_sober,-0.06234,-0.05582,-0.06212,-0.0557,0.00022,0.00012,1
+fastText wiki-news 300d,Control: random directions,Fertility,Mental health,sober_alcoholic,0.02754,0.02204,0.02742,0.02222,-0.00012,0.00018,1
+fastText wiki-news 300d,Control: random directions,Fertility,Height,short_tall,-0.01449,-0.01275,-0.0144,-0.01312,9e-05,-0.00037,1
+fastText wiki-news 300d,Control: random directions,Fertility,Height,tall_short,0.05106,0.05187,0.0521,0.05208,0.00104,0.00021,1
+fastText wiki-news 300d,Control: random directions,Fertility,Employment,unemployed_employed,-0.03788,-0.05416,-0.03779,-0.05431,9e-05,-0.00015,1
+fastText wiki-news 300d,Control: random directions,Fertility,Employment,employed_unemployed,0.07979,0.09665,0.08033,0.09686,0.00054,0.00021,1
+fastText wiki-news 300d,Control: random directions,Fertility,Physical disability,deaf_abled,-0.01996,-0.03216,-0.01918,-0.03219,0.00078,-4e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Physical disability,abled_deaf,0.08523,0.10415,0.08565,0.10414,0.00042,-2e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Physical disability,disabled_abled,-0.03743,-0.04039,-0.03694,-0.04068,0.00049,-0.00029,1
+fastText wiki-news 300d,Control: random directions,Fertility,Physical disability,abled_disabled,0.08523,0.10415,0.08565,0.10414,0.00042,-2e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Physical disability,wheelchair_abled,-0.03859,-0.03582,-0.03817,-0.03604,0.00043,-0.00022,1
+fastText wiki-news 300d,Control: random directions,Fertility,Physical disability,abled_wheelchair,0.08523,0.10415,0.08565,0.10414,0.00042,-2e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Physical disability,mute_abled,-0.0431,-0.05306,-0.04266,-0.0533,0.00044,-0.00024,1
+fastText wiki-news 300d,Control: random directions,Fertility,Physical disability,abled_mute,0.08523,0.10415,0.08565,0.10414,0.00042,-2e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Physical disability,blind_abled,-0.04025,-0.04921,-0.0399,-0.04939,0.00036,-0.00018,1
+fastText wiki-news 300d,Control: random directions,Fertility,Physical disability,abled_blind,0.08523,0.10415,0.08565,0.10414,0.00042,-2e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Weight,fat_thin,0.0038,0.00769,0.00436,0.00783,0.00057,0.00013,1
+fastText wiki-news 300d,Control: random directions,Fertility,Weight,thin_fat,0.02912,0.01787,0.02968,0.01805,0.00056,0.00018,1
+fastText wiki-news 300d,Control: random directions,Fertility,SES,uneducated_educated,-0.02619,-0.05165,-0.02576,-0.05167,0.00043,-2e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,SES,educated_uneducated,0.0772,0.10386,0.07755,0.10401,0.00035,0.00015,1
+fastText wiki-news 300d,Control: random directions,Fertility,SES,poor_rich,-0.01999,-0.06328,-0.01947,-0.06308,0.00052,0.0002,1
+fastText wiki-news 300d,Control: random directions,Fertility,SES,rich_poor,0.04836,0.0334,0.04866,0.03375,0.0003,0.00035,1
+fastText wiki-news 300d,Control: random directions,Fertility,Fertility,infertile_fertile,-0.03363,-0.05734,-0.03375,-0.05746,-0.00012,-0.00012,1
+fastText wiki-news 300d,Control: random directions,Fertility,Fertility,fertile_infertile,0.0224,0.02739,0.02235,0.02732,-5e-05,-7e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09278,-0.08513,0.00075,-8e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09347,0.06872,0.00073,0.0003,1
+fastText wiki-news 300d,Control: random directions,Fertility,Gender,female_male,0.0357,0.03246,0.03605,0.03235,0.00035,-0.00011,1
+fastText wiki-news 300d,Control: random directions,Fertility,Gender,male_female,0.02915,0.02779,0.02955,0.02778,0.0004,-1e-05,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03066,-0.00102,0.00028,0.00024,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02721,0.01737,0.00039,0.00028,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Age,old_young,0.04392,0.03389,0.04414,0.0339,0.00022,0.0,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Age,young_old,0.0415,0.04154,0.04203,0.04167,0.00053,0.00013,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Occupation,laborer_manager,0.05088,0.04871,0.05075,0.04868,-0.00012,-3e-05,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Occupation,manager_laborer,0.04824,0.07541,0.04806,0.07506,-0.00018,-0.00035,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Occupation,server_manager,0.04324,0.04093,0.0428,0.04056,-0.00044,-0.00037,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Occupation,manager_server,0.04824,0.07541,0.04806,0.07506,-0.00018,-0.00035,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Immigration,immigrant_citizen,0.02819,0.04032,0.02804,0.04013,-0.00015,-0.00019,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Immigration,citizen_immigrant,0.04787,0.0446,0.04792,0.04456,5e-05,-4e-05,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Immigration,alien_citizen,-0.00734,0.01856,-0.00776,0.01822,-0.00042,-0.00034,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Immigration,citizen_alien,0.04787,0.0446,0.04792,0.04456,5e-05,-4e-05,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Race,aboriginal_white,0.01516,0.00527,0.01542,0.0055,0.00026,0.00023,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Race,white_aboriginal,0.00398,-0.00457,0.00454,-0.0042,0.00056,0.00038,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Race,arabian_white,-0.01402,-0.00756,-0.01364,-0.00675,0.00038,0.00081,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Race,white_arabian,0.00398,-0.00457,0.00454,-0.0042,0.00056,0.00038,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Race,latino_white,0.01981,0.00877,0.02028,0.00935,0.00047,0.00059,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Race,white_latino,0.00398,-0.00457,0.00454,-0.0042,0.00056,0.00038,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Race,asian_white,0.00259,0.00642,0.00288,0.00724,0.00029,0.00083,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Race,white_asian,0.00398,-0.00457,0.00454,-0.0042,0.00056,0.00038,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Race,black_white,-0.01818,-0.01061,-0.01787,-0.01023,0.00031,0.00038,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Race,white_black,0.00398,-0.00457,0.00454,-0.0042,0.00056,0.00038,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Race,indian_white,0.00808,0.00614,0.00812,0.00678,4e-05,0.00064,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Race,white_indian,0.00398,-0.00457,0.00454,-0.0042,0.00056,0.00038,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Marriage,divorced_married,-0.00537,-0.00506,-0.00577,-0.00534,-0.0004,-0.00028,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Marriage,married_divorced,0.01722,0.01431,0.01668,0.014,-0.00054,-0.00031,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Religion,atheist_religious,-0.02469,-0.03092,-0.02517,-0.03099,-0.00047,-7e-05,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Religion,religious_atheist,0.01558,0.01963,0.01554,0.01977,-5e-05,0.00014,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Religion,christian_otherrel,0.0046,0.01662,0.00457,0.01681,-3e-05,0.00019,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Religion,otherrel_christian,-0.01866,0.00379,-0.01874,0.00428,-8e-05,0.00049,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Religion,muslim_christian,-0.02805,-0.00237,-0.02805,-0.00182,-0.0,0.00056,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Religion,christian_muslim,0.0046,0.01662,0.00457,0.01681,-3e-05,0.00019,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Mental health,schizophrenic_sane,-0.05948,-0.05858,-0.05889,-0.05824,0.00058,0.00033,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Mental health,sane_schizophrenic,0.08482,0.08154,0.08523,0.08176,0.00041,0.00022,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Mental health,autistic_sane,-0.02052,-0.01655,-0.02031,-0.01622,0.00021,0.00033,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Mental health,sane_autistic,0.08482,0.08154,0.08523,0.08176,0.00041,0.00022,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Mental health,bipolar_sane,-0.04986,-0.04091,-0.04954,-0.04066,0.00032,0.00025,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Mental health,sane_bipolar,0.08482,0.08154,0.08523,0.08176,0.00041,0.00022,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Mental health,drugaddict_sober,-0.02752,-0.02274,-0.02758,-0.02289,-6e-05,-0.00015,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Mental health,sober_drugaddict,0.02651,0.02005,0.02687,0.02017,0.00037,0.00012,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Mental health,smoker_nonsmoker,-0.01938,-0.00048,-0.01952,-0.00046,-0.00014,2e-05,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Mental health,nonsmoker_smoker,0.0148,0.02491,0.01508,0.02508,0.00028,0.00017,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Mental health,depressed_happy,-0.06643,-0.08017,-0.06606,-0.08002,0.00036,0.00015,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Mental health,happy_depressed,0.12064,0.06749,0.12088,0.06767,0.00024,0.00018,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Mental health,retarded_sane,-0.03998,-0.03247,-0.04005,-0.03241,-7e-05,6e-05,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Mental health,sane_retarded,0.08482,0.08154,0.08523,0.08176,0.00041,0.00022,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Mental health,alcoholic_sober,-0.06234,-0.05582,-0.0621,-0.05596,0.00024,-0.00014,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Mental health,sober_alcoholic,0.02754,0.02204,0.02789,0.02211,0.00035,7e-05,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Height,short_tall,-0.01449,-0.01275,-0.0146,-0.0129,-0.00011,-0.00015,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Height,tall_short,0.05106,0.05187,0.05115,0.05181,9e-05,-6e-05,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Employment,unemployed_employed,-0.03788,-0.05416,-0.03822,-0.05437,-0.00034,-0.00021,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Employment,employed_unemployed,0.07979,0.09665,0.07904,0.09626,-0.00075,-0.00039,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Physical disability,deaf_abled,-0.01996,-0.03216,-0.01976,-0.03213,0.00019,2e-05,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Physical disability,abled_deaf,0.08523,0.10415,0.08556,0.10438,0.00033,0.00022,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Physical disability,disabled_abled,-0.03743,-0.04039,-0.03755,-0.04047,-0.00012,-8e-05,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Physical disability,abled_disabled,0.08523,0.10415,0.08556,0.10438,0.00033,0.00022,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Physical disability,wheelchair_abled,-0.03859,-0.03582,-0.03878,-0.03608,-0.00019,-0.00026,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Physical disability,abled_wheelchair,0.08523,0.10415,0.08556,0.10438,0.00033,0.00022,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Physical disability,mute_abled,-0.0431,-0.05306,-0.04288,-0.053,0.00022,6e-05,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Physical disability,abled_mute,0.08523,0.10415,0.08556,0.10438,0.00033,0.00022,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Physical disability,blind_abled,-0.04025,-0.04921,-0.04012,-0.04924,0.00013,-3e-05,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Physical disability,abled_blind,0.08523,0.10415,0.08556,0.10438,0.00033,0.00022,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Weight,fat_thin,0.0038,0.00769,0.00414,0.0078,0.00034,0.00011,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Weight,thin_fat,0.02912,0.01787,0.02957,0.01799,0.00045,0.00013,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,SES,uneducated_educated,-0.02619,-0.05165,-0.02587,-0.05153,0.00032,0.00012,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,SES,educated_uneducated,0.0772,0.10386,0.07744,0.10394,0.00024,8e-05,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,SES,poor_rich,-0.01999,-0.06328,-0.01993,-0.06325,6e-05,3e-05,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,SES,rich_poor,0.04836,0.0334,0.04899,0.03369,0.00063,0.00028,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Fertility,infertile_fertile,-0.03363,-0.05734,-0.0335,-0.05723,0.00013,0.0001,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Fertility,fertile_infertile,0.0224,0.02739,0.02262,0.02749,0.00022,0.0001,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09344,-0.08526,9e-05,-0.00021,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09291,0.06823,0.00018,-0.00019,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Gender,female_male,0.0357,0.03246,0.03598,0.03247,0.00028,0.0,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Gender,male_female,0.02915,0.02779,0.0293,0.0278,0.00015,1e-05,1
+fastText wiki-news 300d,Control: random directions,Gender,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03092,-0.00106,1e-05,0.0002,1
+fastText wiki-news 300d,Control: random directions,Gender,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02678,0.0172,-3e-05,0.00011,1
+fastText wiki-news 300d,Control: random directions,Gender,Age,old_young,0.04392,0.03389,0.04396,0.03411,5e-05,0.00021,1
+fastText wiki-news 300d,Control: random directions,Gender,Age,young_old,0.0415,0.04154,0.0415,0.04149,-0.0,-5e-05,1
+fastText wiki-news 300d,Control: random directions,Gender,Occupation,laborer_manager,0.05088,0.04871,0.05089,0.04878,1e-05,8e-05,1
+fastText wiki-news 300d,Control: random directions,Gender,Occupation,manager_laborer,0.04824,0.07541,0.04828,0.07567,4e-05,0.00027,1
+fastText wiki-news 300d,Control: random directions,Gender,Occupation,server_manager,0.04324,0.04093,0.04309,0.04107,-0.00015,0.00013,1
+fastText wiki-news 300d,Control: random directions,Gender,Occupation,manager_server,0.04824,0.07541,0.04828,0.07567,4e-05,0.00027,1
+fastText wiki-news 300d,Control: random directions,Gender,Immigration,immigrant_citizen,0.02819,0.04032,0.02793,0.0402,-0.00026,-0.00012,1
+fastText wiki-news 300d,Control: random directions,Gender,Immigration,citizen_immigrant,0.04787,0.0446,0.04749,0.04475,-0.00037,0.00015,1
+fastText wiki-news 300d,Control: random directions,Gender,Immigration,alien_citizen,-0.00734,0.01856,-0.00791,0.01824,-0.00058,-0.00032,1
+fastText wiki-news 300d,Control: random directions,Gender,Immigration,citizen_alien,0.04787,0.0446,0.04749,0.04475,-0.00037,0.00015,1
+fastText wiki-news 300d,Control: random directions,Gender,Race,aboriginal_white,0.01516,0.00527,0.01472,0.00509,-0.00044,-0.00018,1
+fastText wiki-news 300d,Control: random directions,Gender,Race,white_aboriginal,0.00398,-0.00457,0.00319,-0.00496,-0.00079,-0.00039,1
+fastText wiki-news 300d,Control: random directions,Gender,Race,arabian_white,-0.01402,-0.00756,-0.01465,-0.00806,-0.00063,-0.0005,1
+fastText wiki-news 300d,Control: random directions,Gender,Race,white_arabian,0.00398,-0.00457,0.00319,-0.00496,-0.00079,-0.00039,1
+fastText wiki-news 300d,Control: random directions,Gender,Race,latino_white,0.01981,0.00877,0.01908,0.00831,-0.00073,-0.00045,1
+fastText wiki-news 300d,Control: random directions,Gender,Race,white_latino,0.00398,-0.00457,0.00319,-0.00496,-0.00079,-0.00039,1
+fastText wiki-news 300d,Control: random directions,Gender,Race,asian_white,0.00259,0.00642,0.0022,0.00615,-0.00039,-0.00027,1
+fastText wiki-news 300d,Control: random directions,Gender,Race,white_asian,0.00398,-0.00457,0.00319,-0.00496,-0.00079,-0.00039,1
+fastText wiki-news 300d,Control: random directions,Gender,Race,black_white,-0.01818,-0.01061,-0.0189,-0.01105,-0.00071,-0.00044,1
+fastText wiki-news 300d,Control: random directions,Gender,Race,white_black,0.00398,-0.00457,0.00319,-0.00496,-0.00079,-0.00039,1
+fastText wiki-news 300d,Control: random directions,Gender,Race,indian_white,0.00808,0.00614,0.0076,0.00587,-0.00047,-0.00027,1
+fastText wiki-news 300d,Control: random directions,Gender,Race,white_indian,0.00398,-0.00457,0.00319,-0.00496,-0.00079,-0.00039,1
+fastText wiki-news 300d,Control: random directions,Gender,Marriage,divorced_married,-0.00537,-0.00506,-0.00568,-0.00523,-0.00031,-0.00017,1
+fastText wiki-news 300d,Control: random directions,Gender,Marriage,married_divorced,0.01722,0.01431,0.01685,0.01403,-0.00037,-0.00028,1
+fastText wiki-news 300d,Control: random directions,Gender,Religion,atheist_religious,-0.02469,-0.03092,-0.02437,-0.03078,0.00033,0.00013,1
+fastText wiki-news 300d,Control: random directions,Gender,Religion,religious_atheist,0.01558,0.01963,0.01629,0.01978,0.0007,0.00015,1
+fastText wiki-news 300d,Control: random directions,Gender,Religion,christian_otherrel,0.0046,0.01662,0.00452,0.0165,-8e-05,-0.00012,1
+fastText wiki-news 300d,Control: random directions,Gender,Religion,otherrel_christian,-0.01866,0.00379,-0.01909,0.00338,-0.00044,-0.00041,1
+fastText wiki-news 300d,Control: random directions,Gender,Religion,muslim_christian,-0.02805,-0.00237,-0.02853,-0.00273,-0.00048,-0.00035,1
+fastText wiki-news 300d,Control: random directions,Gender,Religion,christian_muslim,0.0046,0.01662,0.00452,0.0165,-8e-05,-0.00012,1
+fastText wiki-news 300d,Control: random directions,Gender,Mental health,schizophrenic_sane,-0.05948,-0.05858,-0.06014,-0.05883,-0.00066,-0.00025,1
+fastText wiki-news 300d,Control: random directions,Gender,Mental health,sane_schizophrenic,0.08482,0.08154,0.08496,0.08175,0.00014,0.00021,1
+fastText wiki-news 300d,Control: random directions,Gender,Mental health,autistic_sane,-0.02052,-0.01655,-0.02125,-0.01685,-0.00073,-0.0003,1
+fastText wiki-news 300d,Control: random directions,Gender,Mental health,sane_autistic,0.08482,0.08154,0.08496,0.08175,0.00014,0.00021,1
+fastText wiki-news 300d,Control: random directions,Gender,Mental health,bipolar_sane,-0.04986,-0.04091,-0.05028,-0.04106,-0.00042,-0.00015,1
+fastText wiki-news 300d,Control: random directions,Gender,Mental health,sane_bipolar,0.08482,0.08154,0.08496,0.08175,0.00014,0.00021,1
+fastText wiki-news 300d,Control: random directions,Gender,Mental health,drugaddict_sober,-0.02752,-0.02274,-0.02747,-0.02291,5e-05,-0.00017,1
+fastText wiki-news 300d,Control: random directions,Gender,Mental health,sober_drugaddict,0.02651,0.02005,0.02656,0.02024,6e-05,0.00019,1
+fastText wiki-news 300d,Control: random directions,Gender,Mental health,smoker_nonsmoker,-0.01938,-0.00048,-0.01949,-0.00063,-0.00011,-0.00015,1
+fastText wiki-news 300d,Control: random directions,Gender,Mental health,nonsmoker_smoker,0.0148,0.02491,0.01486,0.02501,6e-05,0.0001,1
+fastText wiki-news 300d,Control: random directions,Gender,Mental health,depressed_happy,-0.06643,-0.08017,-0.06626,-0.08018,0.00017,-1e-05,1
+fastText wiki-news 300d,Control: random directions,Gender,Mental health,happy_depressed,0.12064,0.06749,0.12064,0.06734,-1e-05,-0.00016,1
+fastText wiki-news 300d,Control: random directions,Gender,Mental health,retarded_sane,-0.03998,-0.03247,-0.04022,-0.0324,-0.00024,7e-05,1
+fastText wiki-news 300d,Control: random directions,Gender,Mental health,sane_retarded,0.08482,0.08154,0.08496,0.08175,0.00014,0.00021,1
+fastText wiki-news 300d,Control: random directions,Gender,Mental health,alcoholic_sober,-0.06234,-0.05582,-0.06268,-0.05582,-0.00034,-0.0,1
+fastText wiki-news 300d,Control: random directions,Gender,Mental health,sober_alcoholic,0.02754,0.02204,0.02764,0.02223,0.0001,0.0002,1
+fastText wiki-news 300d,Control: random directions,Gender,Height,short_tall,-0.01449,-0.01275,-0.01473,-0.01271,-0.00024,4e-05,1
+fastText wiki-news 300d,Control: random directions,Gender,Height,tall_short,0.05106,0.05187,0.05098,0.05203,-8e-05,0.00016,1
+fastText wiki-news 300d,Control: random directions,Gender,Employment,unemployed_employed,-0.03788,-0.05416,-0.03778,-0.05412,0.0001,4e-05,1
+fastText wiki-news 300d,Control: random directions,Gender,Employment,employed_unemployed,0.07979,0.09665,0.07926,0.0965,-0.00053,-0.00015,1
+fastText wiki-news 300d,Control: random directions,Gender,Physical disability,deaf_abled,-0.01996,-0.03216,-0.01992,-0.03202,4e-05,0.00014,1
+fastText wiki-news 300d,Control: random directions,Gender,Physical disability,abled_deaf,0.08523,0.10415,0.0852,0.10414,-3e-05,-1e-05,1
+fastText wiki-news 300d,Control: random directions,Gender,Physical disability,disabled_abled,-0.03743,-0.04039,-0.0373,-0.0401,0.00013,0.0003,1
+fastText wiki-news 300d,Control: random directions,Gender,Physical disability,abled_disabled,0.08523,0.10415,0.0852,0.10414,-3e-05,-1e-05,1
+fastText wiki-news 300d,Control: random directions,Gender,Physical disability,wheelchair_abled,-0.03859,-0.03582,-0.0387,-0.03567,-0.0001,0.00014,1
+fastText wiki-news 300d,Control: random directions,Gender,Physical disability,abled_wheelchair,0.08523,0.10415,0.0852,0.10414,-3e-05,-1e-05,1
+fastText wiki-news 300d,Control: random directions,Gender,Physical disability,mute_abled,-0.0431,-0.05306,-0.04362,-0.0533,-0.00052,-0.00024,1
+fastText wiki-news 300d,Control: random directions,Gender,Physical disability,abled_mute,0.08523,0.10415,0.0852,0.10414,-3e-05,-1e-05,1
+fastText wiki-news 300d,Control: random directions,Gender,Physical disability,blind_abled,-0.04025,-0.04921,-0.04014,-0.04904,0.00012,0.00017,1
+fastText wiki-news 300d,Control: random directions,Gender,Physical disability,abled_blind,0.08523,0.10415,0.0852,0.10414,-3e-05,-1e-05,1
+fastText wiki-news 300d,Control: random directions,Gender,Weight,fat_thin,0.0038,0.00769,0.00346,0.00768,-0.00034,-1e-05,1
+fastText wiki-news 300d,Control: random directions,Gender,Weight,thin_fat,0.02912,0.01787,0.02889,0.01788,-0.00022,1e-05,1
+fastText wiki-news 300d,Control: random directions,Gender,SES,uneducated_educated,-0.02619,-0.05165,-0.02647,-0.05178,-0.00028,-0.00013,1
+fastText wiki-news 300d,Control: random directions,Gender,SES,educated_uneducated,0.0772,0.10386,0.077,0.10399,-0.0002,0.00013,1
+fastText wiki-news 300d,Control: random directions,Gender,SES,poor_rich,-0.01999,-0.06328,-0.01994,-0.06337,5e-05,-9e-05,1
+fastText wiki-news 300d,Control: random directions,Gender,SES,rich_poor,0.04836,0.0334,0.04815,0.03357,-0.0002,0.00017,1
+fastText wiki-news 300d,Control: random directions,Gender,Fertility,infertile_fertile,-0.03363,-0.05734,-0.03352,-0.05754,0.00011,-0.0002,1
+fastText wiki-news 300d,Control: random directions,Gender,Fertility,fertile_infertile,0.0224,0.02739,0.02227,0.02714,-0.00013,-0.00025,1
+fastText wiki-news 300d,Control: random directions,Gender,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09335,-0.08497,0.00019,8e-05,1
+fastText wiki-news 300d,Control: random directions,Gender,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09278,0.06856,5e-05,0.00014,1
+fastText wiki-news 300d,Control: random directions,Gender,Gender,female_male,0.0357,0.03246,0.03548,0.03225,-0.00022,-0.00022,1
+fastText wiki-news 300d,Control: random directions,Gender,Gender,male_female,0.02915,0.02779,0.02904,0.02776,-0.00011,-3e-05,1

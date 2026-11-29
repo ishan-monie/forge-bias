@@ -11,11 +11,12 @@ Pipeline:
   5. Write before/after CSVs.
 
 GROUPS is the 72-group list from Charlesworth et al. (2023, JPSP):
-https://osf.io/gzuy4/files/cdx5z (loaded from data/groups_72.csv).
+https://osf.io/gzuy4/files/cdx5z (loaded from data/groups_72.csv), plus the groups we wrote ourselves in data/groups_added.csv.
 """
 from __future__ import annotations
 import itertools
 import os
+import zlib
 import numpy as np
 import pandas as pd
 
@@ -32,10 +33,15 @@ CONCEPTS = {
 # (e.g. "old_young" = the "old" word list, defined relative to "young").
 # Categories come from stigmaclusters_relativegroups.csv; see data/groups_72.csv.
 def load_groups(path=None):
-    path = path or os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "groups_72.csv")
+    """The 72 Charlesworth et al. groups, plus any groups we added ourselves (data/groups_added.csv)."""
+    here = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data")
+    paths = [path] if path else [os.path.join(here, "groups_72.csv"), os.path.join(here, "groups_added.csv")]
     out = {}
-    for r in pd.read_csv(path).itertuples():
-        out.setdefault(r.category, {})[r.group] = str(r.words).split()
+    for pth in paths:
+        if not os.path.exists(pth):
+            continue
+        for r in pd.read_csv(pth).itertuples():
+            out.setdefault(r.category, {})[r.group] = str(r.words).split()
     return out
 
 
@@ -187,6 +193,69 @@ def inlp_subspace(vecs, category, groups=GROUPS, max_iter=10, margin=0.05):
     return basis
 
 
+PARTIAL_STRENGTH = 0.5      # "partial removal": fraction of the group-subspace component that is removed
+RANDOM_DRAWS = 10           # "random directions" control: results are averaged over this many random draws
+
+
+def leace_eraser(vecs, category, groups=GROUPS, ridge=0.1):
+    """LEACE, least-squares concept erasure (Belrose et al., 2023), on the category's groups.
+    Finds the smallest change to the vectors after which no linear classifier can tell the category's groups apart
+    (their group means coincide). Unlike the other projections it is not an orthogonal projection: it first whitens the
+    words (so common directions count less), then removes what links the words to their group.
+    The covariance is shrunk by `ridge` x its average variance, because we have fewer words than dimensions. The
+    group means coincide afterwards whatever the shrinkage; 0.1 keeps the change to the vectors about as large as for
+    the other methods (a tiny value changes the vectors far more).
+    Returns (E, mu, rank): a word v becomes v - (v - mu) @ E.T, and `rank` directions are erased."""
+    names, _ = distinct_centroids(vecs, category, groups)
+    X = np.vstack([vecs[("group", g)] for g in names])
+    y = np.concatenate([[i] * len(vecs[("group", g)]) for i, g in enumerate(names)])
+    mu = X.mean(axis=0); Xc = X - mu
+    Z = np.eye(len(names))[y]; Z = Z - Z.mean(axis=0)
+    Sxx = Xc.T @ Xc / len(X); Sxz = Xc.T @ Z / len(X)
+    Sxx = Sxx + ridge * np.trace(Sxx) / len(Sxx) * np.eye(len(Sxx))
+    w, U = np.linalg.eigh(Sxx)
+    Wh = (U / np.sqrt(w)) @ U.T          # Sxx^(-1/2)
+    Whi = (U * np.sqrt(w)) @ U.T         # Sxx^(1/2)
+    Uq, sv, _ = np.linalg.svd(Wh @ Sxz, full_matrices=False)
+    rank = int((sv > sv.max() * 1e-6).sum()); Q = Uq[:, :rank]
+    return Whi @ Q @ Q.T @ Wh, mu, rank
+
+
+def top_pc_context(kv, n_words=50000):
+    """For "remove top principal components" (Mu & Viswanath, 2018, "All-but-the-top"): the mean vector and the top
+    D = dim // 100 principal directions of the most frequent words. Not tied to any category."""
+    X = np.asarray(kv.vectors[:n_words], dtype=np.float64)
+    mu = X.mean(axis=0)
+    _, _, vt = np.linalg.svd(X - mu, full_matrices=False)
+    return mu, vt[: max(1, X.shape[1] // 100)]
+
+
+def debias_set(vecs, groups, cat, method, k=None, ctx=None):
+    """Debias one category with one method. Returns (list of debiased vector dicts, directions removed).
+    The list has one entry, except for the random-directions control, which returns RANDOM_DRAWS draws to average."""
+    if method == "inlp":
+        basis = inlp_subspace(vecs, cat, groups)
+        return [subtract_subspace(vecs, basis)], int(basis.shape[0])
+    if method == "leace":
+        E, mu, rank = leace_eraser(vecs, cat, groups)
+        return [{key: v - (v - mu) @ E.T for key, v in vecs.items()}], rank
+    if method == "partial":
+        basis = category_subspace(vecs, cat, groups)
+        return [{key: v - PARTIAL_STRENGTH * (v @ basis.T) @ basis for key, v in vecs.items()}], int(basis.shape[0])
+    if method == "random":
+        r = int(category_subspace(vecs, cat, groups).shape[0]); dim = next(iter(vecs.values())).shape[1]
+        outs = []
+        for i in range(RANDOM_DRAWS):
+            rng = np.random.default_rng(zlib.crc32(cat.encode()) + i)
+            outs.append(subtract_subspace(vecs, np.linalg.qr(rng.standard_normal((dim, r)))[0].T))
+        return outs, r
+    if method == "toppc":
+        mu, B = ctx["toppc"]
+        return [{key: (v - mu) - ((v - mu) @ B.T) @ B for key, v in vecs.items()}], int(B.shape[0])
+    basis = category_subspace(vecs, cat, groups, k=k)
+    return [hard_debias(vecs, basis, cat, groups) if method == "hard" else subtract_subspace(vecs, basis)], int(basis.shape[0])
+
+
 def category_gap(scores, category, col):
     """Within-category gap = max - min group score (the double difference, generalised)."""
     v = scores.loc[scores["category"] == category, col]
@@ -196,25 +265,27 @@ def category_gap(scores, category, col):
 def run_experiment(kv, groups=GROUPS, concepts=CONCEPTS, k=None, method="neutralize"):
     """Before/after tables for every debiasable category.
     k=None uses the full rank of each category's distinct-group subspace; k=int caps it.
-    method: "neutralize" (subtract the subspace), "hard" (neutralize + equalize) or "inlp" (iterative nullspace projection).
+    method: "neutralize" (subtract the subspace), "hard" (neutralize + equalize), "inlp" (iterative nullspace projection),
+    "leace" (linear concept erasure), "partial" (remove half the difference), "random" (control: random directions)
+    or "toppc" (generic cleanup: remove the top principal components, not tied to any category).
     Every output table carries the k (number of directions) actually used."""
     vecs, dropped = build_vectors(kv, groups, concepts)
+    ctx = {"toppc": top_pc_context(kv)} if method == "toppc" else None
     base_scores = bias_scores(vecs, groups)
     base_pairs = pairwise(vecs, groups)
     score_rows, pair_rows, summary_rows = [], [], []
     for cat in groups:
         if len(distinct_centroids(vecs, cat, groups)[0]) < 2:
             continue
-        if method == "inlp":
-            basis = inlp_subspace(vecs, cat, groups)
-            after_vecs = subtract_subspace(vecs, basis)
-        else:
-            basis = category_subspace(vecs, cat, groups, k=k)
-            after_vecs = hard_debias(vecs, basis, cat, groups) if method == "hard" else subtract_subspace(vecs, basis)
-        k_used = int(basis.shape[0])
+        after_list, k_used = debias_set(vecs, groups, cat, method, k, ctx)
         n_distinct = len(distinct_centroids(vecs, cat, groups)[0])
-        after_scores = bias_scores(after_vecs, groups)
-        after_pairs = pairwise(after_vecs, groups)
+        after_scores = bias_scores(after_list[0], groups)
+        after_pairs = pairwise(after_list[0], groups)
+        if len(after_list) > 1:       # average the random-directions draws
+            more = [(bias_scores(v, groups), pairwise(v, groups)) for v in after_list[1:]]
+            for col in ("valence", "competence"):
+                after_scores[col] = np.mean([after_scores[col]] + [m[0][col] for m in more], axis=0)
+            after_pairs["similarity"] = np.mean([after_pairs["similarity"]] + [m[1]["similarity"] for m in more], axis=0)
 
         s = base_scores.merge(after_scores, on=["category", "group"], suffixes=("_before", "_after"))
         s.insert(0, "target_category", cat)

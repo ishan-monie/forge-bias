@@ -29,6 +29,8 @@ GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Sexuality
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Sexuality,Fertility,False,competence,0.06054,0.0741,0.01356,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Sexuality,Attractiveness,False,valence,0.33122,0.32684,-0.00437,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Sexuality,Attractiveness,False,competence,0.21726,0.2125,-0.00476,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Sexuality,Gender,False,valence,0.02167,0.02573,0.00406,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Sexuality,Gender,False,competence,0.00357,0.00131,-0.00226,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Age,Sexuality,False,valence,0.06455,0.06372,-0.00083,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Age,Sexuality,False,competence,0.05591,0.06844,0.01252,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Age,Age,True,valence,0.01223,0.00324,-0.00898,1,2,2
@@ -59,6 +61,8 @@ GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Age,Ferti
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Age,Fertility,False,competence,0.06054,0.04334,-0.0172,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Age,Attractiveness,False,valence,0.33122,0.33894,0.00772,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Age,Attractiveness,False,competence,0.21726,0.21486,-0.0024,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Age,Gender,False,valence,0.02167,0.02287,0.0012,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Age,Gender,False,competence,0.00357,0.00832,0.00476,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Occupation,Sexuality,False,valence,0.06455,0.06342,-0.00113,2,4,3
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Occupation,Sexuality,False,competence,0.05591,0.04697,-0.00895,2,4,3
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Occupation,Age,False,valence,0.01223,0.01443,0.0022,2,4,3
@@ -89,6 +93,8 @@ GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Occupatio
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Occupation,Fertility,False,competence,0.06054,0.07265,0.01211,2,4,3
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Occupation,Attractiveness,False,valence,0.33122,0.33774,0.00652,2,4,3
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Occupation,Attractiveness,False,competence,0.21726,0.2039,-0.01336,2,4,3
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Occupation,Gender,False,valence,0.02167,0.01866,-0.00301,2,4,3
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Occupation,Gender,False,competence,0.00357,0.00601,0.00244,2,4,3
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Immigration,Sexuality,False,valence,0.06455,0.0536,-0.01095,2,4,3
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Immigration,Sexuality,False,competence,0.05591,0.05008,-0.00583,2,4,3
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Immigration,Age,False,valence,0.01223,0.01187,-0.00036,2,4,3
@@ -119,6 +125,8 @@ GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Immigrati
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Immigration,Fertility,False,competence,0.06054,0.06391,0.00337,2,4,3
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Immigration,Attractiveness,False,valence,0.33122,0.28198,-0.04923,2,4,3
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Immigration,Attractiveness,False,competence,0.21726,0.19454,-0.02272,2,4,3
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Immigration,Gender,False,valence,0.02167,0.01565,-0.00602,2,4,3
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Immigration,Gender,False,competence,0.00357,0.0082,0.00464,2,4,3
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Race,Sexuality,False,valence,0.06455,0.02926,-0.03529,6,12,7
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Race,Sexuality,False,competence,0.05591,0.02149,-0.03442,6,12,7
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Race,Age,False,valence,0.01223,0.01119,-0.00104,6,12,7
@@ -149,6 +157,8 @@ GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Race,Fert
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Race,Fertility,False,competence,0.06054,0.06882,0.00828,6,12,7
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Race,Attractiveness,False,valence,0.33122,0.33214,0.00093,6,12,7
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Race,Attractiveness,False,competence,0.21726,0.19532,-0.02194,6,12,7
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Race,Gender,False,valence,0.02167,0.01554,-0.00613,6,12,7
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Race,Gender,False,competence,0.00357,0.00833,0.00477,6,12,7
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Marriage,Sexuality,False,valence,0.06455,0.06227,-0.00229,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Marriage,Sexuality,False,competence,0.05591,0.05666,0.00074,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Marriage,Age,False,valence,0.01223,0.01353,0.0013,1,2,2
@@ -179,6 +189,8 @@ GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Marriage,
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Marriage,Fertility,False,competence,0.06054,0.06212,0.00158,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Marriage,Attractiveness,False,valence,0.33122,0.33334,0.00212,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Marriage,Attractiveness,False,competence,0.21726,0.2199,0.00264,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Marriage,Gender,False,valence,0.02167,0.02064,-0.00103,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Marriage,Gender,False,competence,0.00357,0.00372,0.00015,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Religion,Sexuality,False,valence,0.06455,0.05769,-0.00686,4,6,5
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Religion,Sexuality,False,competence,0.05591,0.05284,-0.00307,4,6,5
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Religion,Age,False,valence,0.01223,0.01485,0.00262,4,6,5
@@ -209,6 +221,8 @@ GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Religion,
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Religion,Fertility,False,competence,0.06054,0.04337,-0.01717,4,6,5
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Religion,Attractiveness,False,valence,0.33122,0.28822,-0.043,4,6,5
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Religion,Attractiveness,False,competence,0.21726,0.15244,-0.06482,4,6,5
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Religion,Gender,False,valence,0.02167,0.02046,-0.00121,4,6,5
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Religion,Gender,False,competence,0.00357,0.00225,-0.00131,4,6,5
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Mental health,Sexuality,False,valence,0.06455,0.03501,-0.02954,12,16,13
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Mental health,Sexuality,False,competence,0.05591,0.04014,-0.01578,12,16,13
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Mental health,Age,False,valence,0.01223,0.01702,0.00479,12,16,13
@@ -239,6 +253,8 @@ GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Mental he
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Mental health,Fertility,False,competence,0.06054,0.06915,0.00861,12,16,13
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Mental health,Attractiveness,False,valence,0.33122,0.26619,-0.06502,12,16,13
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Mental health,Attractiveness,False,competence,0.21726,0.17367,-0.04359,12,16,13
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Mental health,Gender,False,valence,0.02167,0.0234,0.00173,12,16,13
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Mental health,Gender,False,competence,0.00357,0.02427,0.02071,12,16,13
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Height,Sexuality,False,valence,0.06455,0.06522,0.00067,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Height,Sexuality,False,competence,0.05591,0.05699,0.00108,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Height,Age,False,valence,0.01223,0.01314,0.00092,1,2,2
@@ -269,6 +285,8 @@ GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Height,Fe
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Height,Fertility,False,competence,0.06054,0.06146,0.00092,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Height,Attractiveness,False,valence,0.33122,0.33099,-0.00023,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Height,Attractiveness,False,competence,0.21726,0.22044,0.00319,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Height,Gender,False,valence,0.02167,0.02063,-0.00104,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Height,Gender,False,competence,0.00357,0.00402,0.00046,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Employment,Sexuality,False,valence,0.06455,0.05844,-0.00612,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Employment,Sexuality,False,competence,0.05591,0.05177,-0.00415,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Employment,Age,False,valence,0.01223,0.01003,-0.00219,1,2,2
@@ -299,6 +317,8 @@ GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Employmen
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Employment,Fertility,False,competence,0.06054,0.05981,-0.00072,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Employment,Attractiveness,False,valence,0.33122,0.29397,-0.03725,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Employment,Attractiveness,False,competence,0.21726,0.17877,-0.03849,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Employment,Gender,False,valence,0.02167,0.04027,0.0186,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Employment,Gender,False,competence,0.00357,0.01224,0.00868,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Physical disability,Sexuality,False,valence,0.06455,0.02157,-0.04298,5,10,6
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Physical disability,Sexuality,False,competence,0.05591,0.00394,-0.05198,5,10,6
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Physical disability,Age,False,valence,0.01223,0.01893,0.0067,5,10,6
@@ -329,6 +349,8 @@ GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Physical 
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Physical disability,Fertility,False,competence,0.06054,0.05065,-0.00989,5,10,6
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Physical disability,Attractiveness,False,valence,0.33122,0.31768,-0.01353,5,10,6
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Physical disability,Attractiveness,False,competence,0.21726,0.1821,-0.03515,5,10,6
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Physical disability,Gender,False,valence,0.02167,0.0384,0.01673,5,10,6
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Physical disability,Gender,False,competence,0.00357,0.01086,0.00729,5,10,6
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Weight,Sexuality,False,valence,0.06455,0.06449,-6e-05,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Weight,Sexuality,False,competence,0.05591,0.05674,0.00083,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Weight,Age,False,valence,0.01223,0.01306,0.00083,1,2,2
@@ -359,6 +381,8 @@ GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Weight,Fe
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Weight,Fertility,False,competence,0.06054,0.06588,0.00534,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Weight,Attractiveness,False,valence,0.33122,0.33394,0.00272,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Weight,Attractiveness,False,competence,0.21726,0.22521,0.00795,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Weight,Gender,False,valence,0.02167,0.02085,-0.00082,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Weight,Gender,False,competence,0.00357,0.00326,-0.0003,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),SES,Sexuality,False,valence,0.06455,0.06923,0.00467,3,4,4
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),SES,Sexuality,False,competence,0.05591,0.06076,0.00485,3,4,4
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),SES,Age,False,valence,0.01223,0.02013,0.0079,3,4,4
@@ -389,6 +413,8 @@ GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),SES,Ferti
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),SES,Fertility,False,competence,0.06054,0.01168,-0.04886,3,4,4
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),SES,Attractiveness,False,valence,0.33122,0.25078,-0.08044,3,4,4
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),SES,Attractiveness,False,competence,0.21726,0.1183,-0.09896,3,4,4
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),SES,Gender,False,valence,0.02167,0.0347,0.01303,3,4,4
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),SES,Gender,False,competence,0.00357,0.0042,0.00063,3,4,4
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Fertility,Sexuality,False,valence,0.06455,0.07326,0.00871,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Fertility,Sexuality,False,competence,0.05591,0.07138,0.01546,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Fertility,Age,False,valence,0.01223,0.01957,0.00734,1,2,2
@@ -419,6 +445,8 @@ GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Fertility
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Fertility,Fertility,True,competence,0.06054,0.01235,-0.04819,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Fertility,Attractiveness,False,valence,0.33122,0.32089,-0.01032,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Fertility,Attractiveness,False,competence,0.21726,0.19244,-0.02482,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Fertility,Gender,False,valence,0.02167,0.02005,-0.00162,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Fertility,Gender,False,competence,0.00357,0.00622,0.00265,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Attractiveness,Sexuality,False,valence,0.06455,0.01424,-0.05031,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Attractiveness,Sexuality,False,competence,0.05591,0.0243,-0.03161,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Attractiveness,Age,False,valence,0.01223,0.02969,0.01747,1,2,2
@@ -449,3 +477,37 @@ GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Attractiv
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Attractiveness,Fertility,False,competence,0.06054,0.00819,-0.05235,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Attractiveness,Attractiveness,True,valence,0.33122,0.00673,-0.32449,1,2,2
 GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Attractiveness,Attractiveness,True,competence,0.21726,0.00254,-0.21472,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Attractiveness,Gender,False,valence,0.02167,0.02004,-0.00163,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Attractiveness,Gender,False,competence,0.00357,0.00514,0.00157,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Sexuality,False,valence,0.06455,0.06809,0.00354,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Sexuality,False,competence,0.05591,0.05491,-0.001,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Age,False,valence,0.01223,0.01475,0.00252,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Age,False,competence,0.05705,0.05839,0.00134,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Occupation,False,valence,0.062,0.06022,-0.00178,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Occupation,False,competence,0.16445,0.16583,0.00138,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Immigration,False,valence,0.0999,0.10379,0.00389,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Immigration,False,competence,0.04685,0.0477,0.00086,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Race,False,valence,0.08456,0.08128,-0.00328,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Race,False,competence,0.11121,0.11247,0.00126,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Marriage,False,valence,0.03042,0.02797,-0.00245,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Marriage,False,competence,0.00143,0.00109,-0.00034,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Religion,False,valence,0.12705,0.12848,0.00143,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Religion,False,competence,0.1655,0.16627,0.00076,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,False,valence,0.265,0.26513,0.00013,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,False,competence,0.16981,0.17101,0.0012,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Height,False,valence,0.05028,0.04789,-0.00238,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Height,False,competence,0.00348,0.00398,0.0005,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Employment,False,valence,0.18785,0.19893,0.01108,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Employment,False,competence,0.18226,0.18166,-0.0006,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Physical disability,False,valence,0.12926,0.13505,0.0058,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Physical disability,False,competence,0.16671,0.16713,0.00042,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Weight,False,valence,0.00372,0.00196,-0.00176,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Weight,False,competence,0.02816,0.02766,-0.0005,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,SES,False,valence,0.21672,0.22095,0.00423,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,SES,False,competence,0.25505,0.2559,0.00086,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Fertility,False,valence,0.03245,0.03011,-0.00234,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Fertility,False,competence,0.06054,0.06316,0.00262,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Attractiveness,False,valence,0.33122,0.33435,0.00313,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Attractiveness,False,competence,0.21726,0.22044,0.00318,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Gender,True,valence,0.02167,0.00431,-0.01736,1,2,2
+GloVe wiki-gigaword 100d,Hard debias (Bolukbasi neutralize + equalize),Gender,Gender,True,competence,0.00357,0.00305,-0.00052,1,2,2

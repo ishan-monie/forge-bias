@@ -65,6 +65,8 @@ select:focus-visible, button:focus-visible, input:focus-visible { outline: 2px s
 .seg button { font: inherit; font-size: 14.5px; font-weight: 500; padding: 8px 14px; border: 0; border-right: 1px solid var(--axis); background: var(--surface); color: var(--ink2); cursor: pointer; }
 .seg button:last-child { border-right: 0; }
 .seg button[aria-pressed="true"] { background: var(--btn); color: #fff; }
+.mbox { background: var(--zone); border: 1px solid var(--border); border-left: 4px solid var(--blue); border-radius: 8px; padding: 10px 16px; margin: 0 0 16px; font-size: 14.5px; color: var(--ink2); max-width: 900px; }
+.mbox b { color: var(--ink); margin-right: 8px; }
 .tiles { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 4px 0 16px; }
 .tile { border: 1px solid var(--border); border-radius: 10px; padding: 16px 20px; background: var(--page); border-top: 4px solid var(--muted); }
 .tile b { display: block; font-size: 40px; font-weight: 650; line-height: 1.1; font-variant-numeric: tabular-nums; }
@@ -119,7 +121,7 @@ a { color: var(--blue); }
   <div class="meta">Model: <strong id="model"></strong><br>Method: <strong id="method"></strong><br><button class="themebtn" id="theme" type="button"></button></div>
 </div></div>
 <main>
-<div class="banner"><b>Prototype, not a finding.</b> Small models and short word lists. Thin lines show how much a result could change if any one word were removed.</div>
+<div class="banner"><b>Prototype, not a finding.</b> Small models and short word lists. Thin lines show how much a result could change if any one word were removed. The two Gender groups use word lists we wrote, not the original study's.</div>
 <details class="info" style="margin:0 0 18px">
   <summary>What does "removing a bias" mean?</summary>
   <ul>
@@ -163,7 +165,7 @@ a { color: var(--blue); }
     <ul>
       <li><b>Score:</b> average closeness of the group's words to positive words (nice, good, wonderful) minus closeness to negative words (bad, horrible, disgusting). 0 = neutral. It uses the good-vs-bad or competent-vs-incompetent word lists, whichever is selected above.</li>
       <li><b>Pairs:</b> each group is defined against its opposite, e.g. "sane (vs. schizophrenic)" and "schizophrenic (vs. sane)". The "(vs. …)" only says which opposite group's words it was paired with. Each group is scored on its own words, so both directions can be positive, both negative, or one of each (for example "old" and "young" are both slightly positive).</li>
-      <li><b>0 is not a perfect neutral point:</b> a bit over half of the 72 groups score above 0, so compare groups with each other rather than with 0.</li>
+      <li><b>0 is not a perfect neutral point:</b> a bit over half of the groups score above 0, so compare groups with each other rather than with 0.</li>
       <li><b>Not a verdict on people:</b> these scores describe how Wikipedia and news text write about each group, as captured by the model.</li>
       <li>The next tab shows what happens to these starting gaps when one bias is removed.</li>
     </ul>
@@ -172,6 +174,7 @@ a { color: var(--blue); }
 
 <section id="p-overview" class="card panel" hidden>
   <p id="lead" class="lead"></p>
+  <div class="mbox"><b id="mname"></b><span id="mnote"></span></div>
   <div class="tiles">
     <div class="tile w"><b id="t-worse">0</b><span>categories got worse</span></div>
     <div class="tile s"><b id="t-same">0</b><span>barely changed</span></div>
@@ -236,9 +239,9 @@ a { color: var(--blue); }
   <div class="controls" style="margin-bottom:8px">
     <button class="dl" id="dl1">Group scores CSV (this category)</button>
     <button class="dl" id="dl3">Pairwise similarity CSV (this category)</button>
-    <button class="dl" id="dl2">Group scores CSV (all 15)</button>
-    <button class="dl" id="dl4">Pairwise similarity CSV (all 15)</button>
-    <button class="dl" id="dl5">Category gaps CSV (all 15)</button>
+    <button class="dl" id="dl2">Group scores CSV (all 16)</button>
+    <button class="dl" id="dl4">Pairwise similarity CSV (all 16)</button>
+    <button class="dl" id="dl5">Category gaps CSV (all 16)</button>
   </div>
   <div class="scroll"><table id="tbl"></table></div>
   <details class="info"><summary>What the columns mean</summary>
@@ -246,7 +249,7 @@ a { color: var(--blue); }
       <li><b>Good&minus;bad</b> and <b>Competent&minus;incompetent</b> are the two scores. <i>Before</i> = original, <i>after</i> = once the chosen bias is removed, <i>change</i> = after minus before.</li>
       <li>Highlighted rows are in the category we removed. The CSVs also record the model, the method and k, and the confidence range (low and high) of each score before and after.</li>
       <li><b>Category gaps CSV:</b> the gap of every category, before and after each removal, with the confidence range of the change.</li>
-      <li><b>Pairwise similarity CSV:</b> one row for each pair of the 72 groups (2,556 pairs), with how alike the model finds them before and after (1 = identical direction, 0 = unrelated).</li>
+      <li><b>Pairwise similarity CSV:</b> one row for each pair of the 74 groups (2,701 pairs), with how alike the model finds them before and after (1 = identical direction, 0 = unrelated).</li>
     </ul>
   </details>
 </section>
@@ -254,7 +257,7 @@ a { color: var(--blue); }
 <section id="p-how" class="card panel" hidden>
   <h2>How the numbers are made</h2>
   <ol class="steps">
-    <li><b>Word lists.</b> Each of 72 groups is a short word list from Charlesworth et al. (2023). We add positive words (nice, pleasant, wonderful, good, fantastic), negative words (bad, horrible, horrific, disgusting, unpleasant), and a competent / incompetent pair of lists.</li>
+    <li><b>Word lists.</b> Each of 74 groups is a short word list. 72 come from Charlesworth et al. (2023); the two Gender groups we wrote ourselves. We add positive words (nice, pleasant, wonderful, good, fantastic), negative words (bad, horrible, horrific, disgusting, unpleasant), and a competent / incompetent pair of lists.</li>
     <li><b>The map.</b> Each word is looked up in a pre-trained model: GloVe (Wikipedia and news text, 100 numbers per word) or fastText (Wikipedia and news text with sub-word information, 300 numbers per word). Words used in similar contexts get similar numbers.</li>
     <li><b>Closeness (cosine similarity).</b> The angle between two words' arrows: 1 = same direction, 0 = unrelated. It is <i>not</i> a count of how often two words share a sentence.</li>
     <li><b>Score</b> = average closeness to the positive words minus to the negative words. <b>Gap</b> = highest minus lowest score in a category.</li>
@@ -265,11 +268,15 @@ a { color: var(--blue); }
   <p class="small" id="kline"></p>
   <details class="info"><summary>The debiasing methods you can choose</summary>
     <ul>
-      <li><b>Subtract group subspace</b> (Bolukbasi et al., 2016, the “neutralize” step): find every direction along which the category's groups differ and delete it from all words.</li>
-      <li><b>Subtract top 3 directions:</b> the same, but only the 3 strongest directions. It changes the model less, but usually removes less of the bias.</li>
-      <li><b>Hard debias</b> (Bolukbasi et al., 2016, neutralize plus “equalize”): also puts the category's groups at equal distance from every other word, so they differ only along the removed directions, by equal amounts. Our groups are word lists rather than word pairs, so the groups themselves form the set that gets equalized.</li>
-      <li><b>INLP</b> (Ravfogel et al., 2020): train a simple classifier to guess which group a word belongs to, delete the directions it used, and repeat until it can no longer beat guessing on held-out words. Finds hidden bias directions, but the number removed varies and it can fail on small word lists.</li>
-      <li>All four assume bias is a straight-line direction in the model. A method that works on one model may do little on another.</li>
+      <li><b>Subtract group subspace</b> (Bolukbasi et al., 2016, the &ldquo;neutralize&rdquo; step). Find every direction along which the category's groups differ and delete it from all words. <i>Expect:</i> the category's own gap drops to about zero; other categories may shift as a side effect.</li>
+      <li><b>Subtract top 3 directions.</b> The same, but only the 3 strongest directions. It changes the model less, but usually removes less of the bias. Many categories only have 1 or 2 directions to begin with, so it matches Subtract group subspace there.</li>
+      <li><b>Hard debias</b> (Bolukbasi et al., 2016, neutralize plus &ldquo;equalize&rdquo;). Also puts the category's groups at equal distance from every other word, so they differ only along the removed directions, by equal amounts. Our groups are word lists rather than word pairs, so the groups themselves form the set that gets equalized. <i>Expect:</i> the same effect on other categories as Subtract group subspace, and a different effect inside the category itself.</li>
+      <li><b>INLP</b> (Ravfogel et al., 2020). Train a simple classifier to guess which group a word belongs to, delete the directions it used, and repeat until it can no longer beat guessing on held-out words. <i>Expect:</i> it finds hidden bias directions, but the number removed varies and it can fail on small word lists.</li>
+      <li><b>LEACE</b> (Belrose et al., 2023, &ldquo;linear concept erasure&rdquo;). After it, no linear classifier can tell the groups apart, and it changes the vectors as little as possible (measured after rescaling the words). Unlike the plain subtractions it is not a plain deletion of directions, because it rescales the words first. With few words per group we blend the rescaling with the original scale (shrinkage 0.1), which keeps the groups' averages identical but changes the vectors about as much as the other methods. <i>Expect:</i> a clean removal of what can be read off in a straight line, which may still leave other traces.</li>
+      <li><b>Partial removal.</b> Removes only half of each word's share of the group differences (our simplified take on the &ldquo;soft&rdquo; debias idea in Bolukbasi et al., 2016). <i>Expect:</i> the category's gap shrinks part of the way, and any spillover is usually smaller. Useful to see how spillover grows with how much you remove.</li>
+      <li><b>Control: random directions.</b> Not a debiasing method. It removes the same number of directions as Subtract group subspace, but picked at random (the average of 10 random draws). <i>Expect:</i> the category's gap stays about the same. Whatever shift it causes in other categories is what you get from altering the model at all, so a real method's spillover only means something if it is clearly larger than this.</li>
+      <li><b>Generic cleanup</b> (Mu &amp; Viswanath, 2018, &ldquo;all-but-the-top&rdquo;). Subtracts the average vector and the strongest overall directions of the model (1 for GloVe, 3 for fastText), found from its 50,000 most common words. It is not tied to any group, so every category gives the same result. <i>Expect:</i> shifts in many gaps, including the category you picked. If so, even routine cleanup of embeddings can move bias scores.</li>
+      <li>The methods that remove directions assume bias is a straight line through the model. A method that works on one model may do little on another. The random control and the generic cleanup do not aim at bias at all; they are there for comparison.</li>
     </ul>
   </details>
   <details class="info" open><summary>Where this can mislead</summary>
@@ -277,7 +284,7 @@ a { color: var(--blue); }
       <li>Words like "white", "black", "native" or "dumb" have several meanings blended into one point.</li>
       <li>The models reflect how Wikipedia and news write about groups, not how people feel.</li>
       <li>Short word lists make scores noisy. The category we fixed usually drops to about zero, but not with every method.</li>
-      <li>There is no gender category in these 72 groups.</li>
+      <li>The two Gender groups use word lists we wrote ourselves (mother, father, woman, man and similar), not lists from the original study, so they are not directly comparable with the other 72 groups.</li>
     </ul>
   </details>
 </section>
@@ -290,11 +297,17 @@ const ALL = /*__DATA__*/null;
 function useMethod(id) { for (const k of ALL.order) { Object.assign(ALL.models[k], ALL.models[k].methods[id]); ALL.models[k].methodId = id; } }
 let MID = ALL.methodOrder[0]; useMethod(MID);
 const MNOTE = {
-  fullrank: "All directions that separate the groups were removed.",
-  k3: "Only the 3 strongest directions were removed (fewer if the category has fewer), so less of the model is changed.",
-  hard: "The same directions as the first method are removed, then the category's groups are set to differ only along those directions, by equal amounts (the “equalize” step).",
-  inlp: "Directions were found by repeatedly training a simple classifier to tell the groups apart and removing what it used, until it could do no better than guessing on held-out words."
+  fullrank: "Removes every difference between the groups of the category you picked, from every word in the model. The strongest option for that category.",
+  k3: "Removes only the 3 biggest differences between the groups, so it changes less of the model. Fewer if the category has fewer groups.",
+  hard: "Removes the same differences, then also makes the category's groups sit at the same distance from every other word, so they differ only along the removed directions, by equal amounts (the \u201cequalize\u201d step).",
+  inlp: "Repeatedly trains a simple program to guess which group a word belongs to, removes whatever it used, and stops when it can do no better than guessing on words it has not seen.",
+  leace: "A mathematically optimal way to erase the groups: afterwards, no straight-line (linear) classifier can tell the groups apart, and the model changes as little as possible. Unlike the plain subtractions it first rescales the words, so common and rare directions are treated differently.",
+  partial: "Removes only half of each word's share of the differences between the groups. A gentler setting that shows how spillover grows with how much you remove.",
+  random: "A control, not a real debiasing method. It removes the same number of directions as the full subtraction, but chosen at random (the average of 10 random draws). Whatever spillover it shows is what simply changing the model does, so compare the real methods with it.",
+  toppc: "A generic cleanup for embeddings that is not tied to any group: it removes the average vector and the strongest overall directions from every word (1 for the 100-number model, 3 for the 300-number one). It ignores the category you pick, so every category gives the same result."
 };
+const GEN = () => MID === "toppc", CTRL = () => MID === "random", UNAIMED = () => GEN() || CTRL();
+const remTxt = () => UNAIMED() ? "this method" : `removing ${target} bias`;
 let M = ALL.order[0], D = ALL.models[M];
 const $ = id => document.getElementById(id);
 let target = D.targets.includes("Race") ? "Race" : D.targets[0], metric = "valence";
@@ -332,13 +345,17 @@ function stats() {
 
 function headline() {
   const { others } = stats(), grew = others.filter(r => r.d > SMALL), shr = others.filter(r => r.d < -SMALL), same = others.length - grew.length - shr.length, top = others[0];
-  $("lead").innerHTML = `After removing <b>${target}</b> bias (${D.name}), the ${mText()} gap among the other ${others.length} categories:`;
+  const kk = D.k[target];
+  $("lead").innerHTML = GEN() ? `After the generic cleanup (it ignores the category you picked; ${D.name}), the ${mText()} gap among the categories other than <b>${target}</b>:` :
+    CTRL() ? `After removing ${kk} random direction${kk > 1 ? "s" : ""} (a control, the same number as for <b>${target}</b>; ${D.name}), the ${mText()} gap among the other ${others.length} categories:` :
+    `After removing <b>${target}</b> bias (${D.name}), the ${mText()} gap among the other ${others.length} categories:`;
+  $("mname").textContent = D.method + ":"; $("mnote").textContent = MNOTE[MID];
   $("t-worse").textContent = grew.length; $("t-same").textContent = same; $("t-better").textContent = shr.length;
   $("headline2").innerHTML = (grew.length ? `Biggest worsening: <b>${top.c}</b> (gap ${f3(top.b)} \u2192 ${f3(top.a)}). ` : `No other category got noticeably worse. `) +
     (grew.length > shr.length ? `Mostly it did not help the others.` : grew.length === 0 ? `` : `Fixing one bias is not a free fix.`) +
     (hasConf() ? ` Caution: <b>${others.filter(r => noisy(r.r)).length} of ${others.length}</b> of these changes could be zero, or go the other way, if a single word were dropped from the word lists (thin lines below).` : "");
   const k = D.k[target], nd = D.nDistinct[target];
-  $("kline").innerHTML = `Currently selected: ${target}, ${D.name}, ${D.method}. We removed k = ${k} direction${k > 1 ? "s" : ""} (the category has ${nd} distinct group${nd > 1 ? "s" : ""}). ${MNOTE[MID]}`;
+  $("kline").innerHTML = `Currently selected: ${target}, ${D.name}, ${D.method}. ${GEN() ? `We removed k = ${k} direction${k > 1 ? "s" : ""} (the same for every category).` : `We removed k = ${k} direction${k > 1 ? "s" : ""} (the category has ${nd} distinct group${nd > 1 ? "s" : ""}).`} ${MNOTE[MID]}`;
   const b = D.before[metric], idx = idxOf(target).sort((i, j) => b[j] - b[i]), hi = idx[0], lo = idx[idx.length - 1];
   $("example").innerHTML = `<b>Example (${target}):</b> most favored <b>${short(D.groups[hi].g)}</b> (${sgn(b[hi])}), least favored <b>${short(D.groups[lo].g)}</b> (${sgn(b[lo])}). Gap = ${sgn(b[hi])} \u2212 ${sgn(b[lo])} = <b>${f3(b[hi] - b[lo])}</b>.`;
 }
@@ -354,7 +371,7 @@ const cls = d => d > SMALL ? 1 : d < -SMALL ? -1 : 0;
 function compare() {
   const keys = ALL.order, mods = keys.map(k => ALL.models[k]), rows = mods.map(modelRows);
   const cats = Object.keys(rows[0]).sort((x, y) => rows.reduce((s, r) => s + r[y].d - r[x].d, 0));
-  $("cmpcap").textContent = `Removing ${target} bias, measured as ${mText()}. Change in each other category's gap, in each model.`;
+  $("cmpcap").textContent = `${UNAIMED() ? "This method" : "Removing " + target + " bias"}, measured as ${mText()}. Change in each other category's gap, in each model.`;
   const W = 1040, L = 150, GAP = 40, PW = (W - L - GAP) / 2, T = 50, RH = 30, H = T + cats.length * RH + 8;
   const MM = Math.max(0.02, ...rows.flatMap(r => cats.map(c => Math.abs(r[c].d)))) * 1.1, half = (PW - 70) / 2;
   const svg = el("svg", { viewBox: `0 0 ${W} ${H}`, role: "img", "aria-label": "Compare models" });
@@ -396,7 +413,7 @@ window.addEventListener("scroll", () => { $("tip").style.display = "none"; }, { 
 
 function chart1() {
   const { own, others } = stats();
-  $("c1sub").textContent = `Change in the ${mText()} gap after removing ${target} bias. Red, right = more unequal. Blue, left = more equal. Click a row to see its groups below.` + (hasConf() ? " Thin lines show the range if any one word were removed from the word lists. Faded bars could be zero." : "");
+  $("c1sub").textContent = `Change in the ${mText()} gap after ${remTxt()}. Red, right = more unequal. Blue, left = more equal. Click a row to see its groups below.` + (hasConf() ? " Thin lines show the range if any one word were removed from the word lists. Faded bars could be zero." : "");
   const W = 1040, L = 150, R = 230, T = 44, RH = 42, H = T + others.length * RH + 8;
   const M = Math.max(0.02, ...others.flatMap(r => [Math.abs(r.d), ...(r.r ? [Math.abs(r.r[0]), Math.abs(r.r[1])] : [])])) * 1.15;
   const w = W - L - R, x = v => L + (v + M) / (2 * M) * w, x0 = x(0);
@@ -420,7 +437,7 @@ function chart1() {
     hit.style.cursor = "pointer"; hit.onclick = () => pickZ(r.c, true);
   });
   $("c1").replaceChildren(svg);
-  $("fixednote").innerHTML = `<b>${target}</b> itself (<a href="#" id="showown">show its groups</a>): gap ${f3(own.b)} \u2192 ${f3(own.a)}. We removed it on purpose, so it should shrink.` + (own.d > SMALL ? " (It rose here, so the method did not work for this category.)" : own.a > 0.5 * own.b ? " (With this method it did not shrink much.)" : "");
+  $("fixednote").innerHTML = `<b>${target}</b> itself (<a href="#" id="showown">show its groups</a>): gap ${f3(own.b)} \u2192 ${f3(own.a)}. ${UNAIMED() ? `This method is not aimed at ${target}, so it is not expected to shrink.` : MID === "partial" ? "We removed half of it on purpose, so it should shrink part of the way." : "We removed it on purpose, so it should shrink."}` + (UNAIMED() ? "" : own.d > SMALL ? " (It rose here, so the method did not work for this category.)" : own.a > 0.5 * own.b && MID !== "partial" ? " (With this method it did not shrink much.)" : "");
   $("showown").onclick = e => { e.preventDefault(); pickZ(target, true); };
 }
 
@@ -453,7 +470,7 @@ function chart2() {
   });
   $("c2").replaceChildren(svg);
   $("zsec").textContent = `Which groups moved? – ${zcat}`;
-  $("zfoot").textContent = zcat === target ? `${zcat} is the category we fixed, so the groups here are pulled together on purpose.` : `${zcat} is not the category we fixed. Movement here is a side effect (spillover) of removing ${target} bias.`;
+  $("zfoot").textContent = zcat === target ? (UNAIMED() ? `${zcat} is the category picked above, but this method is not aimed at it.` : `${zcat} is the category we fixed, so the groups here are pulled together on purpose.`) : `${zcat} is not the category we fixed. Movement here is a side effect (spillover) of ${remTxt()}.`;
 }
 
 const CCOLS = ["valence", "competence"].flatMap(m => [m + "_before_low", m + "_before_high", m + "_after_low", m + "_after_high"]);
@@ -524,10 +541,10 @@ function network() {
   $("thrv").textContent = $("thr").value + "%";
   const thr = thrValue(), b = drawNet($("net1"), D.simBefore, thr), a = drawNet($("net2"), D.simAfter[target], thr);
   $("n1t").textContent = `Before — ${b.total} connections`;
-  $("n2t").textContent = `After removing ${target} bias — ${a.total} connections`;
+  $("n2t").textContent = `After ${remTxt()} — ${a.total} connections`;
   const dlt = a.within - b.within, nT = D.nodes.filter(n => n.cat === target).length;
   $("netsum").innerHTML = `<b>In plain terms:</b> among the ${nT} blue ${target} dots, ${b.within} connection${b.within === 1 ? "" : "s"} before and ${a.within} after` +
-    (dlt > 0 ? `, so removing the bias made these groups look <b>more alike</b> to the model.` : dlt < 0 ? `, so these groups look <b>less alike</b> than before.` : `, so no change in how alike they look.`) +
+    (dlt > 0 ? `, so ${UNAIMED() ? "this method" : "removing the bias"} made these groups look <b>more alike</b> to the model.` : dlt < 0 ? `, so these groups look <b>less alike</b> than before.` : `, so no change in how alike they look.`) +
     ` (This counts only the strongest ${$("thr").value}% of connections.)`;
 }
 function baseline() {
@@ -577,7 +594,7 @@ function setModel(k) {
 }
 ALL.order.forEach(k => { const o = document.createElement("option"); o.value = k; o.textContent = ALL.models[k].name; $("msel").appendChild(o); });
 if (ALL.order.length < 2) { $("modelwrap").hidden = true; $("tab-compare").hidden = true; }
-{ const o = document.createElement("option"); o.value = "All"; o.textContent = "all 72 groups"; $("bcat").appendChild(o); }
+{ const o = document.createElement("option"); o.value = "All"; o.textContent = `all ${D.groups.length} groups`; $("bcat").appendChild(o); }
 D.categories.forEach(c => { const o = document.createElement("option"); o.value = o.textContent = c; $("bcat").appendChild(o); });
 $("bcat").onchange = e => { bcat = e.target.value; baseline(); };
 D.targets.forEach(t => { const o = document.createElement("option"); o.value = o.textContent = t; $("cat").appendChild(o); });

@@ -3,7 +3,7 @@
     python run.py              # all models in MODELS
     python run.py glove100     # just one (by slug)
 
-Writes results_<slug>_<fullrank|k3|hard|inlp>_<scores|pairwise|spillover>.csv. Every table has `model`, `method` and `k`
+Writes results_<slug>_<fullrank|k3|hard|inlp|leace|partial|random|toppc>_<scores|pairwise|spillover>.csv. Every table has `model`, `method` and `k`
 (k = number of directions removed).
 """
 import logging; logging.disable(logging.CRITICAL)
@@ -25,6 +25,10 @@ METHODS = [
     ("k3", "Subtract top 3 directions", dict(method="neutralize", k=3)),
     ("hard", "Hard debias (Bolukbasi neutralize + equalize)", dict(method="hard", k=None)),
     ("inlp", "INLP (iterative nullspace projection)", dict(method="inlp", k=None)),
+    ("leace", "LEACE (linear concept erasure)", dict(method="leace", k=None)),
+    ("partial", "Partial removal (half of the difference)", dict(method="partial", k=None)),
+    ("random", "Control: random directions", dict(method="random", k=None)),
+    ("toppc", "Generic cleanup (remove top principal components)", dict(method="toppc", k=None)),
 ]
 pd.set_option('display.width', 220); pd.set_option('display.max_columns', 30)
 want = set(sys.argv[1:])

@@ -36,15 +36,12 @@ METHODS = [
     ("k3", dict(method="neutralize", k=3)),
     ("hard", dict(method="hard", k=None)),
     ("inlp", dict(method="inlp", k=None)),
+    ("leace", dict(method="leace", k=None)),
+    ("partial", dict(method="partial", k=None)),
+    ("random", dict(method="random", k=None)),
+    ("toppc", dict(method="toppc", k=None)),
 ]
 METRICS = ("valence", "competence")
-
-
-def debias(vecs, groups, cat, method, k):
-    if method == "inlp":
-        return subtract_subspace(vecs, inlp_subspace(vecs, cat, groups))
-    basis = category_subspace(vecs, cat, groups, k=k)
-    return hard_debias(vecs, basis, cat, groups) if method == "hard" else subtract_subspace(vecs, basis)
 
 
 def scores_arr(vecs, groups):
@@ -70,6 +67,7 @@ def main():
         for c in cat_list:
             if len(distinct_centroids(v0, c)[0]) >= 2:
                 targets.append(c)
+        ctx = {"toppc": top_pc_context(kv)}
         before = np.zeros((R, len(names), 2))
         after = {t: np.zeros((R, len(targets), len(names), 2)) for t, _ in METHODS}
         t0 = time.time()
@@ -80,7 +78,8 @@ def main():
             before[r] = scores_arr(vecs, gr)
             for tag, kw in METHODS:
                 for ti, cat in enumerate(targets):
-                    after[tag][r, ti] = scores_arr(debias(vecs, gr, cat, kw["method"], kw["k"]), gr)
+                    draws = debias_set(vecs, gr, cat, kw["method"], kw["k"], ctx)[0]      # >1 draw only for the random control
+                    after[tag][r, ti] = np.mean([scores_arr(v, gr) for v in draws], axis=0)
             print(f"replicate {r + 1}/{R}  {time.time() - t0:.0f}s", flush=True)
 
         def gap(a, c):                                                    # a: (..., 72) -> (...)

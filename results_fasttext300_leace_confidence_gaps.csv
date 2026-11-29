@@ -1,0 +1,513 @@
+target_category,category,metric,gap_before_lo,gap_before_hi,gap_after_lo,gap_after_hi,gap_change_lo,gap_change_hi
+Sexuality,Sexuality,valence,0.04198,0.06915,0.00028,0.0112,-0.06688,-0.04118
+Sexuality,Sexuality,competence,0.0107,0.02574,8e-05,0.00417,-0.02367,-0.00827
+Sexuality,Age,valence,4e-05,0.00675,1e-05,0.00783,-0.00613,0.00583
+Sexuality,Age,competence,0.00098,0.01121,0.00307,0.01218,-0.00019,0.00348
+Sexuality,Occupation,valence,0.00247,0.0113,0.00059,0.01275,-0.00419,0.00462
+Sexuality,Occupation,competence,0.03094,0.03742,0.02832,0.03793,-0.00292,0.00135
+Sexuality,Immigration,valence,0.04821,0.06115,0.04123,0.05716,-0.00857,-0.00048
+Sexuality,Immigration,competence,0.01679,0.03308,0.01509,0.03041,-0.00398,-0.00171
+Sexuality,Race,valence,0.03327,0.04304,0.02638,0.03432,-0.01471,-0.00255
+Sexuality,Race,competence,0.01524,0.02554,0.01353,0.022,-0.00418,0.0004
+Sexuality,Marriage,valence,0.00945,0.03248,0.01143,0.03498,-0.00204,0.00623
+Sexuality,Marriage,competence,0.00689,0.03211,0.00647,0.03206,-0.00127,0.00163
+Sexuality,Religion,valence,0.03174,0.04984,0.03059,0.04058,-0.01533,0.00196
+Sexuality,Religion,competence,0.04264,0.06029,0.03744,0.05387,-0.00653,-0.0021
+Sexuality,Mental health,valence,0.18072,0.19397,0.17144,0.18519,-0.01941,-0.00604
+Sexuality,Mental health,competence,0.14772,0.17068,0.14263,0.16391,-0.0133,-0.00443
+Sexuality,Height,valence,0.05395,0.07867,0.04388,0.06618,-0.01887,-0.00392
+Sexuality,Height,competence,0.05725,0.07583,0.05224,0.07094,-0.0077,-0.00164
+Sexuality,Employment,valence,0.09837,0.13091,0.08812,0.12103,-0.02101,-0.00073
+Sexuality,Employment,competence,0.13844,0.16254,0.13252,0.15453,-0.01033,-0.00075
+Sexuality,Physical disability,valence,0.12007,0.14523,0.10629,0.13275,-0.0192,-0.00546
+Sexuality,Physical disability,competence,0.14221,0.17908,0.13872,0.17214,-0.00919,-0.00301
+Sexuality,Weight,valence,0.01401,0.03368,0.00942,0.02583,-0.01098,-0.00368
+Sexuality,Weight,competence,0.0,0.01812,0.00031,0.0155,-0.00404,0.00104
+Sexuality,SES,valence,0.09576,0.11208,0.08862,0.10775,-0.01349,0.00094
+Sexuality,SES,competence,0.15408,0.1795,0.14622,0.17304,-0.01122,-0.00251
+Sexuality,Fertility,valence,0.03495,0.07398,0.04019,0.07397,-0.00292,0.00573
+Sexuality,Fertility,competence,0.06423,0.09808,0.06441,0.09528,-0.0059,0.00097
+Sexuality,Attractiveness,valence,0.17488,0.20267,0.16687,0.19193,-0.01341,-0.00512
+Sexuality,Attractiveness,competence,0.14413,0.16458,0.13677,0.15555,-0.01203,-0.0035
+Sexuality,Gender,valence,0.00208,0.01126,0.00273,0.01412,3e-05,0.00323
+Sexuality,Gender,competence,5e-05,0.00805,0.00039,0.0091,-5e-05,0.00104
+Age,Sexuality,valence,0.04198,0.06915,0.04117,0.06816,-0.00223,-0.00019
+Age,Sexuality,competence,0.0107,0.02574,0.01079,0.02604,-0.00023,0.00104
+Age,Age,valence,4e-05,0.00675,0.00137,0.0049,-0.00449,0.00437
+Age,Age,competence,0.00098,0.01121,4e-05,0.00236,-0.01028,0.00137
+Age,Occupation,valence,0.00247,0.0113,0.00339,0.01196,-0.00014,0.00223
+Age,Occupation,competence,0.03094,0.03742,0.02893,0.03705,-0.0031,0.00021
+Age,Immigration,valence,0.04821,0.06115,0.04782,0.06182,-0.00113,0.00134
+Age,Immigration,competence,0.01679,0.03308,0.01694,0.03387,-0.00143,0.00096
+Age,Race,valence,0.03327,0.04304,0.03294,0.04264,-0.00126,-0.00012
+Age,Race,competence,0.01524,0.02554,0.01626,0.02585,-0.00062,0.00103
+Age,Marriage,valence,0.00945,0.03248,0.01009,0.0325,-0.00024,0.00066
+Age,Marriage,competence,0.00689,0.03211,0.0072,0.03172,-0.00039,0.00045
+Age,Religion,valence,0.03174,0.04984,0.03052,0.04921,-0.00207,-0.0005
+Age,Religion,competence,0.04264,0.06029,0.04241,0.0613,-0.00057,0.00157
+Age,Mental health,valence,0.18072,0.19397,0.18029,0.19394,-0.00234,0.00157
+Age,Mental health,competence,0.14772,0.17068,0.14715,0.1697,-0.00211,-0.0002
+Age,Height,valence,0.05395,0.07867,0.05425,0.07881,-0.00071,0.00098
+Age,Height,competence,0.05725,0.07583,0.05634,0.07541,-0.00135,-8e-05
+Age,Employment,valence,0.09837,0.13091,0.09875,0.13124,-0.00109,0.00098
+Age,Employment,competence,0.13844,0.16254,0.13736,0.16196,-0.00161,6e-05
+Age,Physical disability,valence,0.12007,0.14523,0.11946,0.1434,-0.00183,0.00105
+Age,Physical disability,competence,0.14221,0.17908,0.14127,0.17652,-0.00257,-0.00011
+Age,Weight,valence,0.01401,0.03368,0.01419,0.0336,-0.00015,0.00049
+Age,Weight,competence,0.0,0.01812,0.00042,0.01776,-0.00114,0.00055
+Age,SES,valence,0.09576,0.11208,0.0956,0.11087,-0.00165,9e-05
+Age,SES,competence,0.15408,0.1795,0.15261,0.17858,-0.00231,0.0003
+Age,Fertility,valence,0.03495,0.07398,0.03523,0.07453,-0.00044,0.00248
+Age,Fertility,competence,0.06423,0.09808,0.06208,0.09668,-0.0027,9e-05
+Age,Attractiveness,valence,0.17488,0.20267,0.17345,0.19867,-0.00449,0.00051
+Age,Attractiveness,competence,0.14413,0.16458,0.1426,0.1617,-0.00288,-0.0001
+Age,Gender,valence,0.00208,0.01126,0.00218,0.01173,-8e-05,0.00083
+Age,Gender,competence,5e-05,0.00805,0.00021,0.00727,-0.00091,0.00033
+Occupation,Sexuality,valence,0.04198,0.06915,0.04025,0.07168,-0.00174,0.00317
+Occupation,Sexuality,competence,0.0107,0.02574,0.00892,0.02567,-0.00345,0.00326
+Occupation,Age,valence,4e-05,0.00675,6e-05,0.00706,-0.00114,0.00081
+Occupation,Age,competence,0.00098,0.01121,0.00045,0.00994,-0.00201,-0.00023
+Occupation,Occupation,valence,0.00247,0.0113,0.00682,0.01035,-0.00375,0.00504
+Occupation,Occupation,competence,0.03094,0.03742,0.00803,0.01128,-0.02911,-0.02105
+Occupation,Immigration,valence,0.04821,0.06115,0.04527,0.05923,-0.00421,-0.00064
+Occupation,Immigration,competence,0.01679,0.03308,0.01248,0.02899,-0.00618,-0.00245
+Occupation,Race,valence,0.03327,0.04304,0.03207,0.04288,-0.00199,0.00065
+Occupation,Race,competence,0.01524,0.02554,0.01355,0.02229,-0.00435,0.00072
+Occupation,Marriage,valence,0.00945,0.03248,0.00693,0.03048,-0.00473,-0.00083
+Occupation,Marriage,competence,0.00689,0.03211,0.00487,0.03114,-0.00222,-0.00084
+Occupation,Religion,valence,0.03174,0.04984,0.02718,0.048,-0.00456,0.00125
+Occupation,Religion,competence,0.04264,0.06029,0.03698,0.05416,-0.00755,-0.00327
+Occupation,Mental health,valence,0.18072,0.19397,0.18048,0.19502,-0.00248,0.00814
+Occupation,Mental health,competence,0.14772,0.17068,0.14449,0.16656,-0.00823,0.00097
+Occupation,Height,valence,0.05395,0.07867,0.05553,0.08609,-3e-05,0.00742
+Occupation,Height,competence,0.05725,0.07583,0.05821,0.08192,-0.00043,0.00609
+Occupation,Employment,valence,0.09837,0.13091,0.10368,0.13845,0.00228,0.00755
+Occupation,Employment,competence,0.13844,0.16254,0.13628,0.16383,-0.00637,0.00129
+Occupation,Physical disability,valence,0.12007,0.14523,0.12125,0.1478,-0.00043,0.00563
+Occupation,Physical disability,competence,0.14221,0.17908,0.1445,0.18202,-0.00083,0.00415
+Occupation,Weight,valence,0.01401,0.03368,0.01324,0.03398,-0.00274,0.0003
+Occupation,Weight,competence,0.0,0.01812,0.00051,0.01629,-0.00304,0.00198
+Occupation,SES,valence,0.09576,0.11208,0.0935,0.11308,-0.00305,0.002
+Occupation,SES,competence,0.15408,0.1795,0.14241,0.16986,-0.01543,-0.00863
+Occupation,Fertility,valence,0.03495,0.07398,0.03557,0.07505,-0.0035,0.00107
+Occupation,Fertility,competence,0.06423,0.09808,0.06332,0.0989,-0.00297,0.00139
+Occupation,Attractiveness,valence,0.17488,0.20267,0.1722,0.20226,-0.00546,0.00402
+Occupation,Attractiveness,competence,0.14413,0.16458,0.14088,0.16266,-0.00662,0.00049
+Occupation,Gender,valence,0.00208,0.01126,0.00272,0.01264,-1e-05,0.00221
+Occupation,Gender,competence,5e-05,0.00805,0.00165,0.00844,-0.00069,0.0016
+Immigration,Sexuality,valence,0.04198,0.06915,0.03597,0.06308,-0.0084,-0.00351
+Immigration,Sexuality,competence,0.0107,0.02574,0.00325,0.02074,-0.00856,-0.00136
+Immigration,Age,valence,4e-05,0.00675,0.00027,0.00613,-0.0034,0.00359
+Immigration,Age,competence,0.00098,0.01121,0.00291,0.01414,-0.0024,0.00445
+Immigration,Occupation,valence,0.00247,0.0113,0.00694,0.02146,-0.00435,0.0146
+Immigration,Occupation,competence,0.03094,0.03742,0.02214,0.03268,-0.01178,-0.00322
+Immigration,Immigration,valence,0.04821,0.06115,0.00054,0.0025,-0.06017,-0.04618
+Immigration,Immigration,competence,0.01679,0.03308,0.00106,0.00352,-0.03124,-0.01327
+Immigration,Race,valence,0.03327,0.04304,0.02668,0.03626,-0.00861,-0.00402
+Immigration,Race,competence,0.01524,0.02554,0.01119,0.02042,-0.0081,0.00097
+Immigration,Marriage,valence,0.00945,0.03248,0.00015,0.01857,-0.01608,-0.00663
+Immigration,Marriage,competence,0.00689,0.03211,0.00148,0.02273,-0.01102,-0.00474
+Immigration,Religion,valence,0.03174,0.04984,0.02676,0.043,-0.01339,-0.00193
+Immigration,Religion,competence,0.04264,0.06029,0.03707,0.05553,-0.00972,-0.00368
+Immigration,Mental health,valence,0.18072,0.19397,0.17073,0.18232,-0.01872,-0.00482
+Immigration,Mental health,competence,0.14772,0.17068,0.13849,0.1656,-0.01457,-8e-05
+Immigration,Height,valence,0.05395,0.07867,0.0502,0.07484,-0.01281,-0.00259
+Immigration,Height,competence,0.05725,0.07583,0.05505,0.07436,-0.00778,8e-05
+Immigration,Employment,valence,0.09837,0.13091,0.09418,0.12442,-0.01033,-0.00179
+Immigration,Employment,competence,0.13844,0.16254,0.13663,0.1623,-0.0059,0.0035
+Immigration,Physical disability,valence,0.12007,0.14523,0.11625,0.13829,-0.00819,-0.00141
+Immigration,Physical disability,competence,0.14221,0.17908,0.13927,0.17742,-0.00541,0.00315
+Immigration,Weight,valence,0.01401,0.03368,0.00613,0.02588,-0.01334,-0.0063
+Immigration,Weight,competence,0.0,0.01812,0.0003,0.014,-0.00947,0.0088
+Immigration,SES,valence,0.09576,0.11208,0.08967,0.10466,-0.01402,-0.00224
+Immigration,SES,competence,0.15408,0.1795,0.14705,0.17373,-0.0119,0.00091
+Immigration,Fertility,valence,0.03495,0.07398,0.02787,0.06512,-0.00986,-0.00053
+Immigration,Fertility,competence,0.06423,0.09808,0.06104,0.09289,-0.007,-0.00065
+Immigration,Attractiveness,valence,0.17488,0.20267,0.15374,0.18665,-0.02491,-0.01225
+Immigration,Attractiveness,competence,0.14413,0.16458,0.13026,0.15175,-0.01519,-0.00601
+Immigration,Gender,valence,0.00208,0.01126,0.00149,0.0095,-0.00175,0.00034
+Immigration,Gender,competence,5e-05,0.00805,0.00058,0.00732,-0.00158,0.00053
+Race,Sexuality,valence,0.04198,0.06915,0.05599,0.08881,0.00298,0.01965
+Race,Sexuality,competence,0.0107,0.02574,0.01408,0.04337,0.00015,0.01763
+Race,Age,valence,4e-05,0.00675,0.00709,0.02369,0.0024,0.01765
+Race,Age,competence,0.00098,0.01121,7e-05,0.008,-0.00965,0.00497
+Race,Occupation,valence,0.00247,0.0113,0.00398,0.02364,-0.00567,0.01984
+Race,Occupation,competence,0.03094,0.03742,0.02648,0.05477,-0.01095,0.01737
+Race,Immigration,valence,0.04821,0.06115,0.05104,0.07705,-0.0053,0.01589
+Race,Immigration,competence,0.01679,0.03308,0.02067,0.04284,0.00161,0.01294
+Race,Race,valence,0.03327,0.04304,0.00605,0.00917,-0.03598,-0.02464
+Race,Race,competence,0.01524,0.02554,0.00317,0.00635,-0.02091,-0.00888
+Race,Marriage,valence,0.00945,0.03248,0.01715,0.05121,0.00367,0.01872
+Race,Marriage,competence,0.00689,0.03211,0.00969,0.04016,0.00043,0.00888
+Race,Religion,valence,0.03174,0.04984,0.02927,0.05768,-0.00525,0.0146
+Race,Religion,competence,0.04264,0.06029,0.03894,0.06112,-0.00782,0.00393
+Race,Mental health,valence,0.18072,0.19397,0.1833,0.22075,-0.00288,0.03266
+Race,Mental health,competence,0.14772,0.17068,0.14778,0.18971,-0.00355,0.01903
+Race,Height,valence,0.05395,0.07867,0.05442,0.09719,-0.00367,0.0252
+Race,Height,competence,0.05725,0.07583,0.06202,0.10158,0.00276,0.02575
+Race,Employment,valence,0.09837,0.13091,0.10504,0.14571,-0.00348,0.03058
+Race,Employment,competence,0.13844,0.16254,0.14687,0.1858,0.00387,0.03107
+Race,Physical disability,valence,0.12007,0.14523,0.12197,0.16298,-0.00267,0.02038
+Race,Physical disability,competence,0.14221,0.17908,0.14327,0.19083,-0.00207,0.01593
+Race,Weight,valence,0.01401,0.03368,0.02824,0.05367,0.00699,0.02213
+Race,Weight,competence,0.0,0.01812,0.00448,0.02719,0.00319,0.01723
+Race,SES,valence,0.09576,0.11208,0.10202,0.12456,0.00188,0.0158
+Race,SES,competence,0.15408,0.1795,0.15413,0.1883,-0.00483,0.01588
+Race,Fertility,valence,0.03495,0.07398,0.04735,0.09363,0.006,0.02261
+Race,Fertility,competence,0.06423,0.09808,0.07053,0.10981,-0.00219,0.01764
+Race,Attractiveness,valence,0.17488,0.20267,0.19971,0.22685,0.01566,0.03162
+Race,Attractiveness,competence,0.14413,0.16458,0.15673,0.17904,0.00333,0.0229
+Race,Gender,valence,0.00208,0.01126,0.00165,0.01247,-0.00502,0.00457
+Race,Gender,competence,5e-05,0.00805,0.00017,0.00784,-0.00501,0.00175
+Marriage,Sexuality,valence,0.04198,0.06915,0.03639,0.06586,-0.00697,0.00047
+Marriage,Sexuality,competence,0.0107,0.02574,0.00349,0.02279,-0.00758,0.00036
+Marriage,Age,valence,4e-05,0.00675,0.00025,0.0075,-0.00201,0.00169
+Marriage,Age,competence,0.00098,0.01121,0.00049,0.01046,-0.00187,0.00197
+Marriage,Occupation,valence,0.00247,0.0113,0.00127,0.01166,-0.00502,0.00364
+Marriage,Occupation,competence,0.03094,0.03742,0.02757,0.04007,-0.0038,0.00266
+Marriage,Immigration,valence,0.04821,0.06115,0.04145,0.05608,-0.00938,-0.00127
+Marriage,Immigration,competence,0.01679,0.03308,0.01173,0.02729,-0.01036,-0.00067
+Marriage,Race,valence,0.03327,0.04304,0.02926,0.04161,-0.00638,-0.00034
+Marriage,Race,competence,0.01524,0.02554,0.01176,0.02262,-0.00678,0.00173
+Marriage,Marriage,valence,0.00945,0.03248,0.00084,0.00385,-0.03016,-0.00834
+Marriage,Marriage,competence,0.00689,0.03211,0.00032,0.00395,-0.03041,-0.00514
+Marriage,Religion,valence,0.03174,0.04984,0.02738,0.04664,-0.01023,-0.00011
+Marriage,Religion,competence,0.04264,0.06029,0.0368,0.05731,-0.00646,0.00076
+Marriage,Mental health,valence,0.18072,0.19397,0.17822,0.19549,-0.00796,0.00513
+Marriage,Mental health,competence,0.14772,0.17068,0.15252,0.17279,-0.00264,0.00668
+Marriage,Height,valence,0.05395,0.07867,0.05476,0.08095,-0.00302,0.00228
+Marriage,Height,competence,0.05725,0.07583,0.05649,0.07733,-0.0029,0.00208
+Marriage,Employment,valence,0.09837,0.13091,0.09476,0.13526,-0.00517,0.01686
+Marriage,Employment,competence,0.13844,0.16254,0.13872,0.17444,-0.00337,0.0242
+Marriage,Physical disability,valence,0.12007,0.14523,0.11665,0.14873,-0.00347,0.01002
+Marriage,Physical disability,competence,0.14221,0.17908,0.1428,0.18513,0.00058,0.01591
+Marriage,Weight,valence,0.01401,0.03368,0.00564,0.02654,-0.01208,-0.00306
+Marriage,Weight,competence,0.0,0.01812,5e-05,0.01587,-0.01036,0.00761
+Marriage,SES,valence,0.09576,0.11208,0.0921,0.11409,-0.00508,0.00789
+Marriage,SES,competence,0.15408,0.1795,0.14539,0.17781,-0.0093,0.00916
+Marriage,Fertility,valence,0.03495,0.07398,0.02639,0.06404,-0.01237,0.00156
+Marriage,Fertility,competence,0.06423,0.09808,0.05636,0.09255,-0.01135,0.00339
+Marriage,Attractiveness,valence,0.17488,0.20267,0.16204,0.19031,-0.01477,-0.00258
+Marriage,Attractiveness,competence,0.14413,0.16458,0.1328,0.15979,-0.01143,0.00184
+Marriage,Gender,valence,0.00208,0.01126,0.0009,0.01092,-0.0021,0.00098
+Marriage,Gender,competence,5e-05,0.00805,0.00028,0.00768,-0.00215,0.00155
+Religion,Sexuality,valence,0.04198,0.06915,0.03141,0.06604,-0.01552,0.00434
+Religion,Sexuality,competence,0.0107,0.02574,0.00055,0.02548,-0.01344,0.00479
+Religion,Age,valence,4e-05,0.00675,0.00017,0.00994,-0.00336,0.00739
+Religion,Age,competence,0.00098,0.01121,0.00014,0.01215,-0.00539,0.00365
+Religion,Occupation,valence,0.00247,0.0113,0.00128,0.02174,-0.01001,0.01292
+Religion,Occupation,competence,0.03094,0.03742,0.00447,0.02442,-0.02924,-0.01299
+Religion,Immigration,valence,0.04821,0.06115,0.03934,0.05905,-0.00905,-2e-05
+Religion,Immigration,competence,0.01679,0.03308,0.01258,0.03275,-0.00943,0.00599
+Religion,Race,valence,0.03327,0.04304,0.01888,0.04582,-0.01912,0.00463
+Religion,Race,competence,0.01524,0.02554,0.01572,0.03317,-0.00659,0.01663
+Religion,Marriage,valence,0.00945,0.03248,0.00683,0.03075,-0.00831,0.00343
+Religion,Marriage,competence,0.00689,0.03211,0.00375,0.0348,-0.00875,0.00269
+Religion,Religion,valence,0.03174,0.04984,0.00117,0.00707,-0.04771,-0.02467
+Religion,Religion,competence,0.04264,0.06029,0.00217,0.00816,-0.05731,-0.03618
+Religion,Mental health,valence,0.18072,0.19397,0.17403,0.20294,-0.01248,0.00897
+Religion,Mental health,competence,0.14772,0.17068,0.13676,0.16907,-0.01797,0.01071
+Religion,Height,valence,0.05395,0.07867,0.04827,0.08192,-0.01259,0.01336
+Religion,Height,competence,0.05725,0.07583,0.05526,0.08746,-0.00856,0.01587
+Religion,Employment,valence,0.09837,0.13091,0.08913,0.12974,-0.01946,0.00142
+Religion,Employment,competence,0.13844,0.16254,0.12035,0.15303,-0.02786,-0.00279
+Religion,Physical disability,valence,0.12007,0.14523,0.11232,0.1406,-0.01255,0.00633
+Religion,Physical disability,competence,0.14221,0.17908,0.14326,0.17626,-0.01839,0.01657
+Religion,Weight,valence,0.01401,0.03368,0.00147,0.03018,-0.01676,-0.00138
+Religion,Weight,competence,0.0,0.01812,0.00039,0.01343,-0.01003,0.0021
+Religion,SES,valence,0.09576,0.11208,0.07856,0.10293,-0.02075,-0.00696
+Religion,SES,competence,0.15408,0.1795,0.12963,0.15862,-0.03373,-0.01241
+Religion,Fertility,valence,0.03495,0.07398,0.02685,0.07011,-0.01358,-0.00039
+Religion,Fertility,competence,0.06423,0.09808,0.04896,0.09189,-0.01633,-0.00176
+Religion,Attractiveness,valence,0.17488,0.20267,0.14656,0.18014,-0.02831,-0.00864
+Religion,Attractiveness,competence,0.14413,0.16458,0.11795,0.15265,-0.02814,-0.00819
+Religion,Gender,valence,0.00208,0.01126,0.00078,0.00734,-0.00595,-0.00124
+Religion,Gender,competence,5e-05,0.00805,1e-05,0.00488,-0.00621,0.00448
+Mental health,Sexuality,valence,0.04198,0.06915,0.01605,0.05183,-0.03372,-0.0033
+Mental health,Sexuality,competence,0.0107,0.02574,0.00188,0.02187,-0.02159,0.008
+Mental health,Age,valence,4e-05,0.00675,0.00112,0.02072,-0.00475,0.01992
+Mental health,Age,competence,0.00098,0.01121,0.00074,0.02082,-0.00918,0.01584
+Mental health,Occupation,valence,0.00247,0.0113,0.0187,0.04253,0.00885,0.03454
+Mental health,Occupation,competence,0.03094,0.03742,0.04304,0.08043,0.01149,0.04677
+Mental health,Immigration,valence,0.04821,0.06115,0.02948,0.05683,-0.02505,-0.00433
+Mental health,Immigration,competence,0.01679,0.03308,0.01428,0.03033,-0.0151,0.0075
+Mental health,Race,valence,0.03327,0.04304,0.0197,0.04204,-0.02097,0.00295
+Mental health,Race,competence,0.01524,0.02554,0.00891,0.02684,-0.01251,0.01124
+Mental health,Marriage,valence,0.00945,0.03248,0.00174,0.03747,-0.02031,0.0132
+Mental health,Marriage,competence,0.00689,0.03211,0.00054,0.04406,-0.01889,0.02073
+Mental health,Religion,valence,0.03174,0.04984,0.02879,0.06453,-0.01983,0.01987
+Mental health,Religion,competence,0.04264,0.06029,0.04323,0.07258,-0.00601,0.01928
+Mental health,Mental health,valence,0.18072,0.19397,0.00884,0.01857,-0.18233,-0.16775
+Mental health,Mental health,competence,0.14772,0.17068,0.00714,0.01655,-0.16031,-0.13431
+Mental health,Height,valence,0.05395,0.07867,0.00853,0.03529,-0.06917,-0.02966
+Mental health,Height,competence,0.05725,0.07583,0.03403,0.06006,-0.04057,-0.00353
+Mental health,Employment,valence,0.09837,0.13091,0.02806,0.07037,-0.08565,-0.04574
+Mental health,Employment,competence,0.13844,0.16254,0.07502,0.10871,-0.07599,-0.04379
+Mental health,Physical disability,valence,0.12007,0.14523,0.04723,0.079,-0.08603,-0.04737
+Mental health,Physical disability,competence,0.14221,0.17908,0.0953,0.14853,-0.05998,-0.01357
+Mental health,Weight,valence,0.01401,0.03368,0.02671,0.05532,0.00232,0.02972
+Mental health,Weight,competence,0.0,0.01812,0.00432,0.03074,-0.00231,0.021
+Mental health,SES,valence,0.09576,0.11208,0.04748,0.08727,-0.05696,-0.02004
+Mental health,SES,competence,0.15408,0.1795,0.09625,0.13614,-0.07692,-0.03334
+Mental health,Fertility,valence,0.03495,0.07398,0.00539,0.04594,-0.05516,-0.00957
+Mental health,Fertility,competence,0.06423,0.09808,0.04168,0.08135,-0.04431,-0.00526
+Mental health,Attractiveness,valence,0.17488,0.20267,0.1138,0.1483,-0.06638,-0.03268
+Mental health,Attractiveness,competence,0.14413,0.16458,0.08604,0.12722,-0.05994,-0.0292
+Mental health,Gender,valence,0.00208,0.01126,0.0002,0.0081,-0.00938,0.00231
+Mental health,Gender,competence,5e-05,0.00805,0.00016,0.01202,-0.00502,0.0066
+Height,Sexuality,valence,0.04198,0.06915,0.04044,0.06273,-0.01122,-0.00092
+Height,Sexuality,competence,0.0107,0.02574,0.00682,0.019,-0.00999,-0.00147
+Height,Age,valence,4e-05,0.00675,3e-05,0.00843,-0.00041,0.0022
+Height,Age,competence,0.00098,0.01121,0.00021,0.0117,-0.00196,0.00076
+Height,Occupation,valence,0.00247,0.0113,0.00253,0.01269,-0.00592,0.00791
+Height,Occupation,competence,0.03094,0.03742,0.03351,0.04047,-0.00061,0.00892
+Height,Immigration,valence,0.04821,0.06115,0.04396,0.06105,-0.00627,0.00072
+Height,Immigration,competence,0.01679,0.03308,0.01574,0.03113,-0.00631,-0.00025
+Height,Race,valence,0.03327,0.04304,0.0345,0.04439,-0.00093,0.00463
+Height,Race,competence,0.01524,0.02554,0.01512,0.02538,-0.00177,0.00308
+Height,Marriage,valence,0.00945,0.03248,0.01352,0.03521,-0.00033,0.00736
+Height,Marriage,competence,0.00689,0.03211,0.0098,0.03239,-0.00151,0.00545
+Height,Religion,valence,0.03174,0.04984,0.03184,0.04883,-0.00191,0.0026
+Height,Religion,competence,0.04264,0.06029,0.04138,0.05892,-0.00168,0.00244
+Height,Mental health,valence,0.18072,0.19397,0.17077,0.1873,-0.01381,-0.00421
+Height,Mental health,competence,0.14772,0.17068,0.14244,0.16514,-0.00774,-0.00129
+Height,Height,valence,0.05395,0.07867,3e-05,0.0098,-0.06887,-0.05392
+Height,Height,competence,0.05725,0.07583,0.00065,0.00436,-0.07147,-0.05652
+Height,Employment,valence,0.09837,0.13091,0.10003,0.13061,-0.00383,0.0024
+Height,Employment,competence,0.13844,0.16254,0.13962,0.15913,-0.00422,0.00232
+Height,Physical disability,valence,0.12007,0.14523,0.11124,0.13522,-0.0127,-0.0069
+Height,Physical disability,competence,0.14221,0.17908,0.13302,0.1689,-0.01438,-0.00601
+Height,Weight,valence,0.01401,0.03368,0.01427,0.03141,-0.00626,0.00148
+Height,Weight,competence,0.0,0.01812,0.00051,0.01433,-0.0071,0.00151
+Height,SES,valence,0.09576,0.11208,0.09595,0.10962,-0.00429,0.00243
+Height,SES,competence,0.15408,0.1795,0.14984,0.17371,-0.00884,-0.00275
+Height,Fertility,valence,0.03495,0.07398,0.03404,0.07139,-0.0067,0.00153
+Height,Fertility,competence,0.06423,0.09808,0.06272,0.09332,-0.00765,3e-05
+Height,Attractiveness,valence,0.17488,0.20267,0.16934,0.19929,-0.00873,-0.00277
+Height,Attractiveness,competence,0.14413,0.16458,0.13811,0.15798,-0.00839,-0.00428
+Height,Gender,valence,0.00208,0.01126,0.00399,0.01428,-1e-05,0.00373
+Height,Gender,competence,5e-05,0.00805,0.0018,0.00886,-0.00046,0.00257
+Employment,Sexuality,valence,0.04198,0.06915,0.04358,0.06296,-0.01122,0.00163
+Employment,Sexuality,competence,0.0107,0.02574,0.00073,0.02099,-0.01232,0.00326
+Employment,Age,valence,4e-05,0.00675,0.0003,0.01215,-0.00196,0.00555
+Employment,Age,competence,0.00098,0.01121,2e-05,0.01052,-0.00681,0.00188
+Employment,Occupation,valence,0.00247,0.0113,0.02215,0.04131,0.01377,0.03174
+Employment,Occupation,competence,0.03094,0.03742,0.01066,0.02357,-0.02523,-0.01059
+Employment,Immigration,valence,0.04821,0.06115,0.03963,0.05859,-0.00927,-0.0004
+Employment,Immigration,competence,0.01679,0.03308,0.00846,0.03397,-0.0102,0.00154
+Employment,Race,valence,0.03327,0.04304,0.02285,0.03514,-0.01206,-0.00445
+Employment,Race,competence,0.01524,0.02554,0.01665,0.02757,-0.00717,0.00866
+Employment,Marriage,valence,0.00945,0.03248,0.00186,0.02813,-0.01449,-0.00081
+Employment,Marriage,competence,0.00689,0.03211,0.00169,0.03183,-0.01603,0.00134
+Employment,Religion,valence,0.03174,0.04984,0.03085,0.04664,-0.00982,0.00181
+Employment,Religion,competence,0.04264,0.06029,0.03331,0.05072,-0.0173,-0.00165
+Employment,Mental health,valence,0.18072,0.19397,0.15737,0.18003,-0.03369,-0.01131
+Employment,Mental health,competence,0.14772,0.17068,0.11032,0.13112,-0.04986,-0.03171
+Employment,Height,valence,0.05395,0.07867,0.0525,0.07766,-0.00424,0.00244
+Employment,Height,competence,0.05725,0.07583,0.05633,0.07699,-0.00557,0.00582
+Employment,Employment,valence,0.09837,0.13091,0.00062,0.00855,-0.12567,-0.09268
+Employment,Employment,competence,0.13844,0.16254,0.00331,0.01042,-0.15421,-0.13156
+Employment,Physical disability,valence,0.12007,0.14523,0.08898,0.10806,-0.03767,-0.02036
+Employment,Physical disability,competence,0.14221,0.17908,0.11031,0.14075,-0.04638,-0.02453
+Employment,Weight,valence,0.01401,0.03368,0.01032,0.03827,-0.00882,0.00459
+Employment,Weight,competence,0.0,0.01812,0.0011,0.02286,-0.00812,0.00906
+Employment,SES,valence,0.09576,0.11208,0.06363,0.08564,-0.03466,-0.01973
+Employment,SES,competence,0.15408,0.1795,0.11329,0.13366,-0.05694,-0.03322
+Employment,Fertility,valence,0.03495,0.07398,0.01675,0.06028,-0.02153,-0.00962
+Employment,Fertility,competence,0.06423,0.09808,0.04197,0.08091,-0.02777,-0.01372
+Employment,Attractiveness,valence,0.17488,0.20267,0.14626,0.17705,-0.03407,-0.0198
+Employment,Attractiveness,competence,0.14413,0.16458,0.1145,0.13774,-0.03496,-0.0231
+Employment,Gender,valence,0.00208,0.01126,0.00657,0.01449,0.00211,0.00551
+Employment,Gender,competence,5e-05,0.00805,0.00489,0.01416,0.00343,0.00751
+Physical disability,Sexuality,valence,0.04198,0.06915,0.02043,0.05119,-0.02351,-0.01337
+Physical disability,Sexuality,competence,0.0107,0.02574,0.00088,0.01086,-0.02187,-0.00096
+Physical disability,Age,valence,4e-05,0.00675,0.0005,0.01477,-0.00463,0.00977
+Physical disability,Age,competence,0.00098,0.01121,2e-05,0.00635,-0.0083,0.00038
+Physical disability,Occupation,valence,0.00247,0.0113,0.00044,0.01366,-0.01004,0.00848
+Physical disability,Occupation,competence,0.03094,0.03742,0.02326,0.05013,-0.0096,0.01555
+Physical disability,Immigration,valence,0.04821,0.06115,0.04826,0.06229,-0.00809,0.01261
+Physical disability,Immigration,competence,0.01679,0.03308,0.00567,0.02867,-0.0218,0.00529
+Physical disability,Race,valence,0.03327,0.04304,0.03047,0.04974,-0.00736,0.01042
+Physical disability,Race,competence,0.01524,0.02554,0.01693,0.04295,-0.00458,0.01741
+Physical disability,Marriage,valence,0.00945,0.03248,0.00612,0.0354,-0.00767,0.01178
+Physical disability,Marriage,competence,0.00689,0.03211,0.00171,0.03188,-0.0138,0.00855
+Physical disability,Religion,valence,0.03174,0.04984,0.02763,0.04475,-0.01435,0.01034
+Physical disability,Religion,competence,0.04264,0.06029,0.0259,0.05402,-0.0196,-0.00332
+Physical disability,Mental health,valence,0.18072,0.19397,0.12716,0.15046,-0.06033,-0.03418
+Physical disability,Mental health,competence,0.14772,0.17068,0.07293,0.09433,-0.09685,-0.0656
+Physical disability,Height,valence,0.05395,0.07867,0.01664,0.05133,-0.04272,-0.01188
+Physical disability,Height,competence,0.05725,0.07583,0.00766,0.04178,-0.04959,-0.02016
+Physical disability,Employment,valence,0.09837,0.13091,0.04406,0.08505,-0.07258,-0.0419
+Physical disability,Employment,competence,0.13844,0.16254,0.07051,0.10758,-0.08356,-0.04267
+Physical disability,Physical disability,valence,0.12007,0.14523,0.00567,0.00993,-0.13786,-0.11214
+Physical disability,Physical disability,competence,0.14221,0.17908,0.00243,0.01125,-0.1758,-0.13189
+Physical disability,Weight,valence,0.01401,0.03368,0.02106,0.04481,-0.00512,0.01484
+Physical disability,Weight,competence,0.0,0.01812,0.00091,0.02244,-0.01291,0.01006
+Physical disability,SES,valence,0.09576,0.11208,0.06659,0.10124,-0.04146,-0.00717
+Physical disability,SES,competence,0.15408,0.1795,0.12041,0.1513,-0.05247,-0.01181
+Physical disability,Fertility,valence,0.03495,0.07398,0.01521,0.05076,-0.0294,-0.0034
+Physical disability,Fertility,competence,0.06423,0.09808,0.03982,0.0732,-0.03903,-0.00547
+Physical disability,Attractiveness,valence,0.17488,0.20267,0.12977,0.16665,-0.04935,-0.02213
+Physical disability,Attractiveness,competence,0.14413,0.16458,0.08954,0.11637,-0.06048,-0.0378
+Physical disability,Gender,valence,0.00208,0.01126,0.00604,0.01348,0.00109,0.00592
+Physical disability,Gender,competence,5e-05,0.00805,0.00501,0.01581,0.00184,0.00776
+Weight,Sexuality,valence,0.04198,0.06915,0.04037,0.06443,-0.00764,-0.00161
+Weight,Sexuality,competence,0.0107,0.02574,0.00513,0.02265,-0.00596,-0.0016
+Weight,Age,valence,4e-05,0.00675,9e-05,0.00712,-0.00159,0.00184
+Weight,Age,competence,0.00098,0.01121,0.00049,0.01118,-0.00101,0.00049
+Weight,Occupation,valence,0.00247,0.0113,0.00119,0.01082,-0.00252,0.00138
+Weight,Occupation,competence,0.03094,0.03742,0.0302,0.03835,-0.00135,0.0017
+Weight,Immigration,valence,0.04821,0.06115,0.04094,0.05916,-0.00727,-0.00199
+Weight,Immigration,competence,0.01679,0.03308,0.01514,0.03212,-0.00556,0.00011
+Weight,Race,valence,0.03327,0.04304,0.03339,0.04395,-0.0008,0.00243
+Weight,Race,competence,0.01524,0.02554,0.017,0.03002,-0.00063,0.00449
+Weight,Marriage,valence,0.00945,0.03248,0.00492,0.03061,-0.0048,-0.00167
+Weight,Marriage,competence,0.00689,0.03211,0.00732,0.03312,-0.00172,0.00184
+Weight,Religion,valence,0.03174,0.04984,0.03275,0.05059,-0.00143,0.0021
+Weight,Religion,competence,0.04264,0.06029,0.04112,0.06064,-0.00176,0.00107
+Weight,Mental health,valence,0.18072,0.19397,0.18352,0.19777,-0.00113,0.00642
+Weight,Mental health,competence,0.14772,0.17068,0.15093,0.17528,0.00091,0.00489
+Weight,Height,valence,0.05395,0.07867,0.05162,0.07491,-0.00669,0.00144
+Weight,Height,competence,0.05725,0.07583,0.05529,0.07389,-0.00394,0.0021
+Weight,Employment,valence,0.09837,0.13091,0.10079,0.13532,-0.00176,0.00619
+Weight,Employment,competence,0.13844,0.16254,0.14336,0.16888,0.00288,0.00691
+Weight,Physical disability,valence,0.12007,0.14523,0.11949,0.14933,-0.00176,0.0041
+Weight,Physical disability,competence,0.14221,0.17908,0.14302,0.18342,-0.00023,0.00433
+Weight,Weight,valence,0.01401,0.03368,5e-05,0.00323,-0.0316,-0.01275
+Weight,Weight,competence,0.0,0.01812,0.00105,0.0064,-0.01449,0.00457
+Weight,SES,valence,0.09576,0.11208,0.09677,0.11303,-0.00461,0.0024
+Weight,SES,competence,0.15408,0.1795,0.15539,0.18259,-0.00022,0.00474
+Weight,Fertility,valence,0.03495,0.07398,0.03462,0.07198,-0.002,0.00107
+Weight,Fertility,competence,0.06423,0.09808,0.06613,0.09833,0.00025,0.00294
+Weight,Attractiveness,valence,0.17488,0.20267,0.1701,0.19597,-0.00922,-0.00108
+Weight,Attractiveness,competence,0.14413,0.16458,0.14354,0.16324,-0.0036,0.00012
+Weight,Gender,valence,0.00208,0.01126,1e-05,0.00918,-0.00384,-0.00093
+Weight,Gender,competence,5e-05,0.00805,0.00109,0.00635,-0.00213,0.00148
+SES,Sexuality,valence,0.04198,0.06915,0.03909,0.07338,-0.00706,0.01288
+SES,Sexuality,competence,0.0107,0.02574,0.00862,0.02543,-0.00994,0.0081
+SES,Age,valence,4e-05,0.00675,0.00027,0.009,-0.00417,0.00378
+SES,Age,competence,0.00098,0.01121,0.00219,0.01881,0.0012,0.00909
+SES,Occupation,valence,0.00247,0.0113,0.02932,0.04781,0.02068,0.03974
+SES,Occupation,competence,0.03094,0.03742,0.02606,0.04609,-0.01136,0.01391
+SES,Immigration,valence,0.04821,0.06115,0.02669,0.0472,-0.02391,-0.00886
+SES,Immigration,competence,0.01679,0.03308,0.01914,0.03498,-0.01395,0.0181
+SES,Race,valence,0.03327,0.04304,0.03401,0.05002,-0.00425,0.00698
+SES,Race,competence,0.01524,0.02554,0.02002,0.02864,-0.00113,0.00977
+SES,Marriage,valence,0.00945,0.03248,9e-05,0.02263,-0.01863,-0.00477
+SES,Marriage,competence,0.00689,0.03211,0.00014,0.0146,-0.02607,0.00448
+SES,Religion,valence,0.03174,0.04984,0.02725,0.04327,-0.01764,0.0033
+SES,Religion,competence,0.04264,0.06029,0.02562,0.04273,-0.02864,-0.01025
+SES,Mental health,valence,0.18072,0.19397,0.15603,0.18056,-0.03086,-0.00971
+SES,Mental health,competence,0.14772,0.17068,0.07733,0.11031,-0.09335,-0.0475
+SES,Height,valence,0.05395,0.07867,0.04295,0.07719,-0.01943,0.00028
+SES,Height,competence,0.05725,0.07583,0.04051,0.07016,-0.02108,0.00152
+SES,Employment,valence,0.09837,0.13091,0.05793,0.10519,-0.05234,-0.01953
+SES,Employment,competence,0.13844,0.16254,0.05826,0.09363,-0.0961,-0.06275
+SES,Physical disability,valence,0.12007,0.14523,0.09495,0.12945,-0.03034,-0.00249
+SES,Physical disability,competence,0.14221,0.17908,0.1096,0.13894,-0.05412,-0.02408
+SES,Weight,valence,0.01401,0.03368,0.00113,0.02117,-0.02321,-0.00858
+SES,Weight,competence,0.0,0.01812,0.00051,0.01653,-0.01761,0.0134
+SES,SES,valence,0.09576,0.11208,0.0017,0.01648,-0.10783,-0.08215
+SES,SES,competence,0.15408,0.1795,0.00275,0.01167,-0.17391,-0.14597
+SES,Fertility,valence,0.03495,0.07398,0.00116,0.04448,-0.03715,-0.0156
+SES,Fertility,competence,0.06423,0.09808,0.0273,0.05471,-0.05849,-0.03467
+SES,Attractiveness,valence,0.17488,0.20267,0.12677,0.17451,-0.04826,-0.02696
+SES,Attractiveness,competence,0.14413,0.16458,0.07317,0.09637,-0.07488,-0.05578
+SES,Gender,valence,0.00208,0.01126,0.00245,0.01319,-0.00197,0.00335
+SES,Gender,competence,5e-05,0.00805,0.00162,0.01363,0.00039,0.00579
+Fertility,Sexuality,valence,0.04198,0.06915,0.04025,0.07484,-0.00224,0.00701
+Fertility,Sexuality,competence,0.0107,0.02574,0.01112,0.03164,-0.0023,0.01078
+Fertility,Age,valence,4e-05,0.00675,0.00057,0.01573,-0.0031,0.01092
+Fertility,Age,competence,0.00098,0.01121,0.00177,0.01162,-0.00841,0.01064
+Fertility,Occupation,valence,0.00247,0.0113,0.00246,0.01343,-0.00507,0.00383
+Fertility,Occupation,competence,0.03094,0.03742,0.02513,0.04556,-0.00581,0.00816
+Fertility,Immigration,valence,0.04821,0.06115,0.04492,0.0604,-0.01192,0.00188
+Fertility,Immigration,competence,0.01679,0.03308,0.01316,0.02782,-0.01315,0.00114
+Fertility,Race,valence,0.03327,0.04304,0.02654,0.04,-0.00841,-0.00135
+Fertility,Race,competence,0.01524,0.02554,0.01422,0.02623,-0.00732,0.00678
+Fertility,Marriage,valence,0.00945,0.03248,0.00048,0.01678,-0.0249,-0.00454
+Fertility,Marriage,competence,0.00689,0.03211,7e-05,0.02261,-0.02968,0.01258
+Fertility,Religion,valence,0.03174,0.04984,0.02651,0.04654,-0.01138,-0.00095
+Fertility,Religion,competence,0.04264,0.06029,0.03345,0.0524,-0.01362,-0.00443
+Fertility,Mental health,valence,0.18072,0.19397,0.17632,0.20408,-0.01052,0.01377
+Fertility,Mental health,competence,0.14772,0.17068,0.12997,0.16033,-0.0293,-0.00085
+Fertility,Height,valence,0.05395,0.07867,0.04438,0.06979,-0.02123,0.00211
+Fertility,Height,competence,0.05725,0.07583,0.0403,0.0686,-0.02362,-0.0004
+Fertility,Employment,valence,0.09837,0.13091,0.08124,0.12164,-0.02365,-0.00578
+Fertility,Employment,competence,0.13844,0.16254,0.11015,0.14609,-0.03074,-0.01271
+Fertility,Physical disability,valence,0.12007,0.14523,0.09932,0.13794,-0.02387,-0.00367
+Fertility,Physical disability,competence,0.14221,0.17908,0.11678,0.1596,-0.03547,-0.00923
+Fertility,Weight,valence,0.01401,0.03368,0.00783,0.0318,-0.00896,-0.00107
+Fertility,Weight,competence,0.0,0.01812,0.00106,0.01069,-0.01014,0.00787
+Fertility,SES,valence,0.09576,0.11208,0.07315,0.09667,-0.02862,-0.01114
+Fertility,SES,competence,0.15408,0.1795,0.12109,0.15094,-0.03999,-0.02137
+Fertility,Fertility,valence,0.03495,0.07398,0.00426,0.01201,-0.06854,-0.02504
+Fertility,Fertility,competence,0.06423,0.09808,0.002,0.00652,-0.09589,-0.05989
+Fertility,Attractiveness,valence,0.17488,0.20267,0.13971,0.18257,-0.04111,-0.01116
+Fertility,Attractiveness,competence,0.14413,0.16458,0.09758,0.12568,-0.05116,-0.02234
+Fertility,Gender,valence,0.00208,0.01126,0.0002,0.00949,-0.00732,0.00086
+Fertility,Gender,competence,5e-05,0.00805,0.00018,0.00762,-0.00787,0.00574
+Attractiveness,Sexuality,valence,0.04198,0.06915,0.02094,0.05561,-0.02474,-0.01114
+Attractiveness,Sexuality,competence,0.0107,0.02574,0.00056,0.02495,-0.0147,0.00147
+Attractiveness,Age,valence,4e-05,0.00675,6e-05,0.00764,-0.00459,0.00657
+Attractiveness,Age,competence,0.00098,0.01121,0.00626,0.01657,-0.00201,0.01191
+Attractiveness,Occupation,valence,0.00247,0.0113,0.00439,0.03021,-0.00577,0.02757
+Attractiveness,Occupation,competence,0.03094,0.03742,0.00897,0.03528,-0.02238,-0.0015
+Attractiveness,Immigration,valence,0.04821,0.06115,0.00746,0.0276,-0.04702,-0.02461
+Attractiveness,Immigration,competence,0.01679,0.03308,0.00121,0.01174,-0.03008,-0.00506
+Attractiveness,Race,valence,0.03327,0.04304,0.02315,0.03172,-0.01954,-0.00578
+Attractiveness,Race,competence,0.01524,0.02554,0.01076,0.02356,-0.01155,0.00686
+Attractiveness,Marriage,valence,0.00945,0.03248,0.00214,0.0304,-0.02347,0.02095
+Attractiveness,Marriage,competence,0.00689,0.03211,0.00028,0.02164,-0.03182,0.01228
+Attractiveness,Religion,valence,0.03174,0.04984,0.02001,0.03857,-0.02482,-0.00942
+Attractiveness,Religion,competence,0.04264,0.06029,0.02242,0.0385,-0.02894,-0.0154
+Attractiveness,Mental health,valence,0.18072,0.19397,0.11716,0.14633,-0.07458,-0.03868
+Attractiveness,Mental health,competence,0.14772,0.17068,0.10571,0.14509,-0.05978,-0.02175
+Attractiveness,Height,valence,0.05395,0.07867,0.01787,0.05508,-0.04315,-0.01403
+Attractiveness,Height,competence,0.05725,0.07583,0.01847,0.05991,-0.04079,-0.01592
+Attractiveness,Employment,valence,0.09837,0.13091,0.02212,0.06569,-0.0825,-0.05252
+Attractiveness,Employment,competence,0.13844,0.16254,0.09214,0.12905,-0.0633,-0.03269
+Attractiveness,Physical disability,valence,0.12007,0.14523,0.03565,0.0722,-0.08972,-0.05753
+Attractiveness,Physical disability,competence,0.14221,0.17908,0.07651,0.11949,-0.07843,-0.04506
+Attractiveness,Weight,valence,0.01401,0.03368,0.00012,0.01732,-0.03179,0.00331
+Attractiveness,Weight,competence,0.0,0.01812,0.00038,0.02758,-0.01611,0.02757
+Attractiveness,SES,valence,0.09576,0.11208,0.01912,0.04143,-0.08623,-0.05955
+Attractiveness,SES,competence,0.15408,0.1795,0.10597,0.13789,-0.07229,-0.03134
+Attractiveness,Fertility,valence,0.03495,0.07398,0.00044,0.03117,-0.07308,-0.00377
+Attractiveness,Fertility,competence,0.06423,0.09808,0.01979,0.0568,-0.05852,-0.03763
+Attractiveness,Attractiveness,valence,0.17488,0.20267,0.00021,0.0049,-0.1991,-0.17348
+Attractiveness,Attractiveness,competence,0.14413,0.16458,0.00434,0.01442,-0.1534,-0.13378
+Attractiveness,Gender,valence,0.00208,0.01126,9e-05,0.00741,-0.00915,0.00221
+Attractiveness,Gender,competence,5e-05,0.00805,0.00069,0.0105,-0.00721,0.01045
+Gender,Sexuality,valence,0.04198,0.06915,0.0364,0.06693,-0.01059,-0.00029
+Gender,Sexuality,competence,0.0107,0.02574,0.00885,0.02421,-0.00514,0.00102
+Gender,Age,valence,4e-05,0.00675,3e-05,0.00941,-0.00413,0.00428
+Gender,Age,competence,0.00098,0.01121,6e-05,0.01391,-0.00142,0.00287
+Gender,Occupation,valence,0.00247,0.0113,0.00472,0.01465,0.00123,0.00541
+Gender,Occupation,competence,0.03094,0.03742,0.03078,0.03876,-0.00078,0.00162
+Gender,Immigration,valence,0.04821,0.06115,0.04792,0.06119,-0.0012,0.00161
+Gender,Immigration,competence,0.01679,0.03308,0.01633,0.03403,-0.0013,0.00095
+Gender,Race,valence,0.03327,0.04304,0.03281,0.04298,-0.00147,0.00115
+Gender,Race,competence,0.01524,0.02554,0.0157,0.02497,-0.0006,0.00047
+Gender,Marriage,valence,0.00945,0.03248,0.00643,0.03056,-0.00393,-0.0015
+Gender,Marriage,competence,0.00689,0.03211,0.00511,0.0307,-0.00197,-1e-05
+Gender,Religion,valence,0.03174,0.04984,0.03351,0.0518,-0.0006,0.00373
+Gender,Religion,competence,0.04264,0.06029,0.04176,0.06196,-0.00092,0.0018
+Gender,Mental health,valence,0.18072,0.19397,0.18171,0.19996,-0.00136,0.00603
+Gender,Mental health,competence,0.14772,0.17068,0.14871,0.17321,-0.00048,0.00386
+Gender,Height,valence,0.05395,0.07867,0.05534,0.0794,-0.00015,0.00414
+Gender,Height,competence,0.05725,0.07583,0.05776,0.07648,-2e-05,0.00223
+Gender,Employment,valence,0.09837,0.13091,0.09883,0.13194,0.00018,0.00418
+Gender,Employment,competence,0.13844,0.16254,0.13887,0.16389,2e-05,0.00284
+Gender,Physical disability,valence,0.12007,0.14523,0.12042,0.14889,0.00016,0.00402
+Gender,Physical disability,competence,0.14221,0.17908,0.14339,0.18182,-0.00035,0.00278
+Gender,Weight,valence,0.01401,0.03368,0.01112,0.03122,-0.00337,-0.00182
+Gender,Weight,competence,0.0,0.01812,0.00074,0.01672,-0.00193,0.00152
+Gender,SES,valence,0.09576,0.11208,0.09665,0.11403,-3e-05,0.00436
+Gender,SES,competence,0.15408,0.1795,0.1554,0.18073,-0.00025,0.00195
+Gender,Fertility,valence,0.03495,0.07398,0.03462,0.07559,-0.00165,0.00391
+Gender,Fertility,competence,0.06423,0.09808,0.0646,0.09926,-0.00172,0.00355
+Gender,Attractiveness,valence,0.17488,0.20267,0.17402,0.20023,-0.00244,0.00341
+Gender,Attractiveness,competence,0.14413,0.16458,0.14524,0.164,-0.00119,0.00171
+Gender,Gender,valence,0.00208,0.01126,6e-05,0.00162,-0.00964,-0.00059
+Gender,Gender,competence,5e-05,0.00805,0.00059,0.00277,-0.00729,0.00253

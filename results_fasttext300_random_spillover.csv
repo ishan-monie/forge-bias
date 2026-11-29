@@ -1,0 +1,513 @@
+model,method,target_category,category,is_target,metric,gap_before,gap_after,gap_change,k,target_n_groups,target_n_distinct
+fastText wiki-news 300d,Control: random directions,Sexuality,Sexuality,True,valence,0.05775,0.05759,-0.00016,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Sexuality,True,competence,0.01835,0.01842,7e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Age,False,valence,0.00242,0.00272,0.0003,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Age,False,competence,0.00765,0.00753,-0.00012,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Occupation,False,valence,0.00764,0.00754,-0.0001,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Occupation,False,competence,0.03447,0.03449,2e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Immigration,False,valence,0.0552,0.05561,0.00041,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Immigration,False,competence,0.02604,0.02611,7e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Race,False,valence,0.038,0.03818,0.00019,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Race,False,competence,0.01938,0.01952,0.00015,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Marriage,False,valence,0.02259,0.02263,5e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Marriage,False,competence,0.01937,0.01946,8e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Religion,False,valence,0.04363,0.04474,0.00111,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Religion,False,competence,0.05055,0.05117,0.00062,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Mental health,False,valence,0.18707,0.18708,1e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Mental health,False,competence,0.16171,0.16171,-0.0,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Height,False,valence,0.06555,0.06566,0.00011,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Height,False,competence,0.06462,0.06448,-0.00014,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Employment,False,valence,0.11767,0.11789,0.00022,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Employment,False,competence,0.15081,0.15094,0.00012,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Physical disability,False,valence,0.12833,0.12796,-0.00037,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Physical disability,False,competence,0.15721,0.15693,-0.00028,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Weight,False,valence,0.02532,0.02529,-4e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Weight,False,competence,0.01017,0.01031,0.00014,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,SES,False,valence,0.10339,0.10394,0.00055,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,SES,False,competence,0.16714,0.16751,0.00037,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Fertility,False,valence,0.05603,0.05609,6e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Fertility,False,competence,0.08473,0.08504,0.00032,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Attractiveness,False,valence,0.18627,0.18655,0.00028,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Attractiveness,False,competence,0.15347,0.15392,0.00045,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Gender,False,valence,0.00655,0.0065,-4e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Sexuality,Gender,False,competence,0.00467,0.00447,-0.0002,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Sexuality,False,valence,0.05775,0.05778,3e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Sexuality,False,competence,0.01835,0.0183,-5e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Age,True,valence,0.00242,0.00226,-0.00016,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Age,True,competence,0.00765,0.00783,0.00018,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Occupation,False,valence,0.00764,0.0074,-0.00024,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Occupation,False,competence,0.03447,0.0344,-7e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Immigration,False,valence,0.0552,0.05515,-5e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Immigration,False,competence,0.02604,0.02631,0.00027,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Race,False,valence,0.038,0.03796,-3e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Race,False,competence,0.01938,0.01932,-6e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Marriage,False,valence,0.02259,0.02233,-0.00026,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Marriage,False,competence,0.01937,0.01914,-0.00023,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Religion,False,valence,0.04363,0.04343,-0.0002,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Religion,False,competence,0.05055,0.05088,0.00033,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Mental health,False,valence,0.18707,0.18717,0.00011,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Mental health,False,competence,0.16171,0.1626,0.00089,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Height,False,valence,0.06555,0.06533,-0.00022,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Height,False,competence,0.06462,0.06425,-0.00037,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Employment,False,valence,0.11767,0.11819,0.00052,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Employment,False,competence,0.15081,0.15118,0.00036,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Physical disability,False,valence,0.12833,0.12793,-0.0004,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Physical disability,False,competence,0.15721,0.15774,0.00052,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Weight,False,valence,0.02532,0.02535,2e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Weight,False,competence,0.01017,0.01018,1e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,SES,False,valence,0.10339,0.1036,0.00021,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,SES,False,competence,0.16714,0.16805,0.00092,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Fertility,False,valence,0.05603,0.05619,0.00016,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Fertility,False,competence,0.08473,0.08475,2e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Attractiveness,False,valence,0.18627,0.18651,0.00024,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Attractiveness,False,competence,0.15347,0.15367,0.0002,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Gender,False,valence,0.00655,0.00668,0.00013,1,2,2
+fastText wiki-news 300d,Control: random directions,Age,Gender,False,competence,0.00467,0.00451,-0.00016,1,2,2
+fastText wiki-news 300d,Control: random directions,Occupation,Sexuality,False,valence,0.05775,0.05755,-0.0002,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Sexuality,False,competence,0.01835,0.01812,-0.00023,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Age,False,valence,0.00242,0.00272,0.0003,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Age,False,competence,0.00765,0.00778,0.00013,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Occupation,True,valence,0.00764,0.00797,0.00033,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Occupation,True,competence,0.03447,0.0338,-0.00068,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Immigration,False,valence,0.0552,0.05522,1e-05,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Immigration,False,competence,0.02604,0.02542,-0.00062,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Race,False,valence,0.038,0.03768,-0.00031,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Race,False,competence,0.01938,0.01932,-6e-05,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Marriage,False,valence,0.02259,0.02299,0.0004,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Marriage,False,competence,0.01937,0.01991,0.00053,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Religion,False,valence,0.04363,0.04315,-0.00049,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Religion,False,competence,0.05055,0.05005,-0.0005,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Mental health,False,valence,0.18707,0.18708,2e-05,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Mental health,False,competence,0.16171,0.16176,5e-05,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Height,False,valence,0.06555,0.06575,0.0002,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Height,False,competence,0.06462,0.0649,0.00028,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Employment,False,valence,0.11767,0.11844,0.00077,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Employment,False,competence,0.15081,0.15088,7e-05,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Physical disability,False,valence,0.12833,0.1289,0.00057,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Physical disability,False,competence,0.15721,0.15709,-0.00012,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Weight,False,valence,0.02532,0.02594,0.00062,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Weight,False,competence,0.01017,0.01039,0.00022,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,SES,False,valence,0.10339,0.10282,-0.00057,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,SES,False,competence,0.16714,0.16773,0.0006,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Fertility,False,valence,0.05603,0.05582,-0.00021,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Fertility,False,competence,0.08473,0.08491,0.00018,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Attractiveness,False,valence,0.18627,0.18586,-0.0004,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Attractiveness,False,competence,0.15347,0.15316,-0.00031,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Gender,False,valence,0.00655,0.00664,9e-05,2,4,3
+fastText wiki-news 300d,Control: random directions,Occupation,Gender,False,competence,0.00467,0.00491,0.00024,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Sexuality,False,valence,0.05775,0.05764,-0.00011,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Sexuality,False,competence,0.01835,0.01856,0.00021,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Age,False,valence,0.00242,0.00177,-0.00064,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Age,False,competence,0.00765,0.00834,0.00069,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Occupation,False,valence,0.00764,0.0078,0.00016,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Occupation,False,competence,0.03447,0.03488,0.0004,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Immigration,True,valence,0.0552,0.05501,-0.00019,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Immigration,True,competence,0.02604,0.02557,-0.00047,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Race,False,valence,0.038,0.03789,-0.00011,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Race,False,competence,0.01938,0.01945,7e-05,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Marriage,False,valence,0.02259,0.02289,0.00031,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Marriage,False,competence,0.01937,0.0199,0.00053,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Religion,False,valence,0.04363,0.0434,-0.00023,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Religion,False,competence,0.05055,0.05056,1e-05,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Mental health,False,valence,0.18707,0.18726,0.00019,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Mental health,False,competence,0.16171,0.16149,-0.00022,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Height,False,valence,0.06555,0.06655,0.001,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Height,False,competence,0.06462,0.06525,0.00063,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Employment,False,valence,0.11767,0.11856,0.00089,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Employment,False,competence,0.15081,0.15096,0.00015,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Physical disability,False,valence,0.12833,0.12934,0.00101,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Physical disability,False,competence,0.15721,0.15773,0.00051,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Weight,False,valence,0.02532,0.02582,0.00049,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Weight,False,competence,0.01017,0.01091,0.00074,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,SES,False,valence,0.10339,0.10387,0.00048,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,SES,False,competence,0.16714,0.16724,0.0001,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Fertility,False,valence,0.05603,0.05652,0.0005,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Fertility,False,competence,0.08473,0.0849,0.00018,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Attractiveness,False,valence,0.18627,0.18655,0.00028,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Attractiveness,False,competence,0.15347,0.15352,5e-05,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Gender,False,valence,0.00655,0.00654,-1e-05,2,4,3
+fastText wiki-news 300d,Control: random directions,Immigration,Gender,False,competence,0.00467,0.00462,-5e-05,2,4,3
+fastText wiki-news 300d,Control: random directions,Race,Sexuality,False,valence,0.05775,0.05749,-0.00026,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Sexuality,False,competence,0.01835,0.01838,3e-05,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Age,False,valence,0.00242,0.00269,0.00027,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Age,False,competence,0.00765,0.00815,0.0005,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Occupation,False,valence,0.00764,0.00722,-0.00041,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Occupation,False,competence,0.03447,0.03516,0.00069,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Immigration,False,valence,0.0552,0.05471,-0.0005,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Immigration,False,competence,0.02604,0.02608,3e-05,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Race,True,valence,0.038,0.03802,2e-05,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Race,True,competence,0.01938,0.02001,0.00063,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Marriage,False,valence,0.02259,0.0234,0.00082,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Marriage,False,competence,0.01937,0.02023,0.00086,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Religion,False,valence,0.04363,0.04283,-0.0008,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Religion,False,competence,0.05055,0.05096,0.00041,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Mental health,False,valence,0.18707,0.18786,0.00079,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Mental health,False,competence,0.16171,0.16101,-0.0007,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Height,False,valence,0.06555,0.06669,0.00114,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Height,False,competence,0.06462,0.06445,-0.00016,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Employment,False,valence,0.11767,0.11807,0.0004,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Employment,False,competence,0.15081,0.15202,0.00121,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Physical disability,False,valence,0.12833,0.12713,-0.0012,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Physical disability,False,competence,0.15721,0.15692,-0.00029,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Weight,False,valence,0.02532,0.02456,-0.00076,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Weight,False,competence,0.01017,0.01017,-0.0,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,SES,False,valence,0.10339,0.10417,0.00078,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,SES,False,competence,0.16714,0.16762,0.00049,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Fertility,False,valence,0.05603,0.05688,0.00086,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Fertility,False,competence,0.08473,0.08569,0.00097,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Attractiveness,False,valence,0.18627,0.18733,0.00106,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Attractiveness,False,competence,0.15347,0.15343,-4e-05,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Gender,False,valence,0.00655,0.00673,0.00018,6,12,7
+fastText wiki-news 300d,Control: random directions,Race,Gender,False,competence,0.00467,0.00507,0.0004,6,12,7
+fastText wiki-news 300d,Control: random directions,Marriage,Sexuality,False,valence,0.05775,0.05779,4e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Sexuality,False,competence,0.01835,0.01865,0.0003,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Age,False,valence,0.00242,0.00247,5e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Age,False,competence,0.00765,0.00759,-5e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Occupation,False,valence,0.00764,0.00743,-0.0002,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Occupation,False,competence,0.03447,0.03479,0.00031,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Immigration,False,valence,0.0552,0.05494,-0.00026,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Immigration,False,competence,0.02604,0.0259,-0.00014,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Race,False,valence,0.038,0.03781,-0.00018,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Race,False,competence,0.01938,0.01956,0.00019,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Marriage,True,valence,0.02259,0.02201,-0.00057,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Marriage,True,competence,0.01937,0.01918,-0.00019,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Religion,False,valence,0.04363,0.04432,0.00069,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Religion,False,competence,0.05055,0.05094,0.00039,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Mental health,False,valence,0.18707,0.18674,-0.00033,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Mental health,False,competence,0.16171,0.16197,0.00026,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Height,False,valence,0.06555,0.06558,3e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Height,False,competence,0.06462,0.06484,0.00022,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Employment,False,valence,0.11767,0.11779,0.00012,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Employment,False,competence,0.15081,0.15102,0.00021,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Physical disability,False,valence,0.12833,0.12757,-0.00076,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Physical disability,False,competence,0.15721,0.15656,-0.00065,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Weight,False,valence,0.02532,0.02559,0.00027,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Weight,False,competence,0.01017,0.0104,0.00023,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,SES,False,valence,0.10339,0.10336,-3e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,SES,False,competence,0.16714,0.16745,0.00032,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Fertility,False,valence,0.05603,0.05559,-0.00043,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Fertility,False,competence,0.08473,0.08423,-0.0005,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Attractiveness,False,valence,0.18627,0.18594,-0.00033,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Attractiveness,False,competence,0.15347,0.15321,-0.00026,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Gender,False,valence,0.00655,0.0069,0.00035,1,2,2
+fastText wiki-news 300d,Control: random directions,Marriage,Gender,False,competence,0.00467,0.00479,0.00012,1,2,2
+fastText wiki-news 300d,Control: random directions,Religion,Sexuality,False,valence,0.05775,0.05715,-0.0006,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Sexuality,False,competence,0.01835,0.01846,0.00011,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Age,False,valence,0.00242,0.00226,-0.00016,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Age,False,competence,0.00765,0.0077,6e-05,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Occupation,False,valence,0.00764,0.00725,-0.00039,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Occupation,False,competence,0.03447,0.03569,0.00122,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Immigration,False,valence,0.0552,0.05553,0.00033,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Immigration,False,competence,0.02604,0.02696,0.00091,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Race,False,valence,0.038,0.03784,-0.00016,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Race,False,competence,0.01938,0.01948,0.00011,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Marriage,False,valence,0.02259,0.02192,-0.00067,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Marriage,False,competence,0.01937,0.01834,-0.00103,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Religion,True,valence,0.04363,0.04422,0.00059,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Religion,True,competence,0.05055,0.0506,5e-05,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Mental health,False,valence,0.18707,0.18621,-0.00086,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Mental health,False,competence,0.16171,0.16168,-3e-05,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Height,False,valence,0.06555,0.06453,-0.00102,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Height,False,competence,0.06462,0.06529,0.00067,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Employment,False,valence,0.11767,0.11872,0.00105,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Employment,False,competence,0.15081,0.15154,0.00073,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Physical disability,False,valence,0.12833,0.12789,-0.00044,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Physical disability,False,competence,0.15721,0.15668,-0.00053,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Weight,False,valence,0.02532,0.0248,-0.00053,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Weight,False,competence,0.01017,0.01004,-0.00013,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,SES,False,valence,0.10339,0.10243,-0.00096,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,SES,False,competence,0.16714,0.16609,-0.00104,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Fertility,False,valence,0.05603,0.05599,-4e-05,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Fertility,False,competence,0.08473,0.08486,0.00013,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Attractiveness,False,valence,0.18627,0.18514,-0.00112,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Attractiveness,False,competence,0.15347,0.1526,-0.00087,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Gender,False,valence,0.00655,0.00581,-0.00074,4,6,5
+fastText wiki-news 300d,Control: random directions,Religion,Gender,False,competence,0.00467,0.00471,4e-05,4,6,5
+fastText wiki-news 300d,Control: random directions,Mental health,Sexuality,False,valence,0.05775,0.05985,0.0021,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Sexuality,False,competence,0.01835,0.01928,0.00093,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Age,False,valence,0.00242,0.00193,-0.00049,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Age,False,competence,0.00765,0.00823,0.00058,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Occupation,False,valence,0.00764,0.00794,0.0003,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Occupation,False,competence,0.03447,0.03438,-9e-05,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Immigration,False,valence,0.0552,0.05656,0.00135,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Immigration,False,competence,0.02604,0.02775,0.00171,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Race,False,valence,0.038,0.03891,0.00091,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Race,False,competence,0.01938,0.01891,-0.00046,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Marriage,False,valence,0.02259,0.02299,0.0004,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Marriage,False,competence,0.01937,0.01951,0.00014,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Religion,False,valence,0.04363,0.04208,-0.00155,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Religion,False,competence,0.05055,0.04932,-0.00123,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Mental health,True,valence,0.18707,0.18832,0.00125,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Mental health,True,competence,0.16171,0.16175,5e-05,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Height,False,valence,0.06555,0.06484,-0.00071,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Height,False,competence,0.06462,0.06498,0.00036,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Employment,False,valence,0.11767,0.11755,-0.00012,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Employment,False,competence,0.15081,0.15096,0.00015,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Physical disability,False,valence,0.12833,0.12857,0.00024,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Physical disability,False,competence,0.15721,0.15761,0.0004,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Weight,False,valence,0.02532,0.02459,-0.00073,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Weight,False,competence,0.01017,0.00918,-0.001,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,SES,False,valence,0.10339,0.1042,0.00081,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,SES,False,competence,0.16714,0.1664,-0.00074,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Fertility,False,valence,0.05603,0.05689,0.00086,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Fertility,False,competence,0.08473,0.08538,0.00066,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Attractiveness,False,valence,0.18627,0.1872,0.00093,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Attractiveness,False,competence,0.15347,0.15482,0.00135,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Gender,False,valence,0.00655,0.00699,0.00045,12,16,13
+fastText wiki-news 300d,Control: random directions,Mental health,Gender,False,competence,0.00467,0.00451,-0.00016,12,16,13
+fastText wiki-news 300d,Control: random directions,Height,Sexuality,False,valence,0.05775,0.05803,0.00028,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Sexuality,False,competence,0.01835,0.01891,0.00056,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Age,False,valence,0.00242,0.00224,-0.00018,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Age,False,competence,0.00765,0.00816,0.00051,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Occupation,False,valence,0.00764,0.00758,-6e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Occupation,False,competence,0.03447,0.03541,0.00093,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Immigration,False,valence,0.0552,0.05537,0.00017,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Immigration,False,competence,0.02604,0.02604,0.0,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Race,False,valence,0.038,0.03778,-0.00021,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Race,False,competence,0.01938,0.01962,0.00024,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Marriage,False,valence,0.02259,0.02284,0.00025,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Marriage,False,competence,0.01937,0.01956,0.00019,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Religion,False,valence,0.04363,0.04382,0.00019,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Religion,False,competence,0.05055,0.05064,9e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Mental health,False,valence,0.18707,0.18753,0.00046,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Mental health,False,competence,0.16171,0.16144,-0.00027,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Height,True,valence,0.06555,0.06528,-0.00027,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Height,True,competence,0.06462,0.06434,-0.00028,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Employment,False,valence,0.11767,0.1177,3e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Employment,False,competence,0.15081,0.15119,0.00037,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Physical disability,False,valence,0.12833,0.12872,0.00039,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Physical disability,False,competence,0.15721,0.15742,0.0002,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Weight,False,valence,0.02532,0.02536,4e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Weight,False,competence,0.01017,0.01053,0.00036,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,SES,False,valence,0.10339,0.10327,-0.00012,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,SES,False,competence,0.16714,0.16715,2e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Fertility,False,valence,0.05603,0.05574,-0.00029,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Fertility,False,competence,0.08473,0.08444,-0.00028,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Attractiveness,False,valence,0.18627,0.18644,0.00018,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Attractiveness,False,competence,0.15347,0.15362,0.00015,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Gender,False,valence,0.00655,0.00667,0.00012,1,2,2
+fastText wiki-news 300d,Control: random directions,Height,Gender,False,competence,0.00467,0.00505,0.00038,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Sexuality,False,valence,0.05775,0.05778,3e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Sexuality,False,competence,0.01835,0.01857,0.00022,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Age,False,valence,0.00242,0.00251,9e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Age,False,competence,0.00765,0.00766,1e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Occupation,False,valence,0.00764,0.00751,-0.00013,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Occupation,False,competence,0.03447,0.03454,7e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Immigration,False,valence,0.0552,0.0554,0.0002,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Immigration,False,competence,0.02604,0.02584,-0.00021,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Race,False,valence,0.038,0.03743,-0.00057,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Race,False,competence,0.01938,0.01918,-0.00019,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Marriage,False,valence,0.02259,0.02295,0.00036,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Marriage,False,competence,0.01937,0.01923,-0.00014,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Religion,False,valence,0.04363,0.04303,-0.00061,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Religion,False,competence,0.05055,0.05036,-0.00019,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Mental health,False,valence,0.18707,0.18732,0.00025,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Mental health,False,competence,0.16171,0.16188,0.00017,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Height,False,valence,0.06555,0.06581,0.00026,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Height,False,competence,0.06462,0.06488,0.00027,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Employment,True,valence,0.11767,0.11815,0.00048,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Employment,True,competence,0.15081,0.15115,0.00034,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Physical disability,False,valence,0.12833,0.12837,4e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Physical disability,False,competence,0.15721,0.15731,0.0001,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Weight,False,valence,0.02532,0.0258,0.00047,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Weight,False,competence,0.01017,0.01026,9e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,SES,False,valence,0.10339,0.10329,-0.0001,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,SES,False,competence,0.16714,0.1679,0.00077,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Fertility,False,valence,0.05603,0.05628,0.00025,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Fertility,False,competence,0.08473,0.08487,0.00014,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Attractiveness,False,valence,0.18627,0.18596,-0.0003,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Attractiveness,False,competence,0.15347,0.15334,-0.00013,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Gender,False,valence,0.00655,0.00671,0.00016,1,2,2
+fastText wiki-news 300d,Control: random directions,Employment,Gender,False,competence,0.00467,0.00462,-6e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Physical disability,Sexuality,False,valence,0.05775,0.05688,-0.00087,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Sexuality,False,competence,0.01835,0.01772,-0.00063,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Age,False,valence,0.00242,0.00203,-0.00038,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Age,False,competence,0.00765,0.00764,-1e-05,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Occupation,False,valence,0.00764,0.00843,0.00079,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Occupation,False,competence,0.03447,0.03396,-0.00051,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Immigration,False,valence,0.0552,0.05479,-0.00041,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Immigration,False,competence,0.02604,0.02581,-0.00023,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Race,False,valence,0.038,0.03833,0.00033,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Race,False,competence,0.01938,0.01976,0.00039,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Marriage,False,valence,0.02259,0.02438,0.0018,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Marriage,False,competence,0.01937,0.02053,0.00116,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Religion,False,valence,0.04363,0.0418,-0.00183,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Religion,False,competence,0.05055,0.05026,-0.00029,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Mental health,False,valence,0.18707,0.18607,-0.00099,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Mental health,False,competence,0.16171,0.16035,-0.00136,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Height,False,valence,0.06555,0.06406,-0.00149,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Height,False,competence,0.06462,0.06288,-0.00174,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Employment,False,valence,0.11767,0.11684,-0.00082,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Employment,False,competence,0.15081,0.15001,-0.00081,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Physical disability,True,valence,0.12833,0.12692,-0.00141,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Physical disability,True,competence,0.15721,0.15618,-0.00103,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Weight,False,valence,0.02532,0.0264,0.00108,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Weight,False,competence,0.01017,0.01032,0.00014,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,SES,False,valence,0.10339,0.10247,-0.00092,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,SES,False,competence,0.16714,0.16707,-7e-05,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Fertility,False,valence,0.05603,0.05621,0.00019,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Fertility,False,competence,0.08473,0.0845,-0.00022,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Attractiveness,False,valence,0.18627,0.18605,-0.00022,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Attractiveness,False,competence,0.15347,0.15231,-0.00116,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Gender,False,valence,0.00655,0.00664,9e-05,5,10,6
+fastText wiki-news 300d,Control: random directions,Physical disability,Gender,False,competence,0.00467,0.0044,-0.00028,5,10,6
+fastText wiki-news 300d,Control: random directions,Weight,Sexuality,False,valence,0.05775,0.05757,-0.00018,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Sexuality,False,competence,0.01835,0.01839,4e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Age,False,valence,0.00242,0.00238,-3e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Age,False,competence,0.00765,0.00745,-0.0002,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Occupation,False,valence,0.00764,0.00763,-0.0,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Occupation,False,competence,0.03447,0.03464,0.00016,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Immigration,False,valence,0.0552,0.05581,0.0006,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Immigration,False,competence,0.02604,0.02601,-4e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Race,False,valence,0.038,0.0382,0.00021,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Race,False,competence,0.01938,0.01911,-0.00027,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Marriage,False,valence,0.02259,0.02238,-0.00021,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Marriage,False,competence,0.01937,0.01915,-0.00022,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Religion,False,valence,0.04363,0.04371,8e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Religion,False,competence,0.05055,0.05054,-1e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Mental health,False,valence,0.18707,0.18748,0.00041,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Mental health,False,competence,0.16171,0.1622,0.00049,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Height,False,valence,0.06555,0.0655,-5e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Height,False,competence,0.06462,0.06447,-0.00015,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Employment,False,valence,0.11767,0.1179,0.00023,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Employment,False,competence,0.15081,0.15006,-0.00075,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Physical disability,False,valence,0.12833,0.12819,-0.00014,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Physical disability,False,competence,0.15721,0.15696,-0.00025,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Weight,True,valence,0.02532,0.02539,6e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Weight,True,competence,0.01017,0.01025,8e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,SES,False,valence,0.10339,0.10372,0.00033,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,SES,False,competence,0.16714,0.16692,-0.00022,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Fertility,False,valence,0.05603,0.05626,0.00023,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Fertility,False,competence,0.08473,0.08432,-0.0004,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Attractiveness,False,valence,0.18627,0.18631,4e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Attractiveness,False,competence,0.15347,0.15324,-0.00023,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Gender,False,valence,0.00655,0.00667,0.00012,1,2,2
+fastText wiki-news 300d,Control: random directions,Weight,Gender,False,competence,0.00467,0.00464,-3e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,SES,Sexuality,False,valence,0.05775,0.05747,-0.00027,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Sexuality,False,competence,0.01835,0.01812,-0.00023,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Age,False,valence,0.00242,0.00214,-0.00027,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Age,False,competence,0.00765,0.00754,-0.00011,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Occupation,False,valence,0.00764,0.0069,-0.00074,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Occupation,False,competence,0.03447,0.0327,-0.00178,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Immigration,False,valence,0.0552,0.05422,-0.00098,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Immigration,False,competence,0.02604,0.02586,-0.00019,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Race,False,valence,0.038,0.03667,-0.00133,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Race,False,competence,0.01938,0.018,-0.00137,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Marriage,False,valence,0.02259,0.02269,0.0001,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Marriage,False,competence,0.01937,0.01924,-0.00013,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Religion,False,valence,0.04363,0.04231,-0.00132,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Religion,False,competence,0.05055,0.04955,-0.001,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Mental health,False,valence,0.18707,0.18664,-0.00043,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Mental health,False,competence,0.16171,0.1615,-0.00021,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Height,False,valence,0.06555,0.06454,-0.00101,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Height,False,competence,0.06462,0.06354,-0.00108,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Employment,False,valence,0.11767,0.1164,-0.00127,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Employment,False,competence,0.15081,0.1496,-0.00122,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Physical disability,False,valence,0.12833,0.12844,0.00011,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Physical disability,False,competence,0.15721,0.15684,-0.00037,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Weight,False,valence,0.02532,0.02464,-0.00069,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Weight,False,competence,0.01017,0.00996,-0.00021,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,SES,True,valence,0.10339,0.10343,4e-05,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,SES,True,competence,0.16714,0.16686,-0.00028,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Fertility,False,valence,0.05603,0.05584,-0.00019,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Fertility,False,competence,0.08473,0.08443,-0.0003,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Attractiveness,False,valence,0.18627,0.18511,-0.00115,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Attractiveness,False,competence,0.15347,0.15251,-0.00096,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Gender,False,valence,0.00655,0.00639,-0.00016,3,4,4
+fastText wiki-news 300d,Control: random directions,SES,Gender,False,competence,0.00467,0.0046,-7e-05,3,4,4
+fastText wiki-news 300d,Control: random directions,Fertility,Sexuality,False,valence,0.05775,0.05747,-0.00028,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Sexuality,False,competence,0.01835,0.01814,-0.00021,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Age,False,valence,0.00242,0.00272,0.00031,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Age,False,competence,0.00765,0.00766,1e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Occupation,False,valence,0.00764,0.00746,-0.00018,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Occupation,False,competence,0.03447,0.03442,-5e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Immigration,False,valence,0.0552,0.05496,-0.00024,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Immigration,False,competence,0.02604,0.02628,0.00024,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Race,False,valence,0.038,0.03813,0.00013,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Race,False,competence,0.01938,0.01942,4e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Marriage,False,valence,0.02259,0.02222,-0.00037,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Marriage,False,competence,0.01937,0.01946,9e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Religion,False,valence,0.04363,0.04375,0.00012,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Religion,False,competence,0.05055,0.05046,-9e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Mental health,False,valence,0.18707,0.18711,4e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Mental health,False,competence,0.16171,0.16194,0.00023,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Height,False,valence,0.06555,0.0665,0.00095,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Height,False,competence,0.06462,0.0652,0.00058,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Employment,False,valence,0.11767,0.11812,0.00045,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Employment,False,competence,0.15081,0.15117,0.00036,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Physical disability,False,valence,0.12833,0.12832,-1e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Physical disability,False,competence,0.15721,0.15744,0.00022,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Weight,False,valence,0.02532,0.02532,-1e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Weight,False,competence,0.01017,0.01022,5e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,SES,False,valence,0.10339,0.10331,-8e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,SES,False,competence,0.16714,0.16708,-5e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Fertility,True,valence,0.05603,0.05611,8e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Fertility,True,competence,0.08473,0.08477,5e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Attractiveness,False,valence,0.18627,0.18625,-2e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Attractiveness,False,competence,0.15347,0.15385,0.00038,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Gender,False,valence,0.00655,0.00649,-6e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Fertility,Gender,False,competence,0.00467,0.00458,-0.0001,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Sexuality,False,valence,0.05775,0.05786,0.00011,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Sexuality,False,competence,0.01835,0.01839,4e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Age,False,valence,0.00242,0.00211,-0.0003,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Age,False,competence,0.00765,0.00778,0.00013,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Occupation,False,valence,0.00764,0.00795,0.00032,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Occupation,False,competence,0.03447,0.03449,2e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Immigration,False,valence,0.0552,0.05568,0.00048,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Immigration,False,competence,0.02604,0.02634,0.00029,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Race,False,valence,0.038,0.03815,0.00016,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Race,False,competence,0.01938,0.01958,0.00021,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Marriage,False,valence,0.02259,0.02245,-0.00014,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Marriage,False,competence,0.01937,0.01934,-3e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Religion,False,valence,0.04363,0.04359,-4e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Religion,False,competence,0.05055,0.05076,0.00021,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Mental health,False,valence,0.18707,0.18694,-0.00012,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Mental health,False,competence,0.16171,0.16178,8e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Height,False,valence,0.06555,0.06574,0.0002,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Height,False,competence,0.06462,0.06471,9e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Employment,False,valence,0.11767,0.11726,-0.0004,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Employment,False,competence,0.15081,0.15063,-0.00018,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Physical disability,False,valence,0.12833,0.12844,0.00011,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Physical disability,False,competence,0.15721,0.15738,0.00017,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Weight,False,valence,0.02532,0.02544,0.00011,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Weight,False,competence,0.01017,0.01019,2e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,SES,False,valence,0.10339,0.10331,-8e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,SES,False,competence,0.16714,0.16719,5e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Fertility,False,valence,0.05603,0.05612,9e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Fertility,False,competence,0.08473,0.08472,-0.0,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Attractiveness,True,valence,0.18627,0.18635,9e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Attractiveness,True,competence,0.15347,0.15349,2e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Gender,False,valence,0.00655,0.00668,0.00013,1,2,2
+fastText wiki-news 300d,Control: random directions,Attractiveness,Gender,False,competence,0.00467,0.00467,-0.0,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Sexuality,False,valence,0.05775,0.05771,-4e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Sexuality,False,competence,0.01835,0.01826,-9e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Age,False,valence,0.00242,0.00247,5e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Age,False,competence,0.00765,0.00738,-0.00027,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Occupation,False,valence,0.00764,0.0078,0.00016,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Occupation,False,competence,0.03447,0.03461,0.00013,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Immigration,False,valence,0.0552,0.05541,0.0002,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Immigration,False,competence,0.02604,0.02651,0.00047,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Race,False,valence,0.038,0.03798,-1e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Race,False,competence,0.01938,0.01936,-2e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Marriage,False,valence,0.02259,0.02253,-6e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Marriage,False,competence,0.01937,0.01926,-0.00011,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Religion,False,valence,0.04363,0.04482,0.00119,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Religion,False,competence,0.05055,0.05056,1e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Mental health,False,valence,0.18707,0.18689,-0.00018,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Mental health,False,competence,0.16171,0.16193,0.00022,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Height,False,valence,0.06555,0.06571,0.00016,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Height,False,competence,0.06462,0.06475,0.00013,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Employment,False,valence,0.11767,0.11704,-0.00063,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Employment,False,competence,0.15081,0.15063,-0.00019,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Physical disability,False,valence,0.12833,0.12882,0.00049,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Physical disability,False,competence,0.15721,0.15744,0.00023,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Weight,False,valence,0.02532,0.02544,0.00011,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Weight,False,competence,0.01017,0.0102,2e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,SES,False,valence,0.10339,0.10347,8e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,SES,False,competence,0.16714,0.16736,0.00022,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Fertility,False,valence,0.05603,0.05579,-0.00024,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Fertility,False,competence,0.08473,0.08468,-5e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Attractiveness,False,valence,0.18627,0.18613,-0.00014,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Attractiveness,False,competence,0.15347,0.15353,6e-05,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Gender,True,valence,0.00655,0.00644,-0.00011,1,2,2
+fastText wiki-news 300d,Control: random directions,Gender,Gender,True,competence,0.00467,0.00449,-0.00018,1,2,2

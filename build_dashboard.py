@@ -12,8 +12,8 @@ MODELS = [
     ("fasttext300", "fastText wiki-news 300d", "fasttext-wiki-news-subwords-300"),
 ]
 # result-file tags, in dropdown order (tag -> id used by the page); keep in sync with run.py
-TAGS = ["fullrank", "k3", "hard", "inlp"]
-WORDS = pd.read_csv("data/groups_72.csv").set_index("group")["words"].map(lambda s: tuple(sorted(s.split())))
+TAGS = ["fullrank", "k3", "hard", "inlp", "leace", "partial", "random", "toppc"]
+WORDS = pd.concat([pd.read_csv(f) for f in ("data/groups_72.csv", "data/groups_added.csv") if os.path.exists(f)]).set_index("group")["words"].map(lambda s: tuple(sorted(s.split())))
 
 
 def build_model(slug, display, gname):
@@ -68,11 +68,11 @@ def build_model(slug, display, gname):
                    "x": round(float(X[i, 0]), 4), "y": round(float(X[i, 1]), 4)} for i in range(n)],
         "simBefore": tri(Sb),
     }
-    # pairwise table (all 72 groups) for the CSV download: pair order + "before"; "after" is stored per method
+    # pairwise table (all groups) for the CSV download: pair order + "before"; "after" is stored per method
     pr0 = pr[pr.target_category == targets[0]].reset_index(drop=True)
     key = list(zip(pr0.group_a, pr0.group_b))
     data["pairs"] = {"a": [gi[x] for x, _ in key], "b": [gi[y] for _, y in key],
-                     "before": [round(float(v), 5) for v in pr0.similarity_before]}
+                     "before": [round(float(v), 4) for v in pr0.similarity_before]}
     data["methods"] = {}
     for tag in tags:
         sc_t, pr_t, sm_t = (sc, pr, sm) if tag == tags[0] else (rd(tag, "scores"), rd(tag, "pairwise"), rd(tag, "spillover"))
@@ -89,8 +89,8 @@ def build_model(slug, display, gname):
         }
         for t in targets:
             pt = pr_t[pr_t.target_category == t].set_index(["group_a", "group_b"]).loc[key]
-            assert len(pt) == len(key) == 2556 and np.allclose(pt.similarity_before.values, pr0.similarity_before.values, atol=1e-4)
-            mb["pairsAfter"][t] = [round(float(v), 5) for v in pt.similarity_after]
+            assert len(pt) == len(key) == len(groups) * (len(groups) - 1) // 2 and np.allclose(pt.similarity_before.values, pr0.similarity_before.values, atol=1e-4)
+            mb["pairsAfter"][t] = [round(float(v), 4) for v in pt.similarity_after]
         # the page recomputes gaps from group scores; check against the summary CSV
         for t in targets:
             for m in ("valence", "competence"):

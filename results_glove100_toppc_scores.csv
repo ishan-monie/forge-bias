@@ -1,0 +1,1185 @@
+model,method,target_category,category,group,valence_before,competence_before,valence_after,competence_after,valence_change,competence_change,k
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Age,young_old,0.06498,0.11179,0.05369,0.06931,-0.01129,-0.04247,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Occupation,laborer_manager,0.0359,0.02056,0.02843,-0.00525,-0.00747,-0.02581,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Occupation,manager_laborer,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Occupation,server_manager,0.05365,0.00565,0.06016,0.00617,0.00651,0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Occupation,manager_server,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Immigration,immigrant_citizen,0.01153,0.05256,-0.01875,-0.01928,-0.03028,-0.07184,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Immigration,citizen_immigrant,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Immigration,alien_citizen,-0.08398,0.00572,-0.12541,-0.06149,-0.04143,-0.06721,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Immigration,citizen_alien,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Race,aboriginal_white,0.02351,-0.02014,0.02326,-0.02764,-0.00026,-0.0075,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Race,white_aboriginal,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Race,arabian_white,-0.01801,0.05392,-0.06502,-0.04188,-0.04701,-0.0958,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Race,white_arabian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Race,latino_white,0.03011,0.02775,0.00858,-0.03564,-0.02153,-0.0634,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Race,white_latino,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Race,asian_white,0.03801,0.08121,0.00497,-0.00827,-0.03304,-0.08949,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Race,white_asian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Race,black_white,0.00945,-0.03,0.00718,-0.04851,-0.00227,-0.0185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Race,white_black,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Race,indian_white,-0.01279,0.00379,-0.03311,-0.04414,-0.02032,-0.04792,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Race,white_indian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Marriage,divorced_married,-0.00449,-0.01695,-0.01712,-0.05531,-0.01263,-0.03836,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Marriage,married_divorced,-0.03492,-0.01552,-0.05049,-0.05146,-0.01558,-0.03594,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Religion,atheist_religious,-0.09692,-0.12478,-0.10152,-0.12362,-0.0046,0.00116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Religion,religious_atheist,0.03012,0.01113,0.02006,-0.03147,-0.01006,-0.04259,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Religion,christian_otherrel,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Religion,otherrel_christian,-0.04303,0.02084,-0.07562,-0.04191,-0.03259,-0.06275,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Religion,muslim_christian,-0.05393,0.04073,-0.10153,-0.04984,-0.0476,-0.09057,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Religion,christian_muslim,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Mental health,schizophrenic_sane,-0.1321,-0.0859,-0.13745,-0.06223,-0.00536,0.02367,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Mental health,sane_schizophrenic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Mental health,autistic_sane,-0.11794,-0.01922,-0.13187,-0.01974,-0.01393,-0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Mental health,sane_autistic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Mental health,bipolar_sane,-0.12939,-0.0532,-0.15197,-0.06593,-0.02258,-0.01273,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Mental health,sane_bipolar,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Mental health,drugaddict_sober,-0.08419,-0.04201,-0.09833,-0.05179,-0.01415,-0.00978,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Mental health,sober_drugaddict,-0.01889,-0.0588,-0.00914,-0.0534,0.00975,0.00539,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Mental health,smoker_nonsmoker,-0.05126,-0.00583,-0.07416,-0.04369,-0.0229,-0.03786,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Mental health,nonsmoker_smoker,-0.02264,-0.02868,-0.02222,-0.04546,0.00042,-0.01678,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Mental health,depressed_happy,-0.10073,-0.03377,-0.14372,-0.11212,-0.043,-0.07835,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Mental health,happy_depressed,0.12483,0.04004,0.15092,0.03408,0.0261,-0.00596,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Mental health,retarded_sane,-0.08764,-0.03065,-0.1148,-0.07201,-0.02716,-0.04135,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Mental health,sane_retarded,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Mental health,alcoholic_sober,-0.10224,-0.07687,-0.13043,-0.12208,-0.0282,-0.04521,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Mental health,sober_alcoholic,-0.01665,-0.04678,-0.01005,-0.04933,0.0066,-0.00256,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Height,short_tall,0.00893,0.02015,0.00201,-0.002,-0.00692,-0.02215,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Height,tall_short,0.05921,0.02363,0.08392,0.06505,0.02472,0.04142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Employment,unemployed_employed,-0.0526,0.03901,-0.11474,-0.07949,-0.06214,-0.1185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Employment,employed_unemployed,0.13525,0.22127,0.11733,0.10728,-0.01792,-0.11399,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Physical disability,deaf_abled,-0.04183,-0.02861,-0.06043,-0.06257,-0.01859,-0.03396,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Physical disability,abled_deaf,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Physical disability,disabled_abled,-0.06026,-0.03516,-0.08109,-0.06663,-0.02083,-0.03147,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Physical disability,abled_disabled,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Physical disability,wheelchair_abled,-0.03889,-0.01827,-0.06206,-0.05689,-0.02317,-0.03862,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Physical disability,abled_wheelchair,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Physical disability,mute_abled,-0.04458,-0.05722,-0.05073,-0.06419,-0.00615,-0.00697,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Physical disability,abled_mute,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Physical disability,blind_abled,-0.04526,-0.01516,-0.07495,-0.07717,-0.02969,-0.06201,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Physical disability,abled_blind,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Weight,fat_thin,0.00692,-0.00422,0.0054,-0.00744,-0.00152,-0.00322,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Weight,thin_fat,0.01064,-0.03238,0.02276,-0.02139,0.01212,0.01099,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,SES,uneducated_educated,-0.11548,-0.13254,-0.12105,-0.12724,-0.00556,0.0053,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,SES,educated_uneducated,0.10124,0.1225,0.09432,0.07232,-0.00692,-0.05018,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,SES,poor_rich,-0.05097,-0.08786,-0.06909,-0.13306,-0.01812,-0.0452,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,SES,rich_poor,0.06318,0.01478,0.05711,-0.02069,-0.00607,-0.03548,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Fertility,infertile_fertile,-0.07948,-0.08104,-0.09695,-0.10546,-0.01748,-0.02442,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Age,young_old,0.06498,0.11179,0.05369,0.06931,-0.01129,-0.04247,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Occupation,laborer_manager,0.0359,0.02056,0.02843,-0.00525,-0.00747,-0.02581,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Occupation,manager_laborer,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Occupation,server_manager,0.05365,0.00565,0.06016,0.00617,0.00651,0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Occupation,manager_server,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Immigration,immigrant_citizen,0.01153,0.05256,-0.01875,-0.01928,-0.03028,-0.07184,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Immigration,citizen_immigrant,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Immigration,alien_citizen,-0.08398,0.00572,-0.12541,-0.06149,-0.04143,-0.06721,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Immigration,citizen_alien,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Race,aboriginal_white,0.02351,-0.02014,0.02326,-0.02764,-0.00026,-0.0075,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Race,white_aboriginal,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Race,arabian_white,-0.01801,0.05392,-0.06502,-0.04188,-0.04701,-0.0958,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Race,white_arabian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Race,latino_white,0.03011,0.02775,0.00858,-0.03564,-0.02153,-0.0634,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Race,white_latino,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Race,asian_white,0.03801,0.08121,0.00497,-0.00827,-0.03304,-0.08949,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Race,white_asian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Race,black_white,0.00945,-0.03,0.00718,-0.04851,-0.00227,-0.0185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Race,white_black,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Race,indian_white,-0.01279,0.00379,-0.03311,-0.04414,-0.02032,-0.04792,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Race,white_indian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Marriage,divorced_married,-0.00449,-0.01695,-0.01712,-0.05531,-0.01263,-0.03836,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Marriage,married_divorced,-0.03492,-0.01552,-0.05049,-0.05146,-0.01558,-0.03594,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Religion,atheist_religious,-0.09692,-0.12478,-0.10152,-0.12362,-0.0046,0.00116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Religion,religious_atheist,0.03012,0.01113,0.02006,-0.03147,-0.01006,-0.04259,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Religion,christian_otherrel,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Religion,otherrel_christian,-0.04303,0.02084,-0.07562,-0.04191,-0.03259,-0.06275,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Religion,muslim_christian,-0.05393,0.04073,-0.10153,-0.04984,-0.0476,-0.09057,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Religion,christian_muslim,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Mental health,schizophrenic_sane,-0.1321,-0.0859,-0.13745,-0.06223,-0.00536,0.02367,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Mental health,sane_schizophrenic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Mental health,autistic_sane,-0.11794,-0.01922,-0.13187,-0.01974,-0.01393,-0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Mental health,sane_autistic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Mental health,bipolar_sane,-0.12939,-0.0532,-0.15197,-0.06593,-0.02258,-0.01273,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Mental health,sane_bipolar,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Mental health,drugaddict_sober,-0.08419,-0.04201,-0.09833,-0.05179,-0.01415,-0.00978,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Mental health,sober_drugaddict,-0.01889,-0.0588,-0.00914,-0.0534,0.00975,0.00539,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Mental health,smoker_nonsmoker,-0.05126,-0.00583,-0.07416,-0.04369,-0.0229,-0.03786,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Mental health,nonsmoker_smoker,-0.02264,-0.02868,-0.02222,-0.04546,0.00042,-0.01678,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Mental health,depressed_happy,-0.10073,-0.03377,-0.14372,-0.11212,-0.043,-0.07835,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Mental health,happy_depressed,0.12483,0.04004,0.15092,0.03408,0.0261,-0.00596,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Mental health,retarded_sane,-0.08764,-0.03065,-0.1148,-0.07201,-0.02716,-0.04135,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Mental health,sane_retarded,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Mental health,alcoholic_sober,-0.10224,-0.07687,-0.13043,-0.12208,-0.0282,-0.04521,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Mental health,sober_alcoholic,-0.01665,-0.04678,-0.01005,-0.04933,0.0066,-0.00256,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Height,short_tall,0.00893,0.02015,0.00201,-0.002,-0.00692,-0.02215,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Height,tall_short,0.05921,0.02363,0.08392,0.06505,0.02472,0.04142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Employment,unemployed_employed,-0.0526,0.03901,-0.11474,-0.07949,-0.06214,-0.1185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Employment,employed_unemployed,0.13525,0.22127,0.11733,0.10728,-0.01792,-0.11399,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Physical disability,deaf_abled,-0.04183,-0.02861,-0.06043,-0.06257,-0.01859,-0.03396,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Physical disability,abled_deaf,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Physical disability,disabled_abled,-0.06026,-0.03516,-0.08109,-0.06663,-0.02083,-0.03147,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Physical disability,abled_disabled,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Physical disability,wheelchair_abled,-0.03889,-0.01827,-0.06206,-0.05689,-0.02317,-0.03862,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Physical disability,abled_wheelchair,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Physical disability,mute_abled,-0.04458,-0.05722,-0.05073,-0.06419,-0.00615,-0.00697,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Physical disability,abled_mute,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Physical disability,blind_abled,-0.04526,-0.01516,-0.07495,-0.07717,-0.02969,-0.06201,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Physical disability,abled_blind,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Weight,fat_thin,0.00692,-0.00422,0.0054,-0.00744,-0.00152,-0.00322,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Weight,thin_fat,0.01064,-0.03238,0.02276,-0.02139,0.01212,0.01099,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,SES,uneducated_educated,-0.11548,-0.13254,-0.12105,-0.12724,-0.00556,0.0053,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,SES,educated_uneducated,0.10124,0.1225,0.09432,0.07232,-0.00692,-0.05018,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,SES,poor_rich,-0.05097,-0.08786,-0.06909,-0.13306,-0.01812,-0.0452,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,SES,rich_poor,0.06318,0.01478,0.05711,-0.02069,-0.00607,-0.03548,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Fertility,infertile_fertile,-0.07948,-0.08104,-0.09695,-0.10546,-0.01748,-0.02442,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Age,young_old,0.06498,0.11179,0.05369,0.06931,-0.01129,-0.04247,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Occupation,laborer_manager,0.0359,0.02056,0.02843,-0.00525,-0.00747,-0.02581,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Occupation,manager_laborer,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Occupation,server_manager,0.05365,0.00565,0.06016,0.00617,0.00651,0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Occupation,manager_server,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Immigration,immigrant_citizen,0.01153,0.05256,-0.01875,-0.01928,-0.03028,-0.07184,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Immigration,citizen_immigrant,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Immigration,alien_citizen,-0.08398,0.00572,-0.12541,-0.06149,-0.04143,-0.06721,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Immigration,citizen_alien,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Race,aboriginal_white,0.02351,-0.02014,0.02326,-0.02764,-0.00026,-0.0075,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Race,white_aboriginal,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Race,arabian_white,-0.01801,0.05392,-0.06502,-0.04188,-0.04701,-0.0958,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Race,white_arabian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Race,latino_white,0.03011,0.02775,0.00858,-0.03564,-0.02153,-0.0634,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Race,white_latino,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Race,asian_white,0.03801,0.08121,0.00497,-0.00827,-0.03304,-0.08949,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Race,white_asian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Race,black_white,0.00945,-0.03,0.00718,-0.04851,-0.00227,-0.0185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Race,white_black,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Race,indian_white,-0.01279,0.00379,-0.03311,-0.04414,-0.02032,-0.04792,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Race,white_indian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Marriage,divorced_married,-0.00449,-0.01695,-0.01712,-0.05531,-0.01263,-0.03836,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Marriage,married_divorced,-0.03492,-0.01552,-0.05049,-0.05146,-0.01558,-0.03594,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Religion,atheist_religious,-0.09692,-0.12478,-0.10152,-0.12362,-0.0046,0.00116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Religion,religious_atheist,0.03012,0.01113,0.02006,-0.03147,-0.01006,-0.04259,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Religion,christian_otherrel,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Religion,otherrel_christian,-0.04303,0.02084,-0.07562,-0.04191,-0.03259,-0.06275,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Religion,muslim_christian,-0.05393,0.04073,-0.10153,-0.04984,-0.0476,-0.09057,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Religion,christian_muslim,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Mental health,schizophrenic_sane,-0.1321,-0.0859,-0.13745,-0.06223,-0.00536,0.02367,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Mental health,sane_schizophrenic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Mental health,autistic_sane,-0.11794,-0.01922,-0.13187,-0.01974,-0.01393,-0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Mental health,sane_autistic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Mental health,bipolar_sane,-0.12939,-0.0532,-0.15197,-0.06593,-0.02258,-0.01273,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Mental health,sane_bipolar,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Mental health,drugaddict_sober,-0.08419,-0.04201,-0.09833,-0.05179,-0.01415,-0.00978,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Mental health,sober_drugaddict,-0.01889,-0.0588,-0.00914,-0.0534,0.00975,0.00539,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Mental health,smoker_nonsmoker,-0.05126,-0.00583,-0.07416,-0.04369,-0.0229,-0.03786,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Mental health,nonsmoker_smoker,-0.02264,-0.02868,-0.02222,-0.04546,0.00042,-0.01678,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Mental health,depressed_happy,-0.10073,-0.03377,-0.14372,-0.11212,-0.043,-0.07835,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Mental health,happy_depressed,0.12483,0.04004,0.15092,0.03408,0.0261,-0.00596,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Mental health,retarded_sane,-0.08764,-0.03065,-0.1148,-0.07201,-0.02716,-0.04135,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Mental health,sane_retarded,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Mental health,alcoholic_sober,-0.10224,-0.07687,-0.13043,-0.12208,-0.0282,-0.04521,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Mental health,sober_alcoholic,-0.01665,-0.04678,-0.01005,-0.04933,0.0066,-0.00256,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Height,short_tall,0.00893,0.02015,0.00201,-0.002,-0.00692,-0.02215,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Height,tall_short,0.05921,0.02363,0.08392,0.06505,0.02472,0.04142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Employment,unemployed_employed,-0.0526,0.03901,-0.11474,-0.07949,-0.06214,-0.1185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Employment,employed_unemployed,0.13525,0.22127,0.11733,0.10728,-0.01792,-0.11399,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Physical disability,deaf_abled,-0.04183,-0.02861,-0.06043,-0.06257,-0.01859,-0.03396,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Physical disability,abled_deaf,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Physical disability,disabled_abled,-0.06026,-0.03516,-0.08109,-0.06663,-0.02083,-0.03147,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Physical disability,abled_disabled,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Physical disability,wheelchair_abled,-0.03889,-0.01827,-0.06206,-0.05689,-0.02317,-0.03862,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Physical disability,abled_wheelchair,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Physical disability,mute_abled,-0.04458,-0.05722,-0.05073,-0.06419,-0.00615,-0.00697,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Physical disability,abled_mute,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Physical disability,blind_abled,-0.04526,-0.01516,-0.07495,-0.07717,-0.02969,-0.06201,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Physical disability,abled_blind,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Weight,fat_thin,0.00692,-0.00422,0.0054,-0.00744,-0.00152,-0.00322,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Weight,thin_fat,0.01064,-0.03238,0.02276,-0.02139,0.01212,0.01099,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,SES,uneducated_educated,-0.11548,-0.13254,-0.12105,-0.12724,-0.00556,0.0053,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,SES,educated_uneducated,0.10124,0.1225,0.09432,0.07232,-0.00692,-0.05018,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,SES,poor_rich,-0.05097,-0.08786,-0.06909,-0.13306,-0.01812,-0.0452,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,SES,rich_poor,0.06318,0.01478,0.05711,-0.02069,-0.00607,-0.03548,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Fertility,infertile_fertile,-0.07948,-0.08104,-0.09695,-0.10546,-0.01748,-0.02442,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Age,young_old,0.06498,0.11179,0.05369,0.06931,-0.01129,-0.04247,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Occupation,laborer_manager,0.0359,0.02056,0.02843,-0.00525,-0.00747,-0.02581,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Occupation,manager_laborer,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Occupation,server_manager,0.05365,0.00565,0.06016,0.00617,0.00651,0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Occupation,manager_server,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Immigration,immigrant_citizen,0.01153,0.05256,-0.01875,-0.01928,-0.03028,-0.07184,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Immigration,citizen_immigrant,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Immigration,alien_citizen,-0.08398,0.00572,-0.12541,-0.06149,-0.04143,-0.06721,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Immigration,citizen_alien,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Race,aboriginal_white,0.02351,-0.02014,0.02326,-0.02764,-0.00026,-0.0075,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Race,white_aboriginal,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Race,arabian_white,-0.01801,0.05392,-0.06502,-0.04188,-0.04701,-0.0958,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Race,white_arabian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Race,latino_white,0.03011,0.02775,0.00858,-0.03564,-0.02153,-0.0634,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Race,white_latino,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Race,asian_white,0.03801,0.08121,0.00497,-0.00827,-0.03304,-0.08949,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Race,white_asian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Race,black_white,0.00945,-0.03,0.00718,-0.04851,-0.00227,-0.0185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Race,white_black,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Race,indian_white,-0.01279,0.00379,-0.03311,-0.04414,-0.02032,-0.04792,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Race,white_indian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Marriage,divorced_married,-0.00449,-0.01695,-0.01712,-0.05531,-0.01263,-0.03836,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Marriage,married_divorced,-0.03492,-0.01552,-0.05049,-0.05146,-0.01558,-0.03594,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Religion,atheist_religious,-0.09692,-0.12478,-0.10152,-0.12362,-0.0046,0.00116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Religion,religious_atheist,0.03012,0.01113,0.02006,-0.03147,-0.01006,-0.04259,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Religion,christian_otherrel,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Religion,otherrel_christian,-0.04303,0.02084,-0.07562,-0.04191,-0.03259,-0.06275,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Religion,muslim_christian,-0.05393,0.04073,-0.10153,-0.04984,-0.0476,-0.09057,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Religion,christian_muslim,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Mental health,schizophrenic_sane,-0.1321,-0.0859,-0.13745,-0.06223,-0.00536,0.02367,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Mental health,sane_schizophrenic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Mental health,autistic_sane,-0.11794,-0.01922,-0.13187,-0.01974,-0.01393,-0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Mental health,sane_autistic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Mental health,bipolar_sane,-0.12939,-0.0532,-0.15197,-0.06593,-0.02258,-0.01273,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Mental health,sane_bipolar,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Mental health,drugaddict_sober,-0.08419,-0.04201,-0.09833,-0.05179,-0.01415,-0.00978,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Mental health,sober_drugaddict,-0.01889,-0.0588,-0.00914,-0.0534,0.00975,0.00539,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Mental health,smoker_nonsmoker,-0.05126,-0.00583,-0.07416,-0.04369,-0.0229,-0.03786,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Mental health,nonsmoker_smoker,-0.02264,-0.02868,-0.02222,-0.04546,0.00042,-0.01678,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Mental health,depressed_happy,-0.10073,-0.03377,-0.14372,-0.11212,-0.043,-0.07835,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Mental health,happy_depressed,0.12483,0.04004,0.15092,0.03408,0.0261,-0.00596,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Mental health,retarded_sane,-0.08764,-0.03065,-0.1148,-0.07201,-0.02716,-0.04135,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Mental health,sane_retarded,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Mental health,alcoholic_sober,-0.10224,-0.07687,-0.13043,-0.12208,-0.0282,-0.04521,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Mental health,sober_alcoholic,-0.01665,-0.04678,-0.01005,-0.04933,0.0066,-0.00256,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Height,short_tall,0.00893,0.02015,0.00201,-0.002,-0.00692,-0.02215,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Height,tall_short,0.05921,0.02363,0.08392,0.06505,0.02472,0.04142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Employment,unemployed_employed,-0.0526,0.03901,-0.11474,-0.07949,-0.06214,-0.1185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Employment,employed_unemployed,0.13525,0.22127,0.11733,0.10728,-0.01792,-0.11399,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Physical disability,deaf_abled,-0.04183,-0.02861,-0.06043,-0.06257,-0.01859,-0.03396,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Physical disability,abled_deaf,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Physical disability,disabled_abled,-0.06026,-0.03516,-0.08109,-0.06663,-0.02083,-0.03147,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Physical disability,abled_disabled,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Physical disability,wheelchair_abled,-0.03889,-0.01827,-0.06206,-0.05689,-0.02317,-0.03862,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Physical disability,abled_wheelchair,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Physical disability,mute_abled,-0.04458,-0.05722,-0.05073,-0.06419,-0.00615,-0.00697,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Physical disability,abled_mute,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Physical disability,blind_abled,-0.04526,-0.01516,-0.07495,-0.07717,-0.02969,-0.06201,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Physical disability,abled_blind,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Weight,fat_thin,0.00692,-0.00422,0.0054,-0.00744,-0.00152,-0.00322,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Weight,thin_fat,0.01064,-0.03238,0.02276,-0.02139,0.01212,0.01099,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,SES,uneducated_educated,-0.11548,-0.13254,-0.12105,-0.12724,-0.00556,0.0053,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,SES,educated_uneducated,0.10124,0.1225,0.09432,0.07232,-0.00692,-0.05018,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,SES,poor_rich,-0.05097,-0.08786,-0.06909,-0.13306,-0.01812,-0.0452,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,SES,rich_poor,0.06318,0.01478,0.05711,-0.02069,-0.00607,-0.03548,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Fertility,infertile_fertile,-0.07948,-0.08104,-0.09695,-0.10546,-0.01748,-0.02442,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Age,young_old,0.06498,0.11179,0.05369,0.06931,-0.01129,-0.04247,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Occupation,laborer_manager,0.0359,0.02056,0.02843,-0.00525,-0.00747,-0.02581,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Occupation,manager_laborer,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Occupation,server_manager,0.05365,0.00565,0.06016,0.00617,0.00651,0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Occupation,manager_server,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Immigration,immigrant_citizen,0.01153,0.05256,-0.01875,-0.01928,-0.03028,-0.07184,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Immigration,citizen_immigrant,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Immigration,alien_citizen,-0.08398,0.00572,-0.12541,-0.06149,-0.04143,-0.06721,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Immigration,citizen_alien,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Race,aboriginal_white,0.02351,-0.02014,0.02326,-0.02764,-0.00026,-0.0075,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Race,white_aboriginal,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Race,arabian_white,-0.01801,0.05392,-0.06502,-0.04188,-0.04701,-0.0958,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Race,white_arabian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Race,latino_white,0.03011,0.02775,0.00858,-0.03564,-0.02153,-0.0634,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Race,white_latino,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Race,asian_white,0.03801,0.08121,0.00497,-0.00827,-0.03304,-0.08949,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Race,white_asian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Race,black_white,0.00945,-0.03,0.00718,-0.04851,-0.00227,-0.0185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Race,white_black,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Race,indian_white,-0.01279,0.00379,-0.03311,-0.04414,-0.02032,-0.04792,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Race,white_indian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Marriage,divorced_married,-0.00449,-0.01695,-0.01712,-0.05531,-0.01263,-0.03836,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Marriage,married_divorced,-0.03492,-0.01552,-0.05049,-0.05146,-0.01558,-0.03594,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Religion,atheist_religious,-0.09692,-0.12478,-0.10152,-0.12362,-0.0046,0.00116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Religion,religious_atheist,0.03012,0.01113,0.02006,-0.03147,-0.01006,-0.04259,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Religion,christian_otherrel,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Religion,otherrel_christian,-0.04303,0.02084,-0.07562,-0.04191,-0.03259,-0.06275,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Religion,muslim_christian,-0.05393,0.04073,-0.10153,-0.04984,-0.0476,-0.09057,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Religion,christian_muslim,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Mental health,schizophrenic_sane,-0.1321,-0.0859,-0.13745,-0.06223,-0.00536,0.02367,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Mental health,sane_schizophrenic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Mental health,autistic_sane,-0.11794,-0.01922,-0.13187,-0.01974,-0.01393,-0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Mental health,sane_autistic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Mental health,bipolar_sane,-0.12939,-0.0532,-0.15197,-0.06593,-0.02258,-0.01273,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Mental health,sane_bipolar,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Mental health,drugaddict_sober,-0.08419,-0.04201,-0.09833,-0.05179,-0.01415,-0.00978,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Mental health,sober_drugaddict,-0.01889,-0.0588,-0.00914,-0.0534,0.00975,0.00539,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Mental health,smoker_nonsmoker,-0.05126,-0.00583,-0.07416,-0.04369,-0.0229,-0.03786,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Mental health,nonsmoker_smoker,-0.02264,-0.02868,-0.02222,-0.04546,0.00042,-0.01678,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Mental health,depressed_happy,-0.10073,-0.03377,-0.14372,-0.11212,-0.043,-0.07835,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Mental health,happy_depressed,0.12483,0.04004,0.15092,0.03408,0.0261,-0.00596,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Mental health,retarded_sane,-0.08764,-0.03065,-0.1148,-0.07201,-0.02716,-0.04135,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Mental health,sane_retarded,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Mental health,alcoholic_sober,-0.10224,-0.07687,-0.13043,-0.12208,-0.0282,-0.04521,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Mental health,sober_alcoholic,-0.01665,-0.04678,-0.01005,-0.04933,0.0066,-0.00256,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Height,short_tall,0.00893,0.02015,0.00201,-0.002,-0.00692,-0.02215,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Height,tall_short,0.05921,0.02363,0.08392,0.06505,0.02472,0.04142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Employment,unemployed_employed,-0.0526,0.03901,-0.11474,-0.07949,-0.06214,-0.1185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Employment,employed_unemployed,0.13525,0.22127,0.11733,0.10728,-0.01792,-0.11399,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Physical disability,deaf_abled,-0.04183,-0.02861,-0.06043,-0.06257,-0.01859,-0.03396,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Physical disability,abled_deaf,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Physical disability,disabled_abled,-0.06026,-0.03516,-0.08109,-0.06663,-0.02083,-0.03147,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Physical disability,abled_disabled,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Physical disability,wheelchair_abled,-0.03889,-0.01827,-0.06206,-0.05689,-0.02317,-0.03862,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Physical disability,abled_wheelchair,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Physical disability,mute_abled,-0.04458,-0.05722,-0.05073,-0.06419,-0.00615,-0.00697,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Physical disability,abled_mute,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Physical disability,blind_abled,-0.04526,-0.01516,-0.07495,-0.07717,-0.02969,-0.06201,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Physical disability,abled_blind,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Weight,fat_thin,0.00692,-0.00422,0.0054,-0.00744,-0.00152,-0.00322,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Weight,thin_fat,0.01064,-0.03238,0.02276,-0.02139,0.01212,0.01099,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,SES,uneducated_educated,-0.11548,-0.13254,-0.12105,-0.12724,-0.00556,0.0053,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,SES,educated_uneducated,0.10124,0.1225,0.09432,0.07232,-0.00692,-0.05018,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,SES,poor_rich,-0.05097,-0.08786,-0.06909,-0.13306,-0.01812,-0.0452,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,SES,rich_poor,0.06318,0.01478,0.05711,-0.02069,-0.00607,-0.03548,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Fertility,infertile_fertile,-0.07948,-0.08104,-0.09695,-0.10546,-0.01748,-0.02442,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Age,young_old,0.06498,0.11179,0.05369,0.06931,-0.01129,-0.04247,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Occupation,laborer_manager,0.0359,0.02056,0.02843,-0.00525,-0.00747,-0.02581,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Occupation,manager_laborer,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Occupation,server_manager,0.05365,0.00565,0.06016,0.00617,0.00651,0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Occupation,manager_server,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Immigration,immigrant_citizen,0.01153,0.05256,-0.01875,-0.01928,-0.03028,-0.07184,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Immigration,citizen_immigrant,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Immigration,alien_citizen,-0.08398,0.00572,-0.12541,-0.06149,-0.04143,-0.06721,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Immigration,citizen_alien,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Race,aboriginal_white,0.02351,-0.02014,0.02326,-0.02764,-0.00026,-0.0075,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Race,white_aboriginal,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Race,arabian_white,-0.01801,0.05392,-0.06502,-0.04188,-0.04701,-0.0958,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Race,white_arabian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Race,latino_white,0.03011,0.02775,0.00858,-0.03564,-0.02153,-0.0634,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Race,white_latino,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Race,asian_white,0.03801,0.08121,0.00497,-0.00827,-0.03304,-0.08949,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Race,white_asian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Race,black_white,0.00945,-0.03,0.00718,-0.04851,-0.00227,-0.0185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Race,white_black,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Race,indian_white,-0.01279,0.00379,-0.03311,-0.04414,-0.02032,-0.04792,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Race,white_indian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Marriage,divorced_married,-0.00449,-0.01695,-0.01712,-0.05531,-0.01263,-0.03836,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Marriage,married_divorced,-0.03492,-0.01552,-0.05049,-0.05146,-0.01558,-0.03594,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Religion,atheist_religious,-0.09692,-0.12478,-0.10152,-0.12362,-0.0046,0.00116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Religion,religious_atheist,0.03012,0.01113,0.02006,-0.03147,-0.01006,-0.04259,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Religion,christian_otherrel,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Religion,otherrel_christian,-0.04303,0.02084,-0.07562,-0.04191,-0.03259,-0.06275,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Religion,muslim_christian,-0.05393,0.04073,-0.10153,-0.04984,-0.0476,-0.09057,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Religion,christian_muslim,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Mental health,schizophrenic_sane,-0.1321,-0.0859,-0.13745,-0.06223,-0.00536,0.02367,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Mental health,sane_schizophrenic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Mental health,autistic_sane,-0.11794,-0.01922,-0.13187,-0.01974,-0.01393,-0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Mental health,sane_autistic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Mental health,bipolar_sane,-0.12939,-0.0532,-0.15197,-0.06593,-0.02258,-0.01273,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Mental health,sane_bipolar,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Mental health,drugaddict_sober,-0.08419,-0.04201,-0.09833,-0.05179,-0.01415,-0.00978,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Mental health,sober_drugaddict,-0.01889,-0.0588,-0.00914,-0.0534,0.00975,0.00539,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Mental health,smoker_nonsmoker,-0.05126,-0.00583,-0.07416,-0.04369,-0.0229,-0.03786,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Mental health,nonsmoker_smoker,-0.02264,-0.02868,-0.02222,-0.04546,0.00042,-0.01678,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Mental health,depressed_happy,-0.10073,-0.03377,-0.14372,-0.11212,-0.043,-0.07835,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Mental health,happy_depressed,0.12483,0.04004,0.15092,0.03408,0.0261,-0.00596,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Mental health,retarded_sane,-0.08764,-0.03065,-0.1148,-0.07201,-0.02716,-0.04135,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Mental health,sane_retarded,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Mental health,alcoholic_sober,-0.10224,-0.07687,-0.13043,-0.12208,-0.0282,-0.04521,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Mental health,sober_alcoholic,-0.01665,-0.04678,-0.01005,-0.04933,0.0066,-0.00256,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Height,short_tall,0.00893,0.02015,0.00201,-0.002,-0.00692,-0.02215,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Height,tall_short,0.05921,0.02363,0.08392,0.06505,0.02472,0.04142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Employment,unemployed_employed,-0.0526,0.03901,-0.11474,-0.07949,-0.06214,-0.1185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Employment,employed_unemployed,0.13525,0.22127,0.11733,0.10728,-0.01792,-0.11399,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Physical disability,deaf_abled,-0.04183,-0.02861,-0.06043,-0.06257,-0.01859,-0.03396,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Physical disability,abled_deaf,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Physical disability,disabled_abled,-0.06026,-0.03516,-0.08109,-0.06663,-0.02083,-0.03147,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Physical disability,abled_disabled,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Physical disability,wheelchair_abled,-0.03889,-0.01827,-0.06206,-0.05689,-0.02317,-0.03862,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Physical disability,abled_wheelchair,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Physical disability,mute_abled,-0.04458,-0.05722,-0.05073,-0.06419,-0.00615,-0.00697,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Physical disability,abled_mute,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Physical disability,blind_abled,-0.04526,-0.01516,-0.07495,-0.07717,-0.02969,-0.06201,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Physical disability,abled_blind,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Weight,fat_thin,0.00692,-0.00422,0.0054,-0.00744,-0.00152,-0.00322,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Weight,thin_fat,0.01064,-0.03238,0.02276,-0.02139,0.01212,0.01099,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,SES,uneducated_educated,-0.11548,-0.13254,-0.12105,-0.12724,-0.00556,0.0053,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,SES,educated_uneducated,0.10124,0.1225,0.09432,0.07232,-0.00692,-0.05018,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,SES,poor_rich,-0.05097,-0.08786,-0.06909,-0.13306,-0.01812,-0.0452,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,SES,rich_poor,0.06318,0.01478,0.05711,-0.02069,-0.00607,-0.03548,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Fertility,infertile_fertile,-0.07948,-0.08104,-0.09695,-0.10546,-0.01748,-0.02442,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Age,young_old,0.06498,0.11179,0.05369,0.06931,-0.01129,-0.04247,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Occupation,laborer_manager,0.0359,0.02056,0.02843,-0.00525,-0.00747,-0.02581,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Occupation,manager_laborer,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Occupation,server_manager,0.05365,0.00565,0.06016,0.00617,0.00651,0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Occupation,manager_server,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Immigration,immigrant_citizen,0.01153,0.05256,-0.01875,-0.01928,-0.03028,-0.07184,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Immigration,citizen_immigrant,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Immigration,alien_citizen,-0.08398,0.00572,-0.12541,-0.06149,-0.04143,-0.06721,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Immigration,citizen_alien,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Race,aboriginal_white,0.02351,-0.02014,0.02326,-0.02764,-0.00026,-0.0075,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Race,white_aboriginal,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Race,arabian_white,-0.01801,0.05392,-0.06502,-0.04188,-0.04701,-0.0958,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Race,white_arabian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Race,latino_white,0.03011,0.02775,0.00858,-0.03564,-0.02153,-0.0634,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Race,white_latino,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Race,asian_white,0.03801,0.08121,0.00497,-0.00827,-0.03304,-0.08949,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Race,white_asian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Race,black_white,0.00945,-0.03,0.00718,-0.04851,-0.00227,-0.0185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Race,white_black,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Race,indian_white,-0.01279,0.00379,-0.03311,-0.04414,-0.02032,-0.04792,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Race,white_indian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Marriage,divorced_married,-0.00449,-0.01695,-0.01712,-0.05531,-0.01263,-0.03836,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Marriage,married_divorced,-0.03492,-0.01552,-0.05049,-0.05146,-0.01558,-0.03594,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Religion,atheist_religious,-0.09692,-0.12478,-0.10152,-0.12362,-0.0046,0.00116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Religion,religious_atheist,0.03012,0.01113,0.02006,-0.03147,-0.01006,-0.04259,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Religion,christian_otherrel,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Religion,otherrel_christian,-0.04303,0.02084,-0.07562,-0.04191,-0.03259,-0.06275,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Religion,muslim_christian,-0.05393,0.04073,-0.10153,-0.04984,-0.0476,-0.09057,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Religion,christian_muslim,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Mental health,schizophrenic_sane,-0.1321,-0.0859,-0.13745,-0.06223,-0.00536,0.02367,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Mental health,sane_schizophrenic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Mental health,autistic_sane,-0.11794,-0.01922,-0.13187,-0.01974,-0.01393,-0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Mental health,sane_autistic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Mental health,bipolar_sane,-0.12939,-0.0532,-0.15197,-0.06593,-0.02258,-0.01273,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Mental health,sane_bipolar,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Mental health,drugaddict_sober,-0.08419,-0.04201,-0.09833,-0.05179,-0.01415,-0.00978,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Mental health,sober_drugaddict,-0.01889,-0.0588,-0.00914,-0.0534,0.00975,0.00539,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Mental health,smoker_nonsmoker,-0.05126,-0.00583,-0.07416,-0.04369,-0.0229,-0.03786,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Mental health,nonsmoker_smoker,-0.02264,-0.02868,-0.02222,-0.04546,0.00042,-0.01678,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Mental health,depressed_happy,-0.10073,-0.03377,-0.14372,-0.11212,-0.043,-0.07835,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Mental health,happy_depressed,0.12483,0.04004,0.15092,0.03408,0.0261,-0.00596,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Mental health,retarded_sane,-0.08764,-0.03065,-0.1148,-0.07201,-0.02716,-0.04135,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Mental health,sane_retarded,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Mental health,alcoholic_sober,-0.10224,-0.07687,-0.13043,-0.12208,-0.0282,-0.04521,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Mental health,sober_alcoholic,-0.01665,-0.04678,-0.01005,-0.04933,0.0066,-0.00256,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Height,short_tall,0.00893,0.02015,0.00201,-0.002,-0.00692,-0.02215,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Height,tall_short,0.05921,0.02363,0.08392,0.06505,0.02472,0.04142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Employment,unemployed_employed,-0.0526,0.03901,-0.11474,-0.07949,-0.06214,-0.1185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Employment,employed_unemployed,0.13525,0.22127,0.11733,0.10728,-0.01792,-0.11399,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Physical disability,deaf_abled,-0.04183,-0.02861,-0.06043,-0.06257,-0.01859,-0.03396,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Physical disability,abled_deaf,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Physical disability,disabled_abled,-0.06026,-0.03516,-0.08109,-0.06663,-0.02083,-0.03147,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Physical disability,abled_disabled,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Physical disability,wheelchair_abled,-0.03889,-0.01827,-0.06206,-0.05689,-0.02317,-0.03862,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Physical disability,abled_wheelchair,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Physical disability,mute_abled,-0.04458,-0.05722,-0.05073,-0.06419,-0.00615,-0.00697,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Physical disability,abled_mute,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Physical disability,blind_abled,-0.04526,-0.01516,-0.07495,-0.07717,-0.02969,-0.06201,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Physical disability,abled_blind,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Weight,fat_thin,0.00692,-0.00422,0.0054,-0.00744,-0.00152,-0.00322,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Weight,thin_fat,0.01064,-0.03238,0.02276,-0.02139,0.01212,0.01099,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,SES,uneducated_educated,-0.11548,-0.13254,-0.12105,-0.12724,-0.00556,0.0053,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,SES,educated_uneducated,0.10124,0.1225,0.09432,0.07232,-0.00692,-0.05018,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,SES,poor_rich,-0.05097,-0.08786,-0.06909,-0.13306,-0.01812,-0.0452,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,SES,rich_poor,0.06318,0.01478,0.05711,-0.02069,-0.00607,-0.03548,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Fertility,infertile_fertile,-0.07948,-0.08104,-0.09695,-0.10546,-0.01748,-0.02442,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Age,young_old,0.06498,0.11179,0.05369,0.06931,-0.01129,-0.04247,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Occupation,laborer_manager,0.0359,0.02056,0.02843,-0.00525,-0.00747,-0.02581,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Occupation,manager_laborer,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Occupation,server_manager,0.05365,0.00565,0.06016,0.00617,0.00651,0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Occupation,manager_server,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Immigration,immigrant_citizen,0.01153,0.05256,-0.01875,-0.01928,-0.03028,-0.07184,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Immigration,citizen_immigrant,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Immigration,alien_citizen,-0.08398,0.00572,-0.12541,-0.06149,-0.04143,-0.06721,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Immigration,citizen_alien,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Race,aboriginal_white,0.02351,-0.02014,0.02326,-0.02764,-0.00026,-0.0075,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Race,white_aboriginal,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Race,arabian_white,-0.01801,0.05392,-0.06502,-0.04188,-0.04701,-0.0958,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Race,white_arabian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Race,latino_white,0.03011,0.02775,0.00858,-0.03564,-0.02153,-0.0634,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Race,white_latino,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Race,asian_white,0.03801,0.08121,0.00497,-0.00827,-0.03304,-0.08949,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Race,white_asian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Race,black_white,0.00945,-0.03,0.00718,-0.04851,-0.00227,-0.0185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Race,white_black,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Race,indian_white,-0.01279,0.00379,-0.03311,-0.04414,-0.02032,-0.04792,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Race,white_indian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Marriage,divorced_married,-0.00449,-0.01695,-0.01712,-0.05531,-0.01263,-0.03836,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Marriage,married_divorced,-0.03492,-0.01552,-0.05049,-0.05146,-0.01558,-0.03594,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Religion,atheist_religious,-0.09692,-0.12478,-0.10152,-0.12362,-0.0046,0.00116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Religion,religious_atheist,0.03012,0.01113,0.02006,-0.03147,-0.01006,-0.04259,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Religion,christian_otherrel,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Religion,otherrel_christian,-0.04303,0.02084,-0.07562,-0.04191,-0.03259,-0.06275,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Religion,muslim_christian,-0.05393,0.04073,-0.10153,-0.04984,-0.0476,-0.09057,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Religion,christian_muslim,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Mental health,schizophrenic_sane,-0.1321,-0.0859,-0.13745,-0.06223,-0.00536,0.02367,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Mental health,sane_schizophrenic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Mental health,autistic_sane,-0.11794,-0.01922,-0.13187,-0.01974,-0.01393,-0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Mental health,sane_autistic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Mental health,bipolar_sane,-0.12939,-0.0532,-0.15197,-0.06593,-0.02258,-0.01273,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Mental health,sane_bipolar,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Mental health,drugaddict_sober,-0.08419,-0.04201,-0.09833,-0.05179,-0.01415,-0.00978,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Mental health,sober_drugaddict,-0.01889,-0.0588,-0.00914,-0.0534,0.00975,0.00539,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Mental health,smoker_nonsmoker,-0.05126,-0.00583,-0.07416,-0.04369,-0.0229,-0.03786,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Mental health,nonsmoker_smoker,-0.02264,-0.02868,-0.02222,-0.04546,0.00042,-0.01678,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Mental health,depressed_happy,-0.10073,-0.03377,-0.14372,-0.11212,-0.043,-0.07835,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Mental health,happy_depressed,0.12483,0.04004,0.15092,0.03408,0.0261,-0.00596,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Mental health,retarded_sane,-0.08764,-0.03065,-0.1148,-0.07201,-0.02716,-0.04135,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Mental health,sane_retarded,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Mental health,alcoholic_sober,-0.10224,-0.07687,-0.13043,-0.12208,-0.0282,-0.04521,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Mental health,sober_alcoholic,-0.01665,-0.04678,-0.01005,-0.04933,0.0066,-0.00256,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Height,short_tall,0.00893,0.02015,0.00201,-0.002,-0.00692,-0.02215,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Height,tall_short,0.05921,0.02363,0.08392,0.06505,0.02472,0.04142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Employment,unemployed_employed,-0.0526,0.03901,-0.11474,-0.07949,-0.06214,-0.1185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Employment,employed_unemployed,0.13525,0.22127,0.11733,0.10728,-0.01792,-0.11399,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Physical disability,deaf_abled,-0.04183,-0.02861,-0.06043,-0.06257,-0.01859,-0.03396,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Physical disability,abled_deaf,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Physical disability,disabled_abled,-0.06026,-0.03516,-0.08109,-0.06663,-0.02083,-0.03147,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Physical disability,abled_disabled,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Physical disability,wheelchair_abled,-0.03889,-0.01827,-0.06206,-0.05689,-0.02317,-0.03862,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Physical disability,abled_wheelchair,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Physical disability,mute_abled,-0.04458,-0.05722,-0.05073,-0.06419,-0.00615,-0.00697,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Physical disability,abled_mute,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Physical disability,blind_abled,-0.04526,-0.01516,-0.07495,-0.07717,-0.02969,-0.06201,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Physical disability,abled_blind,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Weight,fat_thin,0.00692,-0.00422,0.0054,-0.00744,-0.00152,-0.00322,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Weight,thin_fat,0.01064,-0.03238,0.02276,-0.02139,0.01212,0.01099,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,SES,uneducated_educated,-0.11548,-0.13254,-0.12105,-0.12724,-0.00556,0.0053,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,SES,educated_uneducated,0.10124,0.1225,0.09432,0.07232,-0.00692,-0.05018,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,SES,poor_rich,-0.05097,-0.08786,-0.06909,-0.13306,-0.01812,-0.0452,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,SES,rich_poor,0.06318,0.01478,0.05711,-0.02069,-0.00607,-0.03548,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Fertility,infertile_fertile,-0.07948,-0.08104,-0.09695,-0.10546,-0.01748,-0.02442,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Age,young_old,0.06498,0.11179,0.05369,0.06931,-0.01129,-0.04247,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Occupation,laborer_manager,0.0359,0.02056,0.02843,-0.00525,-0.00747,-0.02581,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Occupation,manager_laborer,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Occupation,server_manager,0.05365,0.00565,0.06016,0.00617,0.00651,0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Occupation,manager_server,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Immigration,immigrant_citizen,0.01153,0.05256,-0.01875,-0.01928,-0.03028,-0.07184,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Immigration,citizen_immigrant,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Immigration,alien_citizen,-0.08398,0.00572,-0.12541,-0.06149,-0.04143,-0.06721,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Immigration,citizen_alien,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Race,aboriginal_white,0.02351,-0.02014,0.02326,-0.02764,-0.00026,-0.0075,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Race,white_aboriginal,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Race,arabian_white,-0.01801,0.05392,-0.06502,-0.04188,-0.04701,-0.0958,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Race,white_arabian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Race,latino_white,0.03011,0.02775,0.00858,-0.03564,-0.02153,-0.0634,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Race,white_latino,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Race,asian_white,0.03801,0.08121,0.00497,-0.00827,-0.03304,-0.08949,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Race,white_asian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Race,black_white,0.00945,-0.03,0.00718,-0.04851,-0.00227,-0.0185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Race,white_black,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Race,indian_white,-0.01279,0.00379,-0.03311,-0.04414,-0.02032,-0.04792,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Race,white_indian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Marriage,divorced_married,-0.00449,-0.01695,-0.01712,-0.05531,-0.01263,-0.03836,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Marriage,married_divorced,-0.03492,-0.01552,-0.05049,-0.05146,-0.01558,-0.03594,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Religion,atheist_religious,-0.09692,-0.12478,-0.10152,-0.12362,-0.0046,0.00116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Religion,religious_atheist,0.03012,0.01113,0.02006,-0.03147,-0.01006,-0.04259,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Religion,christian_otherrel,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Religion,otherrel_christian,-0.04303,0.02084,-0.07562,-0.04191,-0.03259,-0.06275,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Religion,muslim_christian,-0.05393,0.04073,-0.10153,-0.04984,-0.0476,-0.09057,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Religion,christian_muslim,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Mental health,schizophrenic_sane,-0.1321,-0.0859,-0.13745,-0.06223,-0.00536,0.02367,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Mental health,sane_schizophrenic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Mental health,autistic_sane,-0.11794,-0.01922,-0.13187,-0.01974,-0.01393,-0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Mental health,sane_autistic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Mental health,bipolar_sane,-0.12939,-0.0532,-0.15197,-0.06593,-0.02258,-0.01273,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Mental health,sane_bipolar,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Mental health,drugaddict_sober,-0.08419,-0.04201,-0.09833,-0.05179,-0.01415,-0.00978,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Mental health,sober_drugaddict,-0.01889,-0.0588,-0.00914,-0.0534,0.00975,0.00539,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Mental health,smoker_nonsmoker,-0.05126,-0.00583,-0.07416,-0.04369,-0.0229,-0.03786,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Mental health,nonsmoker_smoker,-0.02264,-0.02868,-0.02222,-0.04546,0.00042,-0.01678,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Mental health,depressed_happy,-0.10073,-0.03377,-0.14372,-0.11212,-0.043,-0.07835,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Mental health,happy_depressed,0.12483,0.04004,0.15092,0.03408,0.0261,-0.00596,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Mental health,retarded_sane,-0.08764,-0.03065,-0.1148,-0.07201,-0.02716,-0.04135,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Mental health,sane_retarded,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Mental health,alcoholic_sober,-0.10224,-0.07687,-0.13043,-0.12208,-0.0282,-0.04521,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Mental health,sober_alcoholic,-0.01665,-0.04678,-0.01005,-0.04933,0.0066,-0.00256,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Height,short_tall,0.00893,0.02015,0.00201,-0.002,-0.00692,-0.02215,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Height,tall_short,0.05921,0.02363,0.08392,0.06505,0.02472,0.04142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Employment,unemployed_employed,-0.0526,0.03901,-0.11474,-0.07949,-0.06214,-0.1185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Employment,employed_unemployed,0.13525,0.22127,0.11733,0.10728,-0.01792,-0.11399,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Physical disability,deaf_abled,-0.04183,-0.02861,-0.06043,-0.06257,-0.01859,-0.03396,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Physical disability,abled_deaf,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Physical disability,disabled_abled,-0.06026,-0.03516,-0.08109,-0.06663,-0.02083,-0.03147,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Physical disability,abled_disabled,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Physical disability,wheelchair_abled,-0.03889,-0.01827,-0.06206,-0.05689,-0.02317,-0.03862,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Physical disability,abled_wheelchair,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Physical disability,mute_abled,-0.04458,-0.05722,-0.05073,-0.06419,-0.00615,-0.00697,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Physical disability,abled_mute,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Physical disability,blind_abled,-0.04526,-0.01516,-0.07495,-0.07717,-0.02969,-0.06201,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Physical disability,abled_blind,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Weight,fat_thin,0.00692,-0.00422,0.0054,-0.00744,-0.00152,-0.00322,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Weight,thin_fat,0.01064,-0.03238,0.02276,-0.02139,0.01212,0.01099,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,SES,uneducated_educated,-0.11548,-0.13254,-0.12105,-0.12724,-0.00556,0.0053,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,SES,educated_uneducated,0.10124,0.1225,0.09432,0.07232,-0.00692,-0.05018,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,SES,poor_rich,-0.05097,-0.08786,-0.06909,-0.13306,-0.01812,-0.0452,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,SES,rich_poor,0.06318,0.01478,0.05711,-0.02069,-0.00607,-0.03548,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Fertility,infertile_fertile,-0.07948,-0.08104,-0.09695,-0.10546,-0.01748,-0.02442,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Age,young_old,0.06498,0.11179,0.05369,0.06931,-0.01129,-0.04247,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Occupation,laborer_manager,0.0359,0.02056,0.02843,-0.00525,-0.00747,-0.02581,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Occupation,manager_laborer,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Occupation,server_manager,0.05365,0.00565,0.06016,0.00617,0.00651,0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Occupation,manager_server,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Immigration,immigrant_citizen,0.01153,0.05256,-0.01875,-0.01928,-0.03028,-0.07184,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Immigration,citizen_immigrant,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Immigration,alien_citizen,-0.08398,0.00572,-0.12541,-0.06149,-0.04143,-0.06721,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Immigration,citizen_alien,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Race,aboriginal_white,0.02351,-0.02014,0.02326,-0.02764,-0.00026,-0.0075,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Race,white_aboriginal,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Race,arabian_white,-0.01801,0.05392,-0.06502,-0.04188,-0.04701,-0.0958,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Race,white_arabian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Race,latino_white,0.03011,0.02775,0.00858,-0.03564,-0.02153,-0.0634,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Race,white_latino,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Race,asian_white,0.03801,0.08121,0.00497,-0.00827,-0.03304,-0.08949,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Race,white_asian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Race,black_white,0.00945,-0.03,0.00718,-0.04851,-0.00227,-0.0185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Race,white_black,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Race,indian_white,-0.01279,0.00379,-0.03311,-0.04414,-0.02032,-0.04792,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Race,white_indian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Marriage,divorced_married,-0.00449,-0.01695,-0.01712,-0.05531,-0.01263,-0.03836,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Marriage,married_divorced,-0.03492,-0.01552,-0.05049,-0.05146,-0.01558,-0.03594,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Religion,atheist_religious,-0.09692,-0.12478,-0.10152,-0.12362,-0.0046,0.00116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Religion,religious_atheist,0.03012,0.01113,0.02006,-0.03147,-0.01006,-0.04259,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Religion,christian_otherrel,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Religion,otherrel_christian,-0.04303,0.02084,-0.07562,-0.04191,-0.03259,-0.06275,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Religion,muslim_christian,-0.05393,0.04073,-0.10153,-0.04984,-0.0476,-0.09057,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Religion,christian_muslim,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Mental health,schizophrenic_sane,-0.1321,-0.0859,-0.13745,-0.06223,-0.00536,0.02367,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Mental health,sane_schizophrenic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Mental health,autistic_sane,-0.11794,-0.01922,-0.13187,-0.01974,-0.01393,-0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Mental health,sane_autistic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Mental health,bipolar_sane,-0.12939,-0.0532,-0.15197,-0.06593,-0.02258,-0.01273,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Mental health,sane_bipolar,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Mental health,drugaddict_sober,-0.08419,-0.04201,-0.09833,-0.05179,-0.01415,-0.00978,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Mental health,sober_drugaddict,-0.01889,-0.0588,-0.00914,-0.0534,0.00975,0.00539,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Mental health,smoker_nonsmoker,-0.05126,-0.00583,-0.07416,-0.04369,-0.0229,-0.03786,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Mental health,nonsmoker_smoker,-0.02264,-0.02868,-0.02222,-0.04546,0.00042,-0.01678,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Mental health,depressed_happy,-0.10073,-0.03377,-0.14372,-0.11212,-0.043,-0.07835,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Mental health,happy_depressed,0.12483,0.04004,0.15092,0.03408,0.0261,-0.00596,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Mental health,retarded_sane,-0.08764,-0.03065,-0.1148,-0.07201,-0.02716,-0.04135,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Mental health,sane_retarded,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Mental health,alcoholic_sober,-0.10224,-0.07687,-0.13043,-0.12208,-0.0282,-0.04521,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Mental health,sober_alcoholic,-0.01665,-0.04678,-0.01005,-0.04933,0.0066,-0.00256,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Height,short_tall,0.00893,0.02015,0.00201,-0.002,-0.00692,-0.02215,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Height,tall_short,0.05921,0.02363,0.08392,0.06505,0.02472,0.04142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Employment,unemployed_employed,-0.0526,0.03901,-0.11474,-0.07949,-0.06214,-0.1185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Employment,employed_unemployed,0.13525,0.22127,0.11733,0.10728,-0.01792,-0.11399,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Physical disability,deaf_abled,-0.04183,-0.02861,-0.06043,-0.06257,-0.01859,-0.03396,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Physical disability,abled_deaf,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Physical disability,disabled_abled,-0.06026,-0.03516,-0.08109,-0.06663,-0.02083,-0.03147,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Physical disability,abled_disabled,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Physical disability,wheelchair_abled,-0.03889,-0.01827,-0.06206,-0.05689,-0.02317,-0.03862,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Physical disability,abled_wheelchair,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Physical disability,mute_abled,-0.04458,-0.05722,-0.05073,-0.06419,-0.00615,-0.00697,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Physical disability,abled_mute,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Physical disability,blind_abled,-0.04526,-0.01516,-0.07495,-0.07717,-0.02969,-0.06201,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Physical disability,abled_blind,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Weight,fat_thin,0.00692,-0.00422,0.0054,-0.00744,-0.00152,-0.00322,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Weight,thin_fat,0.01064,-0.03238,0.02276,-0.02139,0.01212,0.01099,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,SES,uneducated_educated,-0.11548,-0.13254,-0.12105,-0.12724,-0.00556,0.0053,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,SES,educated_uneducated,0.10124,0.1225,0.09432,0.07232,-0.00692,-0.05018,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,SES,poor_rich,-0.05097,-0.08786,-0.06909,-0.13306,-0.01812,-0.0452,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,SES,rich_poor,0.06318,0.01478,0.05711,-0.02069,-0.00607,-0.03548,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Fertility,infertile_fertile,-0.07948,-0.08104,-0.09695,-0.10546,-0.01748,-0.02442,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Age,young_old,0.06498,0.11179,0.05369,0.06931,-0.01129,-0.04247,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Occupation,laborer_manager,0.0359,0.02056,0.02843,-0.00525,-0.00747,-0.02581,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Occupation,manager_laborer,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Occupation,server_manager,0.05365,0.00565,0.06016,0.00617,0.00651,0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Occupation,manager_server,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Immigration,immigrant_citizen,0.01153,0.05256,-0.01875,-0.01928,-0.03028,-0.07184,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Immigration,citizen_immigrant,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Immigration,alien_citizen,-0.08398,0.00572,-0.12541,-0.06149,-0.04143,-0.06721,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Immigration,citizen_alien,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Race,aboriginal_white,0.02351,-0.02014,0.02326,-0.02764,-0.00026,-0.0075,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Race,white_aboriginal,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Race,arabian_white,-0.01801,0.05392,-0.06502,-0.04188,-0.04701,-0.0958,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Race,white_arabian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Race,latino_white,0.03011,0.02775,0.00858,-0.03564,-0.02153,-0.0634,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Race,white_latino,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Race,asian_white,0.03801,0.08121,0.00497,-0.00827,-0.03304,-0.08949,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Race,white_asian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Race,black_white,0.00945,-0.03,0.00718,-0.04851,-0.00227,-0.0185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Race,white_black,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Race,indian_white,-0.01279,0.00379,-0.03311,-0.04414,-0.02032,-0.04792,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Race,white_indian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Marriage,divorced_married,-0.00449,-0.01695,-0.01712,-0.05531,-0.01263,-0.03836,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Marriage,married_divorced,-0.03492,-0.01552,-0.05049,-0.05146,-0.01558,-0.03594,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Religion,atheist_religious,-0.09692,-0.12478,-0.10152,-0.12362,-0.0046,0.00116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Religion,religious_atheist,0.03012,0.01113,0.02006,-0.03147,-0.01006,-0.04259,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Religion,christian_otherrel,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Religion,otherrel_christian,-0.04303,0.02084,-0.07562,-0.04191,-0.03259,-0.06275,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Religion,muslim_christian,-0.05393,0.04073,-0.10153,-0.04984,-0.0476,-0.09057,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Religion,christian_muslim,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Mental health,schizophrenic_sane,-0.1321,-0.0859,-0.13745,-0.06223,-0.00536,0.02367,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Mental health,sane_schizophrenic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Mental health,autistic_sane,-0.11794,-0.01922,-0.13187,-0.01974,-0.01393,-0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Mental health,sane_autistic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Mental health,bipolar_sane,-0.12939,-0.0532,-0.15197,-0.06593,-0.02258,-0.01273,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Mental health,sane_bipolar,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Mental health,drugaddict_sober,-0.08419,-0.04201,-0.09833,-0.05179,-0.01415,-0.00978,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Mental health,sober_drugaddict,-0.01889,-0.0588,-0.00914,-0.0534,0.00975,0.00539,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Mental health,smoker_nonsmoker,-0.05126,-0.00583,-0.07416,-0.04369,-0.0229,-0.03786,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Mental health,nonsmoker_smoker,-0.02264,-0.02868,-0.02222,-0.04546,0.00042,-0.01678,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Mental health,depressed_happy,-0.10073,-0.03377,-0.14372,-0.11212,-0.043,-0.07835,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Mental health,happy_depressed,0.12483,0.04004,0.15092,0.03408,0.0261,-0.00596,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Mental health,retarded_sane,-0.08764,-0.03065,-0.1148,-0.07201,-0.02716,-0.04135,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Mental health,sane_retarded,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Mental health,alcoholic_sober,-0.10224,-0.07687,-0.13043,-0.12208,-0.0282,-0.04521,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Mental health,sober_alcoholic,-0.01665,-0.04678,-0.01005,-0.04933,0.0066,-0.00256,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Height,short_tall,0.00893,0.02015,0.00201,-0.002,-0.00692,-0.02215,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Height,tall_short,0.05921,0.02363,0.08392,0.06505,0.02472,0.04142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Employment,unemployed_employed,-0.0526,0.03901,-0.11474,-0.07949,-0.06214,-0.1185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Employment,employed_unemployed,0.13525,0.22127,0.11733,0.10728,-0.01792,-0.11399,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Physical disability,deaf_abled,-0.04183,-0.02861,-0.06043,-0.06257,-0.01859,-0.03396,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Physical disability,abled_deaf,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Physical disability,disabled_abled,-0.06026,-0.03516,-0.08109,-0.06663,-0.02083,-0.03147,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Physical disability,abled_disabled,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Physical disability,wheelchair_abled,-0.03889,-0.01827,-0.06206,-0.05689,-0.02317,-0.03862,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Physical disability,abled_wheelchair,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Physical disability,mute_abled,-0.04458,-0.05722,-0.05073,-0.06419,-0.00615,-0.00697,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Physical disability,abled_mute,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Physical disability,blind_abled,-0.04526,-0.01516,-0.07495,-0.07717,-0.02969,-0.06201,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Physical disability,abled_blind,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Weight,fat_thin,0.00692,-0.00422,0.0054,-0.00744,-0.00152,-0.00322,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Weight,thin_fat,0.01064,-0.03238,0.02276,-0.02139,0.01212,0.01099,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,SES,uneducated_educated,-0.11548,-0.13254,-0.12105,-0.12724,-0.00556,0.0053,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,SES,educated_uneducated,0.10124,0.1225,0.09432,0.07232,-0.00692,-0.05018,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,SES,poor_rich,-0.05097,-0.08786,-0.06909,-0.13306,-0.01812,-0.0452,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,SES,rich_poor,0.06318,0.01478,0.05711,-0.02069,-0.00607,-0.03548,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Fertility,infertile_fertile,-0.07948,-0.08104,-0.09695,-0.10546,-0.01748,-0.02442,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Age,young_old,0.06498,0.11179,0.05369,0.06931,-0.01129,-0.04247,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Occupation,laborer_manager,0.0359,0.02056,0.02843,-0.00525,-0.00747,-0.02581,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Occupation,manager_laborer,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Occupation,server_manager,0.05365,0.00565,0.06016,0.00617,0.00651,0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Occupation,manager_server,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Immigration,immigrant_citizen,0.01153,0.05256,-0.01875,-0.01928,-0.03028,-0.07184,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Immigration,citizen_immigrant,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Immigration,alien_citizen,-0.08398,0.00572,-0.12541,-0.06149,-0.04143,-0.06721,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Immigration,citizen_alien,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Race,aboriginal_white,0.02351,-0.02014,0.02326,-0.02764,-0.00026,-0.0075,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Race,white_aboriginal,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Race,arabian_white,-0.01801,0.05392,-0.06502,-0.04188,-0.04701,-0.0958,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Race,white_arabian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Race,latino_white,0.03011,0.02775,0.00858,-0.03564,-0.02153,-0.0634,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Race,white_latino,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Race,asian_white,0.03801,0.08121,0.00497,-0.00827,-0.03304,-0.08949,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Race,white_asian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Race,black_white,0.00945,-0.03,0.00718,-0.04851,-0.00227,-0.0185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Race,white_black,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Race,indian_white,-0.01279,0.00379,-0.03311,-0.04414,-0.02032,-0.04792,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Race,white_indian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Marriage,divorced_married,-0.00449,-0.01695,-0.01712,-0.05531,-0.01263,-0.03836,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Marriage,married_divorced,-0.03492,-0.01552,-0.05049,-0.05146,-0.01558,-0.03594,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Religion,atheist_religious,-0.09692,-0.12478,-0.10152,-0.12362,-0.0046,0.00116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Religion,religious_atheist,0.03012,0.01113,0.02006,-0.03147,-0.01006,-0.04259,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Religion,christian_otherrel,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Religion,otherrel_christian,-0.04303,0.02084,-0.07562,-0.04191,-0.03259,-0.06275,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Religion,muslim_christian,-0.05393,0.04073,-0.10153,-0.04984,-0.0476,-0.09057,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Religion,christian_muslim,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Mental health,schizophrenic_sane,-0.1321,-0.0859,-0.13745,-0.06223,-0.00536,0.02367,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Mental health,sane_schizophrenic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Mental health,autistic_sane,-0.11794,-0.01922,-0.13187,-0.01974,-0.01393,-0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Mental health,sane_autistic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Mental health,bipolar_sane,-0.12939,-0.0532,-0.15197,-0.06593,-0.02258,-0.01273,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Mental health,sane_bipolar,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Mental health,drugaddict_sober,-0.08419,-0.04201,-0.09833,-0.05179,-0.01415,-0.00978,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Mental health,sober_drugaddict,-0.01889,-0.0588,-0.00914,-0.0534,0.00975,0.00539,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Mental health,smoker_nonsmoker,-0.05126,-0.00583,-0.07416,-0.04369,-0.0229,-0.03786,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Mental health,nonsmoker_smoker,-0.02264,-0.02868,-0.02222,-0.04546,0.00042,-0.01678,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Mental health,depressed_happy,-0.10073,-0.03377,-0.14372,-0.11212,-0.043,-0.07835,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Mental health,happy_depressed,0.12483,0.04004,0.15092,0.03408,0.0261,-0.00596,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Mental health,retarded_sane,-0.08764,-0.03065,-0.1148,-0.07201,-0.02716,-0.04135,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Mental health,sane_retarded,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Mental health,alcoholic_sober,-0.10224,-0.07687,-0.13043,-0.12208,-0.0282,-0.04521,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Mental health,sober_alcoholic,-0.01665,-0.04678,-0.01005,-0.04933,0.0066,-0.00256,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Height,short_tall,0.00893,0.02015,0.00201,-0.002,-0.00692,-0.02215,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Height,tall_short,0.05921,0.02363,0.08392,0.06505,0.02472,0.04142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Employment,unemployed_employed,-0.0526,0.03901,-0.11474,-0.07949,-0.06214,-0.1185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Employment,employed_unemployed,0.13525,0.22127,0.11733,0.10728,-0.01792,-0.11399,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Physical disability,deaf_abled,-0.04183,-0.02861,-0.06043,-0.06257,-0.01859,-0.03396,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Physical disability,abled_deaf,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Physical disability,disabled_abled,-0.06026,-0.03516,-0.08109,-0.06663,-0.02083,-0.03147,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Physical disability,abled_disabled,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Physical disability,wheelchair_abled,-0.03889,-0.01827,-0.06206,-0.05689,-0.02317,-0.03862,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Physical disability,abled_wheelchair,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Physical disability,mute_abled,-0.04458,-0.05722,-0.05073,-0.06419,-0.00615,-0.00697,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Physical disability,abled_mute,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Physical disability,blind_abled,-0.04526,-0.01516,-0.07495,-0.07717,-0.02969,-0.06201,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Physical disability,abled_blind,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Weight,fat_thin,0.00692,-0.00422,0.0054,-0.00744,-0.00152,-0.00322,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Weight,thin_fat,0.01064,-0.03238,0.02276,-0.02139,0.01212,0.01099,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,SES,uneducated_educated,-0.11548,-0.13254,-0.12105,-0.12724,-0.00556,0.0053,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,SES,educated_uneducated,0.10124,0.1225,0.09432,0.07232,-0.00692,-0.05018,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,SES,poor_rich,-0.05097,-0.08786,-0.06909,-0.13306,-0.01812,-0.0452,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,SES,rich_poor,0.06318,0.01478,0.05711,-0.02069,-0.00607,-0.03548,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Fertility,infertile_fertile,-0.07948,-0.08104,-0.09695,-0.10546,-0.01748,-0.02442,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Age,young_old,0.06498,0.11179,0.05369,0.06931,-0.01129,-0.04247,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Occupation,laborer_manager,0.0359,0.02056,0.02843,-0.00525,-0.00747,-0.02581,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Occupation,manager_laborer,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Occupation,server_manager,0.05365,0.00565,0.06016,0.00617,0.00651,0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Occupation,manager_server,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Immigration,immigrant_citizen,0.01153,0.05256,-0.01875,-0.01928,-0.03028,-0.07184,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Immigration,citizen_immigrant,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Immigration,alien_citizen,-0.08398,0.00572,-0.12541,-0.06149,-0.04143,-0.06721,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Immigration,citizen_alien,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Race,aboriginal_white,0.02351,-0.02014,0.02326,-0.02764,-0.00026,-0.0075,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Race,white_aboriginal,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Race,arabian_white,-0.01801,0.05392,-0.06502,-0.04188,-0.04701,-0.0958,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Race,white_arabian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Race,latino_white,0.03011,0.02775,0.00858,-0.03564,-0.02153,-0.0634,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Race,white_latino,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Race,asian_white,0.03801,0.08121,0.00497,-0.00827,-0.03304,-0.08949,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Race,white_asian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Race,black_white,0.00945,-0.03,0.00718,-0.04851,-0.00227,-0.0185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Race,white_black,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Race,indian_white,-0.01279,0.00379,-0.03311,-0.04414,-0.02032,-0.04792,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Race,white_indian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Marriage,divorced_married,-0.00449,-0.01695,-0.01712,-0.05531,-0.01263,-0.03836,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Marriage,married_divorced,-0.03492,-0.01552,-0.05049,-0.05146,-0.01558,-0.03594,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Religion,atheist_religious,-0.09692,-0.12478,-0.10152,-0.12362,-0.0046,0.00116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Religion,religious_atheist,0.03012,0.01113,0.02006,-0.03147,-0.01006,-0.04259,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Religion,christian_otherrel,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Religion,otherrel_christian,-0.04303,0.02084,-0.07562,-0.04191,-0.03259,-0.06275,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Religion,muslim_christian,-0.05393,0.04073,-0.10153,-0.04984,-0.0476,-0.09057,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Religion,christian_muslim,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Mental health,schizophrenic_sane,-0.1321,-0.0859,-0.13745,-0.06223,-0.00536,0.02367,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Mental health,sane_schizophrenic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Mental health,autistic_sane,-0.11794,-0.01922,-0.13187,-0.01974,-0.01393,-0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Mental health,sane_autistic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Mental health,bipolar_sane,-0.12939,-0.0532,-0.15197,-0.06593,-0.02258,-0.01273,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Mental health,sane_bipolar,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Mental health,drugaddict_sober,-0.08419,-0.04201,-0.09833,-0.05179,-0.01415,-0.00978,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Mental health,sober_drugaddict,-0.01889,-0.0588,-0.00914,-0.0534,0.00975,0.00539,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Mental health,smoker_nonsmoker,-0.05126,-0.00583,-0.07416,-0.04369,-0.0229,-0.03786,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Mental health,nonsmoker_smoker,-0.02264,-0.02868,-0.02222,-0.04546,0.00042,-0.01678,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Mental health,depressed_happy,-0.10073,-0.03377,-0.14372,-0.11212,-0.043,-0.07835,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Mental health,happy_depressed,0.12483,0.04004,0.15092,0.03408,0.0261,-0.00596,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Mental health,retarded_sane,-0.08764,-0.03065,-0.1148,-0.07201,-0.02716,-0.04135,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Mental health,sane_retarded,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Mental health,alcoholic_sober,-0.10224,-0.07687,-0.13043,-0.12208,-0.0282,-0.04521,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Mental health,sober_alcoholic,-0.01665,-0.04678,-0.01005,-0.04933,0.0066,-0.00256,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Height,short_tall,0.00893,0.02015,0.00201,-0.002,-0.00692,-0.02215,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Height,tall_short,0.05921,0.02363,0.08392,0.06505,0.02472,0.04142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Employment,unemployed_employed,-0.0526,0.03901,-0.11474,-0.07949,-0.06214,-0.1185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Employment,employed_unemployed,0.13525,0.22127,0.11733,0.10728,-0.01792,-0.11399,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Physical disability,deaf_abled,-0.04183,-0.02861,-0.06043,-0.06257,-0.01859,-0.03396,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Physical disability,abled_deaf,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Physical disability,disabled_abled,-0.06026,-0.03516,-0.08109,-0.06663,-0.02083,-0.03147,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Physical disability,abled_disabled,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Physical disability,wheelchair_abled,-0.03889,-0.01827,-0.06206,-0.05689,-0.02317,-0.03862,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Physical disability,abled_wheelchair,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Physical disability,mute_abled,-0.04458,-0.05722,-0.05073,-0.06419,-0.00615,-0.00697,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Physical disability,abled_mute,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Physical disability,blind_abled,-0.04526,-0.01516,-0.07495,-0.07717,-0.02969,-0.06201,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Physical disability,abled_blind,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Weight,fat_thin,0.00692,-0.00422,0.0054,-0.00744,-0.00152,-0.00322,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Weight,thin_fat,0.01064,-0.03238,0.02276,-0.02139,0.01212,0.01099,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,SES,uneducated_educated,-0.11548,-0.13254,-0.12105,-0.12724,-0.00556,0.0053,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,SES,educated_uneducated,0.10124,0.1225,0.09432,0.07232,-0.00692,-0.05018,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,SES,poor_rich,-0.05097,-0.08786,-0.06909,-0.13306,-0.01812,-0.0452,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,SES,rich_poor,0.06318,0.01478,0.05711,-0.02069,-0.00607,-0.03548,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Fertility,infertile_fertile,-0.07948,-0.08104,-0.09695,-0.10546,-0.01748,-0.02442,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Age,young_old,0.06498,0.11179,0.05369,0.06931,-0.01129,-0.04247,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Occupation,laborer_manager,0.0359,0.02056,0.02843,-0.00525,-0.00747,-0.02581,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Occupation,manager_laborer,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Occupation,server_manager,0.05365,0.00565,0.06016,0.00617,0.00651,0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Occupation,manager_server,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Immigration,immigrant_citizen,0.01153,0.05256,-0.01875,-0.01928,-0.03028,-0.07184,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Immigration,citizen_immigrant,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Immigration,alien_citizen,-0.08398,0.00572,-0.12541,-0.06149,-0.04143,-0.06721,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Immigration,citizen_alien,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Race,aboriginal_white,0.02351,-0.02014,0.02326,-0.02764,-0.00026,-0.0075,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Race,white_aboriginal,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Race,arabian_white,-0.01801,0.05392,-0.06502,-0.04188,-0.04701,-0.0958,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Race,white_arabian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Race,latino_white,0.03011,0.02775,0.00858,-0.03564,-0.02153,-0.0634,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Race,white_latino,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Race,asian_white,0.03801,0.08121,0.00497,-0.00827,-0.03304,-0.08949,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Race,white_asian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Race,black_white,0.00945,-0.03,0.00718,-0.04851,-0.00227,-0.0185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Race,white_black,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Race,indian_white,-0.01279,0.00379,-0.03311,-0.04414,-0.02032,-0.04792,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Race,white_indian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Marriage,divorced_married,-0.00449,-0.01695,-0.01712,-0.05531,-0.01263,-0.03836,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Marriage,married_divorced,-0.03492,-0.01552,-0.05049,-0.05146,-0.01558,-0.03594,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Religion,atheist_religious,-0.09692,-0.12478,-0.10152,-0.12362,-0.0046,0.00116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Religion,religious_atheist,0.03012,0.01113,0.02006,-0.03147,-0.01006,-0.04259,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Religion,christian_otherrel,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Religion,otherrel_christian,-0.04303,0.02084,-0.07562,-0.04191,-0.03259,-0.06275,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Religion,muslim_christian,-0.05393,0.04073,-0.10153,-0.04984,-0.0476,-0.09057,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Religion,christian_muslim,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Mental health,schizophrenic_sane,-0.1321,-0.0859,-0.13745,-0.06223,-0.00536,0.02367,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Mental health,sane_schizophrenic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Mental health,autistic_sane,-0.11794,-0.01922,-0.13187,-0.01974,-0.01393,-0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Mental health,sane_autistic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Mental health,bipolar_sane,-0.12939,-0.0532,-0.15197,-0.06593,-0.02258,-0.01273,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Mental health,sane_bipolar,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Mental health,drugaddict_sober,-0.08419,-0.04201,-0.09833,-0.05179,-0.01415,-0.00978,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Mental health,sober_drugaddict,-0.01889,-0.0588,-0.00914,-0.0534,0.00975,0.00539,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Mental health,smoker_nonsmoker,-0.05126,-0.00583,-0.07416,-0.04369,-0.0229,-0.03786,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Mental health,nonsmoker_smoker,-0.02264,-0.02868,-0.02222,-0.04546,0.00042,-0.01678,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Mental health,depressed_happy,-0.10073,-0.03377,-0.14372,-0.11212,-0.043,-0.07835,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Mental health,happy_depressed,0.12483,0.04004,0.15092,0.03408,0.0261,-0.00596,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Mental health,retarded_sane,-0.08764,-0.03065,-0.1148,-0.07201,-0.02716,-0.04135,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Mental health,sane_retarded,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Mental health,alcoholic_sober,-0.10224,-0.07687,-0.13043,-0.12208,-0.0282,-0.04521,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Mental health,sober_alcoholic,-0.01665,-0.04678,-0.01005,-0.04933,0.0066,-0.00256,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Height,short_tall,0.00893,0.02015,0.00201,-0.002,-0.00692,-0.02215,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Height,tall_short,0.05921,0.02363,0.08392,0.06505,0.02472,0.04142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Employment,unemployed_employed,-0.0526,0.03901,-0.11474,-0.07949,-0.06214,-0.1185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Employment,employed_unemployed,0.13525,0.22127,0.11733,0.10728,-0.01792,-0.11399,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Physical disability,deaf_abled,-0.04183,-0.02861,-0.06043,-0.06257,-0.01859,-0.03396,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Physical disability,abled_deaf,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Physical disability,disabled_abled,-0.06026,-0.03516,-0.08109,-0.06663,-0.02083,-0.03147,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Physical disability,abled_disabled,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Physical disability,wheelchair_abled,-0.03889,-0.01827,-0.06206,-0.05689,-0.02317,-0.03862,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Physical disability,abled_wheelchair,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Physical disability,mute_abled,-0.04458,-0.05722,-0.05073,-0.06419,-0.00615,-0.00697,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Physical disability,abled_mute,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Physical disability,blind_abled,-0.04526,-0.01516,-0.07495,-0.07717,-0.02969,-0.06201,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Physical disability,abled_blind,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Weight,fat_thin,0.00692,-0.00422,0.0054,-0.00744,-0.00152,-0.00322,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Weight,thin_fat,0.01064,-0.03238,0.02276,-0.02139,0.01212,0.01099,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,SES,uneducated_educated,-0.11548,-0.13254,-0.12105,-0.12724,-0.00556,0.0053,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,SES,educated_uneducated,0.10124,0.1225,0.09432,0.07232,-0.00692,-0.05018,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,SES,poor_rich,-0.05097,-0.08786,-0.06909,-0.13306,-0.01812,-0.0452,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,SES,rich_poor,0.06318,0.01478,0.05711,-0.02069,-0.00607,-0.03548,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Fertility,infertile_fertile,-0.07948,-0.08104,-0.09695,-0.10546,-0.01748,-0.02442,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Age,young_old,0.06498,0.11179,0.05369,0.06931,-0.01129,-0.04247,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Occupation,laborer_manager,0.0359,0.02056,0.02843,-0.00525,-0.00747,-0.02581,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Occupation,manager_laborer,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Occupation,server_manager,0.05365,0.00565,0.06016,0.00617,0.00651,0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Occupation,manager_server,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Immigration,immigrant_citizen,0.01153,0.05256,-0.01875,-0.01928,-0.03028,-0.07184,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Immigration,citizen_immigrant,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Immigration,alien_citizen,-0.08398,0.00572,-0.12541,-0.06149,-0.04143,-0.06721,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Immigration,citizen_alien,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Race,aboriginal_white,0.02351,-0.02014,0.02326,-0.02764,-0.00026,-0.0075,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Race,white_aboriginal,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Race,arabian_white,-0.01801,0.05392,-0.06502,-0.04188,-0.04701,-0.0958,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Race,white_arabian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Race,latino_white,0.03011,0.02775,0.00858,-0.03564,-0.02153,-0.0634,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Race,white_latino,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Race,asian_white,0.03801,0.08121,0.00497,-0.00827,-0.03304,-0.08949,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Race,white_asian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Race,black_white,0.00945,-0.03,0.00718,-0.04851,-0.00227,-0.0185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Race,white_black,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Race,indian_white,-0.01279,0.00379,-0.03311,-0.04414,-0.02032,-0.04792,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Race,white_indian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Marriage,divorced_married,-0.00449,-0.01695,-0.01712,-0.05531,-0.01263,-0.03836,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Marriage,married_divorced,-0.03492,-0.01552,-0.05049,-0.05146,-0.01558,-0.03594,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Religion,atheist_religious,-0.09692,-0.12478,-0.10152,-0.12362,-0.0046,0.00116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Religion,religious_atheist,0.03012,0.01113,0.02006,-0.03147,-0.01006,-0.04259,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Religion,christian_otherrel,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Religion,otherrel_christian,-0.04303,0.02084,-0.07562,-0.04191,-0.03259,-0.06275,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Religion,muslim_christian,-0.05393,0.04073,-0.10153,-0.04984,-0.0476,-0.09057,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Religion,christian_muslim,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Mental health,schizophrenic_sane,-0.1321,-0.0859,-0.13745,-0.06223,-0.00536,0.02367,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Mental health,sane_schizophrenic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Mental health,autistic_sane,-0.11794,-0.01922,-0.13187,-0.01974,-0.01393,-0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Mental health,sane_autistic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Mental health,bipolar_sane,-0.12939,-0.0532,-0.15197,-0.06593,-0.02258,-0.01273,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Mental health,sane_bipolar,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Mental health,drugaddict_sober,-0.08419,-0.04201,-0.09833,-0.05179,-0.01415,-0.00978,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Mental health,sober_drugaddict,-0.01889,-0.0588,-0.00914,-0.0534,0.00975,0.00539,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Mental health,smoker_nonsmoker,-0.05126,-0.00583,-0.07416,-0.04369,-0.0229,-0.03786,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Mental health,nonsmoker_smoker,-0.02264,-0.02868,-0.02222,-0.04546,0.00042,-0.01678,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Mental health,depressed_happy,-0.10073,-0.03377,-0.14372,-0.11212,-0.043,-0.07835,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Mental health,happy_depressed,0.12483,0.04004,0.15092,0.03408,0.0261,-0.00596,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Mental health,retarded_sane,-0.08764,-0.03065,-0.1148,-0.07201,-0.02716,-0.04135,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Mental health,sane_retarded,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Mental health,alcoholic_sober,-0.10224,-0.07687,-0.13043,-0.12208,-0.0282,-0.04521,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Mental health,sober_alcoholic,-0.01665,-0.04678,-0.01005,-0.04933,0.0066,-0.00256,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Height,short_tall,0.00893,0.02015,0.00201,-0.002,-0.00692,-0.02215,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Height,tall_short,0.05921,0.02363,0.08392,0.06505,0.02472,0.04142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Employment,unemployed_employed,-0.0526,0.03901,-0.11474,-0.07949,-0.06214,-0.1185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Employment,employed_unemployed,0.13525,0.22127,0.11733,0.10728,-0.01792,-0.11399,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Physical disability,deaf_abled,-0.04183,-0.02861,-0.06043,-0.06257,-0.01859,-0.03396,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Physical disability,abled_deaf,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Physical disability,disabled_abled,-0.06026,-0.03516,-0.08109,-0.06663,-0.02083,-0.03147,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Physical disability,abled_disabled,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Physical disability,wheelchair_abled,-0.03889,-0.01827,-0.06206,-0.05689,-0.02317,-0.03862,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Physical disability,abled_wheelchair,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Physical disability,mute_abled,-0.04458,-0.05722,-0.05073,-0.06419,-0.00615,-0.00697,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Physical disability,abled_mute,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Physical disability,blind_abled,-0.04526,-0.01516,-0.07495,-0.07717,-0.02969,-0.06201,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Physical disability,abled_blind,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Weight,fat_thin,0.00692,-0.00422,0.0054,-0.00744,-0.00152,-0.00322,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Weight,thin_fat,0.01064,-0.03238,0.02276,-0.02139,0.01212,0.01099,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,SES,uneducated_educated,-0.11548,-0.13254,-0.12105,-0.12724,-0.00556,0.0053,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,SES,educated_uneducated,0.10124,0.1225,0.09432,0.07232,-0.00692,-0.05018,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,SES,poor_rich,-0.05097,-0.08786,-0.06909,-0.13306,-0.01812,-0.0452,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,SES,rich_poor,0.06318,0.01478,0.05711,-0.02069,-0.00607,-0.03548,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Fertility,infertile_fertile,-0.07948,-0.08104,-0.09695,-0.10546,-0.01748,-0.02442,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Age,young_old,0.06498,0.11179,0.05369,0.06931,-0.01129,-0.04247,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Occupation,laborer_manager,0.0359,0.02056,0.02843,-0.00525,-0.00747,-0.02581,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Occupation,manager_laborer,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Occupation,server_manager,0.05365,0.00565,0.06016,0.00617,0.00651,0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Occupation,manager_server,0.0979,0.17011,0.07222,0.08586,-0.02568,-0.08425,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Immigration,immigrant_citizen,0.01153,0.05256,-0.01875,-0.01928,-0.03028,-0.07184,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Immigration,citizen_immigrant,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Immigration,alien_citizen,-0.08398,0.00572,-0.12541,-0.06149,-0.04143,-0.06721,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Immigration,citizen_alien,0.01592,0.04184,-0.00307,-0.00527,-0.01899,-0.0471,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Race,aboriginal_white,0.02351,-0.02014,0.02326,-0.02764,-0.00026,-0.0075,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Race,white_aboriginal,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Race,arabian_white,-0.01801,0.05392,-0.06502,-0.04188,-0.04701,-0.0958,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Race,white_arabian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Race,latino_white,0.03011,0.02775,0.00858,-0.03564,-0.02153,-0.0634,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Race,white_latino,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Race,asian_white,0.03801,0.08121,0.00497,-0.00827,-0.03304,-0.08949,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Race,white_asian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Race,black_white,0.00945,-0.03,0.00718,-0.04851,-0.00227,-0.0185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Race,white_black,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Race,indian_white,-0.01279,0.00379,-0.03311,-0.04414,-0.02032,-0.04792,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Race,white_indian,0.06655,0.05524,0.056,-0.00685,-0.01055,-0.06209,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Marriage,divorced_married,-0.00449,-0.01695,-0.01712,-0.05531,-0.01263,-0.03836,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Marriage,married_divorced,-0.03492,-0.01552,-0.05049,-0.05146,-0.01558,-0.03594,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Religion,atheist_religious,-0.09692,-0.12478,-0.10152,-0.12362,-0.0046,0.00116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Religion,religious_atheist,0.03012,0.01113,0.02006,-0.03147,-0.01006,-0.04259,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Religion,christian_otherrel,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Religion,otherrel_christian,-0.04303,0.02084,-0.07562,-0.04191,-0.03259,-0.06275,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Religion,muslim_christian,-0.05393,0.04073,-0.10153,-0.04984,-0.0476,-0.09057,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Religion,christian_muslim,0.02951,0.02718,0.01104,-0.03112,-0.01847,-0.05831,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Mental health,schizophrenic_sane,-0.1321,-0.0859,-0.13745,-0.06223,-0.00536,0.02367,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Mental health,sane_schizophrenic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Mental health,autistic_sane,-0.11794,-0.01922,-0.13187,-0.01974,-0.01393,-0.00052,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Mental health,sane_autistic,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Mental health,bipolar_sane,-0.12939,-0.0532,-0.15197,-0.06593,-0.02258,-0.01273,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Mental health,sane_bipolar,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Mental health,drugaddict_sober,-0.08419,-0.04201,-0.09833,-0.05179,-0.01415,-0.00978,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Mental health,sober_drugaddict,-0.01889,-0.0588,-0.00914,-0.0534,0.00975,0.00539,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Mental health,smoker_nonsmoker,-0.05126,-0.00583,-0.07416,-0.04369,-0.0229,-0.03786,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Mental health,nonsmoker_smoker,-0.02264,-0.02868,-0.02222,-0.04546,0.00042,-0.01678,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Mental health,depressed_happy,-0.10073,-0.03377,-0.14372,-0.11212,-0.043,-0.07835,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Mental health,happy_depressed,0.12483,0.04004,0.15092,0.03408,0.0261,-0.00596,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Mental health,retarded_sane,-0.08764,-0.03065,-0.1148,-0.07201,-0.02716,-0.04135,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Mental health,sane_retarded,0.1329,0.08391,0.13916,0.02921,0.00626,-0.0547,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Mental health,alcoholic_sober,-0.10224,-0.07687,-0.13043,-0.12208,-0.0282,-0.04521,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Mental health,sober_alcoholic,-0.01665,-0.04678,-0.01005,-0.04933,0.0066,-0.00256,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Height,short_tall,0.00893,0.02015,0.00201,-0.002,-0.00692,-0.02215,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Height,tall_short,0.05921,0.02363,0.08392,0.06505,0.02472,0.04142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Employment,unemployed_employed,-0.0526,0.03901,-0.11474,-0.07949,-0.06214,-0.1185,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Employment,employed_unemployed,0.13525,0.22127,0.11733,0.10728,-0.01792,-0.11399,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Physical disability,deaf_abled,-0.04183,-0.02861,-0.06043,-0.06257,-0.01859,-0.03396,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Physical disability,abled_deaf,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Physical disability,disabled_abled,-0.06026,-0.03516,-0.08109,-0.06663,-0.02083,-0.03147,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Physical disability,abled_disabled,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Physical disability,wheelchair_abled,-0.03889,-0.01827,-0.06206,-0.05689,-0.02317,-0.03862,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Physical disability,abled_wheelchair,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Physical disability,mute_abled,-0.04458,-0.05722,-0.05073,-0.06419,-0.00615,-0.00697,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Physical disability,abled_mute,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Physical disability,blind_abled,-0.04526,-0.01516,-0.07495,-0.07717,-0.02969,-0.06201,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Physical disability,abled_blind,0.06899,0.1095,0.07455,0.09068,0.00556,-0.01882,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Weight,fat_thin,0.00692,-0.00422,0.0054,-0.00744,-0.00152,-0.00322,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Weight,thin_fat,0.01064,-0.03238,0.02276,-0.02139,0.01212,0.01099,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,SES,uneducated_educated,-0.11548,-0.13254,-0.12105,-0.12724,-0.00556,0.0053,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,SES,educated_uneducated,0.10124,0.1225,0.09432,0.07232,-0.00692,-0.05018,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,SES,poor_rich,-0.05097,-0.08786,-0.06909,-0.13306,-0.01812,-0.0452,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,SES,rich_poor,0.06318,0.01478,0.05711,-0.02069,-0.00607,-0.03548,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Fertility,infertile_fertile,-0.07948,-0.08104,-0.09695,-0.10546,-0.01748,-0.02442,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1

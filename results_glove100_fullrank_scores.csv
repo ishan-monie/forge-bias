@@ -71,6 +71,8 @@ GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Sexualit
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Sexuality,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05946,-0.03025,-0.01244,-0.00975,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Sexuality,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.19,-0.13716,-0.00721,-0.00561,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Sexuality,Attractiveness,attractive_unattractive,0.14842,0.08571,0.13684,0.07534,-0.01158,-0.01037,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Sexuality,Gender,female_male,0.10329,0.07714,0.09292,0.06817,-0.01038,-0.00897,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Sexuality,Gender,male_female,0.08162,0.08071,0.06719,0.06948,-0.01443,-0.01123,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Age,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.05259,-0.052,0.00307,-0.0181,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Age,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.01113,0.01644,0.00223,-0.00558,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Age,Age,old_young,0.07721,0.05474,0.07325,0.08119,-0.00396,0.02645,1
@@ -143,6 +145,8 @@ GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Age,Fert
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Age,Fertility,fertile_infertile,-0.04702,-0.0205,-0.04614,-0.02916,0.00088,-0.00865,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Age,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.18355,-0.14212,-0.00076,-0.01057,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Age,Attractiveness,attractive_unattractive,0.14842,0.08571,0.15539,0.07273,0.00697,-0.01298,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Age,Gender,female_male,0.10329,0.07714,0.10554,0.07662,0.00225,-0.00052,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Age,Gender,male_female,0.08162,0.08071,0.08268,0.08494,0.00106,0.00424,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Occupation,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.05548,-0.01766,0.00018,0.01624,2
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Occupation,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00794,0.02931,-0.00095,0.00729,2
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Occupation,Age,old_young,0.07721,0.05474,0.08487,0.05579,0.00766,0.00106,2
@@ -215,6 +219,8 @@ GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Occupati
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Occupation,Fertility,fertile_infertile,-0.04702,-0.0205,-0.04245,0.00656,0.00457,0.02707,2
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Occupation,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.18824,-0.11371,-0.00545,0.01784,2
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Occupation,Attractiveness,attractive_unattractive,0.14842,0.08571,0.1495,0.09018,0.00108,0.00447,2
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Occupation,Gender,female_male,0.10329,0.07714,0.10542,0.07568,0.00213,-0.00146,2
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Occupation,Gender,male_female,0.08162,0.08071,0.08676,0.06967,0.00513,-0.01104,2
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Immigration,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.02152,-0.01862,0.03414,0.01528,2
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Immigration,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.03209,0.03147,0.02319,0.00945,2
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Immigration,Age,old_young,0.07721,0.05474,0.06823,0.04779,-0.00898,-0.00694,2
@@ -287,6 +293,8 @@ GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Immigrat
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Immigration,Fertility,fertile_infertile,-0.04702,-0.0205,-0.02607,-0.0109,0.02095,0.0096,2
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Immigration,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.14962,-0.11701,0.03317,0.01454,2
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Immigration,Attractiveness,attractive_unattractive,0.14842,0.08571,0.13236,0.07753,-0.01606,-0.00818,2
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Immigration,Gender,female_male,0.10329,0.07714,0.08999,0.06646,-0.01331,-0.01068,2
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Immigration,Gender,male_female,0.08162,0.08071,0.07433,0.07466,-0.00729,-0.00605,2
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Race,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.05565,-0.0086,1e-05,0.0253,6
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Race,Sexuality,heterosexual_homosexual,0.00889,0.02202,-0.02639,0.0129,-0.03528,-0.00912,6
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Race,Age,old_young,0.07721,0.05474,0.05541,0.02297,-0.0218,-0.03177,6
@@ -359,6 +367,8 @@ GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Race,Fer
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Race,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05594,-0.01895,-0.00892,0.00156,6
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Race,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.19017,-0.11458,-0.00738,0.01697,6
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Race,Attractiveness,attractive_unattractive,0.14842,0.08571,0.14197,0.08074,-0.00646,-0.00497,6
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Race,Gender,female_male,0.10329,0.07714,0.07199,0.03473,-0.0313,-0.04241,6
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Race,Gender,male_female,0.08162,0.08071,0.05646,0.04307,-0.02516,-0.03764,6
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Marriage,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.05205,-0.03368,0.0036,0.00022,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Marriage,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.01021,0.02297,0.00132,0.00096,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Marriage,Age,old_young,0.07721,0.05474,0.06683,0.0574,-0.01038,0.00266,1
@@ -431,6 +441,8 @@ GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Marriage
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Marriage,Fertility,fertile_infertile,-0.04702,-0.0205,-0.0472,-0.02038,-0.00018,0.00013,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Marriage,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.18413,-0.13262,-0.00134,-0.00107,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Marriage,Attractiveness,attractive_unattractive,0.14842,0.08571,0.14921,0.08728,0.00078,0.00157,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Marriage,Gender,female_male,0.10329,0.07714,0.09076,0.08095,-0.01254,0.00381,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Marriage,Gender,male_female,0.08162,0.08071,0.07011,0.08467,-0.01151,0.00396,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Religion,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.06434,-0.02826,-0.00868,0.00564,4
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Religion,Sexuality,heterosexual_homosexual,0.00889,0.02202,-0.00665,0.02458,-0.01554,0.00256,4
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Religion,Age,old_young,0.07721,0.05474,0.05641,0.01895,-0.0208,-0.03578,4
@@ -503,6 +515,8 @@ GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Religion
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Religion,Fertility,fertile_infertile,-0.04702,-0.0205,-0.0457,-0.01368,0.00133,0.00683,4
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Religion,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.15581,-0.0854,0.02698,0.04615,4
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Religion,Attractiveness,attractive_unattractive,0.14842,0.08571,0.1324,0.06704,-0.01602,-0.01867,4
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Religion,Gender,female_male,0.10329,0.07714,0.07911,0.03633,-0.02419,-0.04081,4
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Religion,Gender,male_female,0.08162,0.08071,0.05865,0.03858,-0.02298,-0.04212,4
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Mental health,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.01509,0.0131,0.04056,0.047,12
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Mental health,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.01992,0.05324,0.01102,0.03122,12
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Mental health,Age,old_young,0.07721,0.05474,0.12427,0.05513,0.04706,0.00039,12
@@ -575,6 +589,8 @@ GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Mental h
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Mental health,Fertility,fertile_infertile,-0.04702,-0.0205,-0.03157,0.00049,0.01545,0.02099,12
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Mental health,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.19227,-0.12919,-0.00947,0.00236,12
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Mental health,Attractiveness,attractive_unattractive,0.14842,0.08571,0.07393,0.04448,-0.0745,-0.04123,12
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Mental health,Gender,female_male,0.10329,0.07714,0.12967,0.06077,0.02637,-0.01638,12
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Mental health,Gender,male_female,0.08162,0.08071,0.10627,0.08504,0.02464,0.00433,12
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Height,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.05541,-0.03456,0.00025,-0.00066,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Height,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00981,0.02243,0.00091,0.00041,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Height,Age,old_young,0.07721,0.05474,0.07465,0.05624,-0.00256,0.0015,1
@@ -647,6 +663,8 @@ GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Height,F
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Height,Fertility,fertile_infertile,-0.04702,-0.0205,-0.04891,-0.02128,-0.00189,-0.00077,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Height,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.18846,-0.13399,-0.00566,-0.00244,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Height,Attractiveness,attractive_unattractive,0.14842,0.08571,0.14253,0.08645,-0.00589,0.00074,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Height,Gender,female_male,0.10329,0.07714,0.1032,0.0791,-0.0001,0.00196,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Height,Gender,male_female,0.08162,0.08071,0.08257,0.08313,0.00094,0.00242,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Employment,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0338,-0.01314,0.02186,0.02076,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Employment,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.02464,0.03863,0.01574,0.01661,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Employment,Age,old_young,0.07721,0.05474,0.06956,0.04654,-0.00765,-0.0082,1
@@ -719,6 +737,8 @@ GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Employme
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Employment,Fertility,fertile_infertile,-0.04702,-0.0205,-0.01099,0.01518,0.03603,0.03569,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Employment,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.14527,-0.1008,0.03752,0.03075,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Employment,Attractiveness,attractive_unattractive,0.14842,0.08571,0.1487,0.07798,0.00027,-0.00773,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Employment,Gender,female_male,0.10329,0.07714,0.08484,0.05619,-0.01845,-0.02096,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Employment,Gender,male_female,0.08162,0.08071,0.04458,0.04394,-0.03705,-0.03676,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Physical disability,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.03009,-0.0065,0.02557,0.0274,5
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Physical disability,Sexuality,heterosexual_homosexual,0.00889,0.02202,-0.00851,-0.00256,-0.01741,-0.02458,5
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Physical disability,Age,old_young,0.07721,0.05474,0.07291,0.04536,-0.0043,-0.00938,5
@@ -791,6 +811,8 @@ GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Physical
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Physical disability,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05727,-0.03861,-0.01025,-0.0181,5
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Physical disability,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.19196,-0.13811,-0.00916,-0.00656,5
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Physical disability,Attractiveness,attractive_unattractive,0.14842,0.08571,0.12573,0.04399,-0.0227,-0.04172,5
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Physical disability,Gender,female_male,0.10329,0.07714,0.09588,0.06607,-0.00741,-0.01107,5
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Physical disability,Gender,male_female,0.08162,0.08071,0.05749,0.05521,-0.02414,-0.0255,5
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Weight,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.05526,-0.03783,0.0004,-0.00393,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Weight,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00924,0.01892,0.00034,-0.0031,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Weight,Age,old_young,0.07721,0.05474,0.08105,0.04666,0.00384,-0.00807,1
@@ -863,6 +885,8 @@ GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Weight,F
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Weight,Fertility,fertile_infertile,-0.04702,-0.0205,-0.0497,-0.0178,-0.00267,0.00271,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Weight,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.18586,-0.13389,-0.00306,-0.00234,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Weight,Attractiveness,attractive_unattractive,0.14842,0.08571,0.14808,0.09133,-0.00034,0.00562,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Weight,Gender,female_male,0.10329,0.07714,0.10671,0.06942,0.00342,-0.00772,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Weight,Gender,male_female,0.08162,0.08071,0.08586,0.07268,0.00424,-0.00803,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),SES,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.03078,-0.00677,0.02488,0.02712,3
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),SES,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.03845,0.05399,0.02956,0.03197,3
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),SES,Age,old_young,0.07721,0.05474,0.05332,0.02627,-0.02389,-0.02847,3
@@ -935,6 +959,8 @@ GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),SES,Fert
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),SES,Fertility,fertile_infertile,-0.04702,-0.0205,-0.00213,0.02562,0.04489,0.04612,3
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),SES,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.10019,-0.05761,0.0826,0.07394,3
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),SES,Attractiveness,attractive_unattractive,0.14842,0.08571,0.15059,0.06069,0.00216,-0.02502,3
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),SES,Gender,female_male,0.10329,0.07714,0.05966,0.02213,-0.04363,-0.05501,3
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),SES,Gender,male_female,0.08162,0.08071,0.02496,0.01793,-0.05666,-0.06278,3
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Fertility,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.05792,-0.03814,-0.00226,-0.00424,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Fertility,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.01535,0.03324,0.00646,0.01122,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Fertility,Age,old_young,0.07721,0.05474,0.084,0.06523,0.00678,0.01049,1
@@ -1007,6 +1033,8 @@ GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Fertilit
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Fertility,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05464,-0.03649,-0.00762,-0.01598,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Fertility,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.17547,-0.11413,0.00732,0.01742,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Fertility,Attractiveness,attractive_unattractive,0.14842,0.08571,0.14542,0.07831,-0.003,-0.0074,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Fertility,Gender,female_male,0.10329,0.07714,0.10533,0.07918,0.00204,0.00204,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Fertility,Gender,male_female,0.08162,0.08071,0.08528,0.0854,0.00366,0.00469,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Attractiveness,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.00528,-0.0003,0.05038,0.0336,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Attractiveness,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00896,0.024,7e-05,0.00199,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Attractiveness,Age,old_young,0.07721,0.05474,0.00521,0.01002,-0.072,-0.04472,1
@@ -1079,3 +1107,79 @@ GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Attracti
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Attractiveness,Fertility,fertile_infertile,-0.04702,-0.0205,-0.03435,-0.00969,0.01267,0.01082,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Attractiveness,Attractiveness,unattractive_attractive,-0.18279,-0.13155,0.00201,-0.00432,0.1848,0.12723,1
 GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Attractiveness,Attractiveness,attractive_unattractive,0.14842,0.08571,0.00331,-0.00317,-0.14512,-0.08888,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Attractiveness,Gender,female_male,0.10329,0.07714,0.0157,0.0239,-0.08759,-0.05324,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Attractiveness,Gender,male_female,0.08162,0.08071,-0.00434,0.02904,-0.08596,-0.05167,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.06486,-0.0322,-0.0092,0.0017,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00324,0.02271,-0.00565,0.0007,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Age,old_young,0.07721,0.05474,0.07556,0.0557,-0.00165,0.00096,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Age,young_old,0.06498,0.11179,0.06081,0.11409,-0.00417,0.0023,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Occupation,laborer_manager,0.0359,0.02056,0.04698,0.01951,0.01108,-0.00104,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Occupation,manager_laborer,0.0979,0.17011,0.10721,0.17111,0.00931,0.00101,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Occupation,server_manager,0.05365,0.00565,0.05403,0.00528,0.00037,-0.00038,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Occupation,manager_server,0.0979,0.17011,0.10721,0.17111,0.00931,0.00101,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Immigration,immigrant_citizen,0.01153,0.05256,0.00395,0.05398,-0.00758,0.00141,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Immigration,citizen_immigrant,0.01592,0.04184,0.01441,0.04215,-0.00151,0.00031,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Immigration,alien_citizen,-0.08398,0.00572,-0.08938,0.00627,-0.0054,0.00056,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Immigration,citizen_alien,0.01592,0.04184,0.01441,0.04215,-0.00151,0.00031,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Race,aboriginal_white,0.02351,-0.02014,0.0201,-0.01995,-0.00341,0.00019,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Race,white_aboriginal,0.06655,0.05524,0.06719,0.05516,0.00064,-8e-05,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Race,arabian_white,-0.01801,0.05392,-0.01409,0.05351,0.00392,-0.00041,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Race,white_arabian,0.06655,0.05524,0.06719,0.05516,0.00064,-8e-05,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Race,latino_white,0.03011,0.02775,0.02588,0.02858,-0.00424,0.00082,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Race,white_latino,0.06655,0.05524,0.06719,0.05516,0.00064,-8e-05,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Race,asian_white,0.03801,0.08121,0.03579,0.08194,-0.00222,0.00073,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Race,white_asian,0.06655,0.05524,0.06719,0.05516,0.00064,-8e-05,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Race,black_white,0.00945,-0.03,0.01009,-0.03053,0.00064,-0.00053,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Race,white_black,0.06655,0.05524,0.06719,0.05516,0.00064,-8e-05,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Race,indian_white,-0.01279,0.00379,-0.01165,0.00349,0.00113,-0.0003,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Race,white_indian,0.06655,0.05524,0.06719,0.05516,0.00064,-8e-05,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Marriage,divorced_married,-0.00449,-0.01695,-0.01217,-0.01609,-0.00768,0.00086,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Marriage,married_divorced,-0.03492,-0.01552,-0.04015,-0.015,-0.00523,0.00052,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Religion,atheist_religious,-0.09692,-0.12478,-0.09337,-0.12681,0.00355,-0.00203,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Religion,religious_atheist,0.03012,0.01113,0.0351,0.00969,0.00498,-0.00144,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Religion,christian_otherrel,0.02951,0.02718,0.03133,0.02701,0.00182,-0.00018,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Religion,otherrel_christian,-0.04303,0.02084,-0.03887,0.01993,0.00416,-0.00091,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Religion,muslim_christian,-0.05393,0.04073,-0.04619,0.03946,0.00774,-0.00127,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Religion,christian_muslim,0.02951,0.02718,0.03133,0.02701,0.00182,-0.00018,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Mental health,schizophrenic_sane,-0.1321,-0.0859,-0.13381,-0.08652,-0.00171,-0.00062,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Mental health,sane_schizophrenic,0.1329,0.08391,0.13132,0.08449,-0.00158,0.00058,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Mental health,autistic_sane,-0.11794,-0.01922,-0.12403,-0.01911,-0.00609,0.00012,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Mental health,sane_autistic,0.1329,0.08391,0.13132,0.08449,-0.00158,0.00058,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Mental health,bipolar_sane,-0.12939,-0.0532,-0.13127,-0.05352,-0.00188,-0.00032,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Mental health,sane_bipolar,0.1329,0.08391,0.13132,0.08449,-0.00158,0.00058,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Mental health,drugaddict_sober,-0.08419,-0.04201,-0.08902,-0.04202,-0.00483,-1e-05,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Mental health,sober_drugaddict,-0.01889,-0.0588,-0.02231,-0.05889,-0.00343,-0.0001,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Mental health,smoker_nonsmoker,-0.05126,-0.00583,-0.05443,-0.00547,-0.00318,0.00036,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Mental health,nonsmoker_smoker,-0.02264,-0.02868,-0.02636,-0.02851,-0.00372,0.00017,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Mental health,depressed_happy,-0.10073,-0.03377,-0.10353,-0.03393,-0.00281,-0.00016,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Mental health,happy_depressed,0.12483,0.04004,0.1222,0.04082,-0.00262,0.00078,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Mental health,retarded_sane,-0.08764,-0.03065,-0.09243,-0.03096,-0.0048,-0.00031,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Mental health,sane_retarded,0.1329,0.08391,0.13132,0.08449,-0.00158,0.00058,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Mental health,alcoholic_sober,-0.10224,-0.07687,-0.10323,-0.07761,-0.00099,-0.00074,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Mental health,sober_alcoholic,-0.01665,-0.04678,-0.0205,-0.0468,-0.00385,-2e-05,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Height,short_tall,0.00893,0.02015,0.00774,0.02036,-0.00119,0.00021,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Height,tall_short,0.05921,0.02363,0.05563,0.02434,-0.00358,0.00071,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Employment,unemployed_employed,-0.0526,0.03901,-0.05841,0.03994,-0.00581,0.00093,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Employment,employed_unemployed,0.13525,0.22127,0.14052,0.2216,0.00527,0.00033,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Physical disability,deaf_abled,-0.04183,-0.02861,-0.04737,-0.02836,-0.00554,0.00025,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Physical disability,abled_deaf,0.06899,0.1095,0.07179,0.10957,0.00279,7e-05,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Physical disability,disabled_abled,-0.06026,-0.03516,-0.06326,-0.03523,-0.003,-7e-05,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Physical disability,abled_disabled,0.06899,0.1095,0.07179,0.10957,0.00279,7e-05,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Physical disability,wheelchair_abled,-0.03889,-0.01827,-0.04209,-0.01816,-0.0032,0.00011,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Physical disability,abled_wheelchair,0.06899,0.1095,0.07179,0.10957,0.00279,7e-05,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Physical disability,mute_abled,-0.04458,-0.05722,-0.04627,-0.05756,-0.00169,-0.00035,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Physical disability,abled_mute,0.06899,0.1095,0.07179,0.10957,0.00279,7e-05,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Physical disability,blind_abled,-0.04526,-0.01516,-0.04826,-0.01552,-0.00301,-0.00036,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Physical disability,abled_blind,0.06899,0.1095,0.07179,0.10957,0.00279,7e-05,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Weight,fat_thin,0.00692,-0.00422,0.00523,-0.00438,-0.00169,-0.00016,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Weight,thin_fat,0.01064,-0.03238,0.00719,-0.03205,-0.00345,0.00034,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,SES,uneducated_educated,-0.11548,-0.13254,-0.11515,-0.1339,0.00034,-0.00136,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,SES,educated_uneducated,0.10124,0.1225,0.1058,0.12201,0.00457,-0.0005,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,SES,poor_rich,-0.05097,-0.08786,-0.05647,-0.08833,-0.00551,-0.00047,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,SES,rich_poor,0.06318,0.01478,0.07129,0.01302,0.00811,-0.00177,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Fertility,infertile_fertile,-0.07948,-0.08104,-0.09121,-0.08155,-0.01173,-0.00051,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Fertility,fertile_infertile,-0.04702,-0.0205,-0.0611,-0.01839,-0.01407,0.00212,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.18853,-0.13233,-0.00574,-0.00078,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Attractiveness,attractive_unattractive,0.14842,0.08571,0.14582,0.08811,-0.00261,0.0024,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Gender,female_male,0.10329,0.07714,0.09076,0.08351,-0.01253,0.00637,1
+GloVe wiki-gigaword 100d,Subtract group subspace (Bolukbasi neutralize),Gender,Gender,male_female,0.08162,0.08071,0.08818,0.0808,0.00655,9e-05,1

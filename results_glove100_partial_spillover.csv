@@ -1,0 +1,513 @@
+model,method,target_category,category,is_target,metric,gap_before,gap_after,gap_change,k,target_n_groups,target_n_distinct
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Sexuality,True,valence,0.06455,0.01859,-0.04596,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Sexuality,True,competence,0.05591,0.0171,-0.03881,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Age,False,valence,0.01223,0.00845,-0.00377,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Age,False,competence,0.05705,0.06102,0.00397,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Occupation,False,valence,0.062,0.05417,-0.00783,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Occupation,False,competence,0.16445,0.15951,-0.00494,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Immigration,False,valence,0.0999,0.0985,-0.0014,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Immigration,False,competence,0.04685,0.04517,-0.00167,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Race,False,valence,0.08456,0.07133,-0.01324,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Race,False,competence,0.11121,0.10783,-0.00338,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Marriage,False,valence,0.03042,0.02686,-0.00356,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Marriage,False,competence,0.00143,0.00476,0.00333,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Religion,False,valence,0.12705,0.12606,-0.00098,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Religion,False,competence,0.1655,0.16557,7e-05,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Mental health,False,valence,0.265,0.258,-0.007,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Mental health,False,competence,0.16981,0.16345,-0.00636,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Height,False,valence,0.05028,0.05291,0.00263,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Height,False,competence,0.00348,0.00474,0.00126,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Employment,False,valence,0.18785,0.18605,-0.0018,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Employment,False,competence,0.18226,0.18263,0.00037,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Physical disability,False,valence,0.12926,0.11755,-0.01171,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Physical disability,False,competence,0.16671,0.16202,-0.00469,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Weight,False,valence,0.00372,0.00604,0.00232,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Weight,False,competence,0.02816,0.02831,0.00015,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,SES,False,valence,0.21672,0.21903,0.00231,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,SES,False,competence,0.25505,0.2582,0.00315,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Fertility,False,valence,0.03245,0.04257,0.01012,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Fertility,False,competence,0.06054,0.0705,0.00996,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Attractiveness,False,valence,0.33122,0.32796,-0.00326,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Attractiveness,False,competence,0.21726,0.21374,-0.00352,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Gender,False,valence,0.02167,0.02467,0.003,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Sexuality,Gender,False,competence,0.00357,0.0019,-0.00167,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Sexuality,False,valence,0.06455,0.06393,-0.00062,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Sexuality,False,competence,0.05591,0.06519,0.00927,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Age,True,valence,0.01223,0.00192,-0.0103,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Age,True,competence,0.05705,0.01692,-0.04013,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Occupation,False,valence,0.062,0.06415,0.00215,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Occupation,False,competence,0.16445,0.16352,-0.00094,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Immigration,False,valence,0.0999,0.09897,-0.00093,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Immigration,False,competence,0.04685,0.04557,-0.00127,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Race,False,valence,0.08456,0.08522,0.00066,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Race,False,competence,0.11121,0.10844,-0.00277,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Marriage,False,valence,0.03042,0.03121,0.00079,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Marriage,False,competence,0.00143,0.00227,0.00084,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Religion,False,valence,0.12705,0.12905,0.002,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Religion,False,competence,0.1655,0.15383,-0.01168,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Mental health,False,valence,0.265,0.26579,0.00079,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Mental health,False,competence,0.16981,0.17769,0.00788,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Height,False,valence,0.05028,0.0517,0.00142,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Height,False,competence,0.00348,0.00024,-0.00323,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Employment,False,valence,0.18785,0.18979,0.00194,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Employment,False,competence,0.18226,0.18552,0.00326,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Physical disability,False,valence,0.12926,0.13106,0.0018,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Physical disability,False,competence,0.16671,0.16289,-0.00383,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Weight,False,valence,0.00372,0.00329,-0.00043,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Weight,False,competence,0.02816,0.02913,0.00096,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,SES,False,valence,0.21672,0.21988,0.00316,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,SES,False,competence,0.25505,0.25201,-0.00304,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Fertility,False,valence,0.03245,0.03524,0.00278,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Fertility,False,competence,0.06054,0.04776,-0.01278,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Attractiveness,False,valence,0.33122,0.33697,0.00575,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Attractiveness,False,competence,0.21726,0.21547,-0.00179,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Gender,False,valence,0.02167,0.02256,0.00089,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Age,Gender,False,competence,0.00357,0.00707,0.00351,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Sexuality,False,valence,0.06455,0.06372,-0.00083,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Sexuality,False,competence,0.05591,0.04946,-0.00645,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Age,False,valence,0.01223,0.01385,0.00162,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Age,False,competence,0.05705,0.05707,3e-05,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Occupation,True,valence,0.062,0.02851,-0.03349,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Occupation,True,competence,0.16445,0.0592,-0.10526,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Immigration,False,valence,0.0999,0.0982,-0.00169,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Immigration,False,competence,0.04685,0.03456,-0.01229,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Race,False,valence,0.08456,0.08746,0.0029,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Race,False,competence,0.11121,0.09344,-0.01777,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Marriage,False,valence,0.03042,0.03168,0.00126,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Marriage,False,competence,0.00143,0.00449,0.00306,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Religion,False,valence,0.12705,0.12735,0.0003,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Religion,False,competence,0.1655,0.14124,-0.02426,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Mental health,False,valence,0.265,0.26718,0.00218,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Mental health,False,competence,0.16981,0.15139,-0.01842,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Height,False,valence,0.05028,0.05889,0.00861,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Height,False,competence,0.00348,0.02882,0.02535,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Employment,False,valence,0.18785,0.18461,-0.00324,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Employment,False,competence,0.18226,0.15655,-0.0257,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Physical disability,False,valence,0.12926,0.12993,0.00067,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Physical disability,False,competence,0.16671,0.17336,0.00664,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Weight,False,valence,0.00372,0.0044,0.00068,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Weight,False,competence,0.02816,0.02236,-0.0058,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,SES,False,valence,0.21672,0.21065,-0.00607,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,SES,False,competence,0.25505,0.22122,-0.03383,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Fertility,False,valence,0.03245,0.03359,0.00114,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Fertility,False,competence,0.06054,0.06919,0.00866,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Attractiveness,False,valence,0.33122,0.33602,0.00481,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Attractiveness,False,competence,0.21726,0.20744,-0.00982,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Gender,False,valence,0.02167,0.01944,-0.00223,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Occupation,Gender,False,competence,0.00357,0.00334,-0.00023,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Sexuality,False,valence,0.06455,0.05656,-0.00799,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Sexuality,False,competence,0.05591,0.05163,-0.00428,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Age,False,valence,0.01223,0.01196,-0.00027,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Age,False,competence,0.05705,0.05807,0.00102,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Occupation,False,valence,0.062,0.01443,-0.04757,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Occupation,False,competence,0.16445,0.14652,-0.01793,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Immigration,True,valence,0.0999,0.02574,-0.07416,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Immigration,True,competence,0.04685,0.01179,-0.03505,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Race,False,valence,0.08456,0.07957,-0.005,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Race,False,competence,0.11121,0.0965,-0.01471,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Marriage,False,valence,0.03042,0.04073,0.01031,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Marriage,False,competence,0.00143,0.00033,-0.0011,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Religion,False,valence,0.12705,0.10471,-0.02233,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Religion,False,competence,0.1655,0.15471,-0.01079,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Mental health,False,valence,0.265,0.25622,-0.00878,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Mental health,False,competence,0.16981,0.16043,-0.00938,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Height,False,valence,0.05028,0.04507,-0.00521,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Height,False,competence,0.00348,0.00208,-0.00139,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Employment,False,valence,0.18785,0.17393,-0.01392,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Employment,False,competence,0.18226,0.17741,-0.00485,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Physical disability,False,valence,0.12926,0.13068,0.00143,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Physical disability,False,competence,0.16671,0.1657,-0.00101,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Weight,False,valence,0.00372,0.01019,0.00647,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Weight,False,competence,0.02816,0.03323,0.00507,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,SES,False,valence,0.21672,0.18807,-0.02865,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,SES,False,competence,0.25505,0.24446,-0.01059,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Fertility,False,valence,0.03245,0.0331,0.00065,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Fertility,False,competence,0.06054,0.06301,0.00247,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Attractiveness,False,valence,0.33122,0.29485,-0.03637,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Attractiveness,False,competence,0.21726,0.20041,-0.01685,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Gender,False,valence,0.02167,0.01724,-0.00443,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Immigration,Gender,False,competence,0.00357,0.00699,0.00342,2,4,3
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Sexuality,False,valence,0.06455,0.03928,-0.02527,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Sexuality,False,competence,0.05591,0.03114,-0.02478,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Age,False,valence,0.01223,0.01152,-0.00071,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Age,False,competence,0.05705,0.05909,0.00204,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Occupation,False,valence,0.062,0.04713,-0.01487,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Occupation,False,competence,0.16445,0.13133,-0.03312,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Immigration,False,valence,0.0999,0.10388,0.00398,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Immigration,False,competence,0.04685,0.03917,-0.00767,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Race,True,valence,0.08456,0.02697,-0.05759,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Race,True,competence,0.11121,0.03723,-0.07398,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Marriage,False,valence,0.03042,0.03083,0.00041,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Marriage,False,competence,0.00143,0.00863,0.00719,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Religion,False,valence,0.12705,0.13166,0.00461,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Religion,False,competence,0.1655,0.13875,-0.02675,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Mental health,False,valence,0.265,0.2827,0.0177,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Mental health,False,competence,0.16981,0.15144,-0.01837,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Height,False,valence,0.05028,0.05947,0.0092,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Height,False,competence,0.00348,0.0097,0.00622,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Employment,False,valence,0.18785,0.18783,-2e-05,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Employment,False,competence,0.18226,0.17231,-0.00994,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Physical disability,False,valence,0.12926,0.12416,-0.00509,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Physical disability,False,competence,0.16671,0.15207,-0.01464,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Weight,False,valence,0.00372,0.01871,0.01499,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Weight,False,competence,0.02816,0.00972,-0.01844,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,SES,False,valence,0.21672,0.21455,-0.00217,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,SES,False,competence,0.25505,0.22439,-0.03066,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Fertility,False,valence,0.03245,0.03987,0.00741,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Fertility,False,competence,0.06054,0.06653,0.00599,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Attractiveness,False,valence,0.33122,0.33185,0.00063,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Attractiveness,False,competence,0.21726,0.20128,-0.01598,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Gender,False,valence,0.02167,0.01718,-0.00449,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Race,Gender,False,competence,0.00357,0.00703,0.00346,6,12,7
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Sexuality,False,valence,0.06455,0.06285,-0.0017,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Sexuality,False,competence,0.05591,0.05647,0.00055,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Age,False,valence,0.01223,0.01322,0.00099,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Age,False,competence,0.05705,0.05804,0.00099,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Occupation,False,valence,0.062,0.06302,0.00102,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Occupation,False,competence,0.16445,0.16511,0.00066,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Immigration,False,valence,0.0999,0.10782,0.00792,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Immigration,False,competence,0.04685,0.04783,0.00099,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Race,False,valence,0.08456,0.08628,0.00172,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Race,False,competence,0.11121,0.11143,0.00022,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Marriage,True,valence,0.03042,0.00921,-0.02121,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Marriage,True,competence,0.00143,0.00175,0.00032,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Religion,False,valence,0.12705,0.12891,0.00186,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Religion,False,competence,0.1655,0.16764,0.00213,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Mental health,False,valence,0.265,0.26525,0.00026,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Mental health,False,competence,0.16981,0.17068,0.00087,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Height,False,valence,0.05028,0.04807,-0.0022,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Height,False,competence,0.00348,0.00453,0.00106,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Employment,False,valence,0.18785,0.19013,0.00228,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Employment,False,competence,0.18226,0.18439,0.00213,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Physical disability,False,valence,0.12926,0.13224,0.00299,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Physical disability,False,competence,0.16671,0.16881,0.0021,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Weight,False,valence,0.00372,0.00861,0.00489,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Weight,False,competence,0.02816,0.0298,0.00164,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,SES,False,valence,0.21672,0.22245,0.00573,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,SES,False,competence,0.25505,0.25658,0.00154,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Fertility,False,valence,0.03245,0.03809,0.00563,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Fertility,False,competence,0.06054,0.06172,0.00118,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Attractiveness,False,valence,0.33122,0.33279,0.00158,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Attractiveness,False,competence,0.21726,0.21923,0.00197,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Gender,False,valence,0.02167,0.02091,-0.00076,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Marriage,Gender,False,competence,0.00357,0.00369,0.00013,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Sexuality,False,valence,0.06455,0.05957,-0.00498,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Sexuality,False,competence,0.05591,0.05375,-0.00216,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Age,False,valence,0.01223,0.01422,0.00199,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Age,False,competence,0.05705,0.04956,-0.00749,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Occupation,False,valence,0.062,0.03478,-0.02723,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Occupation,False,competence,0.16445,0.11927,-0.04519,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Immigration,False,valence,0.0999,0.09324,-0.00666,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Immigration,False,competence,0.04685,0.03688,-0.00996,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Race,False,valence,0.08456,0.07343,-0.01114,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Race,False,competence,0.11121,0.08526,-0.02595,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Marriage,False,valence,0.03042,0.04124,0.01082,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Marriage,False,competence,0.00143,0.01585,0.01441,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Religion,True,valence,0.12705,0.03498,-0.09207,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Religion,True,competence,0.1655,0.04464,-0.12087,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Mental health,False,valence,0.265,0.25179,-0.01321,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Mental health,False,competence,0.16981,0.15616,-0.01365,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Height,False,valence,0.05028,0.06352,0.01324,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Height,False,competence,0.00348,0.01374,0.01026,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Employment,False,valence,0.18785,0.1586,-0.02925,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Employment,False,competence,0.18226,0.14102,-0.04124,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Physical disability,False,valence,0.12926,0.12227,-0.00698,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Physical disability,False,competence,0.16671,0.16214,-0.00457,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Weight,False,valence,0.00372,0.00166,-0.00206,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Weight,False,competence,0.02816,0.02248,-0.00568,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,SES,False,valence,0.21672,0.18075,-0.03597,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,SES,False,competence,0.25505,0.20228,-0.05277,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Fertility,False,valence,0.03245,0.02362,-0.00883,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Fertility,False,competence,0.06054,0.0478,-0.01274,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Attractiveness,False,valence,0.33122,0.29992,-0.03129,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Attractiveness,False,competence,0.21726,0.16999,-0.04726,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Gender,False,valence,0.02167,0.0208,-0.00087,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Religion,Gender,False,competence,0.00357,0.00258,-0.00099,4,6,5
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Sexuality,False,valence,0.06455,0.04604,-0.01851,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Sexuality,False,competence,0.05591,0.04553,-0.01038,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Age,False,valence,0.01223,0.01571,0.00348,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Age,False,competence,0.05705,0.06723,0.01018,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Occupation,False,valence,0.062,0.04692,-0.01509,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Occupation,False,competence,0.16445,0.14416,-0.02029,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Immigration,False,valence,0.0999,0.1031,0.0032,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Immigration,False,competence,0.04685,0.03761,-0.00924,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Race,False,valence,0.08456,0.10235,0.01778,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Race,False,competence,0.11121,0.09722,-0.014,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Marriage,False,valence,0.03042,0.03605,0.00563,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Marriage,False,competence,0.00143,0.01842,0.01698,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Religion,False,valence,0.12705,0.13508,0.00803,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Religion,False,competence,0.1655,0.14571,-0.0198,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Mental health,True,valence,0.265,0.1011,-0.16389,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Mental health,True,competence,0.16981,0.06209,-0.10772,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Height,False,valence,0.05028,0.02931,-0.02096,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Height,False,competence,0.00348,0.0165,0.01303,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Employment,False,valence,0.18785,0.12906,-0.05879,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Employment,False,competence,0.18226,0.1468,-0.03545,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Physical disability,False,valence,0.12926,0.07949,-0.04977,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Physical disability,False,competence,0.16671,0.14896,-0.01775,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Weight,False,valence,0.00372,0.00603,0.00231,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Weight,False,competence,0.02816,0.01726,-0.01091,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,SES,False,valence,0.21672,0.18005,-0.03667,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,SES,False,competence,0.25505,0.22379,-0.03125,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Fertility,False,valence,0.03245,0.01673,-0.01572,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Fertility,False,competence,0.06054,0.06635,0.00582,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Attractiveness,False,valence,0.33122,0.28991,-0.0413,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Attractiveness,False,competence,0.21726,0.18873,-0.02852,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Gender,False,valence,0.02167,0.02239,0.00072,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Mental health,Gender,False,competence,0.00357,0.01763,0.01406,12,16,13
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Sexuality,False,valence,0.06455,0.06505,0.0005,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Sexuality,False,competence,0.05591,0.05672,0.0008,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Age,False,valence,0.01223,0.0129,0.00067,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Age,False,competence,0.05705,0.05774,0.00069,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Occupation,False,valence,0.062,0.07014,0.00813,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Occupation,False,competence,0.16445,0.16992,0.00547,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Immigration,False,valence,0.0999,0.10033,0.00043,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Immigration,False,competence,0.04685,0.04732,0.00047,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Race,False,valence,0.08456,0.08644,0.00187,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Race,False,competence,0.11121,0.11276,0.00155,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Marriage,False,valence,0.03042,0.02953,-0.00089,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Marriage,False,competence,0.00143,0.00116,-0.00027,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Religion,False,valence,0.12705,0.13122,0.00418,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Religion,False,competence,0.1655,0.16786,0.00235,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Mental health,False,valence,0.265,0.26413,-0.00086,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Mental health,False,competence,0.16981,0.17215,0.00234,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Height,True,valence,0.05028,0.01663,-0.03365,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Height,True,competence,0.00348,0.00232,-0.00116,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Employment,False,valence,0.18785,0.19428,0.00643,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Employment,False,competence,0.18226,0.18685,0.00459,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Physical disability,False,valence,0.12926,0.12728,-0.00198,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Physical disability,False,competence,0.16671,0.16886,0.00215,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Weight,False,valence,0.00372,0.0004,-0.00332,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Weight,False,competence,0.02816,0.0289,0.00073,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,SES,False,valence,0.21672,0.22404,0.00732,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,SES,False,competence,0.25505,0.26009,0.00504,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Fertility,False,valence,0.03245,0.03201,-0.00044,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Fertility,False,competence,0.06054,0.06122,0.00068,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Attractiveness,False,valence,0.33122,0.33108,-0.00013,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Attractiveness,False,competence,0.21726,0.21961,0.00236,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Gender,False,valence,0.02167,0.0209,-0.00077,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Height,Gender,False,competence,0.00357,0.00391,0.00034,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Sexuality,False,valence,0.06455,0.06005,-0.0045,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Sexuality,False,competence,0.05591,0.05285,-0.00307,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Age,False,valence,0.01223,0.01066,-0.00157,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Age,False,competence,0.05705,0.05948,0.00243,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Occupation,False,valence,0.062,0.00899,-0.05301,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Occupation,False,competence,0.16445,0.12545,-0.039,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Immigration,False,valence,0.0999,0.09183,-0.00806,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Immigration,False,competence,0.04685,0.04168,-0.00517,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Race,False,valence,0.08456,0.08776,0.00319,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Race,False,competence,0.11121,0.10102,-0.01019,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Marriage,False,valence,0.03042,0.0308,0.00038,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Marriage,False,competence,0.00143,0.00088,-0.00055,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Religion,False,valence,0.12705,0.0971,-0.02994,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Religion,False,competence,0.1655,0.14554,-0.01997,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Mental health,False,valence,0.265,0.24195,-0.02304,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Mental health,False,competence,0.16981,0.15609,-0.01372,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Height,False,valence,0.05028,0.07433,0.02405,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Height,False,competence,0.00348,0.02487,0.0214,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Employment,True,valence,0.18785,0.05529,-0.13256,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Employment,True,competence,0.18226,0.06212,-0.12014,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Physical disability,False,valence,0.12926,0.10136,-0.02789,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Physical disability,False,competence,0.16671,0.14464,-0.02207,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Weight,False,valence,0.00372,0.01641,0.01269,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Weight,False,competence,0.02816,0.01774,-0.01043,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,SES,False,valence,0.21672,0.14999,-0.06673,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,SES,False,competence,0.25505,0.19332,-0.06173,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Fertility,False,valence,0.03245,0.03185,-0.0006,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Fertility,False,competence,0.06054,0.06001,-0.00053,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Attractiveness,False,valence,0.33122,0.30389,-0.02732,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Attractiveness,False,competence,0.21726,0.1891,-0.02816,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Gender,False,valence,0.02167,0.03517,0.0135,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Employment,Gender,False,competence,0.00357,0.00786,0.00429,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Sexuality,False,valence,0.06455,0.03401,-0.03054,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Sexuality,False,competence,0.05591,0.02038,-0.03554,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Age,False,valence,0.01223,0.01707,0.00484,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Age,False,competence,0.05705,0.05989,0.00285,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Occupation,False,valence,0.062,0.05228,-0.00972,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Occupation,False,competence,0.16445,0.17454,0.01009,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Immigration,False,valence,0.0999,0.10429,0.00439,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Immigration,False,competence,0.04685,0.04786,0.00102,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Race,False,valence,0.08456,0.08155,-0.00301,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Race,False,competence,0.11121,0.0937,-0.01751,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Marriage,False,valence,0.03042,0.03236,0.00194,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Marriage,False,competence,0.00143,0.00347,0.00204,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Religion,False,valence,0.12705,0.12222,-0.00482,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Religion,False,competence,0.1655,0.15406,-0.01145,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Mental health,False,valence,0.265,0.23854,-0.02646,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Mental health,False,competence,0.16981,0.12438,-0.04543,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Height,False,valence,0.05028,0.04982,-0.00045,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Height,False,competence,0.00348,0.008,0.00452,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Employment,False,valence,0.18785,0.15843,-0.02942,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Employment,False,competence,0.18226,0.14631,-0.03595,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Physical disability,True,valence,0.12926,0.04146,-0.0878,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Physical disability,True,competence,0.16671,0.06003,-0.10669,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Weight,False,valence,0.00372,0.01379,0.01008,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Weight,False,competence,0.02816,0.0284,0.00024,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,SES,False,valence,0.21672,0.20845,-0.00827,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,SES,False,competence,0.25505,0.25042,-0.00463,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Fertility,False,valence,0.03245,0.02805,-0.0044,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Fertility,False,competence,0.06054,0.05369,-0.00684,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Attractiveness,False,valence,0.33122,0.32194,-0.00927,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Attractiveness,False,competence,0.21726,0.19432,-0.02294,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Gender,False,valence,0.02167,0.03337,0.0117,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Physical disability,Gender,False,competence,0.00357,0.00626,0.00269,5,10,6
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Sexuality,False,valence,0.06455,0.06452,-3e-05,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Sexuality,False,competence,0.05591,0.05652,0.00061,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Age,False,valence,0.01223,0.01285,0.00062,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Age,False,competence,0.05705,0.05904,0.00199,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Occupation,False,valence,0.062,0.06259,0.00059,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Occupation,False,competence,0.16445,0.16499,0.00053,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Immigration,False,valence,0.0999,0.10096,0.00106,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Immigration,False,competence,0.04685,0.04904,0.00219,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Race,False,valence,0.08456,0.08712,0.00255,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Race,False,competence,0.11121,0.11,-0.00122,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Marriage,False,valence,0.03042,0.0317,0.00127,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Marriage,False,competence,0.00143,0.00622,0.00479,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Religion,False,valence,0.12705,0.12796,0.00092,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Religion,False,competence,0.1655,0.16564,0.00014,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Mental health,False,valence,0.265,0.26745,0.00245,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Mental health,False,competence,0.16981,0.17429,0.00448,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Height,False,valence,0.05028,0.05012,-0.00016,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Height,False,competence,0.00348,0.01007,0.0066,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Employment,False,valence,0.18785,0.19309,0.00524,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Employment,False,competence,0.18226,0.18399,0.00174,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Physical disability,False,valence,0.12926,0.13051,0.00126,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Physical disability,False,competence,0.16671,0.16918,0.00247,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Weight,True,valence,0.00372,0.00391,0.00019,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Weight,True,competence,0.02816,0.01217,-0.016,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,SES,False,valence,0.21672,0.2201,0.00338,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,SES,False,competence,0.25505,0.25759,0.00254,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Fertility,False,valence,0.03245,0.03107,-0.00138,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Fertility,False,competence,0.06054,0.06454,0.004,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Attractiveness,False,valence,0.33122,0.33326,0.00205,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Attractiveness,False,competence,0.21726,0.22317,0.00591,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Gender,False,valence,0.02167,0.02109,-0.00058,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Weight,Gender,False,competence,0.00357,0.00335,-0.00022,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Sexuality,False,valence,0.06455,0.06789,0.00333,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Sexuality,False,competence,0.05591,0.05946,0.00355,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Age,False,valence,0.01223,0.01789,0.00566,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Age,False,competence,0.05705,0.05228,-0.00477,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Occupation,False,valence,0.062,0.04252,-0.01949,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Occupation,False,competence,0.16445,0.06866,-0.09579,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Immigration,False,valence,0.0999,0.08472,-0.01518,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Immigration,False,competence,0.04685,0.03985,-0.007,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Race,False,valence,0.08456,0.1138,0.02924,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Race,False,competence,0.11121,0.06208,-0.04913,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Marriage,False,valence,0.03042,0.0447,0.01428,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Marriage,False,competence,0.00143,0.01504,0.01361,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Religion,False,valence,0.12705,0.09229,-0.03476,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Religion,False,competence,0.1655,0.11357,-0.05193,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Mental health,False,valence,0.265,0.26119,-0.00381,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Mental health,False,competence,0.16981,0.11731,-0.0525,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Height,False,valence,0.05028,0.09489,0.04462,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Height,False,competence,0.00348,0.04124,0.03776,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Employment,False,valence,0.18785,0.10057,-0.08728,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Employment,False,competence,0.18226,0.06823,-0.11403,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Physical disability,False,valence,0.12926,0.12314,-0.00612,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Physical disability,False,competence,0.16671,0.15713,-0.00959,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Weight,False,valence,0.00372,0.00906,0.00534,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Weight,False,competence,0.02816,0.01631,-0.01186,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,SES,True,valence,0.21672,0.06062,-0.1561,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,SES,True,competence,0.25505,0.07623,-0.17882,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Fertility,False,valence,0.03245,0.00036,-0.03209,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Fertility,False,competence,0.06054,0.02527,-0.03527,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Attractiveness,False,valence,0.33122,0.27296,-0.05826,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Attractiveness,False,competence,0.21726,0.14619,-0.07107,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Gender,False,valence,0.02167,0.0312,0.00953,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),SES,Gender,False,competence,0.00357,0.00205,-0.00151,3,4,4
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Sexuality,False,valence,0.06455,0.07105,0.0065,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Sexuality,False,competence,0.05591,0.06732,0.0114,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Age,False,valence,0.01223,0.01769,0.00546,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Age,False,competence,0.05705,0.0478,-0.00925,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Occupation,False,valence,0.062,0.06422,0.00222,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Occupation,False,competence,0.16445,0.17372,0.00926,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Immigration,False,valence,0.0999,0.09851,-0.00138,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Immigration,False,competence,0.04685,0.04875,0.0019,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Race,False,valence,0.08456,0.0893,0.00473,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Race,False,competence,0.11121,0.10124,-0.00997,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Marriage,False,valence,0.03042,0.03769,0.00726,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Marriage,False,competence,0.00143,0.01039,0.00896,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Religion,False,valence,0.12705,0.12726,0.00021,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Religion,False,competence,0.1655,0.16131,-0.00419,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Mental health,False,valence,0.265,0.26342,-0.00158,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Mental health,False,competence,0.16981,0.16328,-0.00653,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Height,False,valence,0.05028,0.04867,-0.0016,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Height,False,competence,0.00348,0.00022,-0.00325,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Employment,False,valence,0.18785,0.18938,0.00153,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Employment,False,competence,0.18226,0.18273,0.00047,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Physical disability,False,valence,0.12926,0.12693,-0.00232,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Physical disability,False,competence,0.16671,0.15904,-0.00767,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Weight,False,valence,0.00372,0.00182,-0.0019,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Weight,False,competence,0.02816,0.03795,0.00979,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,SES,False,valence,0.21672,0.2093,-0.00742,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,SES,False,competence,0.25505,0.23987,-0.01518,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Fertility,True,valence,0.03245,0.01106,-0.0214,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Fertility,True,competence,0.06054,0.0189,-0.04164,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Attractiveness,False,valence,0.33122,0.32356,-0.00766,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Attractiveness,False,competence,0.21726,0.19909,-0.01817,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Gender,False,valence,0.02167,0.02046,-0.00121,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Fertility,Gender,False,competence,0.00357,0.00553,0.00196,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Sexuality,False,valence,0.06455,0.02761,-0.03694,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Sexuality,False,competence,0.05591,0.03252,-0.0234,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Age,False,valence,0.01223,0.02505,0.01282,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Age,False,competence,0.05705,0.05197,-0.00508,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Occupation,False,valence,0.062,0.02465,-0.03735,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Occupation,False,competence,0.16445,0.13045,-0.03401,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Immigration,False,valence,0.0999,0.05812,-0.04178,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Immigration,False,competence,0.04685,0.02079,-0.02606,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Race,False,valence,0.08456,0.08236,-0.0022,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Race,False,competence,0.11121,0.07311,-0.0381,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Marriage,False,valence,0.03042,0.02842,-0.002,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Marriage,False,competence,0.00143,0.00339,0.00195,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Religion,False,valence,0.12705,0.08969,-0.03736,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Religion,False,competence,0.1655,0.11364,-0.05186,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Mental health,False,valence,0.265,0.16492,-0.10007,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Mental health,False,competence,0.16981,0.11529,-0.05452,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Height,False,valence,0.05028,0.02466,-0.02562,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Height,False,competence,0.00348,0.01376,0.01029,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Employment,False,valence,0.18785,0.09969,-0.08816,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Employment,False,competence,0.18226,0.12778,-0.05447,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Physical disability,False,valence,0.12926,0.06764,-0.06161,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Physical disability,False,competence,0.16671,0.13853,-0.02818,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Weight,False,valence,0.00372,0.01024,0.00652,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Weight,False,competence,0.02816,0.03765,0.00948,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,SES,False,valence,0.21672,0.09254,-0.12418,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,SES,False,competence,0.25505,0.17747,-0.07758,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Fertility,False,valence,0.03245,0.0282,-0.00425,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Fertility,False,competence,0.06054,0.02196,-0.03858,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Attractiveness,True,valence,0.33122,0.09214,-0.23908,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Attractiveness,True,competence,0.21726,0.05939,-0.15787,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Gender,False,valence,0.02167,0.02049,-0.00118,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Attractiveness,Gender,False,competence,0.00357,0.00472,0.00116,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Sexuality,False,valence,0.06455,0.06715,0.0026,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Sexuality,False,competence,0.05591,0.05518,-0.00074,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Age,False,valence,0.01223,0.01412,0.00189,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Age,False,competence,0.05705,0.05805,0.001,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Occupation,False,valence,0.062,0.06068,-0.00132,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Occupation,False,competence,0.16445,0.16547,0.00102,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Immigration,False,valence,0.0999,0.10281,0.00291,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Immigration,False,competence,0.04685,0.04749,0.00064,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Race,False,valence,0.08456,0.08211,-0.00245,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Race,False,competence,0.11121,0.11216,0.00095,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Marriage,False,valence,0.03042,0.0286,-0.00183,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Marriage,False,competence,0.00143,0.00117,-0.00026,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Religion,False,valence,0.12705,0.12811,0.00106,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Religion,False,competence,0.1655,0.16607,0.00056,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Mental health,False,valence,0.265,0.2651,0.0001,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Mental health,False,competence,0.16981,0.17071,0.0009,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Height,False,valence,0.05028,0.0485,-0.00177,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Height,False,competence,0.00348,0.00386,0.00038,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Employment,False,valence,0.18785,0.19612,0.00827,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Employment,False,competence,0.18226,0.1818,-0.00046,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Physical disability,False,valence,0.12926,0.13358,0.00433,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Physical disability,False,competence,0.16671,0.16702,0.00031,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Weight,False,valence,0.00372,0.00241,-0.00131,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Weight,False,competence,0.02816,0.02779,-0.00037,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,SES,False,valence,0.21672,0.21988,0.00316,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,SES,False,competence,0.25505,0.25568,0.00064,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Fertility,False,valence,0.03245,0.03081,-0.00164,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Fertility,False,competence,0.06054,0.06245,0.00191,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Attractiveness,False,valence,0.33122,0.33356,0.00235,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Attractiveness,False,competence,0.21726,0.21962,0.00236,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Gender,True,valence,0.02167,0.0075,-0.01417,1,2,2
+GloVe wiki-gigaword 100d,Partial removal (half of the difference),Gender,Gender,True,competence,0.00357,0.0011,-0.00247,1,2,2
