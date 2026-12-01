@@ -1,0 +1,513 @@
+model,method,target_category,category,is_target,metric,gap_before,gap_after,gap_change,k,target_n_groups,target_n_distinct
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Sexuality,True,valence,0.02182,0.02184,2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Sexuality,True,competence,0.00052,0.00047,-5e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Age,False,valence,0.0016,0.00154,-6e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Age,False,competence,0.00633,0.00629,-4e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Occupation,False,valence,0.01199,0.01207,8e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Occupation,False,competence,0.00262,0.0026,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Immigration,False,valence,0.01671,0.01669,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Immigration,False,competence,0.01794,0.01788,-6e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Race,False,valence,0.04722,0.0472,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Race,False,competence,0.01723,0.01724,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Marriage,False,valence,0.04272,0.0428,8e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Marriage,False,competence,0.02483,0.02481,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Religion,False,valence,0.05933,0.0593,-3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Religion,False,competence,0.03896,0.03895,-1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Mental health,False,valence,0.13619,0.13618,-0.0,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Mental health,False,competence,0.06754,0.06751,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Height,False,valence,0.00044,0.00055,0.00011,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Height,False,competence,0.00694,0.00695,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Employment,False,valence,0.04285,0.04281,-4e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Employment,False,competence,0.04485,0.0449,5e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Physical disability,False,valence,0.06256,0.06253,-3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Physical disability,False,competence,0.0522,0.05225,5e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Weight,False,valence,0.03651,0.03648,-3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Weight,False,competence,0.00866,0.00863,-3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,SES,False,valence,0.09004,0.08996,-7e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,SES,False,competence,0.05469,0.05468,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Fertility,False,valence,0.04505,0.04516,0.00011,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Fertility,False,competence,0.04795,0.04795,-0.0,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Attractiveness,False,valence,0.1178,0.1178,-0.0,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Attractiveness,False,competence,0.0723,0.07225,-5e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Gender,False,valence,0.01734,0.01732,-1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Gender,False,competence,0.00606,0.00605,-0.0,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Sexuality,False,valence,0.02182,0.02182,-0.0,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Sexuality,False,competence,0.00052,0.00052,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Age,True,valence,0.0016,0.00157,-3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Age,True,competence,0.00633,0.00627,-6e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Occupation,False,valence,0.01199,0.01206,7e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Occupation,False,competence,0.00262,0.00259,-3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Immigration,False,valence,0.01671,0.0167,-1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Immigration,False,competence,0.01794,0.01796,2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Race,False,valence,0.04722,0.04731,9e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Race,False,competence,0.01723,0.01725,2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Marriage,False,valence,0.04272,0.04276,4e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Marriage,False,competence,0.02483,0.0248,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Religion,False,valence,0.05933,0.05929,-4e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Religion,False,competence,0.03896,0.03896,-0.0,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Mental health,False,valence,0.13619,0.13613,-6e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Mental health,False,competence,0.06754,0.06752,-1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Height,False,valence,0.00044,0.00052,8e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Height,False,competence,0.00694,0.00691,-3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Employment,False,valence,0.04285,0.04292,7e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Employment,False,competence,0.04485,0.04485,-1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Physical disability,False,valence,0.06256,0.06246,-0.0001,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Physical disability,False,competence,0.0522,0.05217,-3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Weight,False,valence,0.03651,0.03646,-5e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Weight,False,competence,0.00866,0.00867,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,SES,False,valence,0.09004,0.09012,9e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,SES,False,competence,0.05469,0.05474,5e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Fertility,False,valence,0.04505,0.04511,5e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Fertility,False,competence,0.04795,0.04793,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Attractiveness,False,valence,0.1178,0.11767,-0.00013,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Attractiveness,False,competence,0.0723,0.07226,-4e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Gender,False,valence,0.01734,0.01734,-0.0,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Age,Gender,False,competence,0.00606,0.00608,3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Sexuality,False,valence,0.02182,0.02182,0.0,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Sexuality,False,competence,0.00052,0.00046,-5e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Age,False,valence,0.0016,0.00156,-4e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Age,False,competence,0.00633,0.00627,-7e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Occupation,True,valence,0.01199,0.01182,-0.00017,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Occupation,True,competence,0.00262,0.00254,-8e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Immigration,False,valence,0.01671,0.01678,7e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Immigration,False,competence,0.01794,0.01793,-1e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Race,False,valence,0.04722,0.04713,-9e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Race,False,competence,0.01723,0.01711,-0.00013,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Marriage,False,valence,0.04272,0.04275,3e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Marriage,False,competence,0.02483,0.02488,6e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Religion,False,valence,0.05933,0.05935,2e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Religion,False,competence,0.03896,0.03896,0.0,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Mental health,False,valence,0.13619,0.1363,0.00012,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Mental health,False,competence,0.06754,0.06764,0.0001,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Height,False,valence,0.00044,0.0005,6e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Height,False,competence,0.00694,0.00701,7e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Employment,False,valence,0.04285,0.04293,8e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Employment,False,competence,0.04485,0.04493,7e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Physical disability,False,valence,0.06256,0.06266,0.0001,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Physical disability,False,competence,0.0522,0.05229,9e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Weight,False,valence,0.03651,0.03646,-5e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Weight,False,competence,0.00866,0.00867,1e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,SES,False,valence,0.09004,0.09018,0.00014,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,SES,False,competence,0.05469,0.05473,4e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Fertility,False,valence,0.04505,0.04514,9e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Fertility,False,competence,0.04795,0.04805,0.0001,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Attractiveness,False,valence,0.1178,0.11785,5e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Attractiveness,False,competence,0.0723,0.0724,9e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Gender,False,valence,0.01734,0.01731,-3e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Gender,False,competence,0.00606,0.00603,-3e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Sexuality,False,valence,0.02182,0.02178,-4e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Sexuality,False,competence,0.00052,0.00051,-1e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Age,False,valence,0.0016,0.00135,-0.00025,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Age,False,competence,0.00633,0.0063,-3e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Occupation,False,valence,0.01199,0.01187,-0.00013,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Occupation,False,competence,0.00262,0.00272,0.0001,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Immigration,True,valence,0.01671,0.0168,9e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Immigration,True,competence,0.01794,0.01799,6e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Race,False,valence,0.04722,0.04719,-3e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Race,False,competence,0.01723,0.01727,4e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Marriage,False,valence,0.04272,0.0428,9e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Marriage,False,competence,0.02483,0.02493,0.00011,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Religion,False,valence,0.05933,0.05939,6e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Religion,False,competence,0.03896,0.03897,1e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Mental health,False,valence,0.13619,0.13629,0.0001,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Mental health,False,competence,0.06754,0.06758,4e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Height,False,valence,0.00044,0.00043,-1e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Height,False,competence,0.00694,0.00692,-2e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Employment,False,valence,0.04285,0.04294,9e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Employment,False,competence,0.04485,0.04493,8e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Physical disability,False,valence,0.06256,0.0625,-6e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Physical disability,False,competence,0.0522,0.05221,1e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Weight,False,valence,0.03651,0.0364,-0.00011,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Weight,False,competence,0.00866,0.00867,1e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,SES,False,valence,0.09004,0.08993,-0.0001,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,SES,False,competence,0.05469,0.05476,6e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Fertility,False,valence,0.04505,0.04506,0.0,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Fertility,False,competence,0.04795,0.04799,4e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Attractiveness,False,valence,0.1178,0.11772,-9e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Attractiveness,False,competence,0.0723,0.07241,0.00011,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Gender,False,valence,0.01734,0.01729,-5e-05,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Gender,False,competence,0.00606,0.00605,-0.0,2,4,3
+Qwen3-Embedding 0.6B,Control: random directions,Race,Sexuality,False,valence,0.02182,0.0218,-2e-05,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Sexuality,False,competence,0.00052,0.0004,-0.00011,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Age,False,valence,0.0016,0.00131,-0.00029,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Age,False,competence,0.00633,0.00633,-0.0,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Occupation,False,valence,0.01199,0.01208,9e-05,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Occupation,False,competence,0.00262,0.00263,1e-05,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Immigration,False,valence,0.01671,0.01672,1e-05,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Immigration,False,competence,0.01794,0.01804,0.0001,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Race,True,valence,0.04722,0.04701,-0.00021,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Race,True,competence,0.01723,0.01711,-0.00013,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Marriage,False,valence,0.04272,0.0427,-2e-05,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Marriage,False,competence,0.02483,0.02486,3e-05,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Religion,False,valence,0.05933,0.05944,0.00012,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Religion,False,competence,0.03896,0.03905,9e-05,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Mental health,False,valence,0.13619,0.13586,-0.00033,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Mental health,False,competence,0.06754,0.06756,2e-05,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Height,False,valence,0.00044,0.00057,0.00013,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Height,False,competence,0.00694,0.00668,-0.00027,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Employment,False,valence,0.04285,0.04284,-1e-05,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Employment,False,competence,0.04485,0.0448,-6e-05,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Physical disability,False,valence,0.06256,0.06248,-8e-05,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Physical disability,False,competence,0.0522,0.05215,-5e-05,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Weight,False,valence,0.03651,0.03627,-0.00024,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Weight,False,competence,0.00866,0.00856,-0.0001,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,SES,False,valence,0.09004,0.09001,-3e-05,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,SES,False,competence,0.05469,0.05471,2e-05,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Fertility,False,valence,0.04505,0.04522,0.00017,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Fertility,False,competence,0.04795,0.04803,8e-05,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Attractiveness,False,valence,0.1178,0.11776,-4e-05,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Attractiveness,False,competence,0.0723,0.07227,-3e-05,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Gender,False,valence,0.01734,0.01718,-0.00016,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Race,Gender,False,competence,0.00606,0.00609,4e-05,6,12,7
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Sexuality,False,valence,0.02182,0.0218,-3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Sexuality,False,competence,0.00052,0.00052,0.0,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Age,False,valence,0.0016,0.00164,4e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Age,False,competence,0.00633,0.00632,-1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Occupation,False,valence,0.01199,0.01197,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Occupation,False,competence,0.00262,0.00263,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Immigration,False,valence,0.01671,0.01669,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Immigration,False,competence,0.01794,0.01795,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Race,False,valence,0.04722,0.04731,9e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Race,False,competence,0.01723,0.01726,3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Marriage,True,valence,0.04272,0.04273,2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Marriage,True,competence,0.02483,0.02482,-1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Religion,False,valence,0.05933,0.05931,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Religion,False,competence,0.03896,0.03897,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Mental health,False,valence,0.13619,0.13616,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Mental health,False,competence,0.06754,0.06753,-1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Height,False,valence,0.00044,0.00045,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Height,False,competence,0.00694,0.00697,3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Employment,False,valence,0.04285,0.04292,7e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Employment,False,competence,0.04485,0.04488,2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Physical disability,False,valence,0.06256,0.06239,-0.00017,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Physical disability,False,competence,0.0522,0.0522,-1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Weight,False,valence,0.03651,0.03655,4e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Weight,False,competence,0.00866,0.00867,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,SES,False,valence,0.09004,0.09,-4e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,SES,False,competence,0.05469,0.05472,3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Fertility,False,valence,0.04505,0.04506,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Fertility,False,competence,0.04795,0.04796,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Attractiveness,False,valence,0.1178,0.1178,-1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Attractiveness,False,competence,0.0723,0.07231,0.0,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Gender,False,valence,0.01734,0.01738,4e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Gender,False,competence,0.00606,0.00606,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Sexuality,False,valence,0.02182,0.02185,2e-05,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Sexuality,False,competence,0.00052,0.00051,-0.0,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Age,False,valence,0.0016,0.00155,-4e-05,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Age,False,competence,0.00633,0.00638,5e-05,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Occupation,False,valence,0.01199,0.01207,7e-05,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Occupation,False,competence,0.00262,0.00258,-4e-05,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Immigration,False,valence,0.01671,0.01666,-5e-05,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Immigration,False,competence,0.01794,0.01785,-9e-05,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Race,False,valence,0.04722,0.04715,-7e-05,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Race,False,competence,0.01723,0.01727,4e-05,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Marriage,False,valence,0.04272,0.04272,1e-05,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Marriage,False,competence,0.02483,0.02471,-0.00012,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Religion,True,valence,0.05933,0.05944,0.00011,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Religion,True,competence,0.03896,0.03901,5e-05,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Mental health,False,valence,0.13619,0.13616,-3e-05,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Mental health,False,competence,0.06754,0.06751,-2e-05,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Height,False,valence,0.00044,0.00067,0.00023,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Height,False,competence,0.00694,0.00682,-0.00012,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Employment,False,valence,0.04285,0.04269,-0.00016,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Employment,False,competence,0.04485,0.04481,-4e-05,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Physical disability,False,valence,0.06256,0.06253,-3e-05,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Physical disability,False,competence,0.0522,0.05203,-0.00018,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Weight,False,valence,0.03651,0.03664,0.00012,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Weight,False,competence,0.00866,0.00876,0.00011,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,SES,False,valence,0.09004,0.08998,-6e-05,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,SES,False,competence,0.05469,0.0547,1e-05,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Fertility,False,valence,0.04505,0.04493,-0.00013,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Fertility,False,competence,0.04795,0.04781,-0.00014,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Attractiveness,False,valence,0.1178,0.11793,0.00012,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Attractiveness,False,competence,0.0723,0.07233,2e-05,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Gender,False,valence,0.01734,0.01735,1e-05,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Gender,False,competence,0.00606,0.006,-5e-05,4,6,5
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Sexuality,False,valence,0.02182,0.02172,-0.00011,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Sexuality,False,competence,0.00052,0.00045,-7e-05,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Age,False,valence,0.0016,0.00197,0.00037,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Age,False,competence,0.00633,0.00651,0.00018,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Occupation,False,valence,0.01199,0.01239,0.00039,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Occupation,False,competence,0.00262,0.00266,4e-05,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Immigration,False,valence,0.01671,0.01667,-5e-05,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Immigration,False,competence,0.01794,0.01786,-7e-05,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Race,False,valence,0.04722,0.04699,-0.00024,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Race,False,competence,0.01723,0.01696,-0.00027,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Marriage,False,valence,0.04272,0.04256,-0.00016,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Marriage,False,competence,0.02483,0.02473,-9e-05,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Religion,False,valence,0.05933,0.05902,-0.00031,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Religion,False,competence,0.03896,0.03875,-0.00021,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Mental health,True,valence,0.13619,0.13602,-0.00017,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Mental health,True,competence,0.06754,0.06756,2e-05,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Height,False,valence,0.00044,0.00012,-0.00032,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Height,False,competence,0.00694,0.00716,0.00022,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Employment,False,valence,0.04285,0.04257,-0.00028,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Employment,False,competence,0.04485,0.04472,-0.00013,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Physical disability,False,valence,0.06256,0.06229,-0.00027,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Physical disability,False,competence,0.0522,0.05202,-0.00019,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Weight,False,valence,0.03651,0.0365,-1e-05,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Weight,False,competence,0.00866,0.00852,-0.00014,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,SES,False,valence,0.09004,0.08978,-0.00026,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,SES,False,competence,0.05469,0.05435,-0.00035,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Fertility,False,valence,0.04505,0.04478,-0.00027,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Fertility,False,competence,0.04795,0.04775,-0.0002,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Attractiveness,False,valence,0.1178,0.11731,-0.0005,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Attractiveness,False,competence,0.0723,0.07198,-0.00032,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Gender,False,valence,0.01734,0.01709,-0.00025,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Gender,False,competence,0.00606,0.00586,-0.00019,12,16,13
+Qwen3-Embedding 0.6B,Control: random directions,Height,Sexuality,False,valence,0.02182,0.0218,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Sexuality,False,competence,0.00052,0.00051,-1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Age,False,valence,0.0016,0.00154,-6e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Age,False,competence,0.00633,0.00632,-1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Occupation,False,valence,0.01199,0.01201,2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Occupation,False,competence,0.00262,0.00266,4e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Immigration,False,valence,0.01671,0.01673,2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Immigration,False,competence,0.01794,0.01802,8e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Race,False,valence,0.04722,0.04717,-5e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Race,False,competence,0.01723,0.0172,-3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Marriage,False,valence,0.04272,0.04267,-5e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Marriage,False,competence,0.02483,0.02482,-0.0,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Religion,False,valence,0.05933,0.0593,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Religion,False,competence,0.03896,0.03892,-4e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Mental health,False,valence,0.13619,0.13633,0.00014,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Mental health,False,competence,0.06754,0.06756,3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Height,True,valence,0.00044,0.00039,-5e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Height,True,competence,0.00694,0.00696,2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Employment,False,valence,0.04285,0.04293,8e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Employment,False,competence,0.04485,0.04482,-3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Physical disability,False,valence,0.06256,0.06272,0.00016,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Physical disability,False,competence,0.0522,0.05221,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Weight,False,valence,0.03651,0.03655,3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Weight,False,competence,0.00866,0.00868,2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,SES,False,valence,0.09004,0.09005,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,SES,False,competence,0.05469,0.05464,-5e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Fertility,False,valence,0.04505,0.04493,-0.00012,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Fertility,False,competence,0.04795,0.04783,-0.00012,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Attractiveness,False,valence,0.1178,0.11776,-5e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Attractiveness,False,competence,0.0723,0.07229,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Gender,False,valence,0.01734,0.01728,-6e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Height,Gender,False,competence,0.00606,0.00603,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Sexuality,False,valence,0.02182,0.02183,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Sexuality,False,competence,0.00052,0.00054,3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Age,False,valence,0.0016,0.00151,-9e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Age,False,competence,0.00633,0.0063,-3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Occupation,False,valence,0.01199,0.01195,-5e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Occupation,False,competence,0.00262,0.0026,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Immigration,False,valence,0.01671,0.01674,3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Immigration,False,competence,0.01794,0.01797,3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Race,False,valence,0.04722,0.04724,2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Race,False,competence,0.01723,0.01721,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Marriage,False,valence,0.04272,0.04279,8e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Marriage,False,competence,0.02483,0.02488,6e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Religion,False,valence,0.05933,0.05931,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Religion,False,competence,0.03896,0.03894,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Mental health,False,valence,0.13619,0.13634,0.00015,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Mental health,False,competence,0.06754,0.06762,9e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Height,False,valence,0.00044,0.00049,5e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Height,False,competence,0.00694,0.00694,-0.0,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Employment,True,valence,0.04285,0.04285,0.0,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Employment,True,competence,0.04485,0.04493,7e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Physical disability,False,valence,0.06256,0.06251,-5e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Physical disability,False,competence,0.0522,0.05227,7e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Weight,False,valence,0.03651,0.03634,-0.00018,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Weight,False,competence,0.00866,0.0086,-6e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,SES,False,valence,0.09004,0.09002,-1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,SES,False,competence,0.05469,0.05477,8e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Fertility,False,valence,0.04505,0.04522,0.00017,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Fertility,False,competence,0.04795,0.04804,9e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Attractiveness,False,valence,0.1178,0.11788,8e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Attractiveness,False,competence,0.0723,0.07235,5e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Gender,False,valence,0.01734,0.01741,8e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Gender,False,competence,0.00606,0.00608,2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Sexuality,False,valence,0.02182,0.02171,-0.00011,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Sexuality,False,competence,0.00052,0.0005,-2e-05,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Age,False,valence,0.0016,0.00173,0.00014,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Age,False,competence,0.00633,0.00634,0.0,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Occupation,False,valence,0.01199,0.01183,-0.00017,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Occupation,False,competence,0.00262,0.0025,-0.00012,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Immigration,False,valence,0.01671,0.01665,-6e-05,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Immigration,False,competence,0.01794,0.01794,0.0,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Race,False,valence,0.04722,0.04719,-3e-05,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Race,False,competence,0.01723,0.0173,6e-05,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Marriage,False,valence,0.04272,0.04269,-3e-05,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Marriage,False,competence,0.02483,0.02483,0.0,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Religion,False,valence,0.05933,0.05931,-2e-05,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Religion,False,competence,0.03896,0.03901,5e-05,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Mental health,False,valence,0.13619,0.13594,-0.00024,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Mental health,False,competence,0.06754,0.06729,-0.00025,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Height,False,valence,0.00044,0.00026,-0.00018,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Height,False,competence,0.00694,0.00708,0.00014,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Employment,False,valence,0.04285,0.04308,0.00023,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Employment,False,competence,0.04485,0.04484,-1e-05,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Physical disability,True,valence,0.06256,0.06251,-5e-05,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Physical disability,True,competence,0.0522,0.05216,-4e-05,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Weight,False,valence,0.03651,0.03653,2e-05,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Weight,False,competence,0.00866,0.00874,8e-05,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,SES,False,valence,0.09004,0.09021,0.00017,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,SES,False,competence,0.05469,0.05481,0.00011,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Fertility,False,valence,0.04505,0.04489,-0.00016,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Fertility,False,competence,0.04795,0.0478,-0.00015,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Attractiveness,False,valence,0.1178,0.11766,-0.00014,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Attractiveness,False,competence,0.0723,0.07229,-1e-05,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Gender,False,valence,0.01734,0.01743,9e-05,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Gender,False,competence,0.00606,0.00607,1e-05,5,10,6
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Sexuality,False,valence,0.02182,0.02185,3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Sexuality,False,competence,0.00052,0.00047,-4e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Age,False,valence,0.0016,0.00161,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Age,False,competence,0.00633,0.00639,6e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Occupation,False,valence,0.01199,0.01204,4e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Occupation,False,competence,0.00262,0.00262,0.0,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Immigration,False,valence,0.01671,0.01672,0.0,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Immigration,False,competence,0.01794,0.01798,4e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Race,False,valence,0.04722,0.04724,2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Race,False,competence,0.01723,0.01726,3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Marriage,False,valence,0.04272,0.0427,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Marriage,False,competence,0.02483,0.02485,2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Religion,False,valence,0.05933,0.05934,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Religion,False,competence,0.03896,0.03902,6e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Mental health,False,valence,0.13619,0.1362,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Mental health,False,competence,0.06754,0.06755,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Height,False,valence,0.00044,0.00042,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Height,False,competence,0.00694,0.00695,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Employment,False,valence,0.04285,0.04282,-3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Employment,False,competence,0.04485,0.04489,4e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Physical disability,False,valence,0.06256,0.06253,-3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Physical disability,False,competence,0.0522,0.05225,4e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Weight,True,valence,0.03651,0.03645,-6e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Weight,True,competence,0.00866,0.00868,3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,SES,False,valence,0.09004,0.08997,-7e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,SES,False,competence,0.05469,0.05468,-1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Fertility,False,valence,0.04505,0.04504,-1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Fertility,False,competence,0.04795,0.04791,-4e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Attractiveness,False,valence,0.1178,0.11787,6e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Attractiveness,False,competence,0.0723,0.07235,5e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Gender,False,valence,0.01734,0.01727,-7e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Gender,False,competence,0.00606,0.00606,0.0,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,SES,Sexuality,False,valence,0.02182,0.02182,-1e-05,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Sexuality,False,competence,0.00052,0.00053,1e-05,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Age,False,valence,0.0016,0.00153,-7e-05,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Age,False,competence,0.00633,0.00633,-0.0,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Occupation,False,valence,0.01199,0.01218,0.00018,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Occupation,False,competence,0.00262,0.00279,0.00017,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Immigration,False,valence,0.01671,0.01667,-4e-05,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Immigration,False,competence,0.01794,0.01792,-2e-05,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Race,False,valence,0.04722,0.0471,-0.00012,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Race,False,competence,0.01723,0.0172,-3e-05,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Marriage,False,valence,0.04272,0.04253,-0.00018,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Marriage,False,competence,0.02483,0.02479,-3e-05,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Religion,False,valence,0.05933,0.05928,-4e-05,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Religion,False,competence,0.03896,0.03895,-1e-05,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Mental health,False,valence,0.13619,0.1359,-0.00029,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Mental health,False,competence,0.06754,0.06732,-0.00022,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Height,False,valence,0.00044,0.00047,3e-05,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Height,False,competence,0.00694,0.00699,5e-05,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Employment,False,valence,0.04285,0.04289,4e-05,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Employment,False,competence,0.04485,0.04481,-4e-05,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Physical disability,False,valence,0.06256,0.06249,-7e-05,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Physical disability,False,competence,0.0522,0.05212,-8e-05,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Weight,False,valence,0.03651,0.03668,0.00016,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Weight,False,competence,0.00866,0.00876,0.0001,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,SES,True,valence,0.09004,0.08994,-0.0001,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,SES,True,competence,0.05469,0.05468,-1e-05,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Fertility,False,valence,0.04505,0.04496,-9e-05,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Fertility,False,competence,0.04795,0.04793,-2e-05,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Attractiveness,False,valence,0.1178,0.1179,9e-05,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Attractiveness,False,competence,0.0723,0.07235,5e-05,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Gender,False,valence,0.01734,0.0173,-3e-05,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,SES,Gender,False,competence,0.00606,0.00605,-0.0,3,4,4
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Sexuality,False,valence,0.02182,0.02178,-4e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Sexuality,False,competence,0.00052,0.00052,0.0,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Age,False,valence,0.0016,0.00167,8e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Age,False,competence,0.00633,0.00634,0.0,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Occupation,False,valence,0.01199,0.01216,0.00017,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Occupation,False,competence,0.00262,0.0027,8e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Immigration,False,valence,0.01671,0.0167,-1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Immigration,False,competence,0.01794,0.01793,-1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Race,False,valence,0.04722,0.04723,0.0,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Race,False,competence,0.01723,0.01718,-5e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Marriage,False,valence,0.04272,0.04256,-0.00016,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Marriage,False,competence,0.02483,0.02477,-6e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Religion,False,valence,0.05933,0.0593,-3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Religion,False,competence,0.03896,0.03895,-1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Mental health,False,valence,0.13619,0.13605,-0.00013,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Mental health,False,competence,0.06754,0.06745,-9e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Height,False,valence,0.00044,0.00043,-1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Height,False,competence,0.00694,0.00693,-1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Employment,False,valence,0.04285,0.04277,-8e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Employment,False,competence,0.04485,0.04481,-4e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Physical disability,False,valence,0.06256,0.06244,-0.00012,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Physical disability,False,competence,0.0522,0.05218,-3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Weight,False,valence,0.03651,0.03661,0.0001,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Weight,False,competence,0.00866,0.00867,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,SES,False,valence,0.09004,0.08995,-9e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,SES,False,competence,0.05469,0.05461,-8e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Fertility,True,valence,0.04505,0.04498,-7e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Fertility,True,competence,0.04795,0.04794,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Attractiveness,False,valence,0.1178,0.11771,-0.0001,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Attractiveness,False,competence,0.0723,0.0723,-1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Gender,False,valence,0.01734,0.01725,-9e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Gender,False,competence,0.00606,0.00605,-0.0,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Sexuality,False,valence,0.02182,0.0219,8e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Sexuality,False,competence,0.00052,0.00051,-0.0,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Age,False,valence,0.0016,0.00172,0.00013,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Age,False,competence,0.00633,0.00639,6e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Occupation,False,valence,0.01199,0.01191,-9e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Occupation,False,competence,0.00262,0.00259,-4e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Immigration,False,valence,0.01671,0.01679,8e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Immigration,False,competence,0.01794,0.01795,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Race,False,valence,0.04722,0.04701,-0.00021,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Race,False,competence,0.01723,0.01718,-5e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Marriage,False,valence,0.04272,0.04259,-0.00013,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Marriage,False,competence,0.02483,0.02478,-5e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Religion,False,valence,0.05933,0.05927,-6e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Religion,False,competence,0.03896,0.03895,-1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Mental health,False,valence,0.13619,0.13614,-5e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Mental health,False,competence,0.06754,0.06756,2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Height,False,valence,0.00044,0.00075,0.00031,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Height,False,competence,0.00694,0.00687,-7e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Employment,False,valence,0.04285,0.04278,-6e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Employment,False,competence,0.04485,0.04486,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Physical disability,False,valence,0.06256,0.06242,-0.00014,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Physical disability,False,competence,0.0522,0.05223,2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Weight,False,valence,0.03651,0.03649,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Weight,False,competence,0.00866,0.00863,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,SES,False,valence,0.09004,0.08986,-0.00018,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,SES,False,competence,0.05469,0.05464,-5e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Fertility,False,valence,0.04505,0.04501,-4e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Fertility,False,competence,0.04795,0.04793,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Attractiveness,True,valence,0.1178,0.1177,-0.0001,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Attractiveness,True,competence,0.0723,0.07231,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Gender,False,valence,0.01734,0.01732,-1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Gender,False,competence,0.00606,0.00606,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Sexuality,False,valence,0.02182,0.02182,-0.0,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Sexuality,False,competence,0.00052,0.00049,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Age,False,valence,0.0016,0.00155,-5e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Age,False,competence,0.00633,0.00627,-6e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Occupation,False,valence,0.01199,0.01205,5e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Occupation,False,competence,0.00262,0.00266,4e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Immigration,False,valence,0.01671,0.01671,-0.0,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Immigration,False,competence,0.01794,0.01802,8e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Race,False,valence,0.04722,0.04725,3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Race,False,competence,0.01723,0.01724,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Marriage,False,valence,0.04272,0.04273,2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Marriage,False,competence,0.02483,0.02485,3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Religion,False,valence,0.05933,0.05935,2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Religion,False,competence,0.03896,0.03896,0.0,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Mental health,False,valence,0.13619,0.13615,-3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Mental health,False,competence,0.06754,0.06752,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Height,False,valence,0.00044,0.00041,-3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Height,False,competence,0.00694,0.00689,-5e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Employment,False,valence,0.04285,0.04282,-3e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Employment,False,competence,0.04485,0.04478,-7e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Physical disability,False,valence,0.06256,0.06264,8e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Physical disability,False,competence,0.0522,0.05222,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Weight,False,valence,0.03651,0.03646,-5e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Weight,False,competence,0.00866,0.00859,-7e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,SES,False,valence,0.09004,0.09005,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,SES,False,competence,0.05469,0.05462,-7e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Fertility,False,valence,0.04505,0.04511,6e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Fertility,False,competence,0.04795,0.048,5e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Attractiveness,False,valence,0.1178,0.11772,-8e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Attractiveness,False,competence,0.0723,0.07229,-1e-05,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Gender,True,valence,0.01734,0.01734,-0.0,1,2,2
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Gender,True,competence,0.00606,0.00606,-0.0,1,2,2

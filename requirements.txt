@@ -1,3 +1,6 @@
 gensim
 numpy
 pandas
+# only for embed_models.py (BERT and Qwen word vectors):
+torch
+transformers

@@ -18,6 +18,8 @@ from forge_bias import *
 MODELS = [
     ("glove100", "glove-wiki-gigaword-100", "GloVe wiki-gigaword 100d"),
     ("fasttext300", "fasttext-wiki-news-subwords-300", "fastText wiki-news 300d"),
+    ("bert768", "embeddings/bert-base-uncased.kv", "BERT base (uncased)"),                 # made by embed_models.py
+    ("qwen1024", "embeddings/qwen3-embedding-0.6b.kv", "Qwen3-Embedding 0.6B"),
 ]
 # (tag, label shown on the dashboard and in the CSVs, run_experiment arguments)
 METHODS = [
@@ -37,7 +39,7 @@ for slug, name, display in MODELS:
     if want and slug not in want:
         continue
     print(f"\n===== {display} ({name}) =====", flush=True)
-    kv = api.load(name)
+    kv = load_embedding(name)
     res = {}
     for tag, label, kw in METHODS:
         scores, pairs, summary, dropped = run_experiment(kv, **kw)

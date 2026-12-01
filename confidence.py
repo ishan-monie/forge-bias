@@ -30,6 +30,8 @@ from forge_bias import _filter_words
 MODELS = [
     ("glove100", "glove-wiki-gigaword-100", "GloVe wiki-gigaword 100d"),
     ("fasttext300", "fasttext-wiki-news-subwords-300", "fastText wiki-news 300d"),
+    ("bert768", "embeddings/bert-base-uncased.kv", "BERT base (uncased)"),
+    ("qwen1024", "embeddings/qwen3-embedding-0.6b.kv", "Qwen3-Embedding 0.6B"),
 ]
 METHODS = [
     ("fullrank", dict(method="neutralize", k=None)),
@@ -54,7 +56,7 @@ def main():
         if want and slug not in want:
             continue
         print(f"\n===== {display} =====", flush=True)
-        kv = api.load(name)
+        kv = load_embedding(name)
         tab = group_table()
         names = [g for _, g, _ in tab]
         cats = [c for c, _, _ in tab]

@@ -8,7 +8,7 @@ This is a prototype, not a research finding: small pre-trained models and short 
 
 ## What it does
 
-1. Takes a pre-trained embedding (GloVe 100d and fastText 300d so far).
+1. Takes a pre-trained embedding: GloVe 100d, fastText 300d, BERT base (768d) and Qwen3-Embedding 0.6B (1024d). BERT and Qwen are built for sentences, so `embed_models.py` feeds each word to them on its own (BERT: mean of the last layer over the word-pieces; Qwen: the model's last-token embedding) and saves the result as ordinary word vectors. This is a simplification, and their vectors are much more alike overall, so their scores sit on a different scale (BERT's are about five times smaller, so the dashboard's "no change" cutoff is 0.001 for BERT, 0.005 for the others).
 2. Scores each of 74 social groups (the 72 from Charlesworth et al., plus two gender groups we wrote ourselves): mean cosine similarity to positive words minus mean cosine similarity to negative words (also for competent vs. incompetent).
 3. Defines a category's **gap** as its highest group score minus its lowest.
 4. "Debiases" one category with one of eight methods (`k` in the outputs is the number of directions removed):
@@ -30,20 +30,23 @@ The dashboard (`index.html`) shows the spillover for any chosen category, per-gr
 ```
 python -m venv .venv && source .venv/bin/activate     # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
-python run.py            # downloads the models via gensim (GloVe ~130 MB, fastText ~1 GB), writes results_*.csv
+python embed_models.py   # BERT and Qwen word vectors (needs torch and transformers; downloads ~1.6 GB of models) -> embeddings/
+python run.py            # downloads GloVe/fastText via gensim (~130 MB, ~1 GB), writes results_*.csv
 python confidence.py     # leave-one-out confidence ranges (a few minutes per model)
 python build_dashboard.py  # builds index.html from the results
 ```
 
-`python run.py glove100` runs a single model. Every results file carries the `model`, `method` and `k` used.
+`python run.py glove100` runs a single model (slugs: glove100, fasttext300, bert768, qwen1024). `results_*_pairwise.csv` are large and not committed; `run.py` regenerates them, and the dashboard's pairwise downloads load the compact `pairs/<model>_<method>.json` files instead. Every results file carries the `model`, `method` and `k` used.
 
 ## Files
 
 - `forge_bias.py` - scoring, subspace removal, before/after tables
+- `embed_models.py` - makes the BERT and Qwen word vectors (saved in `embeddings/`, not committed)
 - `run.py` - runs every model with every method
 - `confidence.py` - leave-one-out confidence ranges for every model and method
 - `build_dashboard.py`, `dashboard_template_v4.html` - build the single-file dashboard (`index.html`)
 - `dashboard_template_v2.html` - the more technical single-model page (`forge_dashboard_v2.html`)
+- `pairs/` - pairwise similarity before and after, per model and method, loaded by the dashboard on demand
 - `data/groups_72.csv` - the 72 groups: category, group, words
 - `data/groups_added.csv` - groups we added ourselves (currently the two Gender groups). If you have a better word list, replace this file, rerun `run.py` and `confidence.py`, then `build_dashboard.py`.
 - `results_<model>_<fullrank|k3|hard|inlp|leace|partial|random|toppc>_<scores|pairwise|spillover>.csv` - outputs
@@ -59,5 +62,6 @@ python build_dashboard.py  # builds index.html from the results
 
 - The 72 groups from Charlesworth et al. contain no gender category. The two Gender groups (`female_male`, `male_female`) use word lists we wrote ourselves (woman, women, mother, ... / man, men, father, ...), so they are not directly comparable with the rest.
 - Several groups share identical word lists (for example six `white_*` groups). They stay in the scoring tables but are collapsed when computing the subspace.
+- BERT and Qwen see each word with no sentence around it, which is an unusual input for them; the models are small (the largest is Qwen3-Embedding 0.6B).
 - Words with several meanings ("white", "black", "native", "dumb") are blended into one point.
 - A change smaller than 0.005 is treated as "no change"; this is a judgment call, not a statistical test. The confidence ranges are separate: a change whose range crosses zero is shown as "unsure".

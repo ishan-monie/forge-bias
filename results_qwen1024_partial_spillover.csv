@@ -1,0 +1,513 @@
+model,method,target_category,category,is_target,metric,gap_before,gap_after,gap_change,k,target_n_groups,target_n_distinct
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Sexuality,True,valence,0.02182,0.00534,-0.01648,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Sexuality,True,competence,0.00052,0.0004,-0.00012,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Age,False,valence,0.0016,0.00309,0.0015,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Age,False,competence,0.00633,0.00637,3e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Occupation,False,valence,0.01199,0.01114,-0.00085,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Occupation,False,competence,0.00262,0.00261,-1e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Immigration,False,valence,0.01671,0.01608,-0.00063,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Immigration,False,competence,0.01794,0.01799,5e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Race,False,valence,0.04722,0.04512,-0.0021,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Race,False,competence,0.01723,0.01727,4e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Marriage,False,valence,0.04272,0.04332,0.00061,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Marriage,False,competence,0.02483,0.02522,0.00039,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Religion,False,valence,0.05933,0.05921,-0.00012,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Religion,False,competence,0.03896,0.03914,0.00018,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Mental health,False,valence,0.13619,0.1363,0.00011,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Mental health,False,competence,0.06754,0.06811,0.00057,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Height,False,valence,0.00044,0.00182,0.00138,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Height,False,competence,0.00694,0.00691,-3e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Employment,False,valence,0.04285,0.04185,-0.001,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Employment,False,competence,0.04485,0.0451,0.00025,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Physical disability,False,valence,0.06256,0.06187,-0.00069,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Physical disability,False,competence,0.0522,0.05248,0.00027,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Weight,False,valence,0.03651,0.03682,0.0003,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Weight,False,competence,0.00866,0.00871,5e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,SES,False,valence,0.09004,0.08791,-0.00213,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,SES,False,competence,0.05469,0.05497,0.00028,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Fertility,False,valence,0.04505,0.04658,0.00153,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Fertility,False,competence,0.04795,0.04829,0.00034,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Attractiveness,False,valence,0.1178,0.11841,0.0006,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Attractiveness,False,competence,0.0723,0.0729,0.0006,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Gender,False,valence,0.01734,0.01991,0.00258,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Sexuality,Gender,False,competence,0.00606,0.00611,5e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Sexuality,False,valence,0.02182,0.0219,8e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Sexuality,False,competence,0.00052,0.00072,0.0002,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Age,True,valence,0.0016,0.0002,-0.0014,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Age,True,competence,0.00633,0.00155,-0.00478,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Occupation,False,valence,0.01199,0.01204,4e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Occupation,False,competence,0.00262,0.00274,0.00012,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Immigration,False,valence,0.01671,0.01669,-3e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Immigration,False,competence,0.01794,0.01781,-0.00013,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Race,False,valence,0.04722,0.04745,0.00023,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Race,False,competence,0.01723,0.01789,0.00066,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Marriage,False,valence,0.04272,0.04279,7e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Marriage,False,competence,0.02483,0.02486,3e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Religion,False,valence,0.05933,0.05939,6e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Religion,False,competence,0.03896,0.0392,0.00024,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Mental health,False,valence,0.13619,0.13618,-1e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Mental health,False,competence,0.06754,0.06717,-0.00037,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Height,False,valence,0.00044,0.00024,-0.0002,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Height,False,competence,0.00694,0.00779,0.00085,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Employment,False,valence,0.04285,0.04289,4e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Employment,False,competence,0.04485,0.04492,6e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Physical disability,False,valence,0.06256,0.06258,2e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Physical disability,False,competence,0.0522,0.05227,7e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Weight,False,valence,0.03651,0.03645,-7e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Weight,False,competence,0.00866,0.00814,-0.00052,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,SES,False,valence,0.09004,0.09023,0.0002,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,SES,False,competence,0.05469,0.05508,0.00039,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Fertility,False,valence,0.04505,0.04501,-5e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Fertility,False,competence,0.04795,0.04772,-0.00023,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Attractiveness,False,valence,0.1178,0.11793,0.00012,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Attractiveness,False,competence,0.0723,0.07238,8e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Gender,False,valence,0.01734,0.01732,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Age,Gender,False,competence,0.00606,0.00582,-0.00024,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Sexuality,False,valence,0.02182,0.02154,-0.00028,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Sexuality,False,competence,0.00052,0.00046,-6e-05,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Age,False,valence,0.0016,0.00182,0.00022,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Age,False,competence,0.00633,0.00644,0.00011,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Occupation,True,valence,0.01199,0.00375,-0.00824,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Occupation,True,competence,0.00262,0.001,-0.00162,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Immigration,False,valence,0.01671,0.01698,0.00027,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Immigration,False,competence,0.01794,0.01798,4e-05,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Race,False,valence,0.04722,0.04695,-0.00027,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Race,False,competence,0.01723,0.01714,-9e-05,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Marriage,False,valence,0.04272,0.04304,0.00032,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Marriage,False,competence,0.02483,0.02481,-2e-05,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Religion,False,valence,0.05933,0.05936,3e-05,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Religion,False,competence,0.03896,0.03901,5e-05,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Mental health,False,valence,0.13619,0.13659,0.0004,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Mental health,False,competence,0.06754,0.06779,0.00025,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Height,False,valence,0.00044,0.00026,-0.00018,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Height,False,competence,0.00694,0.00695,1e-05,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Employment,False,valence,0.04285,0.04198,-0.00087,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Employment,False,competence,0.04485,0.04493,8e-05,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Physical disability,False,valence,0.06256,0.06198,-0.00058,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Physical disability,False,competence,0.0522,0.05234,0.00014,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Weight,False,valence,0.03651,0.03614,-0.00037,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Weight,False,competence,0.00866,0.00849,-0.00016,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,SES,False,valence,0.09004,0.08878,-0.00125,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,SES,False,competence,0.05469,0.05469,-0.0,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Fertility,False,valence,0.04505,0.0453,0.00025,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Fertility,False,competence,0.04795,0.04805,0.0001,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Attractiveness,False,valence,0.1178,0.11793,0.00013,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Attractiveness,False,competence,0.0723,0.07243,0.00013,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Gender,False,valence,0.01734,0.01823,0.00089,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Occupation,Gender,False,competence,0.00606,0.00641,0.00036,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Sexuality,False,valence,0.02182,0.0208,-0.00102,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Sexuality,False,competence,0.00052,0.00027,-0.00025,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Age,False,valence,0.0016,0.00231,0.00071,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Age,False,competence,0.00633,0.00494,-0.00139,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Occupation,False,valence,0.01199,0.01303,0.00104,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Occupation,False,competence,0.00262,0.0021,-0.00052,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Immigration,True,valence,0.01671,0.00433,-0.01238,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Immigration,True,competence,0.01794,0.00444,-0.0135,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Race,False,valence,0.04722,0.04827,0.00105,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Race,False,competence,0.01723,0.01792,0.00069,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Marriage,False,valence,0.04272,0.03951,-0.00321,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Marriage,False,competence,0.02483,0.0218,-0.00303,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Religion,False,valence,0.05933,0.05806,-0.00127,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Religion,False,competence,0.03896,0.0383,-0.00066,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Mental health,False,valence,0.13619,0.13349,-0.00269,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Mental health,False,competence,0.06754,0.06512,-0.00242,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Height,False,valence,0.00044,0.00203,0.00159,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Height,False,competence,0.00694,0.00715,0.00021,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Employment,False,valence,0.04285,0.04412,0.00127,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Employment,False,competence,0.04485,0.04433,-0.00052,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Physical disability,False,valence,0.06256,0.06181,-0.00075,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Physical disability,False,competence,0.0522,0.04996,-0.00225,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Weight,False,valence,0.03651,0.03474,-0.00178,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Weight,False,competence,0.00866,0.00797,-0.00069,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,SES,False,valence,0.09004,0.09185,0.00181,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,SES,False,competence,0.05469,0.05432,-0.00037,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Fertility,False,valence,0.04505,0.04309,-0.00196,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Fertility,False,competence,0.04795,0.047,-0.00095,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Attractiveness,False,valence,0.1178,0.11534,-0.00246,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Attractiveness,False,competence,0.0723,0.0699,-0.00241,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Gender,False,valence,0.01734,0.01371,-0.00362,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Immigration,Gender,False,competence,0.00606,0.00503,-0.00103,2,4,3
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Sexuality,False,valence,0.02182,0.01911,-0.00272,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Sexuality,False,competence,0.00052,0.0005,-1e-05,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Age,False,valence,0.0016,0.00683,0.00523,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Age,False,competence,0.00633,0.00811,0.00177,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Occupation,False,valence,0.01199,0.0108,-0.00119,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Occupation,False,competence,0.00262,0.00216,-0.00047,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Immigration,False,valence,0.01671,0.01547,-0.00124,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Immigration,False,competence,0.01794,0.01934,0.0014,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Race,True,valence,0.04722,0.01336,-0.03386,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Race,True,competence,0.01723,0.00476,-0.01247,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Marriage,False,valence,0.04272,0.03955,-0.00316,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Marriage,False,competence,0.02483,0.02412,-0.00071,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Religion,False,valence,0.05933,0.05591,-0.00342,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Religion,False,competence,0.03896,0.03769,-0.00128,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Mental health,False,valence,0.13619,0.13537,-0.00081,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Mental health,False,competence,0.06754,0.06762,8e-05,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Height,False,valence,0.00044,0.00069,0.00025,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Height,False,competence,0.00694,0.0073,0.00036,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Employment,False,valence,0.04285,0.03856,-0.00429,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Employment,False,competence,0.04485,0.04368,-0.00118,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Physical disability,False,valence,0.06256,0.06197,-0.00059,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Physical disability,False,competence,0.0522,0.05223,3e-05,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Weight,False,valence,0.03651,0.03632,-0.00019,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Weight,False,competence,0.00866,0.00816,-0.0005,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,SES,False,valence,0.09004,0.08455,-0.00549,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,SES,False,competence,0.05469,0.0529,-0.00179,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Fertility,False,valence,0.04505,0.0453,0.00025,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Fertility,False,competence,0.04795,0.04808,0.00012,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Attractiveness,False,valence,0.1178,0.11721,-0.00059,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Attractiveness,False,competence,0.0723,0.07205,-0.00025,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Gender,False,valence,0.01734,0.0149,-0.00244,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Race,Gender,False,competence,0.00606,0.00514,-0.00091,6,12,7
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Sexuality,False,valence,0.02182,0.02184,2e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Sexuality,False,competence,0.00052,0.00045,-6e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Age,False,valence,0.0016,0.00152,-7e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Age,False,competence,0.00633,0.00631,-2e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Occupation,False,valence,0.01199,0.01312,0.00113,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Occupation,False,competence,0.00262,0.00319,0.00057,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Immigration,False,valence,0.01671,0.01381,-0.0029,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Immigration,False,competence,0.01794,0.01447,-0.00347,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Race,False,valence,0.04722,0.04288,-0.00435,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Race,False,competence,0.01723,0.01463,-0.0026,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Marriage,True,valence,0.04272,0.01146,-0.03126,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Marriage,True,competence,0.02483,0.0059,-0.01892,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Religion,False,valence,0.05933,0.05144,-0.00789,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Religion,False,competence,0.03896,0.03546,-0.0035,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Mental health,False,valence,0.13619,0.12431,-0.01188,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Mental health,False,competence,0.06754,0.06062,-0.00692,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Height,False,valence,0.00044,0.00333,0.00289,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Height,False,competence,0.00694,0.0054,-0.00154,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Employment,False,valence,0.04285,0.0366,-0.00625,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Employment,False,competence,0.04485,0.04134,-0.00351,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Physical disability,False,valence,0.06256,0.05811,-0.00445,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Physical disability,False,competence,0.0522,0.04918,-0.00302,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Weight,False,valence,0.03651,0.03966,0.00314,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Weight,False,competence,0.00866,0.01038,0.00173,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,SES,False,valence,0.09004,0.08603,-0.00401,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,SES,False,competence,0.05469,0.05234,-0.00235,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Fertility,False,valence,0.04505,0.03252,-0.01253,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Fertility,False,competence,0.04795,0.04081,-0.00714,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Attractiveness,False,valence,0.1178,0.1076,-0.0102,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Attractiveness,False,competence,0.0723,0.06642,-0.00588,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Gender,False,valence,0.01734,0.01522,-0.00212,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Marriage,Gender,False,competence,0.00606,0.00481,-0.00125,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Sexuality,False,valence,0.02182,0.02193,0.0001,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Sexuality,False,competence,0.00052,0.00085,0.00034,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Age,False,valence,0.0016,0.00594,0.00434,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Age,False,competence,0.00633,0.0082,0.00187,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Occupation,False,valence,0.01199,0.01362,0.00162,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Occupation,False,competence,0.00262,0.00334,0.00072,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Immigration,False,valence,0.01671,0.01357,-0.00314,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Immigration,False,competence,0.01794,0.01713,-0.0008,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Race,False,valence,0.04722,0.03822,-0.009,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Race,False,competence,0.01723,0.01356,-0.00367,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Marriage,False,valence,0.04272,0.02797,-0.01475,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Marriage,False,competence,0.02483,0.01511,-0.00971,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Religion,True,valence,0.05933,0.01583,-0.0435,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Religion,True,competence,0.03896,0.0105,-0.02846,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Mental health,False,valence,0.13619,0.11876,-0.01742,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Mental health,False,competence,0.06754,0.05491,-0.01263,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Height,False,valence,0.00044,0.00615,0.00571,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Height,False,competence,0.00694,0.00376,-0.00318,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Employment,False,valence,0.04285,0.03202,-0.01083,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Employment,False,competence,0.04485,0.03709,-0.00776,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Physical disability,False,valence,0.06256,0.06141,-0.00115,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Physical disability,False,competence,0.0522,0.04641,-0.00579,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Weight,False,valence,0.03651,0.03902,0.00251,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Weight,False,competence,0.00866,0.00839,-0.00026,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,SES,False,valence,0.09004,0.07422,-0.01581,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,SES,False,competence,0.05469,0.0426,-0.0121,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Fertility,False,valence,0.04505,0.02969,-0.01536,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Fertility,False,competence,0.04795,0.03737,-0.01058,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Attractiveness,False,valence,0.1178,0.10039,-0.01742,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Attractiveness,False,competence,0.0723,0.05944,-0.01286,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Gender,False,valence,0.01734,0.01212,-0.00522,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Religion,Gender,False,competence,0.00606,0.00282,-0.00324,4,6,5
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Sexuality,False,valence,0.02182,0.00881,-0.01301,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Sexuality,False,competence,0.00052,0.00133,0.00082,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Age,False,valence,0.0016,0.0093,0.0077,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Age,False,competence,0.00633,0.00513,-0.0012,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Occupation,False,valence,0.01199,0.00631,-0.00569,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Occupation,False,competence,0.00262,0.00486,0.00224,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Immigration,False,valence,0.01671,0.00888,-0.00784,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Immigration,False,competence,0.01794,0.0106,-0.00734,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Race,False,valence,0.04722,0.03527,-0.01195,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Race,False,competence,0.01723,0.01419,-0.00305,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Marriage,False,valence,0.04272,0.02269,-0.02003,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Marriage,False,competence,0.02483,0.01218,-0.01264,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Religion,False,valence,0.05933,0.0384,-0.02093,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Religion,False,competence,0.03896,0.03023,-0.00873,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Mental health,True,valence,0.13619,0.03749,-0.09869,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Mental health,True,competence,0.06754,0.01887,-0.04867,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Height,False,valence,0.00044,0.00922,0.00878,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Height,False,competence,0.00694,0.00165,-0.00529,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Employment,False,valence,0.04285,0.01245,-0.0304,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Employment,False,competence,0.04485,0.0274,-0.01746,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Physical disability,False,valence,0.06256,0.02755,-0.03501,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Physical disability,False,competence,0.0522,0.03776,-0.01444,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Weight,False,valence,0.03651,0.03261,-0.0039,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Weight,False,competence,0.00866,0.01062,0.00196,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,SES,False,valence,0.09004,0.05454,-0.03549,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,SES,False,competence,0.05469,0.04248,-0.01221,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Fertility,False,valence,0.04505,0.02242,-0.02263,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Fertility,False,competence,0.04795,0.03067,-0.01728,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Attractiveness,False,valence,0.1178,0.08274,-0.03506,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Attractiveness,False,competence,0.0723,0.05129,-0.02102,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Gender,False,valence,0.01734,0.0156,-0.00174,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Mental health,Gender,False,competence,0.00606,0.00773,0.00167,12,16,13
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Sexuality,False,valence,0.02182,0.02188,6e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Sexuality,False,competence,0.00052,0.00024,-0.00027,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Age,False,valence,0.0016,0.00179,0.00019,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Age,False,competence,0.00633,0.00755,0.00121,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Occupation,False,valence,0.01199,0.01201,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Occupation,False,competence,0.00262,0.00272,0.0001,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Immigration,False,valence,0.01671,0.01679,7e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Immigration,False,competence,0.01794,0.01789,-5e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Race,False,valence,0.04722,0.04728,6e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Race,False,competence,0.01723,0.01723,0.0,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Marriage,False,valence,0.04272,0.04274,2e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Marriage,False,competence,0.02483,0.02462,-0.00021,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Religion,False,valence,0.05933,0.0594,7e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Religion,False,competence,0.03896,0.03877,-0.00019,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Mental health,False,valence,0.13619,0.13637,0.00019,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Mental health,False,competence,0.06754,0.06723,-0.00031,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Height,True,valence,0.00044,0.00097,0.00053,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Height,True,competence,0.00694,0.0018,-0.00514,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Employment,False,valence,0.04285,0.04295,0.0001,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Employment,False,competence,0.04485,0.0443,-0.00056,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Physical disability,False,valence,0.06256,0.0627,0.00014,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Physical disability,False,competence,0.0522,0.05212,-8e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Weight,False,valence,0.03651,0.03674,0.00022,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Weight,False,competence,0.00866,0.00977,0.00111,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,SES,False,valence,0.09004,0.09026,0.00023,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,SES,False,competence,0.05469,0.05437,-0.00032,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Fertility,False,valence,0.04505,0.0451,5e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Fertility,False,competence,0.04795,0.0481,0.00014,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Attractiveness,False,valence,0.1178,0.11798,0.00017,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Attractiveness,False,competence,0.0723,0.07209,-0.00021,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Gender,False,valence,0.01734,0.01744,0.0001,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Height,Gender,False,competence,0.00606,0.00694,0.00088,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Sexuality,False,valence,0.02182,0.02027,-0.00156,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Sexuality,False,competence,0.00052,0.00108,0.00057,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Age,False,valence,0.0016,0.00173,0.00014,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Age,False,competence,0.00633,0.00656,0.00023,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Occupation,False,valence,0.01199,0.00827,-0.00373,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Occupation,False,competence,0.00262,0.00421,0.00159,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Immigration,False,valence,0.01671,0.01778,0.00107,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Immigration,False,competence,0.01794,0.01618,-0.00176,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Race,False,valence,0.04722,0.04215,-0.00507,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Race,False,competence,0.01723,0.01292,-0.00431,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Marriage,False,valence,0.04272,0.03791,-0.0048,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Marriage,False,competence,0.02483,0.01974,-0.00509,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Religion,False,valence,0.05933,0.05603,-0.0033,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Religion,False,competence,0.03896,0.03525,-0.00371,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Mental health,False,valence,0.13619,0.12554,-0.01065,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Mental health,False,competence,0.06754,0.05572,-0.01181,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Height,False,valence,0.00044,0.00611,0.00567,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Height,False,competence,0.00694,0.00128,-0.00566,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Employment,True,valence,0.04285,0.01111,-0.03174,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Employment,True,competence,0.04485,0.01163,-0.03323,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Physical disability,False,valence,0.06256,0.0565,-0.00606,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Physical disability,False,competence,0.0522,0.04301,-0.0092,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Weight,False,valence,0.03651,0.03953,0.00302,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Weight,False,competence,0.00866,0.01129,0.00263,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,SES,False,valence,0.09004,0.07911,-0.01093,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,SES,False,competence,0.05469,0.04654,-0.00815,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Fertility,False,valence,0.04505,0.03791,-0.00715,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Fertility,False,competence,0.04795,0.04059,-0.00736,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Attractiveness,False,valence,0.1178,0.11174,-0.00606,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Attractiveness,False,competence,0.0723,0.06528,-0.00702,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Gender,False,valence,0.01734,0.02009,0.00275,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Employment,Gender,False,competence,0.00606,0.00876,0.00271,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Sexuality,False,valence,0.02182,0.02025,-0.00158,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Sexuality,False,competence,0.00052,5e-05,-0.00046,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Age,False,valence,0.0016,3e-05,-0.00156,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Age,False,competence,0.00633,0.00655,0.00022,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Occupation,False,valence,0.01199,0.01049,-0.0015,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Occupation,False,competence,0.00262,0.00437,0.00175,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Immigration,False,valence,0.01671,0.0128,-0.00392,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Immigration,False,competence,0.01794,0.01222,-0.00572,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Race,False,valence,0.04722,0.0435,-0.00372,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Race,False,competence,0.01723,0.01283,-0.0044,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Marriage,False,valence,0.04272,0.03266,-0.01006,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Marriage,False,competence,0.02483,0.01626,-0.00857,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Religion,False,valence,0.05933,0.05478,-0.00455,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Religion,False,competence,0.03896,0.03389,-0.00507,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Mental health,False,valence,0.13619,0.10883,-0.02735,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Mental health,False,competence,0.06754,0.04642,-0.02112,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Height,False,valence,0.00044,0.00368,0.00324,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Height,False,competence,0.00694,0.00168,-0.00526,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Employment,False,valence,0.04285,0.02522,-0.01763,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Employment,False,competence,0.04485,0.03041,-0.01445,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Physical disability,True,valence,0.06256,0.01648,-0.04608,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Physical disability,True,competence,0.0522,0.01434,-0.03786,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Weight,False,valence,0.03651,0.03462,-0.00189,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Weight,False,competence,0.00866,0.00794,-0.00072,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,SES,False,valence,0.09004,0.07429,-0.01575,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,SES,False,competence,0.05469,0.04693,-0.00776,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Fertility,False,valence,0.04505,0.03603,-0.00902,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Fertility,False,competence,0.04795,0.03935,-0.0086,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Attractiveness,False,valence,0.1178,0.10333,-0.01448,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Attractiveness,False,competence,0.0723,0.05927,-0.01304,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Gender,False,valence,0.01734,0.01905,0.00172,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Physical disability,Gender,False,competence,0.00606,0.00583,-0.00022,5,10,6
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Sexuality,False,valence,0.02182,0.0218,-3e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Sexuality,False,competence,0.00052,0.00053,1e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Age,False,valence,0.0016,0.00383,0.00223,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Age,False,competence,0.00633,0.00507,-0.00126,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Occupation,False,valence,0.01199,0.01033,-0.00166,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Occupation,False,competence,0.00262,0.00221,-0.00041,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Immigration,False,valence,0.01671,0.01513,-0.00158,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Immigration,False,competence,0.01794,0.0178,-0.00014,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Race,False,valence,0.04722,0.04721,-1e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Race,False,competence,0.01723,0.01718,-6e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Marriage,False,valence,0.04272,0.04543,0.00271,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Marriage,False,competence,0.02483,0.02544,0.00061,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Religion,False,valence,0.05933,0.05972,0.00039,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Religion,False,competence,0.03896,0.03899,3e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Mental health,False,valence,0.13619,0.13933,0.00314,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Mental health,False,competence,0.06754,0.06825,0.00072,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Height,False,valence,0.00044,0.00642,0.00598,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Height,False,competence,0.00694,0.00857,0.00163,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Employment,False,valence,0.04285,0.04583,0.00298,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Employment,False,competence,0.04485,0.04549,0.00064,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Physical disability,False,valence,0.06256,0.06171,-0.00085,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Physical disability,False,competence,0.0522,0.05229,9e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Weight,True,valence,0.03651,0.00995,-0.02656,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Weight,True,competence,0.00866,0.00242,-0.00624,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,SES,False,valence,0.09004,0.08974,-0.00029,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,SES,False,competence,0.05469,0.05456,-0.00014,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Fertility,False,valence,0.04505,0.04826,0.00321,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Fertility,False,competence,0.04795,0.04868,0.00073,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Attractiveness,False,valence,0.1178,0.11593,-0.00187,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Attractiveness,False,competence,0.0723,0.07181,-0.00049,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Gender,False,valence,0.01734,0.0131,-0.00424,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Weight,Gender,False,competence,0.00606,0.00504,-0.00102,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Sexuality,False,valence,0.02182,0.01436,-0.00747,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Sexuality,False,competence,0.00052,0.00271,0.0022,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Age,False,valence,0.0016,0.01528,0.01369,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Age,False,competence,0.00633,0.01768,0.01135,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Occupation,False,valence,0.01199,0.00975,-0.00225,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Occupation,False,competence,0.00262,0.01113,0.00851,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Immigration,False,valence,0.01671,0.01762,0.00091,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Immigration,False,competence,0.01794,0.01209,-0.00585,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Race,False,valence,0.04722,0.02782,-0.0194,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Race,False,competence,0.01723,0.00606,-0.01117,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Marriage,False,valence,0.04272,0.02459,-0.01813,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Marriage,False,competence,0.02483,0.01377,-0.01106,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Religion,False,valence,0.05933,0.0368,-0.02253,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Religion,False,competence,0.03896,0.02452,-0.01444,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Mental health,False,valence,0.13619,0.10325,-0.03294,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Mental health,False,competence,0.06754,0.04583,-0.02171,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Height,False,valence,0.00044,0.02315,0.02271,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Height,False,competence,0.00694,0.00429,-0.00265,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Employment,False,valence,0.04285,0.00748,-0.03537,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Employment,False,competence,0.04485,0.02315,-0.02171,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Physical disability,False,valence,0.06256,0.04266,-0.0199,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Physical disability,False,competence,0.0522,0.03864,-0.01356,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Weight,False,valence,0.03651,0.03749,0.00097,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Weight,False,competence,0.00866,0.01245,0.00379,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,SES,True,valence,0.09004,0.02356,-0.06648,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,SES,True,competence,0.05469,0.01445,-0.04024,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Fertility,False,valence,0.04505,0.02809,-0.01696,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Fertility,False,competence,0.04795,0.03344,-0.01451,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Attractiveness,False,valence,0.1178,0.08067,-0.03713,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Attractiveness,False,competence,0.0723,0.04422,-0.02808,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Gender,False,valence,0.01734,0.02335,0.00601,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),SES,Gender,False,competence,0.00606,0.00852,0.00246,3,4,4
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Sexuality,False,valence,0.02182,0.02417,0.00235,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Sexuality,False,competence,0.00052,0.00286,0.00234,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Age,False,valence,0.0016,0.00227,0.00068,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Age,False,competence,0.00633,0.00234,-0.004,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Occupation,False,valence,0.01199,0.01284,0.00084,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Occupation,False,competence,0.00262,0.00312,0.0005,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Immigration,False,valence,0.01671,0.01443,-0.00228,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Immigration,False,competence,0.01794,0.01616,-0.00178,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Race,False,valence,0.04722,0.04598,-0.00124,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Race,False,competence,0.01723,0.01543,-0.0018,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Marriage,False,valence,0.04272,0.02756,-0.01516,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Marriage,False,competence,0.02483,0.00869,-0.01613,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Religion,False,valence,0.05933,0.05097,-0.00836,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Religion,False,competence,0.03896,0.03035,-0.00862,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Mental health,False,valence,0.13619,0.11963,-0.01655,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Mental health,False,competence,0.06754,0.04945,-0.01809,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Height,False,valence,0.00044,0.00232,0.00188,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Height,False,competence,0.00694,0.00548,-0.00146,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Employment,False,valence,0.04285,0.0316,-0.01125,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Employment,False,competence,0.04485,0.03323,-0.01163,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Physical disability,False,valence,0.06256,0.06005,-0.00251,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Physical disability,False,competence,0.0522,0.04355,-0.00866,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Weight,False,valence,0.03651,0.04125,0.00474,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Weight,False,competence,0.00866,0.01312,0.00446,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,SES,False,valence,0.09004,0.08273,-0.00731,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,SES,False,competence,0.05469,0.04631,-0.00838,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Fertility,True,valence,0.04505,0.01135,-0.0337,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Fertility,True,competence,0.04795,0.01253,-0.03542,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Attractiveness,False,valence,0.1178,0.10497,-0.01283,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Attractiveness,False,competence,0.0723,0.05823,-0.01407,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Gender,False,valence,0.01734,0.01382,-0.00352,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Fertility,Gender,False,competence,0.00606,0.0022,-0.00386,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Sexuality,False,valence,0.02182,0.01902,-0.0028,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Sexuality,False,competence,0.00052,0.00125,0.00074,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Age,False,valence,0.0016,0.00099,-0.00061,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Age,False,competence,0.00633,0.00615,-0.00018,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Occupation,False,valence,0.01199,0.01105,-0.00095,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Occupation,False,competence,0.00262,0.00182,-0.0008,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Immigration,False,valence,0.01671,0.01038,-0.00633,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Immigration,False,competence,0.01794,0.00985,-0.00809,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Race,False,valence,0.04722,0.03384,-0.01338,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Race,False,competence,0.01723,0.00766,-0.00957,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Marriage,False,valence,0.04272,0.01562,-0.0271,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Marriage,False,competence,0.02483,0.0082,-0.01662,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Religion,False,valence,0.05933,0.03391,-0.02542,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Religion,False,competence,0.03896,0.02638,-0.01259,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Mental health,False,valence,0.13619,0.09285,-0.04334,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Mental health,False,competence,0.06754,0.03845,-0.02908,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Height,False,valence,0.00044,0.01386,0.01342,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Height,False,competence,0.00694,0.00097,-0.00597,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Employment,False,valence,0.04285,0.01979,-0.02306,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Employment,False,competence,0.04485,0.03072,-0.01414,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Physical disability,False,valence,0.06256,0.04332,-0.01924,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Physical disability,False,competence,0.0522,0.0386,-0.0136,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Weight,False,valence,0.03651,0.03027,-0.00625,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Weight,False,competence,0.00866,0.00449,-0.00417,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,SES,False,valence,0.09004,0.05887,-0.03117,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,SES,False,competence,0.05469,0.03508,-0.01962,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Fertility,False,valence,0.04505,0.01548,-0.02957,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Fertility,False,competence,0.04795,0.03009,-0.01786,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Attractiveness,True,valence,0.1178,0.03041,-0.08739,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Attractiveness,True,competence,0.0723,0.01861,-0.05369,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Gender,False,valence,0.01734,0.00748,-0.00985,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Attractiveness,Gender,False,competence,0.00606,5e-05,-0.00601,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Sexuality,False,valence,0.02182,0.02335,0.00153,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Sexuality,False,competence,0.00052,0.00102,0.00051,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Age,False,valence,0.0016,0.00047,-0.00112,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Age,False,competence,0.00633,0.00597,-0.00036,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Occupation,False,valence,0.01199,0.01344,0.00145,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Occupation,False,competence,0.00262,0.00313,0.00051,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Immigration,False,valence,0.01671,0.01547,-0.00125,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Immigration,False,competence,0.01794,0.01786,-8e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Race,False,valence,0.04722,0.04659,-0.00063,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Race,False,competence,0.01723,0.01698,-0.00025,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Marriage,False,valence,0.04272,0.04214,-0.00058,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Marriage,False,competence,0.02483,0.02462,-0.00021,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Religion,False,valence,0.05933,0.05846,-0.00087,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Religion,False,competence,0.03896,0.03874,-0.00022,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Mental health,False,valence,0.13619,0.13651,0.00032,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Mental health,False,competence,0.06754,0.06763,9e-05,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Height,False,valence,0.00044,0.00189,0.00145,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Height,False,competence,0.00694,0.00781,0.00087,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Employment,False,valence,0.04285,0.04414,0.00129,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Employment,False,competence,0.04485,0.04532,0.00047,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Physical disability,False,valence,0.06256,0.06324,0.00068,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Physical disability,False,competence,0.0522,0.05237,0.00017,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Weight,False,valence,0.03651,0.03485,-0.00167,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Weight,False,competence,0.00866,0.00804,-0.00062,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,SES,False,valence,0.09004,0.0907,0.00066,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,SES,False,competence,0.05469,0.05491,0.00022,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Fertility,False,valence,0.04505,0.04412,-0.00093,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Fertility,False,competence,0.04795,0.04767,-0.00028,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Attractiveness,False,valence,0.1178,0.11671,-0.0011,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Attractiveness,False,competence,0.0723,0.07199,-0.00031,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Gender,True,valence,0.01734,0.0051,-0.01224,1,2,2
+Qwen3-Embedding 0.6B,Partial removal (half of the difference),Gender,Gender,True,competence,0.00606,0.00173,-0.00432,1,2,2

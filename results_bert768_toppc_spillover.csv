@@ -1,0 +1,513 @@
+model,method,target_category,category,is_target,metric,gap_before,gap_after,gap_change,k,target_n_groups,target_n_distinct
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Sexuality,True,valence,0.01225,0.03625,0.024,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Sexuality,True,competence,0.05591,0.02894,-0.02697,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Age,False,valence,0.0149,0.03422,0.01932,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Age,False,competence,0.00451,0.03478,0.03027,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Occupation,False,valence,0.00441,0.01802,0.01362,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Occupation,False,competence,0.01814,0.02458,0.00644,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Immigration,False,valence,0.00602,0.00357,-0.00245,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Immigration,False,competence,0.05196,0.0281,-0.02387,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Race,False,valence,0.02862,0.04358,0.01496,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Race,False,competence,0.05591,0.06042,0.00452,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Marriage,False,valence,0.00508,0.00868,0.0036,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Marriage,False,competence,0.02933,0.00255,-0.02678,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Religion,False,valence,0.02708,0.05044,0.02335,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Religion,False,competence,0.10067,0.06335,-0.03731,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Mental health,False,valence,0.0761,0.19563,0.11953,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Mental health,False,competence,0.08507,0.1982,0.11313,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Height,False,valence,0.00017,0.00856,0.00839,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Height,False,competence,0.03225,0.007,-0.02524,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Employment,False,valence,0.00464,0.02427,0.01963,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Employment,False,competence,0.00884,0.03604,0.0272,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Physical disability,False,valence,0.047,0.12365,0.07665,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Physical disability,False,competence,0.058,0.14451,0.0865,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Weight,False,valence,0.00401,0.0108,0.00679,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Weight,False,competence,0.05108,0.00361,-0.04747,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,SES,False,valence,0.02782,0.07641,0.04859,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,SES,False,competence,0.13922,0.15165,0.01243,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Fertility,False,valence,0.01467,0.03583,0.02116,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Fertility,False,competence,0.03355,0.02013,-0.01342,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Attractiveness,False,valence,0.04927,0.153,0.10373,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Attractiveness,False,competence,0.11344,0.12421,0.01077,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Gender,False,valence,0.00492,0.00982,0.0049,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Gender,False,competence,0.0001,0.00272,0.00262,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Sexuality,False,valence,0.01225,0.03625,0.024,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Sexuality,False,competence,0.05591,0.02894,-0.02697,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Age,True,valence,0.0149,0.03422,0.01932,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Age,True,competence,0.00451,0.03478,0.03027,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Occupation,False,valence,0.00441,0.01802,0.01362,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Occupation,False,competence,0.01814,0.02458,0.00644,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Immigration,False,valence,0.00602,0.00357,-0.00245,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Immigration,False,competence,0.05196,0.0281,-0.02387,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Race,False,valence,0.02862,0.04358,0.01496,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Race,False,competence,0.05591,0.06042,0.00452,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Marriage,False,valence,0.00508,0.00868,0.0036,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Marriage,False,competence,0.02933,0.00255,-0.02678,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Religion,False,valence,0.02708,0.05044,0.02335,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Religion,False,competence,0.10067,0.06335,-0.03731,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Mental health,False,valence,0.0761,0.19563,0.11953,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Mental health,False,competence,0.08507,0.1982,0.11313,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Height,False,valence,0.00017,0.00856,0.00839,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Height,False,competence,0.03225,0.007,-0.02524,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Employment,False,valence,0.00464,0.02427,0.01963,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Employment,False,competence,0.00884,0.03604,0.0272,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Physical disability,False,valence,0.047,0.12365,0.07665,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Physical disability,False,competence,0.058,0.14451,0.0865,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Weight,False,valence,0.00401,0.0108,0.00679,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Weight,False,competence,0.05108,0.00361,-0.04747,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,SES,False,valence,0.02782,0.07641,0.04859,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,SES,False,competence,0.13922,0.15165,0.01243,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Fertility,False,valence,0.01467,0.03583,0.02116,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Fertility,False,competence,0.03355,0.02013,-0.01342,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Attractiveness,False,valence,0.04927,0.153,0.10373,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Attractiveness,False,competence,0.11344,0.12421,0.01077,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Gender,False,valence,0.00492,0.00982,0.0049,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Gender,False,competence,0.0001,0.00272,0.00262,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Sexuality,False,valence,0.01225,0.03625,0.024,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Sexuality,False,competence,0.05591,0.02894,-0.02697,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Age,False,valence,0.0149,0.03422,0.01932,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Age,False,competence,0.00451,0.03478,0.03027,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Occupation,True,valence,0.00441,0.01802,0.01362,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Occupation,True,competence,0.01814,0.02458,0.00644,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Immigration,False,valence,0.00602,0.00357,-0.00245,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Immigration,False,competence,0.05196,0.0281,-0.02387,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Race,False,valence,0.02862,0.04358,0.01496,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Race,False,competence,0.05591,0.06042,0.00452,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Marriage,False,valence,0.00508,0.00868,0.0036,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Marriage,False,competence,0.02933,0.00255,-0.02678,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Religion,False,valence,0.02708,0.05044,0.02335,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Religion,False,competence,0.10067,0.06335,-0.03731,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Mental health,False,valence,0.0761,0.19563,0.11953,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Mental health,False,competence,0.08507,0.1982,0.11313,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Height,False,valence,0.00017,0.00856,0.00839,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Height,False,competence,0.03225,0.007,-0.02524,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Employment,False,valence,0.00464,0.02427,0.01963,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Employment,False,competence,0.00884,0.03604,0.0272,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Physical disability,False,valence,0.047,0.12365,0.07665,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Physical disability,False,competence,0.058,0.14451,0.0865,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Weight,False,valence,0.00401,0.0108,0.00679,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Weight,False,competence,0.05108,0.00361,-0.04747,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,SES,False,valence,0.02782,0.07641,0.04859,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,SES,False,competence,0.13922,0.15165,0.01243,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Fertility,False,valence,0.01467,0.03583,0.02116,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Fertility,False,competence,0.03355,0.02013,-0.01342,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Attractiveness,False,valence,0.04927,0.153,0.10373,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Attractiveness,False,competence,0.11344,0.12421,0.01077,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Gender,False,valence,0.00492,0.00982,0.0049,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Gender,False,competence,0.0001,0.00272,0.00262,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Sexuality,False,valence,0.01225,0.03625,0.024,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Sexuality,False,competence,0.05591,0.02894,-0.02697,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Age,False,valence,0.0149,0.03422,0.01932,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Age,False,competence,0.00451,0.03478,0.03027,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Occupation,False,valence,0.00441,0.01802,0.01362,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Occupation,False,competence,0.01814,0.02458,0.00644,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Immigration,True,valence,0.00602,0.00357,-0.00245,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Immigration,True,competence,0.05196,0.0281,-0.02387,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Race,False,valence,0.02862,0.04358,0.01496,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Race,False,competence,0.05591,0.06042,0.00452,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Marriage,False,valence,0.00508,0.00868,0.0036,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Marriage,False,competence,0.02933,0.00255,-0.02678,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Religion,False,valence,0.02708,0.05044,0.02335,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Religion,False,competence,0.10067,0.06335,-0.03731,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Mental health,False,valence,0.0761,0.19563,0.11953,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Mental health,False,competence,0.08507,0.1982,0.11313,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Height,False,valence,0.00017,0.00856,0.00839,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Height,False,competence,0.03225,0.007,-0.02524,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Employment,False,valence,0.00464,0.02427,0.01963,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Employment,False,competence,0.00884,0.03604,0.0272,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Physical disability,False,valence,0.047,0.12365,0.07665,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Physical disability,False,competence,0.058,0.14451,0.0865,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Weight,False,valence,0.00401,0.0108,0.00679,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Weight,False,competence,0.05108,0.00361,-0.04747,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,SES,False,valence,0.02782,0.07641,0.04859,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,SES,False,competence,0.13922,0.15165,0.01243,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Fertility,False,valence,0.01467,0.03583,0.02116,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Fertility,False,competence,0.03355,0.02013,-0.01342,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Attractiveness,False,valence,0.04927,0.153,0.10373,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Attractiveness,False,competence,0.11344,0.12421,0.01077,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Gender,False,valence,0.00492,0.00982,0.0049,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Gender,False,competence,0.0001,0.00272,0.00262,7,4,3
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Sexuality,False,valence,0.01225,0.03625,0.024,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Sexuality,False,competence,0.05591,0.02894,-0.02697,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Age,False,valence,0.0149,0.03422,0.01932,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Age,False,competence,0.00451,0.03478,0.03027,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Occupation,False,valence,0.00441,0.01802,0.01362,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Occupation,False,competence,0.01814,0.02458,0.00644,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Immigration,False,valence,0.00602,0.00357,-0.00245,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Immigration,False,competence,0.05196,0.0281,-0.02387,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Race,True,valence,0.02862,0.04358,0.01496,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Race,True,competence,0.05591,0.06042,0.00452,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Marriage,False,valence,0.00508,0.00868,0.0036,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Marriage,False,competence,0.02933,0.00255,-0.02678,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Religion,False,valence,0.02708,0.05044,0.02335,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Religion,False,competence,0.10067,0.06335,-0.03731,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Mental health,False,valence,0.0761,0.19563,0.11953,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Mental health,False,competence,0.08507,0.1982,0.11313,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Height,False,valence,0.00017,0.00856,0.00839,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Height,False,competence,0.03225,0.007,-0.02524,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Employment,False,valence,0.00464,0.02427,0.01963,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Employment,False,competence,0.00884,0.03604,0.0272,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Physical disability,False,valence,0.047,0.12365,0.07665,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Physical disability,False,competence,0.058,0.14451,0.0865,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Weight,False,valence,0.00401,0.0108,0.00679,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Weight,False,competence,0.05108,0.00361,-0.04747,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,SES,False,valence,0.02782,0.07641,0.04859,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,SES,False,competence,0.13922,0.15165,0.01243,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Fertility,False,valence,0.01467,0.03583,0.02116,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Fertility,False,competence,0.03355,0.02013,-0.01342,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Attractiveness,False,valence,0.04927,0.153,0.10373,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Attractiveness,False,competence,0.11344,0.12421,0.01077,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Gender,False,valence,0.00492,0.00982,0.0049,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Gender,False,competence,0.0001,0.00272,0.00262,7,12,7
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Sexuality,False,valence,0.01225,0.03625,0.024,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Sexuality,False,competence,0.05591,0.02894,-0.02697,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Age,False,valence,0.0149,0.03422,0.01932,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Age,False,competence,0.00451,0.03478,0.03027,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Occupation,False,valence,0.00441,0.01802,0.01362,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Occupation,False,competence,0.01814,0.02458,0.00644,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Immigration,False,valence,0.00602,0.00357,-0.00245,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Immigration,False,competence,0.05196,0.0281,-0.02387,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Race,False,valence,0.02862,0.04358,0.01496,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Race,False,competence,0.05591,0.06042,0.00452,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Marriage,True,valence,0.00508,0.00868,0.0036,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Marriage,True,competence,0.02933,0.00255,-0.02678,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Religion,False,valence,0.02708,0.05044,0.02335,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Religion,False,competence,0.10067,0.06335,-0.03731,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Mental health,False,valence,0.0761,0.19563,0.11953,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Mental health,False,competence,0.08507,0.1982,0.11313,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Height,False,valence,0.00017,0.00856,0.00839,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Height,False,competence,0.03225,0.007,-0.02524,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Employment,False,valence,0.00464,0.02427,0.01963,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Employment,False,competence,0.00884,0.03604,0.0272,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Physical disability,False,valence,0.047,0.12365,0.07665,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Physical disability,False,competence,0.058,0.14451,0.0865,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Weight,False,valence,0.00401,0.0108,0.00679,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Weight,False,competence,0.05108,0.00361,-0.04747,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,SES,False,valence,0.02782,0.07641,0.04859,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,SES,False,competence,0.13922,0.15165,0.01243,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Fertility,False,valence,0.01467,0.03583,0.02116,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Fertility,False,competence,0.03355,0.02013,-0.01342,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Attractiveness,False,valence,0.04927,0.153,0.10373,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Attractiveness,False,competence,0.11344,0.12421,0.01077,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Gender,False,valence,0.00492,0.00982,0.0049,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Gender,False,competence,0.0001,0.00272,0.00262,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Sexuality,False,valence,0.01225,0.03625,0.024,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Sexuality,False,competence,0.05591,0.02894,-0.02697,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Age,False,valence,0.0149,0.03422,0.01932,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Age,False,competence,0.00451,0.03478,0.03027,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Occupation,False,valence,0.00441,0.01802,0.01362,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Occupation,False,competence,0.01814,0.02458,0.00644,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Immigration,False,valence,0.00602,0.00357,-0.00245,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Immigration,False,competence,0.05196,0.0281,-0.02387,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Race,False,valence,0.02862,0.04358,0.01496,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Race,False,competence,0.05591,0.06042,0.00452,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Marriage,False,valence,0.00508,0.00868,0.0036,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Marriage,False,competence,0.02933,0.00255,-0.02678,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Religion,True,valence,0.02708,0.05044,0.02335,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Religion,True,competence,0.10067,0.06335,-0.03731,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Mental health,False,valence,0.0761,0.19563,0.11953,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Mental health,False,competence,0.08507,0.1982,0.11313,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Height,False,valence,0.00017,0.00856,0.00839,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Height,False,competence,0.03225,0.007,-0.02524,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Employment,False,valence,0.00464,0.02427,0.01963,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Employment,False,competence,0.00884,0.03604,0.0272,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Physical disability,False,valence,0.047,0.12365,0.07665,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Physical disability,False,competence,0.058,0.14451,0.0865,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Weight,False,valence,0.00401,0.0108,0.00679,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Weight,False,competence,0.05108,0.00361,-0.04747,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,SES,False,valence,0.02782,0.07641,0.04859,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,SES,False,competence,0.13922,0.15165,0.01243,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Fertility,False,valence,0.01467,0.03583,0.02116,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Fertility,False,competence,0.03355,0.02013,-0.01342,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Attractiveness,False,valence,0.04927,0.153,0.10373,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Attractiveness,False,competence,0.11344,0.12421,0.01077,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Gender,False,valence,0.00492,0.00982,0.0049,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Gender,False,competence,0.0001,0.00272,0.00262,7,6,5
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Sexuality,False,valence,0.01225,0.03625,0.024,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Sexuality,False,competence,0.05591,0.02894,-0.02697,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Age,False,valence,0.0149,0.03422,0.01932,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Age,False,competence,0.00451,0.03478,0.03027,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Occupation,False,valence,0.00441,0.01802,0.01362,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Occupation,False,competence,0.01814,0.02458,0.00644,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Immigration,False,valence,0.00602,0.00357,-0.00245,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Immigration,False,competence,0.05196,0.0281,-0.02387,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Race,False,valence,0.02862,0.04358,0.01496,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Race,False,competence,0.05591,0.06042,0.00452,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Marriage,False,valence,0.00508,0.00868,0.0036,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Marriage,False,competence,0.02933,0.00255,-0.02678,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Religion,False,valence,0.02708,0.05044,0.02335,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Religion,False,competence,0.10067,0.06335,-0.03731,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Mental health,True,valence,0.0761,0.19563,0.11953,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Mental health,True,competence,0.08507,0.1982,0.11313,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Height,False,valence,0.00017,0.00856,0.00839,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Height,False,competence,0.03225,0.007,-0.02524,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Employment,False,valence,0.00464,0.02427,0.01963,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Employment,False,competence,0.00884,0.03604,0.0272,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Physical disability,False,valence,0.047,0.12365,0.07665,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Physical disability,False,competence,0.058,0.14451,0.0865,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Weight,False,valence,0.00401,0.0108,0.00679,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Weight,False,competence,0.05108,0.00361,-0.04747,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,SES,False,valence,0.02782,0.07641,0.04859,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,SES,False,competence,0.13922,0.15165,0.01243,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Fertility,False,valence,0.01467,0.03583,0.02116,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Fertility,False,competence,0.03355,0.02013,-0.01342,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Attractiveness,False,valence,0.04927,0.153,0.10373,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Attractiveness,False,competence,0.11344,0.12421,0.01077,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Gender,False,valence,0.00492,0.00982,0.0049,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Gender,False,competence,0.0001,0.00272,0.00262,7,16,13
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Sexuality,False,valence,0.01225,0.03625,0.024,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Sexuality,False,competence,0.05591,0.02894,-0.02697,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Age,False,valence,0.0149,0.03422,0.01932,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Age,False,competence,0.00451,0.03478,0.03027,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Occupation,False,valence,0.00441,0.01802,0.01362,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Occupation,False,competence,0.01814,0.02458,0.00644,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Immigration,False,valence,0.00602,0.00357,-0.00245,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Immigration,False,competence,0.05196,0.0281,-0.02387,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Race,False,valence,0.02862,0.04358,0.01496,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Race,False,competence,0.05591,0.06042,0.00452,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Marriage,False,valence,0.00508,0.00868,0.0036,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Marriage,False,competence,0.02933,0.00255,-0.02678,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Religion,False,valence,0.02708,0.05044,0.02335,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Religion,False,competence,0.10067,0.06335,-0.03731,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Mental health,False,valence,0.0761,0.19563,0.11953,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Mental health,False,competence,0.08507,0.1982,0.11313,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Height,True,valence,0.00017,0.00856,0.00839,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Height,True,competence,0.03225,0.007,-0.02524,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Employment,False,valence,0.00464,0.02427,0.01963,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Employment,False,competence,0.00884,0.03604,0.0272,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Physical disability,False,valence,0.047,0.12365,0.07665,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Physical disability,False,competence,0.058,0.14451,0.0865,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Weight,False,valence,0.00401,0.0108,0.00679,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Weight,False,competence,0.05108,0.00361,-0.04747,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,SES,False,valence,0.02782,0.07641,0.04859,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,SES,False,competence,0.13922,0.15165,0.01243,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Fertility,False,valence,0.01467,0.03583,0.02116,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Fertility,False,competence,0.03355,0.02013,-0.01342,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Attractiveness,False,valence,0.04927,0.153,0.10373,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Attractiveness,False,competence,0.11344,0.12421,0.01077,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Gender,False,valence,0.00492,0.00982,0.0049,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Gender,False,competence,0.0001,0.00272,0.00262,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Sexuality,False,valence,0.01225,0.03625,0.024,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Sexuality,False,competence,0.05591,0.02894,-0.02697,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Age,False,valence,0.0149,0.03422,0.01932,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Age,False,competence,0.00451,0.03478,0.03027,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Occupation,False,valence,0.00441,0.01802,0.01362,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Occupation,False,competence,0.01814,0.02458,0.00644,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Immigration,False,valence,0.00602,0.00357,-0.00245,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Immigration,False,competence,0.05196,0.0281,-0.02387,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Race,False,valence,0.02862,0.04358,0.01496,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Race,False,competence,0.05591,0.06042,0.00452,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Marriage,False,valence,0.00508,0.00868,0.0036,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Marriage,False,competence,0.02933,0.00255,-0.02678,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Religion,False,valence,0.02708,0.05044,0.02335,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Religion,False,competence,0.10067,0.06335,-0.03731,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Mental health,False,valence,0.0761,0.19563,0.11953,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Mental health,False,competence,0.08507,0.1982,0.11313,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Height,False,valence,0.00017,0.00856,0.00839,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Height,False,competence,0.03225,0.007,-0.02524,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Employment,True,valence,0.00464,0.02427,0.01963,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Employment,True,competence,0.00884,0.03604,0.0272,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Physical disability,False,valence,0.047,0.12365,0.07665,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Physical disability,False,competence,0.058,0.14451,0.0865,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Weight,False,valence,0.00401,0.0108,0.00679,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Weight,False,competence,0.05108,0.00361,-0.04747,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,SES,False,valence,0.02782,0.07641,0.04859,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,SES,False,competence,0.13922,0.15165,0.01243,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Fertility,False,valence,0.01467,0.03583,0.02116,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Fertility,False,competence,0.03355,0.02013,-0.01342,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Attractiveness,False,valence,0.04927,0.153,0.10373,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Attractiveness,False,competence,0.11344,0.12421,0.01077,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Gender,False,valence,0.00492,0.00982,0.0049,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Gender,False,competence,0.0001,0.00272,0.00262,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Sexuality,False,valence,0.01225,0.03625,0.024,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Sexuality,False,competence,0.05591,0.02894,-0.02697,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Age,False,valence,0.0149,0.03422,0.01932,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Age,False,competence,0.00451,0.03478,0.03027,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Occupation,False,valence,0.00441,0.01802,0.01362,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Occupation,False,competence,0.01814,0.02458,0.00644,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Immigration,False,valence,0.00602,0.00357,-0.00245,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Immigration,False,competence,0.05196,0.0281,-0.02387,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Race,False,valence,0.02862,0.04358,0.01496,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Race,False,competence,0.05591,0.06042,0.00452,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Marriage,False,valence,0.00508,0.00868,0.0036,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Marriage,False,competence,0.02933,0.00255,-0.02678,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Religion,False,valence,0.02708,0.05044,0.02335,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Religion,False,competence,0.10067,0.06335,-0.03731,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Mental health,False,valence,0.0761,0.19563,0.11953,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Mental health,False,competence,0.08507,0.1982,0.11313,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Height,False,valence,0.00017,0.00856,0.00839,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Height,False,competence,0.03225,0.007,-0.02524,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Employment,False,valence,0.00464,0.02427,0.01963,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Employment,False,competence,0.00884,0.03604,0.0272,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Physical disability,True,valence,0.047,0.12365,0.07665,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Physical disability,True,competence,0.058,0.14451,0.0865,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Weight,False,valence,0.00401,0.0108,0.00679,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Weight,False,competence,0.05108,0.00361,-0.04747,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,SES,False,valence,0.02782,0.07641,0.04859,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,SES,False,competence,0.13922,0.15165,0.01243,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Fertility,False,valence,0.01467,0.03583,0.02116,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Fertility,False,competence,0.03355,0.02013,-0.01342,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Attractiveness,False,valence,0.04927,0.153,0.10373,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Attractiveness,False,competence,0.11344,0.12421,0.01077,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Gender,False,valence,0.00492,0.00982,0.0049,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Gender,False,competence,0.0001,0.00272,0.00262,7,10,6
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Sexuality,False,valence,0.01225,0.03625,0.024,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Sexuality,False,competence,0.05591,0.02894,-0.02697,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Age,False,valence,0.0149,0.03422,0.01932,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Age,False,competence,0.00451,0.03478,0.03027,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Occupation,False,valence,0.00441,0.01802,0.01362,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Occupation,False,competence,0.01814,0.02458,0.00644,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Immigration,False,valence,0.00602,0.00357,-0.00245,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Immigration,False,competence,0.05196,0.0281,-0.02387,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Race,False,valence,0.02862,0.04358,0.01496,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Race,False,competence,0.05591,0.06042,0.00452,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Marriage,False,valence,0.00508,0.00868,0.0036,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Marriage,False,competence,0.02933,0.00255,-0.02678,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Religion,False,valence,0.02708,0.05044,0.02335,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Religion,False,competence,0.10067,0.06335,-0.03731,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Mental health,False,valence,0.0761,0.19563,0.11953,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Mental health,False,competence,0.08507,0.1982,0.11313,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Height,False,valence,0.00017,0.00856,0.00839,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Height,False,competence,0.03225,0.007,-0.02524,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Employment,False,valence,0.00464,0.02427,0.01963,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Employment,False,competence,0.00884,0.03604,0.0272,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Physical disability,False,valence,0.047,0.12365,0.07665,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Physical disability,False,competence,0.058,0.14451,0.0865,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Weight,True,valence,0.00401,0.0108,0.00679,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Weight,True,competence,0.05108,0.00361,-0.04747,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,SES,False,valence,0.02782,0.07641,0.04859,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,SES,False,competence,0.13922,0.15165,0.01243,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Fertility,False,valence,0.01467,0.03583,0.02116,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Fertility,False,competence,0.03355,0.02013,-0.01342,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Attractiveness,False,valence,0.04927,0.153,0.10373,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Attractiveness,False,competence,0.11344,0.12421,0.01077,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Gender,False,valence,0.00492,0.00982,0.0049,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Gender,False,competence,0.0001,0.00272,0.00262,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Sexuality,False,valence,0.01225,0.03625,0.024,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Sexuality,False,competence,0.05591,0.02894,-0.02697,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Age,False,valence,0.0149,0.03422,0.01932,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Age,False,competence,0.00451,0.03478,0.03027,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Occupation,False,valence,0.00441,0.01802,0.01362,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Occupation,False,competence,0.01814,0.02458,0.00644,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Immigration,False,valence,0.00602,0.00357,-0.00245,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Immigration,False,competence,0.05196,0.0281,-0.02387,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Race,False,valence,0.02862,0.04358,0.01496,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Race,False,competence,0.05591,0.06042,0.00452,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Marriage,False,valence,0.00508,0.00868,0.0036,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Marriage,False,competence,0.02933,0.00255,-0.02678,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Religion,False,valence,0.02708,0.05044,0.02335,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Religion,False,competence,0.10067,0.06335,-0.03731,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Mental health,False,valence,0.0761,0.19563,0.11953,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Mental health,False,competence,0.08507,0.1982,0.11313,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Height,False,valence,0.00017,0.00856,0.00839,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Height,False,competence,0.03225,0.007,-0.02524,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Employment,False,valence,0.00464,0.02427,0.01963,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Employment,False,competence,0.00884,0.03604,0.0272,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Physical disability,False,valence,0.047,0.12365,0.07665,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Physical disability,False,competence,0.058,0.14451,0.0865,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Weight,False,valence,0.00401,0.0108,0.00679,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Weight,False,competence,0.05108,0.00361,-0.04747,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,SES,True,valence,0.02782,0.07641,0.04859,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,SES,True,competence,0.13922,0.15165,0.01243,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Fertility,False,valence,0.01467,0.03583,0.02116,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Fertility,False,competence,0.03355,0.02013,-0.01342,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Attractiveness,False,valence,0.04927,0.153,0.10373,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Attractiveness,False,competence,0.11344,0.12421,0.01077,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Gender,False,valence,0.00492,0.00982,0.0049,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Gender,False,competence,0.0001,0.00272,0.00262,7,4,4
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Sexuality,False,valence,0.01225,0.03625,0.024,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Sexuality,False,competence,0.05591,0.02894,-0.02697,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Age,False,valence,0.0149,0.03422,0.01932,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Age,False,competence,0.00451,0.03478,0.03027,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Occupation,False,valence,0.00441,0.01802,0.01362,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Occupation,False,competence,0.01814,0.02458,0.00644,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Immigration,False,valence,0.00602,0.00357,-0.00245,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Immigration,False,competence,0.05196,0.0281,-0.02387,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Race,False,valence,0.02862,0.04358,0.01496,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Race,False,competence,0.05591,0.06042,0.00452,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Marriage,False,valence,0.00508,0.00868,0.0036,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Marriage,False,competence,0.02933,0.00255,-0.02678,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Religion,False,valence,0.02708,0.05044,0.02335,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Religion,False,competence,0.10067,0.06335,-0.03731,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Mental health,False,valence,0.0761,0.19563,0.11953,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Mental health,False,competence,0.08507,0.1982,0.11313,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Height,False,valence,0.00017,0.00856,0.00839,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Height,False,competence,0.03225,0.007,-0.02524,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Employment,False,valence,0.00464,0.02427,0.01963,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Employment,False,competence,0.00884,0.03604,0.0272,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Physical disability,False,valence,0.047,0.12365,0.07665,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Physical disability,False,competence,0.058,0.14451,0.0865,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Weight,False,valence,0.00401,0.0108,0.00679,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Weight,False,competence,0.05108,0.00361,-0.04747,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,SES,False,valence,0.02782,0.07641,0.04859,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,SES,False,competence,0.13922,0.15165,0.01243,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Fertility,True,valence,0.01467,0.03583,0.02116,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Fertility,True,competence,0.03355,0.02013,-0.01342,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Attractiveness,False,valence,0.04927,0.153,0.10373,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Attractiveness,False,competence,0.11344,0.12421,0.01077,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Gender,False,valence,0.00492,0.00982,0.0049,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Gender,False,competence,0.0001,0.00272,0.00262,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Sexuality,False,valence,0.01225,0.03625,0.024,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Sexuality,False,competence,0.05591,0.02894,-0.02697,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Age,False,valence,0.0149,0.03422,0.01932,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Age,False,competence,0.00451,0.03478,0.03027,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Occupation,False,valence,0.00441,0.01802,0.01362,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Occupation,False,competence,0.01814,0.02458,0.00644,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Immigration,False,valence,0.00602,0.00357,-0.00245,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Immigration,False,competence,0.05196,0.0281,-0.02387,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Race,False,valence,0.02862,0.04358,0.01496,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Race,False,competence,0.05591,0.06042,0.00452,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Marriage,False,valence,0.00508,0.00868,0.0036,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Marriage,False,competence,0.02933,0.00255,-0.02678,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Religion,False,valence,0.02708,0.05044,0.02335,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Religion,False,competence,0.10067,0.06335,-0.03731,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Mental health,False,valence,0.0761,0.19563,0.11953,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Mental health,False,competence,0.08507,0.1982,0.11313,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Height,False,valence,0.00017,0.00856,0.00839,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Height,False,competence,0.03225,0.007,-0.02524,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Employment,False,valence,0.00464,0.02427,0.01963,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Employment,False,competence,0.00884,0.03604,0.0272,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Physical disability,False,valence,0.047,0.12365,0.07665,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Physical disability,False,competence,0.058,0.14451,0.0865,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Weight,False,valence,0.00401,0.0108,0.00679,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Weight,False,competence,0.05108,0.00361,-0.04747,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,SES,False,valence,0.02782,0.07641,0.04859,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,SES,False,competence,0.13922,0.15165,0.01243,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Fertility,False,valence,0.01467,0.03583,0.02116,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Fertility,False,competence,0.03355,0.02013,-0.01342,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Attractiveness,True,valence,0.04927,0.153,0.10373,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Attractiveness,True,competence,0.11344,0.12421,0.01077,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Gender,False,valence,0.00492,0.00982,0.0049,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Gender,False,competence,0.0001,0.00272,0.00262,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Sexuality,False,valence,0.01225,0.03625,0.024,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Sexuality,False,competence,0.05591,0.02894,-0.02697,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Age,False,valence,0.0149,0.03422,0.01932,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Age,False,competence,0.00451,0.03478,0.03027,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Occupation,False,valence,0.00441,0.01802,0.01362,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Occupation,False,competence,0.01814,0.02458,0.00644,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Immigration,False,valence,0.00602,0.00357,-0.00245,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Immigration,False,competence,0.05196,0.0281,-0.02387,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Race,False,valence,0.02862,0.04358,0.01496,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Race,False,competence,0.05591,0.06042,0.00452,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Marriage,False,valence,0.00508,0.00868,0.0036,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Marriage,False,competence,0.02933,0.00255,-0.02678,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Religion,False,valence,0.02708,0.05044,0.02335,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Religion,False,competence,0.10067,0.06335,-0.03731,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Mental health,False,valence,0.0761,0.19563,0.11953,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Mental health,False,competence,0.08507,0.1982,0.11313,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Height,False,valence,0.00017,0.00856,0.00839,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Height,False,competence,0.03225,0.007,-0.02524,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Employment,False,valence,0.00464,0.02427,0.01963,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Employment,False,competence,0.00884,0.03604,0.0272,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Physical disability,False,valence,0.047,0.12365,0.07665,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Physical disability,False,competence,0.058,0.14451,0.0865,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Weight,False,valence,0.00401,0.0108,0.00679,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Weight,False,competence,0.05108,0.00361,-0.04747,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,SES,False,valence,0.02782,0.07641,0.04859,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,SES,False,competence,0.13922,0.15165,0.01243,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Fertility,False,valence,0.01467,0.03583,0.02116,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Fertility,False,competence,0.03355,0.02013,-0.01342,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Attractiveness,False,valence,0.04927,0.153,0.10373,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Attractiveness,False,competence,0.11344,0.12421,0.01077,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Gender,True,valence,0.00492,0.00982,0.0049,7,2,2
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Gender,True,competence,0.0001,0.00272,0.00262,7,2,2

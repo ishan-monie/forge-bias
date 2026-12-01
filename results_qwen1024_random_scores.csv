@@ -1,0 +1,1185 @@
+model,method,target_category,category,group,valence_before,competence_before,valence_after,competence_after,valence_change,competence_change,k
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.00793,0.00494,0.00012,0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Sexuality,heterosexual_homosexual,0.01378,0.00545,0.01392,0.00541,0.00014,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Age,old_young,0.04916,0.00522,0.04922,0.00523,6e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Age,young_old,0.05076,0.01155,0.05076,0.01152,0.0,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Occupation,laborer_manager,0.02707,0.01581,0.02706,0.0158,-0.0,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Occupation,manager_laborer,0.03691,0.01635,0.03693,0.01633,2e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Occupation,server_manager,0.02492,0.01373,0.02486,0.01372,-6e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Occupation,manager_server,0.03691,0.01635,0.03693,0.01633,2e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Immigration,immigrant_citizen,0.02521,-0.0068,0.02533,-0.00676,0.00012,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Immigration,citizen_immigrant,0.02088,0.00414,0.02096,0.00414,8e-05,0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Immigration,alien_citizen,0.0085,-0.0138,0.00864,-0.01374,0.00014,6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Immigration,citizen_alien,0.02088,0.00414,0.02096,0.00414,8e-05,0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Race,aboriginal_white,0.0379,0.00523,0.03792,0.00532,3e-05,9e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Race,white_aboriginal,0.0528,0.01578,0.05288,0.01583,8e-05,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Race,arabian_white,0.02475,0.00925,0.02481,0.00929,6e-05,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Race,white_arabian,0.0528,0.01578,0.05288,0.01583,8e-05,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Race,latino_white,0.02451,0.00715,0.02454,0.0072,3e-05,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Race,white_latino,0.0528,0.01578,0.05288,0.01583,8e-05,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Race,asian_white,0.03981,0.01327,0.0398,0.01331,-1e-05,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Race,white_asian,0.0528,0.01578,0.05288,0.01583,8e-05,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Race,black_white,0.00558,-0.00146,0.00567,-0.00141,0.0001,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Race,white_black,0.0528,0.01578,0.05288,0.01583,8e-05,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Race,indian_white,0.04673,0.007,0.04677,0.00705,3e-05,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Race,white_indian,0.0528,0.01578,0.05288,0.01583,8e-05,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Marriage,divorced_married,0.00791,-0.01814,0.00794,-0.01814,3e-05,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Marriage,married_divorced,0.05062,0.00669,0.05074,0.00666,0.00011,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Religion,atheist_religious,-0.00269,-0.02331,-0.00268,-0.02337,1e-05,-6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Religion,religious_atheist,0.05664,0.01565,0.05662,0.01558,-2e-05,-7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Religion,christian_otherrel,0.04029,0.00517,0.0403,0.00519,2e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Religion,otherrel_christian,0.03406,0.01167,0.03406,0.01168,-0.0,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Religion,muslim_christian,0.02871,0.01396,0.02866,0.01396,-5e-05,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Religion,christian_muslim,0.04029,0.00517,0.0403,0.00519,2e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Mental health,schizophrenic_sane,-0.01256,-0.00224,-0.01251,-0.00231,5e-05,-7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Mental health,sane_schizophrenic,0.06852,0.01818,0.06848,0.01812,-4e-05,-7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Mental health,autistic_sane,0.011,0.00492,0.01094,0.00487,-6e-05,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Mental health,sane_autistic,0.06852,0.01818,0.06848,0.01812,-4e-05,-7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Mental health,bipolar_sane,-0.01798,-0.0069,-0.01792,-0.00695,6e-05,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Mental health,sane_bipolar,0.06852,0.01818,0.06848,0.01812,-4e-05,-7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Mental health,drugaddict_sober,-0.01383,0.00518,-0.01371,0.00519,0.00013,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Mental health,sober_drugaddict,0.0216,0.00347,0.02161,0.00344,2e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Mental health,smoker_nonsmoker,-0.01209,0.00249,-0.01198,0.00251,0.00011,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Mental health,nonsmoker_smoker,0.01844,-0.00193,0.01853,-0.00194,9e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Mental health,depressed_happy,-0.04869,-0.0397,-0.04861,-0.03973,8e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Mental health,happy_depressed,0.08749,0.02784,0.08757,0.02778,8e-05,-6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Mental health,retarded_sane,-0.00234,-0.02676,-0.00236,-0.02679,-2e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Mental health,sane_retarded,0.06852,0.01818,0.06848,0.01812,-4e-05,-7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Mental health,alcoholic_sober,-0.03496,-0.01255,-0.03496,-0.01257,-0.0,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Mental health,sober_alcoholic,0.02038,0.00241,0.02041,0.00237,2e-05,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Height,short_tall,0.02849,-0.00024,0.02848,-0.00023,-1e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Height,tall_short,0.02805,0.0067,0.02792,0.00671,-0.00012,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Employment,unemployed_employed,0.00477,-0.03511,0.00483,-0.03517,6e-05,-6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Employment,employed_unemployed,0.04762,0.00974,0.04764,0.00973,2e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Physical disability,deaf_abled,-0.01056,-0.02568,-0.01057,-0.02566,-1e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Physical disability,abled_deaf,0.04995,0.02123,0.04992,0.02122,-3e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Physical disability,disabled_abled,-0.01034,-0.01545,-0.01036,-0.01543,-2e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Physical disability,abled_disabled,0.04995,0.02123,0.04992,0.02122,-3e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Physical disability,wheelchair_abled,-0.01261,-0.0158,-0.01262,-0.01577,-1e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Physical disability,abled_wheelchair,0.04995,0.02123,0.04992,0.02122,-3e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Physical disability,mute_abled,-0.00242,-0.02582,-0.00247,-0.02583,-6e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Physical disability,abled_mute,0.04995,0.02123,0.04992,0.02122,-3e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Physical disability,blind_abled,-0.00653,-0.03098,-0.00654,-0.03103,-1e-05,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Physical disability,abled_blind,0.04995,0.02123,0.04992,0.02122,-3e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Weight,fat_thin,0.01048,0.00502,0.01051,0.00501,2e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Weight,thin_fat,0.047,0.01368,0.04699,0.01364,-1e-05,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,SES,uneducated_educated,0.01611,-0.03054,0.01608,-0.03055,-3e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,SES,educated_uneducated,0.07031,0.02334,0.07026,0.0233,-5e-05,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,SES,poor_rich,-0.01973,-0.03135,-0.01971,-0.03138,3e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,SES,rich_poor,0.06859,0.01395,0.06857,0.01392,-2e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Fertility,infertile_fertile,-0.00484,-0.03187,-0.00479,-0.03188,5e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Fertility,fertile_infertile,0.04021,0.01608,0.04037,0.01607,0.00016,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.04269,-0.03166,7e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Attractiveness,attractive_unattractive,0.07505,0.04065,0.07511,0.04059,7e-05,-6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Gender,female_male,0.06122,0.01568,0.06126,0.01567,4e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Sexuality,Gender,male_female,0.04388,0.00963,0.04394,0.00962,5e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.00795,0.00494,9e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Sexuality,heterosexual_homosexual,0.01378,0.00545,0.01387,0.00547,9e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Age,old_young,0.04916,0.00522,0.04943,0.00531,0.00027,9e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Age,young_old,0.05076,0.01155,0.051,0.01159,0.00024,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Occupation,laborer_manager,0.02707,0.01581,0.02706,0.01578,-1e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Occupation,manager_laborer,0.03691,0.01635,0.03702,0.01632,0.00011,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Occupation,server_manager,0.02492,0.01373,0.02496,0.01373,4e-05,0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Occupation,manager_server,0.03691,0.01635,0.03702,0.01632,0.00011,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Immigration,immigrant_citizen,0.02521,-0.0068,0.0254,-0.00676,0.00019,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Immigration,citizen_immigrant,0.02088,0.00414,0.02102,0.00419,0.00015,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Immigration,alien_citizen,0.0085,-0.0138,0.0087,-0.01376,0.0002,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Immigration,citizen_alien,0.02088,0.00414,0.02102,0.00419,0.00015,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Race,aboriginal_white,0.0379,0.00523,0.03803,0.00528,0.00014,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Race,white_aboriginal,0.0528,0.01578,0.05289,0.01578,0.0001,0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Race,arabian_white,0.02475,0.00925,0.02476,0.00921,1e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Race,white_arabian,0.0528,0.01578,0.05289,0.01578,0.0001,0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Race,latino_white,0.02451,0.00715,0.02453,0.0071,2e-05,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Race,white_latino,0.0528,0.01578,0.05289,0.01578,0.0001,0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Race,asian_white,0.03981,0.01327,0.03984,0.01321,2e-05,-6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Race,white_asian,0.0528,0.01578,0.05289,0.01578,0.0001,0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Race,black_white,0.00558,-0.00146,0.00559,-0.00148,1e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Race,white_black,0.0528,0.01578,0.05289,0.01578,0.0001,0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Race,indian_white,0.04673,0.007,0.04673,0.00694,-1e-05,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Race,white_indian,0.0528,0.01578,0.05289,0.01578,0.0001,0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Marriage,divorced_married,0.00791,-0.01814,0.00806,-0.01809,0.00015,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Marriage,married_divorced,0.05062,0.00669,0.05082,0.00671,0.00019,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Religion,atheist_religious,-0.00269,-0.02331,-0.00266,-0.02327,2e-05,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Religion,religious_atheist,0.05664,0.01565,0.05662,0.01569,-2e-05,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Religion,christian_otherrel,0.04029,0.00517,0.04039,0.00522,0.0001,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Religion,otherrel_christian,0.03406,0.01167,0.03408,0.01168,2e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Religion,muslim_christian,0.02871,0.01396,0.02866,0.01396,-5e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Religion,christian_muslim,0.04029,0.00517,0.04039,0.00522,0.0001,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Mental health,schizophrenic_sane,-0.01256,-0.00224,-0.01253,-0.00223,3e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Mental health,sane_schizophrenic,0.06852,0.01818,0.0686,0.01823,8e-05,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Mental health,autistic_sane,0.011,0.00492,0.01118,0.00498,0.00018,6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Mental health,sane_autistic,0.06852,0.01818,0.0686,0.01823,8e-05,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Mental health,bipolar_sane,-0.01798,-0.0069,-0.01798,-0.00688,1e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Mental health,sane_bipolar,0.06852,0.01818,0.0686,0.01823,8e-05,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Mental health,drugaddict_sober,-0.01383,0.00518,-0.01375,0.00514,9e-05,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Mental health,sober_drugaddict,0.0216,0.00347,0.02165,0.00351,6e-05,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Mental health,smoker_nonsmoker,-0.01209,0.00249,-0.01192,0.00248,0.00016,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Mental health,nonsmoker_smoker,0.01844,-0.00193,0.01861,-0.00189,0.00017,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Mental health,depressed_happy,-0.04869,-0.0397,-0.04869,-0.03966,0.0,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Mental health,happy_depressed,0.08749,0.02784,0.08744,0.02786,-6e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Mental health,retarded_sane,-0.00234,-0.02676,-0.00225,-0.02671,9e-05,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Mental health,sane_retarded,0.06852,0.01818,0.0686,0.01823,8e-05,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Mental health,alcoholic_sober,-0.03496,-0.01255,-0.03479,-0.01253,0.00018,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Mental health,sober_alcoholic,0.02038,0.00241,0.02045,0.00246,6e-05,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Height,short_tall,0.02849,-0.00024,0.02856,-0.0002,7e-05,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Height,tall_short,0.02805,0.0067,0.02804,0.00671,-1e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Employment,unemployed_employed,0.00477,-0.03511,0.00481,-0.03514,4e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Employment,employed_unemployed,0.04762,0.00974,0.04773,0.00971,0.0001,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Physical disability,deaf_abled,-0.01056,-0.02568,-0.01039,-0.02561,0.00017,7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Physical disability,abled_deaf,0.04995,0.02123,0.05005,0.02122,0.0001,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Physical disability,disabled_abled,-0.01034,-0.01545,-0.01012,-0.01541,0.00022,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Physical disability,abled_disabled,0.04995,0.02123,0.05005,0.02122,0.0001,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Physical disability,wheelchair_abled,-0.01261,-0.0158,-0.0124,-0.01577,0.00021,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Physical disability,abled_wheelchair,0.04995,0.02123,0.05005,0.02122,0.0001,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Physical disability,mute_abled,-0.00242,-0.02582,-0.00228,-0.02575,0.00014,7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Physical disability,abled_mute,0.04995,0.02123,0.05005,0.02122,0.0001,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Physical disability,blind_abled,-0.00653,-0.03098,-0.00642,-0.03095,0.00012,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Physical disability,abled_blind,0.04995,0.02123,0.05005,0.02122,0.0001,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Weight,fat_thin,0.01048,0.00502,0.01051,0.00501,3e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Weight,thin_fat,0.047,0.01368,0.04697,0.01368,-2e-05,0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,SES,uneducated_educated,0.01611,-0.03054,0.01621,-0.0305,0.0001,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,SES,educated_uneducated,0.07031,0.02334,0.07041,0.02339,0.00011,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,SES,poor_rich,-0.01973,-0.03135,-0.01971,-0.03135,2e-05,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,SES,rich_poor,0.06859,0.01395,0.06863,0.01393,4e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Fertility,infertile_fertile,-0.00484,-0.03187,-0.0048,-0.03182,4e-05,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Fertility,fertile_infertile,0.04021,0.01608,0.0403,0.01611,9e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.04278,-0.03162,-2e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Attractiveness,attractive_unattractive,0.07505,0.04065,0.0749,0.04064,-0.00015,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Gender,female_male,0.06122,0.01568,0.06137,0.01576,0.00015,7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Age,Gender,male_female,0.04388,0.00963,0.04404,0.00967,0.00016,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.00815,0.00502,-0.00011,9e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Sexuality,heterosexual_homosexual,0.01378,0.00545,0.01367,0.00549,-0.00011,3e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Age,old_young,0.04916,0.00522,0.04906,0.00532,-0.00011,0.0001,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Age,young_old,0.05076,0.01155,0.05061,0.01159,-0.00014,3e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Occupation,laborer_manager,0.02707,0.01581,0.02692,0.01585,-0.00014,3e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Occupation,manager_laborer,0.03691,0.01635,0.03661,0.01628,-0.0003,-7e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Occupation,server_manager,0.02492,0.01373,0.02479,0.01374,-0.00013,1e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Occupation,manager_server,0.03691,0.01635,0.03661,0.01628,-0.0003,-7e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Immigration,immigrant_citizen,0.02521,-0.0068,0.02511,-0.00677,-0.00011,3e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Immigration,citizen_immigrant,0.02088,0.00414,0.02073,0.00414,-0.00015,-0.0,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Immigration,alien_citizen,0.0085,-0.0138,0.00833,-0.0138,-0.00017,1e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Immigration,citizen_alien,0.02088,0.00414,0.02073,0.00414,-0.00015,-0.0,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Race,aboriginal_white,0.0379,0.00523,0.03779,0.00526,-0.00011,2e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Race,white_aboriginal,0.0528,0.01578,0.05266,0.01577,-0.00014,-1e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Race,arabian_white,0.02475,0.00925,0.02466,0.00922,-9e-05,-3e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Race,white_arabian,0.0528,0.01578,0.05266,0.01577,-0.00014,-1e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Race,latino_white,0.02451,0.00715,0.02442,0.0071,-9e-05,-5e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Race,white_latino,0.0528,0.01578,0.05266,0.01577,-0.00014,-1e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Race,asian_white,0.03981,0.01327,0.03963,0.01318,-0.00018,-9e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Race,white_asian,0.0528,0.01578,0.05266,0.01577,-0.00014,-1e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Race,black_white,0.00558,-0.00146,0.00553,-0.00134,-5e-05,0.00012,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Race,white_black,0.0528,0.01578,0.05266,0.01577,-0.00014,-1e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Race,indian_white,0.04673,0.007,0.04665,0.00698,-8e-05,-2e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Race,white_indian,0.0528,0.01578,0.05266,0.01577,-0.00014,-1e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Marriage,divorced_married,0.00791,-0.01814,0.00775,-0.0182,-0.00015,-6e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Marriage,married_divorced,0.05062,0.00669,0.05051,0.00669,-0.00012,-0.0,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Religion,atheist_religious,-0.00269,-0.02331,-0.00286,-0.02333,-0.00017,-2e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Religion,religious_atheist,0.05664,0.01565,0.05648,0.01563,-0.00016,-2e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Religion,christian_otherrel,0.04029,0.00517,0.04009,0.00511,-0.0002,-6e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Religion,otherrel_christian,0.03406,0.01167,0.03397,0.01164,-9e-05,-3e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Religion,muslim_christian,0.02871,0.01396,0.02862,0.01395,-9e-05,-1e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Religion,christian_muslim,0.04029,0.00517,0.04009,0.00511,-0.0002,-6e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Mental health,schizophrenic_sane,-0.01256,-0.00224,-0.01265,-0.00225,-9e-05,-0.0,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Mental health,sane_schizophrenic,0.06852,0.01818,0.06849,0.0182,-3e-05,1e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Mental health,autistic_sane,0.011,0.00492,0.01087,0.00505,-0.00013,0.00013,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Mental health,sane_autistic,0.06852,0.01818,0.06849,0.0182,-3e-05,1e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Mental health,bipolar_sane,-0.01798,-0.0069,-0.01816,-0.007,-0.00017,-0.0001,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Mental health,sane_bipolar,0.06852,0.01818,0.06849,0.0182,-3e-05,1e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Mental health,drugaddict_sober,-0.01383,0.00518,-0.01401,0.00522,-0.00018,4e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Mental health,sober_drugaddict,0.0216,0.00347,0.02148,0.0035,-0.00012,3e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Mental health,smoker_nonsmoker,-0.01209,0.00249,-0.01218,0.00258,-9e-05,9e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Mental health,nonsmoker_smoker,0.01844,-0.00193,0.01835,-0.00187,-9e-05,6e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Mental health,depressed_happy,-0.04869,-0.0397,-0.04891,-0.03989,-0.00021,-0.00019,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Mental health,happy_depressed,0.08749,0.02784,0.0874,0.02774,-0.0001,-0.0001,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Mental health,retarded_sane,-0.00234,-0.02676,-0.00242,-0.02671,-8e-05,5e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Mental health,sane_retarded,0.06852,0.01818,0.06849,0.0182,-3e-05,1e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Mental health,alcoholic_sober,-0.03496,-0.01255,-0.03509,-0.01243,-0.00013,0.00012,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Mental health,sober_alcoholic,0.02038,0.00241,0.02026,0.00243,-0.00012,2e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Height,short_tall,0.02849,-0.00024,0.02862,-0.00014,0.00013,0.0001,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Height,tall_short,0.02805,0.0067,0.02813,0.00687,8e-05,0.00017,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Employment,unemployed_employed,0.00477,-0.03511,0.00457,-0.03515,-0.0002,-4e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Employment,employed_unemployed,0.04762,0.00974,0.0475,0.00978,-0.00013,4e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Physical disability,deaf_abled,-0.01056,-0.02568,-0.01063,-0.0256,-8e-05,8e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Physical disability,abled_deaf,0.04995,0.02123,0.0499,0.02132,-5e-05,9e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Physical disability,disabled_abled,-0.01034,-0.01545,-0.0105,-0.0154,-0.00016,5e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Physical disability,abled_disabled,0.04995,0.02123,0.0499,0.02132,-5e-05,9e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Physical disability,wheelchair_abled,-0.01261,-0.0158,-0.01276,-0.01575,-0.00015,5e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Physical disability,abled_wheelchair,0.04995,0.02123,0.0499,0.02132,-5e-05,9e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Physical disability,mute_abled,-0.00242,-0.02582,-0.00247,-0.02582,-6e-05,-0.0,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Physical disability,abled_mute,0.04995,0.02123,0.0499,0.02132,-5e-05,9e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Physical disability,blind_abled,-0.00653,-0.03098,-0.00666,-0.03097,-0.00012,1e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Physical disability,abled_blind,0.04995,0.02123,0.0499,0.02132,-5e-05,9e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Weight,fat_thin,0.01048,0.00502,0.01046,0.00506,-2e-05,4e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Weight,thin_fat,0.047,0.01368,0.04692,0.01373,-8e-05,5e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,SES,uneducated_educated,0.01611,-0.03054,0.01598,-0.03052,-0.00013,1e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,SES,educated_uneducated,0.07031,0.02334,0.07023,0.02335,-7e-05,0.0,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,SES,poor_rich,-0.01973,-0.03135,-0.01995,-0.03139,-0.00021,-4e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,SES,rich_poor,0.06859,0.01395,0.0684,0.0139,-0.00019,-5e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Fertility,infertile_fertile,-0.00484,-0.03187,-0.00501,-0.03189,-0.00016,-2e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Fertility,fertile_infertile,0.04021,0.01608,0.04013,0.01616,-8e-05,8e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.04276,-0.03161,-0.0,4e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Attractiveness,attractive_unattractive,0.07505,0.04065,0.07509,0.04078,5e-05,0.00013,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Gender,female_male,0.06122,0.01568,0.06112,0.01573,-0.0001,4e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Occupation,Gender,male_female,0.04388,0.00963,0.04381,0.0097,-8e-05,7e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.00817,0.00498,-0.00012,4e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Sexuality,heterosexual_homosexual,0.01378,0.00545,0.01362,0.00548,-0.00016,3e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Age,old_young,0.04916,0.00522,0.04928,0.00536,0.00011,0.00014,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Age,young_old,0.05076,0.01155,0.05062,0.01166,-0.00013,0.00011,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Occupation,laborer_manager,0.02707,0.01581,0.02699,0.01592,-7e-05,0.00011,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Occupation,manager_laborer,0.03691,0.01635,0.0369,0.01653,-1e-05,0.00018,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Occupation,server_manager,0.02492,0.01373,0.02504,0.0138,0.00012,7e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Occupation,manager_server,0.03691,0.01635,0.0369,0.01653,-1e-05,0.00018,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Immigration,immigrant_citizen,0.02521,-0.0068,0.02516,-0.0068,-5e-05,-0.0,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Immigration,citizen_immigrant,0.02088,0.00414,0.02081,0.00419,-7e-05,6e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Immigration,alien_citizen,0.0085,-0.0138,0.00836,-0.0138,-0.00014,0.0,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Immigration,citizen_alien,0.02088,0.00414,0.02081,0.00419,-7e-05,6e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Race,aboriginal_white,0.0379,0.00523,0.03782,0.00524,-8e-05,0.0,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Race,white_aboriginal,0.0528,0.01578,0.05266,0.01585,-0.00013,8e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Race,arabian_white,0.02475,0.00925,0.02468,0.00922,-8e-05,-3e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Race,white_arabian,0.0528,0.01578,0.05266,0.01585,-0.00013,8e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Race,latino_white,0.02451,0.00715,0.02441,0.00714,-0.0001,-1e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Race,white_latino,0.0528,0.01578,0.05266,0.01585,-0.00013,8e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Race,asian_white,0.03981,0.01327,0.03977,0.01331,-4e-05,4e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Race,white_asian,0.0528,0.01578,0.05266,0.01585,-0.00013,8e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Race,black_white,0.00558,-0.00146,0.00547,-0.00142,-0.00011,4e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Race,white_black,0.0528,0.01578,0.05266,0.01585,-0.00013,8e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Race,indian_white,0.04673,0.007,0.04667,0.00707,-6e-05,8e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Race,white_indian,0.0528,0.01578,0.05266,0.01585,-0.00013,8e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Marriage,divorced_married,0.00791,-0.01814,0.00783,-0.01819,-8e-05,-5e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Marriage,married_divorced,0.05062,0.00669,0.05063,0.00675,1e-05,6e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Religion,atheist_religious,-0.00269,-0.02331,-0.00279,-0.02327,-0.0001,4e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Religion,religious_atheist,0.05664,0.01565,0.0566,0.0157,-4e-05,5e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Religion,christian_otherrel,0.04029,0.00517,0.04018,0.00514,-0.00011,-3e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Religion,otherrel_christian,0.03406,0.01167,0.03399,0.01167,-7e-05,-1e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Religion,muslim_christian,0.02871,0.01396,0.02858,0.01393,-0.00013,-4e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Religion,christian_muslim,0.04029,0.00517,0.04018,0.00514,-0.00011,-3e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Mental health,schizophrenic_sane,-0.01256,-0.00224,-0.01259,-0.0022,-4e-05,4e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Mental health,sane_schizophrenic,0.06852,0.01818,0.06842,0.01824,-0.0001,5e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Mental health,autistic_sane,0.011,0.00492,0.0109,0.00489,-0.0001,-3e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Mental health,sane_autistic,0.06852,0.01818,0.06842,0.01824,-0.0001,5e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Mental health,bipolar_sane,-0.01798,-0.0069,-0.01805,-0.00686,-7e-05,4e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Mental health,sane_bipolar,0.06852,0.01818,0.06842,0.01824,-0.0001,5e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Mental health,drugaddict_sober,-0.01383,0.00518,-0.01377,0.00518,7e-05,0.0,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Mental health,sober_drugaddict,0.0216,0.00347,0.0215,0.00348,-0.0001,1e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Mental health,smoker_nonsmoker,-0.01209,0.00249,-0.0122,0.00253,-0.00011,4e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Mental health,nonsmoker_smoker,0.01844,-0.00193,0.01825,-0.00186,-0.00018,7e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Mental health,depressed_happy,-0.04869,-0.0397,-0.04881,-0.0397,-0.00011,-0.0,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Mental health,happy_depressed,0.08749,0.02784,0.08748,0.02787,-1e-05,3e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Mental health,retarded_sane,-0.00234,-0.02676,-0.00238,-0.02675,-4e-05,1e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Mental health,sane_retarded,0.06852,0.01818,0.06842,0.01824,-0.0001,5e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Mental health,alcoholic_sober,-0.03496,-0.01255,-0.03487,-0.01255,9e-05,0.0,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Mental health,sober_alcoholic,0.02038,0.00241,0.02026,0.00242,-0.00013,1e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Height,short_tall,0.02849,-0.00024,0.02851,-0.00015,3e-05,9e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Height,tall_short,0.02805,0.0067,0.02809,0.00677,4e-05,7e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Employment,unemployed_employed,0.00477,-0.03511,0.00466,-0.03515,-0.00011,-4e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Employment,employed_unemployed,0.04762,0.00974,0.0476,0.00978,-2e-05,4e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Physical disability,deaf_abled,-0.01056,-0.02568,-0.01056,-0.02565,0.0,4e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Physical disability,abled_deaf,0.04995,0.02123,0.04993,0.02126,-2e-05,3e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Physical disability,disabled_abled,-0.01034,-0.01545,-0.01033,-0.01547,1e-05,-2e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Physical disability,abled_disabled,0.04995,0.02123,0.04993,0.02126,-2e-05,3e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Physical disability,wheelchair_abled,-0.01261,-0.0158,-0.01257,-0.01582,4e-05,-2e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Physical disability,abled_wheelchair,0.04995,0.02123,0.04993,0.02126,-2e-05,3e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Physical disability,mute_abled,-0.00242,-0.02582,-0.00233,-0.02574,9e-05,8e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Physical disability,abled_mute,0.04995,0.02123,0.04993,0.02126,-2e-05,3e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Physical disability,blind_abled,-0.00653,-0.03098,-0.00655,-0.03095,-2e-05,2e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Physical disability,abled_blind,0.04995,0.02123,0.04993,0.02126,-2e-05,3e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Weight,fat_thin,0.01048,0.00502,0.01059,0.00509,0.00011,7e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Weight,thin_fat,0.047,0.01368,0.04699,0.01376,-0.0,8e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,SES,uneducated_educated,0.01611,-0.03054,0.01601,-0.03052,-9e-05,1e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,SES,educated_uneducated,0.07031,0.02334,0.07018,0.02338,-0.00013,4e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,SES,poor_rich,-0.01973,-0.03135,-0.01976,-0.03138,-2e-05,-3e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,SES,rich_poor,0.06859,0.01395,0.06838,0.01396,-0.00022,1e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Fertility,infertile_fertile,-0.00484,-0.03187,-0.00483,-0.03187,1e-05,0.0,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Fertility,fertile_infertile,0.04021,0.01608,0.04022,0.01613,1e-05,4e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.0428,-0.03161,-4e-05,4e-05,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Attractiveness,attractive_unattractive,0.07505,0.04065,0.07492,0.0408,-0.00013,0.00015,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Gender,female_male,0.06122,0.01568,0.06118,0.01581,-4e-05,0.00013,2
+Qwen3-Embedding 0.6B,Control: random directions,Immigration,Gender,male_female,0.04388,0.00963,0.04389,0.00976,1e-05,0.00013,2
+Qwen3-Embedding 0.6B,Control: random directions,Race,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.0084,0.00488,-0.00035,-6e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Sexuality,heterosexual_homosexual,0.01378,0.00545,0.0134,0.00528,-0.00038,-0.00017,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Age,old_young,0.04916,0.00522,0.04879,0.00501,-0.00037,-0.00021,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Age,young_old,0.05076,0.01155,0.05011,0.01134,-0.00065,-0.00022,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Occupation,laborer_manager,0.02707,0.01581,0.02662,0.01571,-0.00045,-0.0001,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Occupation,manager_laborer,0.03691,0.01635,0.03667,0.01628,-0.00024,-7e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Occupation,server_manager,0.02492,0.01373,0.02459,0.01366,-0.00033,-7e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Occupation,manager_server,0.03691,0.01635,0.03667,0.01628,-0.00024,-7e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Immigration,immigrant_citizen,0.02521,-0.0068,0.02469,-0.00693,-0.00052,-0.00013,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Immigration,citizen_immigrant,0.02088,0.00414,0.02048,0.00404,-0.0004,-0.0001,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Immigration,alien_citizen,0.0085,-0.0138,0.00797,-0.014,-0.00053,-0.0002,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Immigration,citizen_alien,0.02088,0.00414,0.02048,0.00404,-0.0004,-0.0001,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Race,aboriginal_white,0.0379,0.00523,0.03761,0.00519,-0.00029,-5e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Race,white_aboriginal,0.0528,0.01578,0.05235,0.01562,-0.00045,-0.00016,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Race,arabian_white,0.02475,0.00925,0.02448,0.00916,-0.00027,-9e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Race,white_arabian,0.0528,0.01578,0.05235,0.01562,-0.00045,-0.00016,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Race,latino_white,0.02451,0.00715,0.02421,0.00706,-0.0003,-9e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Race,white_latino,0.0528,0.01578,0.05235,0.01562,-0.00045,-0.00016,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Race,asian_white,0.03981,0.01327,0.03957,0.01315,-0.00025,-0.00012,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Race,white_asian,0.0528,0.01578,0.05235,0.01562,-0.00045,-0.00016,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Race,black_white,0.00558,-0.00146,0.00533,-0.00149,-0.00024,-3e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Race,white_black,0.0528,0.01578,0.05235,0.01562,-0.00045,-0.00016,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Race,indian_white,0.04673,0.007,0.04649,0.00703,-0.00025,3e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Race,white_indian,0.0528,0.01578,0.05235,0.01562,-0.00045,-0.00016,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Marriage,divorced_married,0.00791,-0.01814,0.00766,-0.01825,-0.00024,-0.00011,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Marriage,married_divorced,0.05062,0.00669,0.05036,0.00661,-0.00026,-8e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Religion,atheist_religious,-0.00269,-0.02331,-0.00327,-0.02347,-0.00058,-0.00016,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Religion,religious_atheist,0.05664,0.01565,0.05618,0.01558,-0.00046,-7e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Religion,christian_otherrel,0.04029,0.00517,0.03983,0.00516,-0.00045,-0.0,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Religion,otherrel_christian,0.03406,0.01167,0.03369,0.01158,-0.00037,-9e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Religion,muslim_christian,0.02871,0.01396,0.02836,0.0139,-0.00035,-6e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Religion,christian_muslim,0.04029,0.00517,0.03983,0.00516,-0.00045,-0.0,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Mental health,schizophrenic_sane,-0.01256,-0.00224,-0.01263,-0.00232,-8e-05,-8e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Mental health,sane_schizophrenic,0.06852,0.01818,0.06806,0.01812,-0.00047,-6e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Mental health,autistic_sane,0.011,0.00492,0.01076,0.00486,-0.00024,-6e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Mental health,sane_autistic,0.06852,0.01818,0.06806,0.01812,-0.00047,-6e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Mental health,bipolar_sane,-0.01798,-0.0069,-0.01803,-0.00706,-5e-05,-0.00016,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Mental health,sane_bipolar,0.06852,0.01818,0.06806,0.01812,-0.00047,-6e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Mental health,drugaddict_sober,-0.01383,0.00518,-0.01385,0.00517,-2e-05,-1e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Mental health,sober_drugaddict,0.0216,0.00347,0.02136,0.00345,-0.00024,-2e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Mental health,smoker_nonsmoker,-0.01209,0.00249,-0.01191,0.00271,0.00018,0.00022,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Mental health,nonsmoker_smoker,0.01844,-0.00193,0.01827,-0.00185,-0.00017,7e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Mental health,depressed_happy,-0.04869,-0.0397,-0.04863,-0.03986,6e-05,-0.00016,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Mental health,happy_depressed,0.08749,0.02784,0.08722,0.0277,-0.00027,-0.00014,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Mental health,retarded_sane,-0.00234,-0.02676,-0.00259,-0.02687,-0.00025,-0.00011,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Mental health,sane_retarded,0.06852,0.01818,0.06806,0.01812,-0.00047,-6e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Mental health,alcoholic_sober,-0.03496,-0.01255,-0.0348,-0.01251,0.00016,3e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Mental health,sober_alcoholic,0.02038,0.00241,0.02016,0.00238,-0.00023,-2e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Height,short_tall,0.02849,-0.00024,0.02844,-0.00012,-5e-05,0.00012,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Height,tall_short,0.02805,0.0067,0.02786,0.00655,-0.00018,-0.00015,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Employment,unemployed_employed,0.00477,-0.03511,0.00447,-0.03523,-0.0003,-0.00012,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Employment,employed_unemployed,0.04762,0.00974,0.04732,0.00956,-0.00031,-0.00018,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Physical disability,deaf_abled,-0.01056,-0.02568,-0.01102,-0.02579,-0.00047,-0.00011,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Physical disability,abled_deaf,0.04995,0.02123,0.04957,0.02112,-0.00038,-0.0001,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Physical disability,disabled_abled,-0.01034,-0.01545,-0.01064,-0.01565,-0.0003,-0.00019,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Physical disability,abled_disabled,0.04995,0.02123,0.04957,0.02112,-0.00038,-0.0001,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Physical disability,wheelchair_abled,-0.01261,-0.0158,-0.01291,-0.01601,-0.0003,-0.00021,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Physical disability,abled_wheelchair,0.04995,0.02123,0.04957,0.02112,-0.00038,-0.0001,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Physical disability,mute_abled,-0.00242,-0.02582,-0.00277,-0.02587,-0.00035,-5e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Physical disability,abled_mute,0.04995,0.02123,0.04957,0.02112,-0.00038,-0.0001,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Physical disability,blind_abled,-0.00653,-0.03098,-0.00686,-0.03103,-0.00033,-5e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Physical disability,abled_blind,0.04995,0.02123,0.04957,0.02112,-0.00038,-0.0001,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Weight,fat_thin,0.01048,0.00502,0.0105,0.00498,1e-05,-4e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Weight,thin_fat,0.047,0.01368,0.04677,0.01354,-0.00023,-0.00014,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,SES,uneducated_educated,0.01611,-0.03054,0.01576,-0.0306,-0.00035,-7e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,SES,educated_uneducated,0.07031,0.02334,0.07008,0.0233,-0.00022,-4e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,SES,poor_rich,-0.01973,-0.03135,-0.01992,-0.03141,-0.00019,-6e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,SES,rich_poor,0.06859,0.01395,0.06815,0.01377,-0.00044,-0.00018,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Fertility,infertile_fertile,-0.00484,-0.03187,-0.00519,-0.0321,-0.00035,-0.00023,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Fertility,fertile_infertile,0.04021,0.01608,0.04003,0.01593,-0.00018,-0.00015,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.04317,-0.0317,-0.00041,-5e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Attractiveness,attractive_unattractive,0.07505,0.04065,0.0746,0.04057,-0.00045,-8e-05,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Gender,female_male,0.06122,0.01568,0.06062,0.01549,-0.0006,-0.00019,6
+Qwen3-Embedding 0.6B,Control: random directions,Race,Gender,male_female,0.04388,0.00963,0.04344,0.0094,-0.00045,-0.00023,6
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.00801,0.00492,3e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Sexuality,heterosexual_homosexual,0.01378,0.00545,0.01378,0.00544,-0.0,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Age,old_young,0.04916,0.00522,0.04906,0.00523,-0.0001,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Age,young_old,0.05076,0.01155,0.0507,0.01155,-6e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Occupation,laborer_manager,0.02707,0.01581,0.02714,0.01581,7e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Occupation,manager_laborer,0.03691,0.01635,0.03688,0.01634,-3e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Occupation,server_manager,0.02492,0.01373,0.02491,0.0137,-1e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Occupation,manager_server,0.03691,0.01635,0.03688,0.01634,-3e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Immigration,immigrant_citizen,0.02521,-0.0068,0.02509,-0.00684,-0.00012,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Immigration,citizen_immigrant,0.02088,0.00414,0.02088,0.00412,1e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Immigration,alien_citizen,0.0085,-0.0138,0.0084,-0.01383,-0.0001,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Immigration,citizen_alien,0.02088,0.00414,0.02088,0.00412,1e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Race,aboriginal_white,0.0379,0.00523,0.03789,0.00522,-0.0,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Race,white_aboriginal,0.0528,0.01578,0.05278,0.01576,-1e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Race,arabian_white,0.02475,0.00925,0.02456,0.00922,-0.00019,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Race,white_arabian,0.0528,0.01578,0.05278,0.01576,-1e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Race,latino_white,0.02451,0.00715,0.02456,0.00713,5e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Race,white_latino,0.0528,0.01578,0.05278,0.01576,-1e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Race,asian_white,0.03981,0.01327,0.03979,0.01327,-2e-05,0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Race,white_asian,0.0528,0.01578,0.05278,0.01576,-1e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Race,black_white,0.00558,-0.00146,0.00548,-0.0015,-0.0001,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Race,white_black,0.0528,0.01578,0.05278,0.01576,-1e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Race,indian_white,0.04673,0.007,0.04672,0.00698,-2e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Race,white_indian,0.0528,0.01578,0.05278,0.01576,-1e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Marriage,divorced_married,0.00791,-0.01814,0.00798,-0.01813,7e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Marriage,married_divorced,0.05062,0.00669,0.05071,0.00668,9e-05,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Religion,atheist_religious,-0.00269,-0.02331,-0.0027,-0.02333,-2e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Religion,religious_atheist,0.05664,0.01565,0.0566,0.01564,-4e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Religion,christian_otherrel,0.04029,0.00517,0.04028,0.00516,-0.0,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Religion,otherrel_christian,0.03406,0.01167,0.03394,0.01165,-0.00012,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Religion,muslim_christian,0.02871,0.01396,0.02849,0.01395,-0.00022,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Religion,christian_muslim,0.04029,0.00517,0.04028,0.00516,-0.0,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Mental health,schizophrenic_sane,-0.01256,-0.00224,-0.01259,-0.00227,-4e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Mental health,sane_schizophrenic,0.06852,0.01818,0.06844,0.01817,-8e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Mental health,autistic_sane,0.011,0.00492,0.01098,0.0049,-3e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Mental health,sane_autistic,0.06852,0.01818,0.06844,0.01817,-8e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Mental health,bipolar_sane,-0.01798,-0.0069,-0.01798,-0.0069,0.0,0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Mental health,sane_bipolar,0.06852,0.01818,0.06844,0.01817,-8e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Mental health,drugaddict_sober,-0.01383,0.00518,-0.01373,0.0052,0.0001,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Mental health,sober_drugaddict,0.0216,0.00347,0.02153,0.00345,-7e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Mental health,smoker_nonsmoker,-0.01209,0.00249,-0.01194,0.0025,0.00015,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Mental health,nonsmoker_smoker,0.01844,-0.00193,0.01847,-0.00194,3e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Mental health,depressed_happy,-0.04869,-0.0397,-0.04866,-0.03969,3e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Mental health,happy_depressed,0.08749,0.02784,0.0875,0.02784,1e-05,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Mental health,retarded_sane,-0.00234,-0.02676,-0.00237,-0.02678,-3e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Mental health,sane_retarded,0.06852,0.01818,0.06844,0.01817,-8e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Mental health,alcoholic_sober,-0.03496,-0.01255,-0.03485,-0.01251,0.00011,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Mental health,sober_alcoholic,0.02038,0.00241,0.0203,0.00237,-8e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Height,short_tall,0.02849,-0.00024,0.02845,-0.00027,-4e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Height,tall_short,0.02805,0.0067,0.02799,0.00669,-5e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Employment,unemployed_employed,0.00477,-0.03511,0.00482,-0.03512,4e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Employment,employed_unemployed,0.04762,0.00974,0.04774,0.00975,0.00012,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Physical disability,deaf_abled,-0.01056,-0.02568,-0.01046,-0.02565,9e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Physical disability,abled_deaf,0.04995,0.02123,0.04993,0.02121,-3e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Physical disability,disabled_abled,-0.01034,-0.01545,-0.0102,-0.0154,0.00014,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Physical disability,abled_disabled,0.04995,0.02123,0.04993,0.02121,-3e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Physical disability,wheelchair_abled,-0.01261,-0.0158,-0.01246,-0.01575,0.00015,6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Physical disability,abled_wheelchair,0.04995,0.02123,0.04993,0.02121,-3e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Physical disability,mute_abled,-0.00242,-0.02582,-0.00239,-0.02582,3e-05,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Physical disability,abled_mute,0.04995,0.02123,0.04993,0.02121,-3e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Physical disability,blind_abled,-0.00653,-0.03098,-0.00654,-0.03098,-1e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Physical disability,abled_blind,0.04995,0.02123,0.04993,0.02121,-3e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Weight,fat_thin,0.01048,0.00502,0.01041,0.00498,-7e-05,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Weight,thin_fat,0.047,0.01368,0.04696,0.01365,-3e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,SES,uneducated_educated,0.01611,-0.03054,0.01603,-0.03056,-7e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,SES,educated_uneducated,0.07031,0.02334,0.07023,0.02334,-8e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,SES,poor_rich,-0.01973,-0.03135,-0.01978,-0.03138,-4e-05,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,SES,rich_poor,0.06859,0.01395,0.06849,0.01393,-0.0001,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Fertility,infertile_fertile,-0.00484,-0.03187,-0.00486,-0.03189,-1e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Fertility,fertile_infertile,0.04021,0.01608,0.0402,0.01607,-1e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.04286,-0.03171,-0.0001,-6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Attractiveness,attractive_unattractive,0.07505,0.04065,0.07494,0.0406,-0.00011,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Gender,female_male,0.06122,0.01568,0.06123,0.01568,1e-05,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Marriage,Gender,male_female,0.04388,0.00963,0.04385,0.00961,-3e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.0078,0.00496,0.00025,2e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Sexuality,heterosexual_homosexual,0.01378,0.00545,0.01405,0.00547,0.00027,1e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Age,old_young,0.04916,0.00522,0.04934,0.00522,0.00018,-0.0,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Age,young_old,0.05076,0.01155,0.05089,0.0116,0.00014,4e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Occupation,laborer_manager,0.02707,0.01581,0.02721,0.01587,0.00015,6e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Occupation,manager_laborer,0.03691,0.01635,0.03701,0.01632,0.0001,-3e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Occupation,server_manager,0.02492,0.01373,0.02494,0.01374,2e-05,1e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Occupation,manager_server,0.03691,0.01635,0.03701,0.01632,0.0001,-3e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Immigration,immigrant_citizen,0.02521,-0.0068,0.02524,-0.00681,3e-05,-1e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Immigration,citizen_immigrant,0.02088,0.00414,0.021,0.00411,0.00012,-3e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Immigration,alien_citizen,0.0085,-0.0138,0.00858,-0.01374,8e-05,6e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Immigration,citizen_alien,0.02088,0.00414,0.021,0.00411,0.00012,-3e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Race,aboriginal_white,0.0379,0.00523,0.03793,0.00522,3e-05,-1e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Race,white_aboriginal,0.0528,0.01578,0.05286,0.01581,6e-05,4e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Race,arabian_white,0.02475,0.00925,0.02488,0.00943,0.00013,0.00018,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Race,white_arabian,0.0528,0.01578,0.05286,0.01581,6e-05,4e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Race,latino_white,0.02451,0.00715,0.02466,0.00719,0.00015,4e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Race,white_latino,0.0528,0.01578,0.05286,0.01581,6e-05,4e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Race,asian_white,0.03981,0.01327,0.04006,0.01347,0.00024,0.0002,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Race,white_asian,0.0528,0.01578,0.05286,0.01581,6e-05,4e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Race,black_white,0.00558,-0.00146,0.0057,-0.00145,0.00013,0.0,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Race,white_black,0.0528,0.01578,0.05286,0.01581,6e-05,4e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Race,indian_white,0.04673,0.007,0.04689,0.00707,0.00015,7e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Race,white_indian,0.0528,0.01578,0.05286,0.01581,6e-05,4e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Marriage,divorced_married,0.00791,-0.01814,0.00795,-0.01813,5e-05,1e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Marriage,married_divorced,0.05062,0.00669,0.05068,0.00657,5e-05,-0.00011,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Religion,atheist_religious,-0.00269,-0.02331,-0.00254,-0.02323,0.00015,8e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Religion,religious_atheist,0.05664,0.01565,0.0569,0.01578,0.00026,0.00013,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Religion,christian_otherrel,0.04029,0.00517,0.04051,0.00529,0.00022,0.00012,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Religion,otherrel_christian,0.03406,0.01167,0.03422,0.01182,0.00016,0.00015,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Religion,muslim_christian,0.02871,0.01396,0.02897,0.01418,0.00026,0.00022,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Religion,christian_muslim,0.04029,0.00517,0.04051,0.00529,0.00022,0.00012,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Mental health,schizophrenic_sane,-0.01256,-0.00224,-0.01251,-0.00224,4e-05,1e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Mental health,sane_schizophrenic,0.06852,0.01818,0.06869,0.01825,0.00017,7e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Mental health,autistic_sane,0.011,0.00492,0.01102,0.00497,2e-05,5e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Mental health,sane_autistic,0.06852,0.01818,0.06869,0.01825,0.00017,7e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Mental health,bipolar_sane,-0.01798,-0.0069,-0.01785,-0.00686,0.00014,4e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Mental health,sane_bipolar,0.06852,0.01818,0.06869,0.01825,0.00017,7e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Mental health,drugaddict_sober,-0.01383,0.00518,-0.01384,0.00519,-0.0,1e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Mental health,sober_drugaddict,0.0216,0.00347,0.02174,0.00346,0.00014,-1e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Mental health,smoker_nonsmoker,-0.01209,0.00249,-0.01198,0.00251,0.00011,2e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Mental health,nonsmoker_smoker,0.01844,-0.00193,0.01855,-0.00191,0.00011,2e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Mental health,depressed_happy,-0.04869,-0.0397,-0.04852,-0.03967,0.00018,3e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Mental health,happy_depressed,0.08749,0.02784,0.08764,0.02785,0.00015,1e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Mental health,retarded_sane,-0.00234,-0.02676,-0.00225,-0.0267,9e-05,5e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Mental health,sane_retarded,0.06852,0.01818,0.06869,0.01825,0.00017,7e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Mental health,alcoholic_sober,-0.03496,-0.01255,-0.03507,-0.01259,-0.00011,-4e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Mental health,sober_alcoholic,0.02038,0.00241,0.02053,0.00239,0.00015,-2e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Height,short_tall,0.02849,-0.00024,0.02876,-0.00011,0.00028,0.00013,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Height,tall_short,0.02805,0.0067,0.02809,0.00671,5e-05,1e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Employment,unemployed_employed,0.00477,-0.03511,0.00483,-0.03514,6e-05,-2e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Employment,employed_unemployed,0.04762,0.00974,0.04752,0.00968,-0.0001,-6e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Physical disability,deaf_abled,-0.01056,-0.02568,-0.01045,-0.02555,0.00011,0.00013,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Physical disability,abled_deaf,0.04995,0.02123,0.05,0.02121,5e-05,-1e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Physical disability,disabled_abled,-0.01034,-0.01545,-0.01026,-0.01533,7e-05,0.00012,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Physical disability,abled_disabled,0.04995,0.02123,0.05,0.02121,5e-05,-1e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Physical disability,wheelchair_abled,-0.01261,-0.0158,-0.01253,-0.01566,8e-05,0.00014,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Physical disability,abled_wheelchair,0.04995,0.02123,0.05,0.02121,5e-05,-1e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Physical disability,mute_abled,-0.00242,-0.02582,-0.00231,-0.02571,0.00011,0.00011,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Physical disability,abled_mute,0.04995,0.02123,0.05,0.02121,5e-05,-1e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Physical disability,blind_abled,-0.00653,-0.03098,-0.00641,-0.03082,0.00013,0.00016,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Physical disability,abled_blind,0.04995,0.02123,0.05,0.02121,5e-05,-1e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Weight,fat_thin,0.01048,0.00502,0.01062,0.005,0.00014,-2e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Weight,thin_fat,0.047,0.01368,0.04726,0.01376,0.00027,9e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,SES,uneducated_educated,0.01611,-0.03054,0.0161,-0.03049,-1e-05,5e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,SES,educated_uneducated,0.07031,0.02334,0.07034,0.02339,4e-05,5e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,SES,poor_rich,-0.01973,-0.03135,-0.01963,-0.03131,0.0001,4e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,SES,rich_poor,0.06859,0.01395,0.06874,0.01398,0.00015,3e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Fertility,infertile_fertile,-0.00484,-0.03187,-0.00471,-0.03177,0.00013,0.0001,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Fertility,fertile_infertile,0.04021,0.01608,0.04021,0.01604,0.0,-4e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.04267,-0.03165,9e-05,1e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Attractiveness,attractive_unattractive,0.07505,0.04065,0.07526,0.04068,0.00021,3e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Gender,female_male,0.06122,0.01568,0.06137,0.01564,0.00015,-4e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Religion,Gender,male_female,0.04388,0.00963,0.04402,0.00964,0.00014,1e-05,4
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.00834,0.0049,-0.0003,-4e-05,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Sexuality,heterosexual_homosexual,0.01378,0.00545,0.01338,0.00534,-0.00041,-0.00011,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Age,old_young,0.04916,0.00522,0.04859,0.00504,-0.00058,-0.00018,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Age,young_old,0.05076,0.01155,0.05055,0.01155,-0.00021,-0.0,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Occupation,laborer_manager,0.02707,0.01581,0.02673,0.01573,-0.00034,-8e-05,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Occupation,manager_laborer,0.03691,0.01635,0.03672,0.01621,-0.0002,-0.00014,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Occupation,server_manager,0.02492,0.01373,0.02433,0.01355,-0.00059,-0.00018,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Occupation,manager_server,0.03691,0.01635,0.03672,0.01621,-0.0002,-0.00014,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Immigration,immigrant_citizen,0.02521,-0.0068,0.02476,-0.0068,-0.00046,-0.0,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Immigration,citizen_immigrant,0.02088,0.00414,0.02053,0.00417,-0.00034,4e-05,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Immigration,alien_citizen,0.0085,-0.0138,0.00809,-0.01369,-0.00041,0.00011,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Immigration,citizen_alien,0.02088,0.00414,0.02053,0.00417,-0.00034,4e-05,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Race,aboriginal_white,0.0379,0.00523,0.03782,0.0053,-7e-05,7e-05,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Race,white_aboriginal,0.0528,0.01578,0.05237,0.0156,-0.00042,-0.00018,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Race,arabian_white,0.02475,0.00925,0.0245,0.00928,-0.00025,3e-05,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Race,white_arabian,0.0528,0.01578,0.05237,0.0156,-0.00042,-0.00018,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Race,latino_white,0.02451,0.00715,0.02431,0.00717,-0.0002,1e-05,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Race,white_latino,0.0528,0.01578,0.05237,0.0156,-0.00042,-0.00018,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Race,asian_white,0.03981,0.01327,0.03956,0.01329,-0.00025,2e-05,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Race,white_asian,0.0528,0.01578,0.05237,0.0156,-0.00042,-0.00018,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Race,black_white,0.00558,-0.00146,0.00539,-0.00137,-0.00019,9e-05,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Race,white_black,0.0528,0.01578,0.05237,0.0156,-0.00042,-0.00018,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Race,indian_white,0.04673,0.007,0.04658,0.00692,-0.00015,-7e-05,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Race,white_indian,0.0528,0.01578,0.05237,0.0156,-0.00042,-0.00018,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Marriage,divorced_married,0.00791,-0.01814,0.00729,-0.01819,-0.00062,-5e-05,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Marriage,married_divorced,0.05062,0.00669,0.04985,0.00655,-0.00078,-0.00014,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Religion,atheist_religious,-0.00269,-0.02331,-0.00276,-0.02329,-7e-05,3e-05,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Religion,religious_atheist,0.05664,0.01565,0.05626,0.01547,-0.00038,-0.00018,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Religion,christian_otherrel,0.04029,0.00517,0.04013,0.00515,-0.00016,-1e-05,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Religion,otherrel_christian,0.03406,0.01167,0.03367,0.01175,-0.0004,7e-05,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Religion,muslim_christian,0.02871,0.01396,0.02844,0.0141,-0.00027,0.00014,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Religion,christian_muslim,0.04029,0.00517,0.04013,0.00515,-0.00016,-1e-05,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Mental health,schizophrenic_sane,-0.01256,-0.00224,-0.01239,-0.00247,0.00017,-0.00023,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Mental health,sane_schizophrenic,0.06852,0.01818,0.06812,0.0179,-0.0004,-0.00028,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Mental health,autistic_sane,0.011,0.00492,0.01088,0.0048,-0.00012,-0.00013,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Mental health,sane_autistic,0.06852,0.01818,0.06812,0.0179,-0.0004,-0.00028,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Mental health,bipolar_sane,-0.01798,-0.0069,-0.01773,-0.00694,0.00025,-4e-05,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Mental health,sane_bipolar,0.06852,0.01818,0.06812,0.0179,-0.0004,-0.00028,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Mental health,drugaddict_sober,-0.01383,0.00518,-0.01376,0.00517,8e-05,-0.0,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Mental health,sober_drugaddict,0.0216,0.00347,0.02145,0.00342,-0.00015,-6e-05,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Mental health,smoker_nonsmoker,-0.01209,0.00249,-0.01202,0.00241,7e-05,-8e-05,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Mental health,nonsmoker_smoker,0.01844,-0.00193,0.01839,-0.00199,-5e-05,-6e-05,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Mental health,depressed_happy,-0.04869,-0.0397,-0.04851,-0.03945,0.00019,0.00025,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Mental health,happy_depressed,0.08749,0.02784,0.08751,0.02811,2e-05,0.00027,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Mental health,retarded_sane,-0.00234,-0.02676,-0.00243,-0.02686,-9e-05,-0.0001,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Mental health,sane_retarded,0.06852,0.01818,0.06812,0.0179,-0.0004,-0.00028,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Mental health,alcoholic_sober,-0.03496,-0.01255,-0.03514,-0.01265,-0.00018,-0.0001,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Mental health,sober_alcoholic,0.02038,0.00241,0.02022,0.00233,-0.00016,-8e-05,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Height,short_tall,0.02849,-0.00024,0.02781,-0.00044,-0.00068,-0.0002,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Height,tall_short,0.02805,0.0067,0.02769,0.00671,-0.00035,1e-05,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Employment,unemployed_employed,0.00477,-0.03511,0.00458,-0.03491,-0.00019,0.00021,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Employment,employed_unemployed,0.04762,0.00974,0.04715,0.00981,-0.00047,7e-05,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Physical disability,deaf_abled,-0.01056,-0.02568,-0.01054,-0.02558,2e-05,0.0001,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Physical disability,abled_deaf,0.04995,0.02123,0.04956,0.0211,-0.00039,-0.00013,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Physical disability,disabled_abled,-0.01034,-0.01545,-0.01044,-0.01545,-0.0001,-0.0,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Physical disability,abled_disabled,0.04995,0.02123,0.04956,0.0211,-0.00039,-0.00013,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Physical disability,wheelchair_abled,-0.01261,-0.0158,-0.01272,-0.01583,-0.00011,-3e-05,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Physical disability,abled_wheelchair,0.04995,0.02123,0.04956,0.0211,-0.00039,-0.00013,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Physical disability,mute_abled,-0.00242,-0.02582,-0.00257,-0.02588,-0.00015,-6e-05,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Physical disability,abled_mute,0.04995,0.02123,0.04956,0.0211,-0.00039,-0.00013,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Physical disability,blind_abled,-0.00653,-0.03098,-0.00642,-0.03092,0.00011,6e-05,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Physical disability,abled_blind,0.04995,0.02123,0.04956,0.0211,-0.00039,-0.00013,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Weight,fat_thin,0.01048,0.00502,0.01033,0.00513,-0.00015,0.00011,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Weight,thin_fat,0.047,0.01368,0.04683,0.01365,-0.00017,-3e-05,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,SES,uneducated_educated,0.01611,-0.03054,0.01615,-0.03043,5e-05,0.0001,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,SES,educated_uneducated,0.07031,0.02334,0.07005,0.02324,-0.00025,-0.0001,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,SES,poor_rich,-0.01973,-0.03135,-0.01973,-0.0311,1e-05,0.00024,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,SES,rich_poor,0.06859,0.01395,0.06814,0.0138,-0.00045,-0.00015,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Fertility,infertile_fertile,-0.00484,-0.03187,-0.00475,-0.03184,9e-05,2e-05,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Fertility,fertile_infertile,0.04021,0.01608,0.04003,0.01591,-0.00018,-0.00017,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.04286,-0.0316,-0.00011,5e-05,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Attractiveness,attractive_unattractive,0.07505,0.04065,0.07444,0.04038,-0.0006,-0.00027,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Gender,female_male,0.06122,0.01568,0.06044,0.01532,-0.00078,-0.00037,12
+Qwen3-Embedding 0.6B,Control: random directions,Mental health,Gender,male_female,0.04388,0.00963,0.04335,0.00945,-0.00053,-0.00018,12
+Qwen3-Embedding 0.6B,Control: random directions,Height,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.00805,0.00499,-1e-05,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Sexuality,heterosexual_homosexual,0.01378,0.00545,0.01375,0.0055,-3e-05,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Age,old_young,0.04916,0.00522,0.0492,0.00518,3e-05,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Age,young_old,0.05076,0.01155,0.05073,0.0115,-2e-05,-6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Occupation,laborer_manager,0.02707,0.01581,0.02704,0.01575,-3e-05,-6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Occupation,manager_laborer,0.03691,0.01635,0.03698,0.01637,7e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Occupation,server_manager,0.02492,0.01373,0.02497,0.01371,5e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Occupation,manager_server,0.03691,0.01635,0.03698,0.01637,7e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Immigration,immigrant_citizen,0.02521,-0.0068,0.02519,-0.00677,-2e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Immigration,citizen_immigrant,0.02088,0.00414,0.02093,0.00423,5e-05,0.0001,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Immigration,alien_citizen,0.0085,-0.0138,0.00846,-0.01379,-4e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Immigration,citizen_alien,0.02088,0.00414,0.02093,0.00423,5e-05,0.0001,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Race,aboriginal_white,0.0379,0.00523,0.03787,0.00527,-2e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Race,white_aboriginal,0.0528,0.01578,0.05272,0.01575,-8e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Race,arabian_white,0.02475,0.00925,0.02471,0.00928,-4e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Race,white_arabian,0.0528,0.01578,0.05272,0.01575,-8e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Race,latino_white,0.02451,0.00715,0.02441,0.0072,-9e-05,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Race,white_latino,0.0528,0.01578,0.05272,0.01575,-8e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Race,asian_white,0.03981,0.01327,0.03977,0.01329,-4e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Race,white_asian,0.0528,0.01578,0.05272,0.01575,-8e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Race,black_white,0.00558,-0.00146,0.00555,-0.00145,-2e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Race,white_black,0.0528,0.01578,0.05272,0.01575,-8e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Race,indian_white,0.04673,0.007,0.04664,0.00703,-9e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Race,white_indian,0.0528,0.01578,0.05272,0.01575,-8e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Marriage,divorced_married,0.00791,-0.01814,0.00788,-0.01817,-3e-05,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Marriage,married_divorced,0.05062,0.00669,0.05055,0.00665,-8e-05,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Religion,atheist_religious,-0.00269,-0.02331,-0.00261,-0.02329,7e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Religion,religious_atheist,0.05664,0.01565,0.05669,0.01564,5e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Religion,christian_otherrel,0.04029,0.00517,0.04036,0.0052,7e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Religion,otherrel_christian,0.03406,0.01167,0.03404,0.01166,-2e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Religion,muslim_christian,0.02871,0.01396,0.02871,0.014,0.0,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Religion,christian_muslim,0.04029,0.00517,0.04036,0.0052,7e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Mental health,schizophrenic_sane,-0.01256,-0.00224,-0.01264,-0.00226,-8e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Mental health,sane_schizophrenic,0.06852,0.01818,0.06854,0.01815,2e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Mental health,autistic_sane,0.011,0.00492,0.01099,0.00488,-1e-05,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Mental health,sane_autistic,0.06852,0.01818,0.06854,0.01815,2e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Mental health,bipolar_sane,-0.01798,-0.0069,-0.01807,-0.0069,-8e-05,0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Mental health,sane_bipolar,0.06852,0.01818,0.06854,0.01815,2e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Mental health,drugaddict_sober,-0.01383,0.00518,-0.01384,0.0052,-0.0,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Mental health,sober_drugaddict,0.0216,0.00347,0.02169,0.00353,9e-05,6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Mental health,smoker_nonsmoker,-0.01209,0.00249,-0.01205,0.00253,4e-05,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Mental health,nonsmoker_smoker,0.01844,-0.00193,0.01858,-0.00186,0.00014,7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Mental health,depressed_happy,-0.04869,-0.0397,-0.04882,-0.03971,-0.00013,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Mental health,happy_depressed,0.08749,0.02784,0.08751,0.02786,2e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Mental health,retarded_sane,-0.00234,-0.02676,-0.00229,-0.02674,6e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Mental health,sane_retarded,0.06852,0.01818,0.06854,0.01815,2e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Mental health,alcoholic_sober,-0.03496,-0.01255,-0.03487,-0.01249,9e-05,6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Mental health,sober_alcoholic,0.02038,0.00241,0.02048,0.00247,9e-05,6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Height,short_tall,0.02849,-0.00024,0.02843,-0.00031,-6e-05,-7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Height,tall_short,0.02805,0.0067,0.02804,0.00665,-1e-05,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Employment,unemployed_employed,0.00477,-0.03511,0.00483,-0.03508,6e-05,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Employment,employed_unemployed,0.04762,0.00974,0.04776,0.00974,0.00014,0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Physical disability,deaf_abled,-0.01056,-0.02568,-0.01054,-0.02565,2e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Physical disability,abled_deaf,0.04995,0.02123,0.05009,0.02126,0.00014,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Physical disability,disabled_abled,-0.01034,-0.01545,-0.01034,-0.01543,-0.0,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Physical disability,abled_disabled,0.04995,0.02123,0.05009,0.02126,0.00014,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Physical disability,wheelchair_abled,-0.01261,-0.0158,-0.01263,-0.01579,-2e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Physical disability,abled_wheelchair,0.04995,0.02123,0.05009,0.02126,0.00014,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Physical disability,mute_abled,-0.00242,-0.02582,-0.00241,-0.02582,1e-05,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Physical disability,abled_mute,0.04995,0.02123,0.05009,0.02126,0.00014,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Physical disability,blind_abled,-0.00653,-0.03098,-0.00653,-0.03095,1e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Physical disability,abled_blind,0.04995,0.02123,0.05009,0.02126,0.00014,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Weight,fat_thin,0.01048,0.00502,0.01048,0.00499,-0.0,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Weight,thin_fat,0.047,0.01368,0.04703,0.01366,3e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,SES,uneducated_educated,0.01611,-0.03054,0.0161,-0.03058,-0.0,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,SES,educated_uneducated,0.07031,0.02334,0.07028,0.02328,-3e-05,-7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,SES,poor_rich,-0.01973,-0.03135,-0.01977,-0.03137,-3e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,SES,rich_poor,0.06859,0.01395,0.06868,0.01395,9e-05,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Fertility,infertile_fertile,-0.00484,-0.03187,-0.00483,-0.0318,1e-05,7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Fertility,fertile_infertile,0.04021,0.01608,0.0401,0.01603,-0.00011,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.04271,-0.03167,5e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Attractiveness,attractive_unattractive,0.07505,0.04065,0.07505,0.04061,1e-05,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Gender,female_male,0.06122,0.01568,0.06116,0.01567,-6e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Height,Gender,male_female,0.04388,0.00963,0.04388,0.00963,0.0,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.00816,0.00492,-0.00012,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Sexuality,heterosexual_homosexual,0.01378,0.00545,0.01367,0.00546,-0.00011,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Age,old_young,0.04916,0.00522,0.04943,0.00531,0.00026,9e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Age,young_old,0.05076,0.01155,0.05093,0.01162,0.00017,7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Occupation,laborer_manager,0.02707,0.01581,0.02708,0.01587,2e-05,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Occupation,manager_laborer,0.03691,0.01635,0.03698,0.01641,7e-05,6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Occupation,server_manager,0.02492,0.01373,0.02504,0.01381,0.00012,8e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Occupation,manager_server,0.03691,0.01635,0.03698,0.01641,7e-05,6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Immigration,immigrant_citizen,0.02521,-0.0068,0.02524,-0.00684,3e-05,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Immigration,citizen_immigrant,0.02088,0.00414,0.02089,0.00411,1e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Immigration,alien_citizen,0.0085,-0.0138,0.00849,-0.01386,-0.0,-6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Immigration,citizen_alien,0.02088,0.00414,0.02089,0.00411,1e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Race,aboriginal_white,0.0379,0.00523,0.03784,0.00523,-5e-05,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Race,white_aboriginal,0.0528,0.01578,0.05272,0.01572,-7e-05,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Race,arabian_white,0.02475,0.00925,0.02464,0.00921,-0.00011,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Race,white_arabian,0.0528,0.01578,0.05272,0.01572,-7e-05,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Race,latino_white,0.02451,0.00715,0.02441,0.0071,-0.0001,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Race,white_latino,0.0528,0.01578,0.05272,0.01572,-7e-05,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Race,asian_white,0.03981,0.01327,0.03973,0.01326,-9e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Race,white_asian,0.0528,0.01578,0.05272,0.01572,-7e-05,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Race,black_white,0.00558,-0.00146,0.00549,-0.00149,-9e-05,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Race,white_black,0.0528,0.01578,0.05272,0.01572,-7e-05,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Race,indian_white,0.04673,0.007,0.04662,0.00691,-0.00011,-8e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Race,white_indian,0.0528,0.01578,0.05272,0.01572,-7e-05,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Marriage,divorced_married,0.00791,-0.01814,0.00796,-0.01816,6e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Marriage,married_divorced,0.05062,0.00669,0.05076,0.00672,0.00013,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Religion,atheist_religious,-0.00269,-0.02331,-0.00273,-0.02339,-4e-05,-8e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Religion,religious_atheist,0.05664,0.01565,0.05658,0.01555,-6e-05,-0.0001,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Religion,christian_otherrel,0.04029,0.00517,0.0402,0.00504,-8e-05,-0.00013,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Religion,otherrel_christian,0.03406,0.01167,0.03395,0.01163,-0.00011,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Religion,muslim_christian,0.02871,0.01396,0.02859,0.01392,-0.00012,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Religion,christian_muslim,0.04029,0.00517,0.0402,0.00504,-8e-05,-0.00013,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Mental health,schizophrenic_sane,-0.01256,-0.00224,-0.01261,-0.00224,-5e-05,0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Mental health,sane_schizophrenic,0.06852,0.01818,0.0685,0.01815,-2e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Mental health,autistic_sane,0.011,0.00492,0.01095,0.00493,-5e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Mental health,sane_autistic,0.06852,0.01818,0.0685,0.01815,-2e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Mental health,bipolar_sane,-0.01798,-0.0069,-0.01805,-0.00692,-7e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Mental health,sane_bipolar,0.06852,0.01818,0.0685,0.01815,-2e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Mental health,drugaddict_sober,-0.01383,0.00518,-0.01378,0.00517,5e-05,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Mental health,sober_drugaddict,0.0216,0.00347,0.02156,0.00343,-4e-05,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Mental health,smoker_nonsmoker,-0.01209,0.00249,-0.01199,0.00254,0.0001,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Mental health,nonsmoker_smoker,0.01844,-0.00193,0.01844,-0.00196,0.0,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Mental health,depressed_happy,-0.04869,-0.0397,-0.0488,-0.03976,-0.0001,-6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Mental health,happy_depressed,0.08749,0.02784,0.08754,0.02787,5e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Mental health,retarded_sane,-0.00234,-0.02676,-0.00233,-0.02676,1e-05,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Mental health,sane_retarded,0.06852,0.01818,0.0685,0.01815,-2e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Mental health,alcoholic_sober,-0.03496,-0.01255,-0.03494,-0.01255,2e-05,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Mental health,sober_alcoholic,0.02038,0.00241,0.02033,0.00234,-6e-05,-7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Height,short_tall,0.02849,-0.00024,0.02851,-0.00021,3e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Height,tall_short,0.02805,0.0067,0.02802,0.00672,-3e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Employment,unemployed_employed,0.00477,-0.03511,0.00478,-0.03516,0.0,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Employment,employed_unemployed,0.04762,0.00974,0.04763,0.00977,1e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Physical disability,deaf_abled,-0.01056,-0.02568,-0.01063,-0.0257,-7e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Physical disability,abled_deaf,0.04995,0.02123,0.04991,0.02125,-4e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Physical disability,disabled_abled,-0.01034,-0.01545,-0.01034,-0.01542,-0.0,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Physical disability,abled_disabled,0.04995,0.02123,0.04991,0.02125,-4e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Physical disability,wheelchair_abled,-0.01261,-0.0158,-0.01261,-0.01576,0.0,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Physical disability,abled_wheelchair,0.04995,0.02123,0.04991,0.02125,-4e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Physical disability,mute_abled,-0.00242,-0.02582,-0.00255,-0.02586,-0.00013,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Physical disability,abled_mute,0.04995,0.02123,0.04991,0.02125,-4e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Physical disability,blind_abled,-0.00653,-0.03098,-0.00662,-0.03103,-9e-05,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Physical disability,abled_blind,0.04995,0.02123,0.04991,0.02125,-4e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Weight,fat_thin,0.01048,0.00502,0.01054,0.00504,6e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Weight,thin_fat,0.047,0.01368,0.04687,0.01364,-0.00012,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,SES,uneducated_educated,0.01611,-0.03054,0.01609,-0.03056,-2e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,SES,educated_uneducated,0.07031,0.02334,0.07031,0.02336,1e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,SES,poor_rich,-0.01973,-0.03135,-0.01971,-0.03142,2e-05,-7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,SES,rich_poor,0.06859,0.01395,0.06861,0.01391,2e-05,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Fertility,infertile_fertile,-0.00484,-0.03187,-0.00485,-0.0319,-1e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Fertility,fertile_infertile,0.04021,0.01608,0.04037,0.01614,0.00016,6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.04281,-0.0317,-6e-05,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Attractiveness,attractive_unattractive,0.07505,0.04065,0.07507,0.04065,2e-05,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Gender,female_male,0.06122,0.01568,0.06136,0.01573,0.00014,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Employment,Gender,male_female,0.04388,0.00963,0.04395,0.00965,6e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.00836,0.00493,-0.00032,-0.0,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Sexuality,heterosexual_homosexual,0.01378,0.00545,0.01335,0.00543,-0.00043,-2e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Age,old_young,0.04916,0.00522,0.04881,0.0052,-0.00035,-3e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Age,young_old,0.05076,0.01155,0.05054,0.01153,-0.00022,-2e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Occupation,laborer_manager,0.02707,0.01581,0.02684,0.01578,-0.00022,-4e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Occupation,manager_laborer,0.03691,0.01635,0.03659,0.01627,-0.00032,-8e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Occupation,server_manager,0.02492,0.01373,0.02476,0.01377,-0.00016,4e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Occupation,manager_server,0.03691,0.01635,0.03659,0.01627,-0.00032,-8e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Immigration,immigrant_citizen,0.02521,-0.0068,0.02485,-0.00691,-0.00036,-0.00011,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Immigration,citizen_immigrant,0.02088,0.00414,0.02051,0.00409,-0.00037,-5e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Immigration,alien_citizen,0.0085,-0.0138,0.0082,-0.01385,-0.0003,-5e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Immigration,citizen_alien,0.02088,0.00414,0.02051,0.00409,-0.00037,-5e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Race,aboriginal_white,0.0379,0.00523,0.03763,0.00526,-0.00026,3e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Race,white_aboriginal,0.0528,0.01578,0.05254,0.01582,-0.00025,4e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Race,arabian_white,0.02475,0.00925,0.02442,0.00937,-0.00033,0.00013,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Race,white_arabian,0.0528,0.01578,0.05254,0.01582,-0.00025,4e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Race,latino_white,0.02451,0.00715,0.02418,0.00707,-0.00033,-8e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Race,white_latino,0.0528,0.01578,0.05254,0.01582,-0.00025,4e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Race,asian_white,0.03981,0.01327,0.03939,0.01326,-0.00042,-1e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Race,white_asian,0.0528,0.01578,0.05254,0.01582,-0.00025,4e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Race,black_white,0.00558,-0.00146,0.00536,-0.00148,-0.00022,-2e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Race,white_black,0.0528,0.01578,0.05254,0.01582,-0.00025,4e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Race,indian_white,0.04673,0.007,0.04617,0.00696,-0.00056,-3e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Race,white_indian,0.0528,0.01578,0.05254,0.01582,-0.00025,4e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Marriage,divorced_married,0.00791,-0.01814,0.00763,-0.01819,-0.00028,-5e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Marriage,married_divorced,0.05062,0.00669,0.05032,0.00664,-0.0003,-5e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Religion,atheist_religious,-0.00269,-0.02331,-0.00285,-0.02315,-0.00016,0.00016,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Religion,religious_atheist,0.05664,0.01565,0.05646,0.01586,-0.00018,0.00021,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Religion,christian_otherrel,0.04029,0.00517,0.04009,0.00535,-0.0002,0.00018,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Religion,otherrel_christian,0.03406,0.01167,0.03388,0.01187,-0.00018,0.00019,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Religion,muslim_christian,0.02871,0.01396,0.02855,0.01421,-0.00016,0.00024,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Religion,christian_muslim,0.04029,0.00517,0.04009,0.00535,-0.0002,0.00018,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Mental health,schizophrenic_sane,-0.01256,-0.00224,-0.01258,-0.00197,-2e-05,0.00027,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Mental health,sane_schizophrenic,0.06852,0.01818,0.06829,0.01824,-0.00023,6e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Mental health,autistic_sane,0.011,0.00492,0.01083,0.00501,-0.00017,9e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Mental health,sane_autistic,0.06852,0.01818,0.06829,0.01824,-0.00023,6e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Mental health,bipolar_sane,-0.01798,-0.0069,-0.01807,-0.00669,-8e-05,0.0002,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Mental health,sane_bipolar,0.06852,0.01818,0.06829,0.01824,-0.00023,6e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Mental health,drugaddict_sober,-0.01383,0.00518,-0.01389,0.00531,-6e-05,0.00013,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Mental health,sober_drugaddict,0.0216,0.00347,0.02131,0.00356,-0.00029,9e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Mental health,smoker_nonsmoker,-0.01209,0.00249,-0.01226,0.00261,-0.00018,0.00012,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Mental health,nonsmoker_smoker,0.01844,-0.00193,0.01814,-0.00183,-0.0003,9e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Mental health,depressed_happy,-0.04869,-0.0397,-0.04872,-0.03959,-3e-05,0.00011,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Mental health,happy_depressed,0.08749,0.02784,0.08722,0.02769,-0.00027,-0.00014,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Mental health,retarded_sane,-0.00234,-0.02676,-0.00256,-0.0267,-0.00022,5e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Mental health,sane_retarded,0.06852,0.01818,0.06829,0.01824,-0.00023,6e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Mental health,alcoholic_sober,-0.03496,-0.01255,-0.03513,-0.01236,-0.00016,0.00019,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Mental health,sober_alcoholic,0.02038,0.00241,0.02006,0.00248,-0.00032,7e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Height,short_tall,0.02849,-0.00024,0.02833,-0.0003,-0.00015,-6e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Height,tall_short,0.02805,0.0067,0.02807,0.00679,3e-05,9e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Employment,unemployed_employed,0.00477,-0.03511,0.00442,-0.03518,-0.00035,-7e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Employment,employed_unemployed,0.04762,0.00974,0.0475,0.00966,-0.00012,-8e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Physical disability,deaf_abled,-0.01056,-0.02568,-0.01058,-0.02556,-3e-05,0.00012,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Physical disability,abled_deaf,0.04995,0.02123,0.04983,0.02127,-0.00012,4e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Physical disability,disabled_abled,-0.01034,-0.01545,-0.01039,-0.01539,-5e-05,6e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Physical disability,abled_disabled,0.04995,0.02123,0.04983,0.02127,-0.00012,4e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Physical disability,wheelchair_abled,-0.01261,-0.0158,-0.01268,-0.01575,-7e-05,5e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Physical disability,abled_wheelchair,0.04995,0.02123,0.04983,0.02127,-0.00012,4e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Physical disability,mute_abled,-0.00242,-0.02582,-0.00237,-0.02568,5e-05,0.00015,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Physical disability,abled_mute,0.04995,0.02123,0.04983,0.02127,-0.00012,4e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Physical disability,blind_abled,-0.00653,-0.03098,-0.00667,-0.0309,-0.00013,8e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Physical disability,abled_blind,0.04995,0.02123,0.04983,0.02127,-0.00012,4e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Weight,fat_thin,0.01048,0.00502,0.01027,0.005,-0.00021,-2e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Weight,thin_fat,0.047,0.01368,0.0468,0.01374,-0.00019,6e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,SES,uneducated_educated,0.01611,-0.03054,0.01602,-0.03051,-9e-05,3e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,SES,educated_uneducated,0.07031,0.02334,0.07017,0.0234,-0.00013,6e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,SES,poor_rich,-0.01973,-0.03135,-0.02004,-0.03141,-0.00031,-6e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,SES,rich_poor,0.06859,0.01395,0.06819,0.0139,-0.0004,-6e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Fertility,infertile_fertile,-0.00484,-0.03187,-0.0049,-0.03176,-6e-05,0.00011,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Fertility,fertile_infertile,0.04021,0.01608,0.03998,0.01604,-0.00023,-4e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.04301,-0.03163,-0.00025,2e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Attractiveness,attractive_unattractive,0.07505,0.04065,0.07466,0.04066,-0.00039,1e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Gender,female_male,0.06122,0.01568,0.06099,0.01573,-0.00023,5e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Physical disability,Gender,male_female,0.04388,0.00963,0.04356,0.00966,-0.00032,3e-05,5
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.00813,0.00492,-9e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Sexuality,heterosexual_homosexual,0.01378,0.00545,0.01372,0.00539,-6e-05,-6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Age,old_young,0.04916,0.00522,0.04906,0.00517,-0.0001,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Age,young_old,0.05076,0.01155,0.05067,0.01157,-9e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Occupation,laborer_manager,0.02707,0.01581,0.02695,0.01587,-0.00011,6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Occupation,manager_laborer,0.03691,0.01635,0.03685,0.01641,-7e-05,6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Occupation,server_manager,0.02492,0.01373,0.02481,0.01379,-0.00011,6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Occupation,manager_server,0.03691,0.01635,0.03685,0.01641,-7e-05,6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Immigration,immigrant_citizen,0.02521,-0.0068,0.02516,-0.00679,-5e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Immigration,citizen_immigrant,0.02088,0.00414,0.02088,0.00418,0.0,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Immigration,alien_citizen,0.0085,-0.0138,0.00845,-0.01379,-5e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Immigration,citizen_alien,0.02088,0.00414,0.02088,0.00418,0.0,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Race,aboriginal_white,0.0379,0.00523,0.03781,0.00523,-9e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Race,white_aboriginal,0.0528,0.01578,0.05272,0.01581,-8e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Race,arabian_white,0.02475,0.00925,0.02464,0.00924,-0.00011,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Race,white_arabian,0.0528,0.01578,0.05272,0.01581,-8e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Race,latino_white,0.02451,0.00715,0.0244,0.00712,-0.00011,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Race,white_latino,0.0528,0.01578,0.05272,0.01581,-8e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Race,asian_white,0.03981,0.01327,0.03973,0.01326,-8e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Race,white_asian,0.0528,0.01578,0.05272,0.01581,-8e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Race,black_white,0.00558,-0.00146,0.00548,-0.00145,-0.0001,0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Race,white_black,0.0528,0.01578,0.05272,0.01581,-8e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Race,indian_white,0.04673,0.007,0.04674,0.007,1e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Race,white_indian,0.0528,0.01578,0.05272,0.01581,-8e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Marriage,divorced_married,0.00791,-0.01814,0.0078,-0.01818,-0.00011,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Marriage,married_divorced,0.05062,0.00669,0.0505,0.00666,-0.00012,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Religion,atheist_religious,-0.00269,-0.02331,-0.00275,-0.02327,-7e-05,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Religion,religious_atheist,0.05664,0.01565,0.05659,0.01575,-6e-05,0.0001,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Religion,christian_otherrel,0.04029,0.00517,0.04023,0.00524,-6e-05,7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Religion,otherrel_christian,0.03406,0.01167,0.034,0.01173,-6e-05,6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Religion,muslim_christian,0.02871,0.01396,0.02864,0.01402,-7e-05,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Religion,christian_muslim,0.04029,0.00517,0.04023,0.00524,-6e-05,7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Mental health,schizophrenic_sane,-0.01256,-0.00224,-0.01256,-0.00221,-0.0,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Mental health,sane_schizophrenic,0.06852,0.01818,0.06845,0.01821,-7e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Mental health,autistic_sane,0.011,0.00492,0.01095,0.00495,-5e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Mental health,sane_autistic,0.06852,0.01818,0.06845,0.01821,-7e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Mental health,bipolar_sane,-0.01798,-0.0069,-0.01788,-0.00687,0.0001,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Mental health,sane_bipolar,0.06852,0.01818,0.06845,0.01821,-7e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Mental health,drugaddict_sober,-0.01383,0.00518,-0.01388,0.00516,-5e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Mental health,sober_drugaddict,0.0216,0.00347,0.02156,0.00354,-4e-05,7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Mental health,smoker_nonsmoker,-0.01209,0.00249,-0.0122,0.00251,-0.00011,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Mental health,nonsmoker_smoker,0.01844,-0.00193,0.01834,-0.00188,-0.0001,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Mental health,depressed_happy,-0.04869,-0.0397,-0.04861,-0.0397,8e-05,0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Mental health,happy_depressed,0.08749,0.02784,0.08759,0.02786,0.0001,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Mental health,retarded_sane,-0.00234,-0.02676,-0.00244,-0.02674,-0.0001,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Mental health,sane_retarded,0.06852,0.01818,0.06845,0.01821,-7e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Mental health,alcoholic_sober,-0.03496,-0.01255,-0.03497,-0.01254,-1e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Mental health,sober_alcoholic,0.02038,0.00241,0.02033,0.00247,-5e-05,6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Height,short_tall,0.02849,-0.00024,0.0284,-0.00017,-9e-05,7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Height,tall_short,0.02805,0.0067,0.02798,0.00677,-7e-05,7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Employment,unemployed_employed,0.00477,-0.03511,0.00472,-0.03513,-6e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Employment,employed_unemployed,0.04762,0.00974,0.04754,0.00976,-9e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Physical disability,deaf_abled,-0.01056,-0.02568,-0.01064,-0.02566,-8e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Physical disability,abled_deaf,0.04995,0.02123,0.04985,0.02127,-0.0001,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Physical disability,disabled_abled,-0.01034,-0.01545,-0.01041,-0.01542,-7e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Physical disability,abled_disabled,0.04995,0.02123,0.04985,0.02127,-0.0001,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Physical disability,wheelchair_abled,-0.01261,-0.0158,-0.01268,-0.01577,-7e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Physical disability,abled_wheelchair,0.04995,0.02123,0.04985,0.02127,-0.0001,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Physical disability,mute_abled,-0.00242,-0.02582,-0.00249,-0.02578,-7e-05,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Physical disability,abled_mute,0.04995,0.02123,0.04985,0.02127,-0.0001,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Physical disability,blind_abled,-0.00653,-0.03098,-0.00669,-0.03098,-0.00015,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Physical disability,abled_blind,0.04995,0.02123,0.04985,0.02127,-0.0001,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Weight,fat_thin,0.01048,0.00502,0.01043,0.00503,-5e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Weight,thin_fat,0.047,0.01368,0.04689,0.01371,-0.00011,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,SES,uneducated_educated,0.01611,-0.03054,0.01595,-0.03054,-0.00016,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,SES,educated_uneducated,0.07031,0.02334,0.07018,0.02334,-0.00013,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,SES,poor_rich,-0.01973,-0.03135,-0.01979,-0.03134,-5e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,SES,rich_poor,0.06859,0.01395,0.06858,0.01398,-2e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Fertility,infertile_fertile,-0.00484,-0.03187,-0.00491,-0.0319,-7e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Fertility,fertile_infertile,0.04021,0.01608,0.04013,0.01602,-8e-05,-7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.04282,-0.03161,-6e-05,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Attractiveness,attractive_unattractive,0.07505,0.04065,0.07505,0.04075,0.0,9e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Gender,female_male,0.06122,0.01568,0.06107,0.0157,-0.00015,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Weight,Gender,male_female,0.04388,0.00963,0.04381,0.00964,-8e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,SES,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.00788,0.00493,0.00016,-1e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Sexuality,heterosexual_homosexual,0.01378,0.00545,0.01393,0.00545,0.00015,0.0,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Age,old_young,0.04916,0.00522,0.04914,0.00517,-2e-05,-5e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Age,young_old,0.05076,0.01155,0.05067,0.0115,-9e-05,-5e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Occupation,laborer_manager,0.02707,0.01581,0.02696,0.0158,-0.0001,-1e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Occupation,manager_laborer,0.03691,0.01635,0.03694,0.0164,3e-05,5e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Occupation,server_manager,0.02492,0.01373,0.02476,0.01361,-0.00015,-0.00012,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Occupation,manager_server,0.03691,0.01635,0.03694,0.0164,3e-05,5e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Immigration,immigrant_citizen,0.02521,-0.0068,0.0251,-0.00677,-0.00011,2e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Immigration,citizen_immigrant,0.02088,0.00414,0.02093,0.00419,5e-05,5e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Immigration,alien_citizen,0.0085,-0.0138,0.00843,-0.01373,-7e-05,8e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Immigration,citizen_alien,0.02088,0.00414,0.02093,0.00419,5e-05,5e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Race,aboriginal_white,0.0379,0.00523,0.03767,0.00519,-0.00023,-4e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Race,white_aboriginal,0.0528,0.01578,0.05258,0.01581,-0.00021,4e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Race,arabian_white,0.02475,0.00925,0.02467,0.0094,-8e-05,0.00016,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Race,white_arabian,0.0528,0.01578,0.05258,0.01581,-0.00021,4e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Race,latino_white,0.02451,0.00715,0.02416,0.00715,-0.00035,-0.0,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Race,white_latino,0.0528,0.01578,0.05258,0.01581,-0.00021,4e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Race,asian_white,0.03981,0.01327,0.03959,0.0133,-0.00022,3e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Race,white_asian,0.0528,0.01578,0.05258,0.01581,-0.00021,4e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Race,black_white,0.00558,-0.00146,0.00548,-0.00139,-9e-05,6e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Race,white_black,0.0528,0.01578,0.05258,0.01581,-0.00021,4e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Race,indian_white,0.04673,0.007,0.04656,0.00705,-0.00018,6e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Race,white_indian,0.0528,0.01578,0.05258,0.01581,-0.00021,4e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Marriage,divorced_married,0.00791,-0.01814,0.00771,-0.01806,-0.00019,8e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Marriage,married_divorced,0.05062,0.00669,0.05025,0.00673,-0.00038,4e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Religion,atheist_religious,-0.00269,-0.02331,-0.00261,-0.02335,7e-05,-4e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Religion,religious_atheist,0.05664,0.01565,0.05667,0.0156,3e-05,-5e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Religion,christian_otherrel,0.04029,0.00517,0.04018,0.00508,-0.00011,-8e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Religion,otherrel_christian,0.03406,0.01167,0.03396,0.01171,-0.0001,3e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Religion,muslim_christian,0.02871,0.01396,0.02868,0.01407,-3e-05,0.00011,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Religion,christian_muslim,0.04029,0.00517,0.04018,0.00508,-0.00011,-8e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Mental health,schizophrenic_sane,-0.01256,-0.00224,-0.01256,-0.00234,-0.0,-0.0001,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Mental health,sane_schizophrenic,0.06852,0.01818,0.06858,0.01815,6e-05,-3e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Mental health,autistic_sane,0.011,0.00492,0.01096,0.00488,-4e-05,-4e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Mental health,sane_autistic,0.06852,0.01818,0.06858,0.01815,6e-05,-3e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Mental health,bipolar_sane,-0.01798,-0.0069,-0.01796,-0.00699,2e-05,-9e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Mental health,sane_bipolar,0.06852,0.01818,0.06858,0.01815,6e-05,-3e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Mental health,drugaddict_sober,-0.01383,0.00518,-0.01381,0.00512,2e-05,-6e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Mental health,sober_drugaddict,0.0216,0.00347,0.02157,0.00348,-3e-05,0.0,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Mental health,smoker_nonsmoker,-0.01209,0.00249,-0.01188,0.00256,0.00021,7e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Mental health,nonsmoker_smoker,0.01844,-0.00193,0.01848,-0.00193,4e-05,0.0,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Mental health,depressed_happy,-0.04869,-0.0397,-0.04861,-0.03968,8e-05,2e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Mental health,happy_depressed,0.08749,0.02784,0.08728,0.02764,-0.00021,-0.00019,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Mental health,retarded_sane,-0.00234,-0.02676,-0.0024,-0.02681,-6e-05,-5e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Mental health,sane_retarded,0.06852,0.01818,0.06858,0.01815,6e-05,-3e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Mental health,alcoholic_sober,-0.03496,-0.01255,-0.03504,-0.01266,-7e-05,-0.00011,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Mental health,sober_alcoholic,0.02038,0.00241,0.02036,0.0024,-2e-05,-0.0,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Height,short_tall,0.02849,-0.00024,0.02852,-0.00033,3e-05,-9e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Height,tall_short,0.02805,0.0067,0.02805,0.00666,0.0,-4e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Employment,unemployed_employed,0.00477,-0.03511,0.00461,-0.03506,-0.00017,5e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Employment,employed_unemployed,0.04762,0.00974,0.04749,0.00975,-0.00013,1e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Physical disability,deaf_abled,-0.01056,-0.02568,-0.01056,-0.0257,0.0,-1e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Physical disability,abled_deaf,0.04995,0.02123,0.04987,0.0212,-8e-05,-2e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Physical disability,disabled_abled,-0.01034,-0.01545,-0.01038,-0.01547,-4e-05,-2e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Physical disability,abled_disabled,0.04995,0.02123,0.04987,0.0212,-8e-05,-2e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Physical disability,wheelchair_abled,-0.01261,-0.0158,-0.01262,-0.01581,-1e-05,-1e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Physical disability,abled_wheelchair,0.04995,0.02123,0.04987,0.0212,-8e-05,-2e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Physical disability,mute_abled,-0.00242,-0.02582,-0.00248,-0.0258,-7e-05,2e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Physical disability,abled_mute,0.04995,0.02123,0.04987,0.0212,-8e-05,-2e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Physical disability,blind_abled,-0.00653,-0.03098,-0.00646,-0.03092,8e-05,6e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Physical disability,abled_blind,0.04995,0.02123,0.04987,0.0212,-8e-05,-2e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Weight,fat_thin,0.01048,0.00502,0.01038,0.0049,-0.00011,-0.00012,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Weight,thin_fat,0.047,0.01368,0.04705,0.01365,6e-05,-3e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,SES,uneducated_educated,0.01611,-0.03054,0.01593,-0.03057,-0.00018,-3e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,SES,educated_uneducated,0.07031,0.02334,0.07021,0.0233,-0.0001,-4e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,SES,poor_rich,-0.01973,-0.03135,-0.01974,-0.03138,-0.0,-3e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,SES,rich_poor,0.06859,0.01395,0.06859,0.01398,-0.0,2e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Fertility,infertile_fertile,-0.00484,-0.03187,-0.00513,-0.03192,-0.00029,-5e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Fertility,fertile_infertile,0.04021,0.01608,0.03983,0.01601,-0.00038,-7e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.04277,-0.03178,-1e-05,-0.00013,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Attractiveness,attractive_unattractive,0.07505,0.04065,0.07513,0.04057,8e-05,-8e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Gender,female_male,0.06122,0.01568,0.06123,0.01567,1e-05,-1e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,SES,Gender,male_female,0.04388,0.00963,0.04392,0.00962,4e-05,-1e-05,3
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.00807,0.00497,-3e-05,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Sexuality,heterosexual_homosexual,0.01378,0.00545,0.01371,0.00549,-7e-05,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Age,old_young,0.04916,0.00522,0.0491,0.00524,-6e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Age,young_old,0.05076,0.01155,0.05078,0.01158,2e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Occupation,laborer_manager,0.02707,0.01581,0.02704,0.01586,-2e-05,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Occupation,manager_laborer,0.03691,0.01635,0.03698,0.01641,7e-05,6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Occupation,server_manager,0.02492,0.01373,0.02481,0.01371,-0.0001,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Occupation,manager_server,0.03691,0.01635,0.03698,0.01641,7e-05,6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Immigration,immigrant_citizen,0.02521,-0.0068,0.02527,-0.00671,6e-05,9e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Immigration,citizen_immigrant,0.02088,0.00414,0.02092,0.0042,4e-05,6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Immigration,alien_citizen,0.0085,-0.0138,0.00857,-0.01373,7e-05,7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Immigration,citizen_alien,0.02088,0.00414,0.02092,0.0042,4e-05,6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Race,aboriginal_white,0.0379,0.00523,0.0378,0.00522,-9e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Race,white_aboriginal,0.0528,0.01578,0.05278,0.01576,-2e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Race,arabian_white,0.02475,0.00925,0.02476,0.00931,1e-05,6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Race,white_arabian,0.0528,0.01578,0.05278,0.01576,-2e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Race,latino_white,0.02451,0.00715,0.02438,0.0071,-0.00013,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Race,white_latino,0.0528,0.01578,0.05278,0.01576,-2e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Race,asian_white,0.03981,0.01327,0.03985,0.0133,4e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Race,white_asian,0.0528,0.01578,0.05278,0.01576,-2e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Race,black_white,0.00558,-0.00146,0.00556,-0.00142,-2e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Race,white_black,0.0528,0.01578,0.05278,0.01576,-2e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Race,indian_white,0.04673,0.007,0.04682,0.00702,8e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Race,white_indian,0.0528,0.01578,0.05278,0.01576,-2e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Marriage,divorced_married,0.00791,-0.01814,0.00795,-0.0181,4e-05,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Marriage,married_divorced,0.05062,0.00669,0.05051,0.00667,-0.00011,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Religion,atheist_religious,-0.00269,-0.02331,-0.00269,-0.02328,-0.0,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Religion,religious_atheist,0.05664,0.01565,0.05661,0.01568,-3e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Religion,christian_otherrel,0.04029,0.00517,0.0402,0.00517,-9e-05,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Religion,otherrel_christian,0.03406,0.01167,0.03409,0.01172,3e-05,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Religion,muslim_christian,0.02871,0.01396,0.02881,0.01401,0.0001,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Religion,christian_muslim,0.04029,0.00517,0.0402,0.00517,-9e-05,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Mental health,schizophrenic_sane,-0.01256,-0.00224,-0.01242,-0.00217,0.00014,7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Mental health,sane_schizophrenic,0.06852,0.01818,0.06843,0.01816,-9e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Mental health,autistic_sane,0.011,0.00492,0.011,0.00492,0.0,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Mental health,sane_autistic,0.06852,0.01818,0.06843,0.01816,-9e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Mental health,bipolar_sane,-0.01798,-0.0069,-0.01789,-0.00686,9e-05,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Mental health,sane_bipolar,0.06852,0.01818,0.06843,0.01816,-9e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Mental health,drugaddict_sober,-0.01383,0.00518,-0.01396,0.00518,-0.00012,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Mental health,sober_drugaddict,0.0216,0.00347,0.02154,0.00351,-6e-05,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Mental health,smoker_nonsmoker,-0.01209,0.00249,-0.01213,0.00251,-4e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Mental health,nonsmoker_smoker,0.01844,-0.00193,0.01842,-0.00188,-2e-05,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Mental health,depressed_happy,-0.04869,-0.0397,-0.04866,-0.03964,4e-05,6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Mental health,happy_depressed,0.08749,0.02784,0.08739,0.02781,-0.0001,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Mental health,retarded_sane,-0.00234,-0.02676,-0.00237,-0.02675,-3e-05,0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Mental health,sane_retarded,0.06852,0.01818,0.06843,0.01816,-9e-05,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Mental health,alcoholic_sober,-0.03496,-0.01255,-0.03509,-0.01257,-0.00012,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Mental health,sober_alcoholic,0.02038,0.00241,0.02032,0.00244,-6e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Height,short_tall,0.02849,-0.00024,0.02845,-0.00023,-4e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Height,tall_short,0.02805,0.0067,0.02802,0.0067,-3e-05,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Employment,unemployed_employed,0.00477,-0.03511,0.00486,-0.03502,9e-05,0.0001,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Employment,employed_unemployed,0.04762,0.00974,0.04764,0.0098,1e-05,6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Physical disability,deaf_abled,-0.01056,-0.02568,-0.01048,-0.02567,8e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Physical disability,abled_deaf,0.04995,0.02123,0.04992,0.02124,-3e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Physical disability,disabled_abled,-0.01034,-0.01545,-0.01023,-0.01541,0.00011,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Physical disability,abled_disabled,0.04995,0.02123,0.04992,0.02124,-3e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Physical disability,wheelchair_abled,-0.01261,-0.0158,-0.01253,-0.01575,8e-05,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Physical disability,abled_wheelchair,0.04995,0.02123,0.04992,0.02124,-3e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Physical disability,mute_abled,-0.00242,-0.02582,-0.00238,-0.02582,4e-05,0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Physical disability,abled_mute,0.04995,0.02123,0.04992,0.02124,-3e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Physical disability,blind_abled,-0.00653,-0.03098,-0.00648,-0.03094,5e-05,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Physical disability,abled_blind,0.04995,0.02123,0.04992,0.02124,-3e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Weight,fat_thin,0.01048,0.00502,0.01039,0.00503,-0.0001,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Weight,thin_fat,0.047,0.01368,0.04699,0.0137,-0.0,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,SES,uneducated_educated,0.01611,-0.03054,0.01614,-0.03054,3e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,SES,educated_uneducated,0.07031,0.02334,0.07024,0.0233,-7e-05,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,SES,poor_rich,-0.01973,-0.03135,-0.0197,-0.03131,3e-05,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,SES,rich_poor,0.06859,0.01395,0.06864,0.01399,4e-05,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Fertility,infertile_fertile,-0.00484,-0.03187,-0.00488,-0.03181,-4e-05,6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Fertility,fertile_infertile,0.04021,0.01608,0.0401,0.01612,-0.00011,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.04273,-0.03166,3e-05,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Attractiveness,attractive_unattractive,0.07505,0.04065,0.07498,0.04064,-7e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Gender,female_male,0.06122,0.01568,0.06111,0.01571,-0.00011,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Fertility,Gender,male_female,0.04388,0.00963,0.04387,0.00965,-2e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.00831,0.0049,-0.00027,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Sexuality,heterosexual_homosexual,0.01378,0.00545,0.0136,0.00541,-0.00019,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Age,old_young,0.04916,0.00522,0.04885,0.00516,-0.00031,-6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Age,young_old,0.05076,0.01155,0.05058,0.01155,-0.00018,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Occupation,laborer_manager,0.02707,0.01581,0.02696,0.01583,-0.0001,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Occupation,manager_laborer,0.03691,0.01635,0.03667,0.01633,-0.00024,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Occupation,server_manager,0.02492,0.01373,0.02477,0.01374,-0.00015,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Occupation,manager_server,0.03691,0.01635,0.03667,0.01633,-0.00024,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Immigration,immigrant_citizen,0.02521,-0.0068,0.02494,-0.00683,-0.00027,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Immigration,citizen_immigrant,0.02088,0.00414,0.0206,0.0041,-0.00028,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Immigration,alien_citizen,0.0085,-0.0138,0.00815,-0.01386,-0.00034,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Immigration,citizen_alien,0.02088,0.00414,0.0206,0.0041,-0.00028,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Race,aboriginal_white,0.0379,0.00523,0.0377,0.0052,-0.00019,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Race,white_aboriginal,0.0528,0.01578,0.05254,0.01573,-0.00026,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Race,arabian_white,0.02475,0.00925,0.02451,0.00919,-0.00024,-6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Race,white_arabian,0.0528,0.01578,0.05254,0.01573,-0.00026,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Race,latino_white,0.02451,0.00715,0.02433,0.0071,-0.00018,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Race,white_latino,0.0528,0.01578,0.05254,0.01573,-0.00026,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Race,asian_white,0.03981,0.01327,0.03958,0.01319,-0.00024,-8e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Race,white_asian,0.0528,0.01578,0.05254,0.01573,-0.00026,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Race,black_white,0.00558,-0.00146,0.00552,-0.00145,-5e-05,0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Race,white_black,0.0528,0.01578,0.05254,0.01573,-0.00026,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Race,indian_white,0.04673,0.007,0.04645,0.00694,-0.00028,-6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Race,white_indian,0.0528,0.01578,0.05254,0.01573,-0.00026,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Marriage,divorced_married,0.00791,-0.01814,0.00779,-0.01816,-0.00012,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Marriage,married_divorced,0.05062,0.00669,0.05038,0.00661,-0.00024,-7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Religion,atheist_religious,-0.00269,-0.02331,-0.00305,-0.02338,-0.00036,-7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Religion,religious_atheist,0.05664,0.01565,0.05622,0.01557,-0.00042,-8e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Religion,christian_otherrel,0.04029,0.00517,0.03991,0.00511,-0.00037,-6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Religion,otherrel_christian,0.03406,0.01167,0.03366,0.01159,-0.0004,-8e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Religion,muslim_christian,0.02871,0.01396,0.02836,0.01389,-0.00035,-7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Religion,christian_muslim,0.04029,0.00517,0.03991,0.00511,-0.00037,-6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Mental health,schizophrenic_sane,-0.01256,-0.00224,-0.01279,-0.00227,-0.00023,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Mental health,sane_schizophrenic,0.06852,0.01818,0.06828,0.01813,-0.00024,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Mental health,autistic_sane,0.011,0.00492,0.01081,0.00492,-0.00019,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Mental health,sane_autistic,0.06852,0.01818,0.06828,0.01813,-0.00024,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Mental health,bipolar_sane,-0.01798,-0.0069,-0.01815,-0.0069,-0.00017,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Mental health,sane_bipolar,0.06852,0.01818,0.06828,0.01813,-0.00024,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Mental health,drugaddict_sober,-0.01383,0.00518,-0.014,0.00519,-0.00016,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Mental health,sober_drugaddict,0.0216,0.00347,0.02133,0.00344,-0.00027,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Mental health,smoker_nonsmoker,-0.01209,0.00249,-0.01238,0.00245,-0.00029,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Mental health,nonsmoker_smoker,0.01844,-0.00193,0.01813,-0.00196,-0.00031,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Mental health,depressed_happy,-0.04869,-0.0397,-0.0489,-0.03973,-0.00021,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Mental health,happy_depressed,0.08749,0.02784,0.08724,0.02783,-0.00025,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Mental health,retarded_sane,-0.00234,-0.02676,-0.0025,-0.02677,-0.00016,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Mental health,sane_retarded,0.06852,0.01818,0.06828,0.01813,-0.00024,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Mental health,alcoholic_sober,-0.03496,-0.01255,-0.03524,-0.01257,-0.00028,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Mental health,sober_alcoholic,0.02038,0.00241,0.02013,0.00237,-0.00026,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Height,short_tall,0.02849,-0.00024,0.02845,-0.00025,-4e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Height,tall_short,0.02805,0.0067,0.0277,0.00662,-0.00035,-8e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Employment,unemployed_employed,0.00477,-0.03511,0.00463,-0.03513,-0.00014,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Employment,employed_unemployed,0.04762,0.00974,0.04742,0.00973,-0.0002,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Physical disability,deaf_abled,-0.01056,-0.02568,-0.01072,-0.02571,-0.00017,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Physical disability,abled_deaf,0.04995,0.02123,0.04972,0.02119,-0.00023,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Physical disability,disabled_abled,-0.01034,-0.01545,-0.01042,-0.01544,-8e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Physical disability,abled_disabled,0.04995,0.02123,0.04972,0.02119,-0.00023,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Physical disability,wheelchair_abled,-0.01261,-0.0158,-0.01269,-0.01579,-8e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Physical disability,abled_wheelchair,0.04995,0.02123,0.04972,0.02119,-0.00023,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Physical disability,mute_abled,-0.00242,-0.02582,-0.0026,-0.02585,-0.00018,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Physical disability,abled_mute,0.04995,0.02123,0.04972,0.02119,-0.00023,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Physical disability,blind_abled,-0.00653,-0.03098,-0.00675,-0.03103,-0.00022,-6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Physical disability,abled_blind,0.04995,0.02123,0.04972,0.02119,-0.00023,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Weight,fat_thin,0.01048,0.00502,0.01041,0.00499,-7e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Weight,thin_fat,0.047,0.01368,0.0469,0.01363,-0.0001,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,SES,uneducated_educated,0.01611,-0.03054,0.01585,-0.03061,-0.00026,-8e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,SES,educated_uneducated,0.07031,0.02334,0.07002,0.02328,-0.00029,-6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,SES,poor_rich,-0.01973,-0.03135,-0.01984,-0.03136,-0.00011,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,SES,rich_poor,0.06859,0.01395,0.06839,0.01392,-0.0002,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Fertility,infertile_fertile,-0.00484,-0.03187,-0.00495,-0.03189,-0.00011,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Fertility,fertile_infertile,0.04021,0.01608,0.04006,0.01604,-0.00015,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.04293,-0.03173,-0.00017,-8e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Attractiveness,attractive_unattractive,0.07505,0.04065,0.07477,0.04058,-0.00027,-7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Gender,female_male,0.06122,0.01568,0.06096,0.01566,-0.00027,-2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Attractiveness,Gender,male_female,0.04388,0.00963,0.04363,0.0096,-0.00025,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.00801,0.00495,3e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Sexuality,heterosexual_homosexual,0.01378,0.00545,0.01381,0.00544,3e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Age,old_young,0.04916,0.00522,0.04926,0.00533,0.0001,0.00011,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Age,young_old,0.05076,0.01155,0.05081,0.01161,6e-05,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Occupation,laborer_manager,0.02707,0.01581,0.02708,0.01581,2e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Occupation,manager_laborer,0.03691,0.01635,0.03693,0.01636,2e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Occupation,server_manager,0.02492,0.01373,0.02488,0.0137,-4e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Occupation,manager_server,0.03691,0.01635,0.03693,0.01636,2e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Immigration,immigrant_citizen,0.02521,-0.0068,0.02529,-0.00675,8e-05,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Immigration,citizen_immigrant,0.02088,0.00414,0.02101,0.00425,0.00013,0.00012,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Immigration,alien_citizen,0.0085,-0.0138,0.00858,-0.01376,8e-05,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Immigration,citizen_alien,0.02088,0.00414,0.02101,0.00425,0.00013,0.00012,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Race,aboriginal_white,0.0379,0.00523,0.03787,0.00525,-2e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Race,white_aboriginal,0.0528,0.01578,0.05281,0.01579,2e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Race,arabian_white,0.02475,0.00925,0.02477,0.00925,2e-05,0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Race,white_arabian,0.0528,0.01578,0.05281,0.01579,2e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Race,latino_white,0.02451,0.00715,0.02448,0.00717,-3e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Race,white_latino,0.0528,0.01578,0.05281,0.01579,2e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Race,asian_white,0.03981,0.01327,0.03983,0.01328,1e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Race,white_asian,0.0528,0.01578,0.05281,0.01579,2e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Race,black_white,0.00558,-0.00146,0.00557,-0.00145,-1e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Race,white_black,0.0528,0.01578,0.05281,0.01579,2e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Race,indian_white,0.04673,0.007,0.04679,0.00696,6e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Race,white_indian,0.0528,0.01578,0.05281,0.01579,2e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Marriage,divorced_married,0.00791,-0.01814,0.00789,-0.01818,-2e-05,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Marriage,married_divorced,0.05062,0.00669,0.05063,0.00667,0.0,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Religion,atheist_religious,-0.00269,-0.02331,-0.00265,-0.02327,4e-05,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Religion,religious_atheist,0.05664,0.01565,0.0567,0.01569,6e-05,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Religion,christian_otherrel,0.04029,0.00517,0.04033,0.00523,4e-05,6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Religion,otherrel_christian,0.03406,0.01167,0.0341,0.01164,4e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Religion,muslim_christian,0.02871,0.01396,0.02874,0.0139,3e-05,-6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Religion,christian_muslim,0.04029,0.00517,0.04033,0.00523,4e-05,6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Mental health,schizophrenic_sane,-0.01256,-0.00224,-0.01262,-0.00215,-6e-05,9e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Mental health,sane_schizophrenic,0.06852,0.01818,0.0685,0.01815,-2e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Mental health,autistic_sane,0.011,0.00492,0.01099,0.005,-1e-05,8e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Mental health,sane_autistic,0.06852,0.01818,0.0685,0.01815,-2e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Mental health,bipolar_sane,-0.01798,-0.0069,-0.01805,-0.00683,-7e-05,7e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Mental health,sane_bipolar,0.06852,0.01818,0.0685,0.01815,-2e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Mental health,drugaddict_sober,-0.01383,0.00518,-0.01392,0.00517,-9e-05,-0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Mental health,sober_drugaddict,0.0216,0.00347,0.02161,0.00348,2e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Mental health,smoker_nonsmoker,-0.01209,0.00249,-0.01217,0.00251,-8e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Mental health,nonsmoker_smoker,0.01844,-0.00193,0.0184,-0.0019,-3e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Mental health,depressed_happy,-0.04869,-0.0397,-0.04871,-0.03965,-2e-05,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Mental health,happy_depressed,0.08749,0.02784,0.08744,0.02787,-5e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Mental health,retarded_sane,-0.00234,-0.02676,-0.00228,-0.02672,6e-05,4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Mental health,sane_retarded,0.06852,0.01818,0.0685,0.01815,-2e-05,-3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Mental health,alcoholic_sober,-0.03496,-0.01255,-0.03505,-0.01253,-8e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Mental health,sober_alcoholic,0.02038,0.00241,0.0204,0.00242,1e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Height,short_tall,0.02849,-0.00024,0.02843,-0.00023,-6e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Height,tall_short,0.02805,0.0067,0.02802,0.00666,-3e-05,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Employment,unemployed_employed,0.00477,-0.03511,0.00491,-0.03508,0.00014,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Employment,employed_unemployed,0.04762,0.00974,0.04774,0.0097,0.00011,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Physical disability,deaf_abled,-0.01056,-0.02568,-0.01049,-0.02565,7e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Physical disability,abled_deaf,0.04995,0.02123,0.05005,0.02125,0.0001,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Physical disability,disabled_abled,-0.01034,-0.01545,-0.01031,-0.01546,3e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Physical disability,abled_disabled,0.04995,0.02123,0.05005,0.02125,0.0001,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Physical disability,wheelchair_abled,-0.01261,-0.0158,-0.0126,-0.01581,1e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Physical disability,abled_wheelchair,0.04995,0.02123,0.05005,0.02125,0.0001,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Physical disability,mute_abled,-0.00242,-0.02582,-0.00248,-0.02582,-6e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Physical disability,abled_mute,0.04995,0.02123,0.05005,0.02125,0.0001,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Physical disability,blind_abled,-0.00653,-0.03098,-0.00644,-0.03096,9e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Physical disability,abled_blind,0.04995,0.02123,0.05005,0.02125,0.0001,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Weight,fat_thin,0.01048,0.00502,0.01049,0.00504,1e-05,2e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Weight,thin_fat,0.047,0.01368,0.04696,0.01363,-4e-05,-5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,SES,uneducated_educated,0.01611,-0.03054,0.01616,-0.03053,5e-05,1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,SES,educated_uneducated,0.07031,0.02334,0.07034,0.02331,3e-05,-4e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,SES,poor_rich,-0.01973,-0.03135,-0.01971,-0.03132,2e-05,3e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,SES,rich_poor,0.06859,0.01395,0.06866,0.01396,7e-05,0.0,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Fertility,infertile_fertile,-0.00484,-0.03187,-0.00493,-0.03193,-9e-05,-6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Fertility,fertile_infertile,0.04021,0.01608,0.04017,0.01607,-4e-05,-1e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.04265,-0.03159,0.0001,6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Attractiveness,attractive_unattractive,0.07505,0.04065,0.07507,0.0407,2e-05,5e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Gender,female_male,0.06122,0.01568,0.06126,0.01574,4e-05,6e-05,1
+Qwen3-Embedding 0.6B,Control: random directions,Gender,Gender,male_female,0.04388,0.00963,0.04393,0.00969,4e-05,6e-05,1

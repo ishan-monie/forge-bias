@@ -52,6 +52,16 @@ def group_table(groups=GROUPS):
     return [(cat, g, w) for cat, d in groups.items() for g, w in d.items()]
 
 
+def load_embedding(name):
+    """A gensim-data model name (GloVe, fastText), or a path ending in .kv for vectors saved by embed_models.py
+    (BERT, Qwen)."""
+    if name.endswith(".kv"):
+        from gensim.models import KeyedVectors
+        return KeyedVectors.load(os.path.join(os.path.dirname(os.path.abspath(__file__)), name))
+    import gensim.downloader as api
+    return api.load(name)
+
+
 def _filter_words(kv, words):
     return [w for w in words if w in kv.key_to_index]
 

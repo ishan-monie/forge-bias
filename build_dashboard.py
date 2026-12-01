@@ -10,7 +10,15 @@ import numpy as np, pandas as pd
 MODELS = [
     ("glove100", "GloVe wiki-gigaword 100d", "glove-wiki-gigaword-100"),
     ("fasttext300", "fastText wiki-news 300d", "fasttext-wiki-news-subwords-300"),
+    ("bert768", "BERT base (uncased)", "bert-base-uncased"),
+    ("qwen1024", "Qwen3-Embedding 0.6B", "Qwen/Qwen3-Embedding-0.6B"),
 ]
+# shown under the model picker for models whose vectors come from a sentence model (see embed_models.py)
+# the "no change" cutoff on the page: 0.005, except for BERT, whose scores are about five times smaller (typical category gap
+# 0.013, against 0.075 GloVe, 0.056 fastText, 0.043 Qwen)
+SMALL_BY = {"bert768": 0.001}
+NOTES = {"bert768": "BERT is built for sentences, so each word was fed to the model on its own. Its vectors are much more alike overall than GloVe's, and its scores and gaps are about five times smaller. Compare patterns, not sizes. The cutoff for \"no change\" is scaled down to match.",
+         "qwen1024": "Qwen is built for sentences, so each word was fed to the model on its own. Its vectors are much more alike overall than GloVe's, so scores sit on a somewhat different scale. Compare patterns more than sizes."}
 # result-file tags, in dropdown order (tag -> id used by the page); keep in sync with run.py
 TAGS = ["fullrank", "k3", "hard", "inlp", "leace", "partial", "random", "toppc"]
 WORDS = pd.concat([pd.read_csv(f) for f in ("data/groups_72.csv", "data/groups_added.csv") if os.path.exists(f)]).set_index("group")["words"].map(lambda s: tuple(sorted(s.split())))
@@ -61,7 +69,7 @@ def build_model(slug, display, gname):
     cat_of = sc.drop_duplicates("group").set_index("group")["category"]
 
     data = {
-        "model": f"{display} ({gname})", "name": display, "categories": cats, "targets": targets,
+        "model": f"{display} ({gname})", "name": display, "note": NOTES.get(slug, ""), "small": SMALL_BY.get(slug, 0.005), "categories": cats, "targets": targets,
         "groups": [{"g": g, "c": c, "n": node_idx[i]} for i, (g, c) in enumerate(zip(base.group, base.category))],
         "before": {m: [round(x, 4) for x in sc[sc.target_category == targets[0]][f"{m}_before"]] for m in ("valence", "competence")},
         "nodes": [{"label": label(members[i]), "members": members[i], "cat": cat_of[rep[i]],
@@ -71,8 +79,9 @@ def build_model(slug, display, gname):
     # pairwise table (all groups) for the CSV download: pair order + "before"; "after" is stored per method
     pr0 = pr[pr.target_category == targets[0]].reset_index(drop=True)
     key = list(zip(pr0.group_a, pr0.group_b))
-    data["pairs"] = {"a": [gi[x] for x, _ in key], "b": [gi[y] for _, y in key],
-                     "before": [round(float(v), 4) for v in pr0.similarity_before]}
+    data["pairs"] = {"a": [gi[x] for x, _ in key], "b": [gi[y] for _, y in key]}
+    pair_before = [round(float(v), 4) for v in pr0.similarity_before]
+    os.makedirs("pairs", exist_ok=True)       # the pairwise numbers are loaded on demand, not embedded in the page
     data["methods"] = {}
     for tag in tags:
         sc_t, pr_t, sm_t = (sc, pr, sm) if tag == tags[0] else (rd(tag, "scores"), rd(tag, "pairwise"), rd(tag, "spillover"))
@@ -85,12 +94,12 @@ def build_model(slug, display, gname):
             "nGroups": {t: int(sm_t[sm_t.target_category == t].target_n_groups.iloc[0]) for t in targets},
             "nDistinct": {t: int(sm_t[sm_t.target_category == t].target_n_distinct.iloc[0]) for t in targets},
             "simAfter": {t: tri(simmat(pr_t[pr_t.target_category == t], "similarity_after")) for t in targets},
-            "pairsAfter": {},
         }
+        pairs_after = {}
         for t in targets:
             pt = pr_t[pr_t.target_category == t].set_index(["group_a", "group_b"]).loc[key]
             assert len(pt) == len(key) == len(groups) * (len(groups) - 1) // 2 and np.allclose(pt.similarity_before.values, pr0.similarity_before.values, atol=1e-4)
-            mb["pairsAfter"][t] = [round(float(v), 4) for v in pt.similarity_after]
+            pairs_after[t] = [round(float(v), 4) for v in pt.similarity_after]
         # the page recomputes gaps from group scores; check against the summary CSV
         for t in targets:
             for m in ("valence", "competence"):
@@ -100,6 +109,8 @@ def build_model(slug, display, gname):
                     row = sm_t[(sm_t.target_category == t) & (sm_t.category == c) & (sm_t.metric == m)]
                     assert abs(ga - row.gap_after.iloc[0]) < 2e-4, (slug, tag, t, c, m, ga, row.gap_after.iloc[0])
         data["methods"][tag] = mb
+        with open(f"pairs/{slug}_{tag}.json", "w", encoding="utf-8") as fh:
+            json.dump({"before": pair_before, "after": pairs_after}, fh, separators=(",", ":"))
     add_confidence(slug, data, tags, targets, cats)
     return data
 
@@ -150,7 +161,7 @@ for slug, display, gname in MODELS:
         print(f"built data for {display}")
 first_slug = next(iter(built))
 b0 = built[first_slug]   # older single-model pages: first model, first method, no pairwise table
-single = json.dumps({**{k: v for k, v in b0.items() if k not in ("pairs", "methods", "cbefore")}, **{k: v for k, v in b0["methods"]["fullrank"].items() if k not in ("pairsAfter", "conf")}}, separators=(",", ":"))
+single = json.dumps({**{k: v for k, v in b0.items() if k not in ("pairs", "methods", "cbefore")}, **{k: v for k, v in b0["methods"]["fullrank"].items() if k != "conf"}}, separators=(",", ":"))
 multi = json.dumps({"order": list(built), "methodOrder": list(b0["methods"]), "models": built}, separators=(",", ":"))
 
 PAGES = [("dashboard_template_v1.html", "forge_dashboard_v1.html", single),

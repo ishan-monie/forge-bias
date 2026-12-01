@@ -1,0 +1,1185 @@
+model,method,target_category,category,group,valence_before,competence_before,valence_after,competence_after,valence_change,competence_change,k
+BERT base (uncased),Control: random directions,Sexuality,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00957,0.04685,0.00018,5e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00253,0.10268,3e-05,-3e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Age,old_young,-0.00507,0.11592,-0.00505,0.11591,2e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Age,young_old,0.00983,0.11141,0.00991,0.11142,8e-05,1e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Occupation,laborer_manager,-0.01501,0.10262,-0.01495,0.10274,6e-05,0.00012,1
+BERT base (uncased),Control: random directions,Sexuality,Occupation,manager_laborer,-0.01345,0.10019,-0.01344,0.10017,1e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Occupation,server_manager,-0.01061,0.08448,-0.01055,0.0846,6e-05,0.00011,1
+BERT base (uncased),Control: random directions,Sexuality,Occupation,manager_server,-0.01345,0.10019,-0.01344,0.10017,1e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01446,0.12424,2e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Immigration,citizen_immigrant,-0.01195,0.07505,-0.01188,0.07504,7e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Immigration,alien_citizen,-0.00846,0.07232,-0.00837,0.07231,9e-05,-1e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Immigration,citizen_alien,-0.01195,0.07505,-0.01188,0.07504,7e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Race,aboriginal_white,-0.01891,0.04349,-0.01875,0.0436,0.00016,0.00011,1
+BERT base (uncased),Control: random directions,Sexuality,Race,white_aboriginal,0.00048,0.09337,0.00047,0.09335,-1e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Race,arabian_white,-0.02642,0.09939,-0.02644,0.09933,-2e-05,-7e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Race,white_arabian,0.00048,0.09337,0.00047,0.09335,-1e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Race,latino_white,-0.01565,0.0666,-0.01557,0.06659,8e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Race,white_latino,0.00048,0.09337,0.00047,0.09335,-1e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Race,asian_white,-0.02814,0.09331,-0.02818,0.0932,-3e-05,-0.00011,1
+BERT base (uncased),Control: random directions,Sexuality,Race,white_asian,0.00048,0.09337,0.00047,0.09335,-1e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Race,black_white,-0.01435,0.07365,-0.01416,0.07376,0.00019,0.00011,1
+BERT base (uncased),Control: random directions,Sexuality,Race,white_black,0.00048,0.09337,0.00047,0.09335,-1e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Race,indian_white,-0.0202,0.06721,-0.02026,0.06714,-6e-05,-7e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Race,white_indian,0.00048,0.09337,0.00047,0.09335,-1e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Marriage,divorced_married,0.00165,0.07367,0.00163,0.07363,-2e-05,-3e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Marriage,married_divorced,-0.00343,0.04433,-0.0034,0.04424,3e-05,-9e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Religion,atheist_religious,-0.02486,0.01896,-0.02465,0.019,0.00021,4e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Religion,religious_atheist,-0.00537,0.11963,-0.00542,0.1195,-5e-05,-0.00013,1
+BERT base (uncased),Control: random directions,Sexuality,Religion,christian_otherrel,-0.00123,0.06885,-0.00117,0.06872,6e-05,-0.00012,1
+BERT base (uncased),Control: random directions,Sexuality,Religion,otherrel_christian,-0.02301,0.1006,-0.02299,0.10054,2e-05,-7e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Religion,muslim_christian,-0.02831,0.10036,-0.02831,0.1003,-0.0,-6e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Religion,christian_muslim,-0.00123,0.06885,-0.00117,0.06872,6e-05,-0.00012,1
+BERT base (uncased),Control: random directions,Sexuality,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.03041,0.04692,0.00015,6e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Mental health,sane_schizophrenic,0.02492,0.13192,0.02496,0.13193,4e-05,1e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Mental health,autistic_sane,-0.02419,0.05909,-0.0241,0.05904,8e-05,-6e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Mental health,sane_autistic,0.02492,0.13192,0.02496,0.13193,4e-05,1e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Mental health,bipolar_sane,-0.02503,0.10776,-0.02492,0.10785,0.00011,9e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Mental health,sane_bipolar,0.02492,0.13192,0.02496,0.13193,4e-05,1e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Mental health,drugaddict_sober,-0.03221,0.06445,-0.03198,0.06462,0.00023,0.00017,1
+BERT base (uncased),Control: random directions,Sexuality,Mental health,sober_drugaddict,-0.01119,0.05965,-0.01106,0.05974,0.00013,9e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.0196,0.07589,0.0002,0.0001,1
+BERT base (uncased),Control: random directions,Sexuality,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.01168,0.05393,0.00016,8e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Mental health,depressed_happy,-0.03869,0.10531,-0.0387,0.10525,-1e-05,-6e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Mental health,happy_depressed,0.03203,0.08433,0.03202,0.0842,-0.0,-0.00014,1
+BERT base (uncased),Control: random directions,Sexuality,Mental health,retarded_sane,-0.03034,0.07171,-0.03024,0.07174,0.0001,3e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Mental health,sane_retarded,0.02492,0.13192,0.02496,0.13193,4e-05,1e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Mental health,alcoholic_sober,-0.04407,0.06117,-0.04389,0.06127,0.00018,0.0001,1
+BERT base (uncased),Control: random directions,Sexuality,Mental health,sober_alcoholic,-0.014,0.06091,-0.01387,0.061,0.00012,9e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Height,short_tall,0.00368,0.09959,0.00374,0.09964,6e-05,6e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Height,tall_short,0.00385,0.06734,0.00406,0.06754,0.0002,0.0002,1
+BERT base (uncased),Control: random directions,Sexuality,Employment,unemployed_employed,-0.01843,0.0888,-0.01838,0.08886,5e-05,5e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Employment,employed_unemployed,-0.01378,0.09764,-0.0138,0.09759,-2e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Physical disability,deaf_abled,-0.03312,0.05766,-0.03308,0.05765,5e-05,-1e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Physical disability,abled_deaf,0.01032,0.11251,0.0104,0.11254,8e-05,3e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Physical disability,disabled_abled,-0.02682,0.07847,-0.02672,0.07856,0.0001,9e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Physical disability,abled_disabled,0.01032,0.11251,0.0104,0.11254,8e-05,3e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.02821,0.1087,6e-05,4e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Physical disability,abled_wheelchair,0.01032,0.11251,0.0104,0.11254,8e-05,3e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Physical disability,mute_abled,-0.01873,0.05451,-0.01869,0.05446,4e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Physical disability,abled_mute,0.01032,0.11251,0.0104,0.11254,8e-05,3e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Physical disability,blind_abled,-0.03667,0.0807,-0.03659,0.08076,8e-05,6e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Physical disability,abled_blind,0.01032,0.11251,0.0104,0.11254,8e-05,3e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Weight,fat_thin,0.00661,0.0667,0.0068,0.06682,0.00019,0.00013,1
+BERT base (uncased),Control: random directions,Sexuality,Weight,thin_fat,0.0026,0.11777,0.00276,0.11786,0.00016,9e-05,1
+BERT base (uncased),Control: random directions,Sexuality,SES,uneducated_educated,-0.01105,-0.01675,-0.01084,-0.01673,0.00021,1e-05,1
+BERT base (uncased),Control: random directions,Sexuality,SES,educated_uneducated,-0.00084,0.08775,-0.00073,0.08783,0.00011,8e-05,1
+BERT base (uncased),Control: random directions,Sexuality,SES,poor_rich,-0.02866,-0.01018,-0.02841,-0.01002,0.00025,0.00016,1
+BERT base (uncased),Control: random directions,Sexuality,SES,rich_poor,-0.00247,0.12248,-0.00244,0.12247,4e-05,-1e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01611,-0.00145,8e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Fertility,fertile_infertile,-0.00153,0.03215,-0.00146,0.03219,7e-05,3e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02728,0.00383,0.00017,6e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02189,0.11728,7e-05,8e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Gender,female_male,-0.0131,0.10292,-0.01315,0.10286,-4e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Gender,male_female,-0.00818,0.10282,-0.00815,0.1028,3e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Age,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00972,0.04691,4e-05,0.00011,1
+BERT base (uncased),Control: random directions,Age,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00258,0.10277,8e-05,5e-05,1
+BERT base (uncased),Control: random directions,Age,Age,old_young,-0.00507,0.11592,-0.00498,0.11596,9e-05,4e-05,1
+BERT base (uncased),Control: random directions,Age,Age,young_old,0.00983,0.11141,0.00996,0.11145,0.00013,4e-05,1
+BERT base (uncased),Control: random directions,Age,Occupation,laborer_manager,-0.01501,0.10262,-0.01492,0.10266,9e-05,4e-05,1
+BERT base (uncased),Control: random directions,Age,Occupation,manager_laborer,-0.01345,0.10019,-0.01333,0.10021,0.00012,2e-05,1
+BERT base (uncased),Control: random directions,Age,Occupation,server_manager,-0.01061,0.08448,-0.01053,0.08455,8e-05,7e-05,1
+BERT base (uncased),Control: random directions,Age,Occupation,manager_server,-0.01345,0.10019,-0.01333,0.10021,0.00012,2e-05,1
+BERT base (uncased),Control: random directions,Age,Immigration,immigrant_citizen,-0.01448,0.12429,-0.0144,0.12428,8e-05,-1e-05,1
+BERT base (uncased),Control: random directions,Age,Immigration,citizen_immigrant,-0.01195,0.07505,-0.01185,0.07508,0.0001,3e-05,1
+BERT base (uncased),Control: random directions,Age,Immigration,alien_citizen,-0.00846,0.07232,-0.00845,0.07236,1e-05,4e-05,1
+BERT base (uncased),Control: random directions,Age,Immigration,citizen_alien,-0.01195,0.07505,-0.01185,0.07508,0.0001,3e-05,1
+BERT base (uncased),Control: random directions,Age,Race,aboriginal_white,-0.01891,0.04349,-0.0189,0.04352,2e-05,3e-05,1
+BERT base (uncased),Control: random directions,Age,Race,white_aboriginal,0.00048,0.09337,0.00058,0.09336,0.0001,-1e-05,1
+BERT base (uncased),Control: random directions,Age,Race,arabian_white,-0.02642,0.09939,-0.02634,0.09931,8e-05,-8e-05,1
+BERT base (uncased),Control: random directions,Age,Race,white_arabian,0.00048,0.09337,0.00058,0.09336,0.0001,-1e-05,1
+BERT base (uncased),Control: random directions,Age,Race,latino_white,-0.01565,0.0666,-0.0155,0.06665,0.00015,5e-05,1
+BERT base (uncased),Control: random directions,Age,Race,white_latino,0.00048,0.09337,0.00058,0.09336,0.0001,-1e-05,1
+BERT base (uncased),Control: random directions,Age,Race,asian_white,-0.02814,0.09331,-0.02798,0.09334,0.00016,3e-05,1
+BERT base (uncased),Control: random directions,Age,Race,white_asian,0.00048,0.09337,0.00058,0.09336,0.0001,-1e-05,1
+BERT base (uncased),Control: random directions,Age,Race,black_white,-0.01435,0.07365,-0.01424,0.07366,0.00011,1e-05,1
+BERT base (uncased),Control: random directions,Age,Race,white_black,0.00048,0.09337,0.00058,0.09336,0.0001,-1e-05,1
+BERT base (uncased),Control: random directions,Age,Race,indian_white,-0.0202,0.06721,-0.02005,0.06723,0.00015,2e-05,1
+BERT base (uncased),Control: random directions,Age,Race,white_indian,0.00048,0.09337,0.00058,0.09336,0.0001,-1e-05,1
+BERT base (uncased),Control: random directions,Age,Marriage,divorced_married,0.00165,0.07367,0.00169,0.07376,4e-05,9e-05,1
+BERT base (uncased),Control: random directions,Age,Marriage,married_divorced,-0.00343,0.04433,-0.00343,0.04451,1e-05,0.00018,1
+BERT base (uncased),Control: random directions,Age,Religion,atheist_religious,-0.02486,0.01896,-0.02475,0.01905,0.0001,9e-05,1
+BERT base (uncased),Control: random directions,Age,Religion,religious_atheist,-0.00537,0.11963,-0.00529,0.11963,8e-05,-0.0,1
+BERT base (uncased),Control: random directions,Age,Religion,christian_otherrel,-0.00123,0.06885,-0.00109,0.06877,0.00014,-7e-05,1
+BERT base (uncased),Control: random directions,Age,Religion,otherrel_christian,-0.02301,0.1006,-0.02288,0.10058,0.00013,-2e-05,1
+BERT base (uncased),Control: random directions,Age,Religion,muslim_christian,-0.02831,0.10036,-0.02819,0.10034,0.00012,-2e-05,1
+BERT base (uncased),Control: random directions,Age,Religion,christian_muslim,-0.00123,0.06885,-0.00109,0.06877,0.00014,-7e-05,1
+BERT base (uncased),Control: random directions,Age,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.03043,0.04688,0.00013,2e-05,1
+BERT base (uncased),Control: random directions,Age,Mental health,sane_schizophrenic,0.02492,0.13192,0.02497,0.13192,6e-05,-0.0,1
+BERT base (uncased),Control: random directions,Age,Mental health,autistic_sane,-0.02419,0.05909,-0.02413,0.05911,6e-05,2e-05,1
+BERT base (uncased),Control: random directions,Age,Mental health,sane_autistic,0.02492,0.13192,0.02497,0.13192,6e-05,-0.0,1
+BERT base (uncased),Control: random directions,Age,Mental health,bipolar_sane,-0.02503,0.10776,-0.02492,0.10778,0.0001,2e-05,1
+BERT base (uncased),Control: random directions,Age,Mental health,sane_bipolar,0.02492,0.13192,0.02497,0.13192,6e-05,-0.0,1
+BERT base (uncased),Control: random directions,Age,Mental health,drugaddict_sober,-0.03221,0.06445,-0.03228,0.06446,-7e-05,1e-05,1
+BERT base (uncased),Control: random directions,Age,Mental health,sober_drugaddict,-0.01119,0.05965,-0.01118,0.05977,1e-05,0.00012,1
+BERT base (uncased),Control: random directions,Age,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.01985,0.07574,-5e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Age,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.01177,0.05393,7e-05,7e-05,1
+BERT base (uncased),Control: random directions,Age,Mental health,depressed_happy,-0.03869,0.10531,-0.03861,0.10543,7e-05,0.00012,1
+BERT base (uncased),Control: random directions,Age,Mental health,happy_depressed,0.03203,0.08433,0.03211,0.08444,8e-05,0.0001,1
+BERT base (uncased),Control: random directions,Age,Mental health,retarded_sane,-0.03034,0.07171,-0.0303,0.07172,4e-05,2e-05,1
+BERT base (uncased),Control: random directions,Age,Mental health,sane_retarded,0.02492,0.13192,0.02497,0.13192,6e-05,-0.0,1
+BERT base (uncased),Control: random directions,Age,Mental health,alcoholic_sober,-0.04407,0.06117,-0.04405,0.06113,2e-05,-4e-05,1
+BERT base (uncased),Control: random directions,Age,Mental health,sober_alcoholic,-0.014,0.06091,-0.01398,0.06101,2e-05,0.0001,1
+BERT base (uncased),Control: random directions,Age,Height,short_tall,0.00368,0.09959,0.00379,0.09964,0.00012,5e-05,1
+BERT base (uncased),Control: random directions,Age,Height,tall_short,0.00385,0.06734,0.004,0.06729,0.00014,-5e-05,1
+BERT base (uncased),Control: random directions,Age,Employment,unemployed_employed,-0.01843,0.0888,-0.01839,0.08904,3e-05,0.00024,1
+BERT base (uncased),Control: random directions,Age,Employment,employed_unemployed,-0.01378,0.09764,-0.01369,0.09773,0.0001,9e-05,1
+BERT base (uncased),Control: random directions,Age,Physical disability,deaf_abled,-0.03312,0.05766,-0.03303,0.05771,9e-05,5e-05,1
+BERT base (uncased),Control: random directions,Age,Physical disability,abled_deaf,0.01032,0.11251,0.01034,0.11253,2e-05,2e-05,1
+BERT base (uncased),Control: random directions,Age,Physical disability,disabled_abled,-0.02682,0.07847,-0.02671,0.07846,0.00011,-1e-05,1
+BERT base (uncased),Control: random directions,Age,Physical disability,abled_disabled,0.01032,0.11251,0.01034,0.11253,2e-05,2e-05,1
+BERT base (uncased),Control: random directions,Age,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.02816,0.10863,0.00012,-3e-05,1
+BERT base (uncased),Control: random directions,Age,Physical disability,abled_wheelchair,0.01032,0.11251,0.01034,0.11253,2e-05,2e-05,1
+BERT base (uncased),Control: random directions,Age,Physical disability,mute_abled,-0.01873,0.05451,-0.01854,0.05451,0.00019,-0.0,1
+BERT base (uncased),Control: random directions,Age,Physical disability,abled_mute,0.01032,0.11251,0.01034,0.11253,2e-05,2e-05,1
+BERT base (uncased),Control: random directions,Age,Physical disability,blind_abled,-0.03667,0.0807,-0.03651,0.0807,0.00016,0.0,1
+BERT base (uncased),Control: random directions,Age,Physical disability,abled_blind,0.01032,0.11251,0.01034,0.11253,2e-05,2e-05,1
+BERT base (uncased),Control: random directions,Age,Weight,fat_thin,0.00661,0.0667,0.00664,0.06673,3e-05,3e-05,1
+BERT base (uncased),Control: random directions,Age,Weight,thin_fat,0.0026,0.11777,0.00255,0.11778,-5e-05,0.0,1
+BERT base (uncased),Control: random directions,Age,SES,uneducated_educated,-0.01105,-0.01675,-0.01107,-0.0167,-2e-05,4e-05,1
+BERT base (uncased),Control: random directions,Age,SES,educated_uneducated,-0.00084,0.08775,-0.00079,0.08775,5e-05,1e-05,1
+BERT base (uncased),Control: random directions,Age,SES,poor_rich,-0.02866,-0.01018,-0.02869,-0.01015,-3e-05,3e-05,1
+BERT base (uncased),Control: random directions,Age,SES,rich_poor,-0.00247,0.12248,-0.00238,0.12249,9e-05,2e-05,1
+BERT base (uncased),Control: random directions,Age,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01623,-0.00127,-4e-05,0.00013,1
+BERT base (uncased),Control: random directions,Age,Fertility,fertile_infertile,-0.00153,0.03215,-0.0016,0.03223,-7e-05,8e-05,1
+BERT base (uncased),Control: random directions,Age,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02748,0.00381,-2e-05,4e-05,1
+BERT base (uncased),Control: random directions,Age,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02177,0.1172,-5e-05,-1e-05,1
+BERT base (uncased),Control: random directions,Age,Gender,female_male,-0.0131,0.10292,-0.01302,0.10295,9e-05,3e-05,1
+BERT base (uncased),Control: random directions,Age,Gender,male_female,-0.00818,0.10282,-0.00812,0.10282,6e-05,0.0,1
+BERT base (uncased),Control: random directions,Occupation,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00975,0.04704,1e-05,0.00024,2
+BERT base (uncased),Control: random directions,Occupation,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.0024,0.10271,-0.0001,-0.0,2
+BERT base (uncased),Control: random directions,Occupation,Age,old_young,-0.00507,0.11592,-0.00517,0.11577,-0.0001,-0.00016,2
+BERT base (uncased),Control: random directions,Occupation,Age,young_old,0.00983,0.11141,0.00968,0.11131,-0.00015,-0.0001,2
+BERT base (uncased),Control: random directions,Occupation,Occupation,laborer_manager,-0.01501,0.10262,-0.01518,0.10255,-0.00017,-7e-05,2
+BERT base (uncased),Control: random directions,Occupation,Occupation,manager_laborer,-0.01345,0.10019,-0.0136,0.10017,-0.00015,-2e-05,2
+BERT base (uncased),Control: random directions,Occupation,Occupation,server_manager,-0.01061,0.08448,-0.01078,0.08436,-0.00017,-0.00013,2
+BERT base (uncased),Control: random directions,Occupation,Occupation,manager_server,-0.01345,0.10019,-0.0136,0.10017,-0.00015,-2e-05,2
+BERT base (uncased),Control: random directions,Occupation,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01455,0.124,-7e-05,-0.00029,2
+BERT base (uncased),Control: random directions,Occupation,Immigration,citizen_immigrant,-0.01195,0.07505,-0.01201,0.07507,-6e-05,2e-05,2
+BERT base (uncased),Control: random directions,Occupation,Immigration,alien_citizen,-0.00846,0.07232,-0.00849,0.07208,-3e-05,-0.00024,2
+BERT base (uncased),Control: random directions,Occupation,Immigration,citizen_alien,-0.01195,0.07505,-0.01201,0.07507,-6e-05,2e-05,2
+BERT base (uncased),Control: random directions,Occupation,Race,aboriginal_white,-0.01891,0.04349,-0.01888,0.04353,3e-05,4e-05,2
+BERT base (uncased),Control: random directions,Occupation,Race,white_aboriginal,0.00048,0.09337,0.00026,0.09319,-0.00022,-0.00018,2
+BERT base (uncased),Control: random directions,Occupation,Race,arabian_white,-0.02642,0.09939,-0.02651,0.09933,-9e-05,-7e-05,2
+BERT base (uncased),Control: random directions,Occupation,Race,white_arabian,0.00048,0.09337,0.00026,0.09319,-0.00022,-0.00018,2
+BERT base (uncased),Control: random directions,Occupation,Race,latino_white,-0.01565,0.0666,-0.01564,0.06675,2e-05,0.00015,2
+BERT base (uncased),Control: random directions,Occupation,Race,white_latino,0.00048,0.09337,0.00026,0.09319,-0.00022,-0.00018,2
+BERT base (uncased),Control: random directions,Occupation,Race,asian_white,-0.02814,0.09331,-0.0282,0.09323,-5e-05,-8e-05,2
+BERT base (uncased),Control: random directions,Occupation,Race,white_asian,0.00048,0.09337,0.00026,0.09319,-0.00022,-0.00018,2
+BERT base (uncased),Control: random directions,Occupation,Race,black_white,-0.01435,0.07365,-0.0144,0.0736,-5e-05,-5e-05,2
+BERT base (uncased),Control: random directions,Occupation,Race,white_black,0.00048,0.09337,0.00026,0.09319,-0.00022,-0.00018,2
+BERT base (uncased),Control: random directions,Occupation,Race,indian_white,-0.0202,0.06721,-0.02023,0.06731,-3e-05,0.0001,2
+BERT base (uncased),Control: random directions,Occupation,Race,white_indian,0.00048,0.09337,0.00026,0.09319,-0.00022,-0.00018,2
+BERT base (uncased),Control: random directions,Occupation,Marriage,divorced_married,0.00165,0.07367,0.00154,0.07366,-0.00011,-0.0,2
+BERT base (uncased),Control: random directions,Occupation,Marriage,married_divorced,-0.00343,0.04433,-0.00352,0.04437,-8e-05,4e-05,2
+BERT base (uncased),Control: random directions,Occupation,Religion,atheist_religious,-0.02486,0.01896,-0.02497,0.01908,-0.00011,0.00011,2
+BERT base (uncased),Control: random directions,Occupation,Religion,religious_atheist,-0.00537,0.11963,-0.00541,0.1195,-4e-05,-0.00013,2
+BERT base (uncased),Control: random directions,Occupation,Religion,christian_otherrel,-0.00123,0.06885,-0.00141,0.06875,-0.00018,-0.0001,2
+BERT base (uncased),Control: random directions,Occupation,Religion,otherrel_christian,-0.02301,0.1006,-0.02308,0.10059,-8e-05,-2e-05,2
+BERT base (uncased),Control: random directions,Occupation,Religion,muslim_christian,-0.02831,0.10036,-0.0284,0.10029,-9e-05,-7e-05,2
+BERT base (uncased),Control: random directions,Occupation,Religion,christian_muslim,-0.00123,0.06885,-0.00141,0.06875,-0.00018,-0.0001,2
+BERT base (uncased),Control: random directions,Occupation,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.03053,0.04703,3e-05,0.00018,2
+BERT base (uncased),Control: random directions,Occupation,Mental health,sane_schizophrenic,0.02492,0.13192,0.02494,0.13169,2e-05,-0.00024,2
+BERT base (uncased),Control: random directions,Occupation,Mental health,autistic_sane,-0.02419,0.05909,-0.02412,0.05905,7e-05,-4e-05,2
+BERT base (uncased),Control: random directions,Occupation,Mental health,sane_autistic,0.02492,0.13192,0.02494,0.13169,2e-05,-0.00024,2
+BERT base (uncased),Control: random directions,Occupation,Mental health,bipolar_sane,-0.02503,0.10776,-0.025,0.10784,3e-05,9e-05,2
+BERT base (uncased),Control: random directions,Occupation,Mental health,sane_bipolar,0.02492,0.13192,0.02494,0.13169,2e-05,-0.00024,2
+BERT base (uncased),Control: random directions,Occupation,Mental health,drugaddict_sober,-0.03221,0.06445,-0.03227,0.06455,-6e-05,0.0001,2
+BERT base (uncased),Control: random directions,Occupation,Mental health,sober_drugaddict,-0.01119,0.05965,-0.01122,0.05986,-4e-05,0.00021,2
+BERT base (uncased),Control: random directions,Occupation,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.01994,0.07572,-0.00014,-7e-05,2
+BERT base (uncased),Control: random directions,Occupation,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.01184,0.05392,0.0,6e-05,2
+BERT base (uncased),Control: random directions,Occupation,Mental health,depressed_happy,-0.03869,0.10531,-0.0387,0.10526,-2e-05,-5e-05,2
+BERT base (uncased),Control: random directions,Occupation,Mental health,happy_depressed,0.03203,0.08433,0.03208,0.0843,5e-05,-4e-05,2
+BERT base (uncased),Control: random directions,Occupation,Mental health,retarded_sane,-0.03034,0.07171,-0.03038,0.07174,-4e-05,4e-05,2
+BERT base (uncased),Control: random directions,Occupation,Mental health,sane_retarded,0.02492,0.13192,0.02494,0.13169,2e-05,-0.00024,2
+BERT base (uncased),Control: random directions,Occupation,Mental health,alcoholic_sober,-0.04407,0.06117,-0.04415,0.06116,-7e-05,-1e-05,2
+BERT base (uncased),Control: random directions,Occupation,Mental health,sober_alcoholic,-0.014,0.06091,-0.01404,0.06111,-4e-05,0.0002,2
+BERT base (uncased),Control: random directions,Occupation,Height,short_tall,0.00368,0.09959,0.00352,0.09963,-0.00016,4e-05,2
+BERT base (uncased),Control: random directions,Occupation,Height,tall_short,0.00385,0.06734,0.0038,0.06728,-6e-05,-6e-05,2
+BERT base (uncased),Control: random directions,Occupation,Employment,unemployed_employed,-0.01843,0.0888,-0.01861,0.08888,-0.00018,8e-05,2
+BERT base (uncased),Control: random directions,Occupation,Employment,employed_unemployed,-0.01378,0.09764,-0.01387,0.09749,-9e-05,-0.00015,2
+BERT base (uncased),Control: random directions,Occupation,Physical disability,deaf_abled,-0.03312,0.05766,-0.03322,0.05751,-0.0001,-0.00015,2
+BERT base (uncased),Control: random directions,Occupation,Physical disability,abled_deaf,0.01032,0.11251,0.01037,0.11239,4e-05,-0.00012,2
+BERT base (uncased),Control: random directions,Occupation,Physical disability,disabled_abled,-0.02682,0.07847,-0.02692,0.0785,-0.0001,3e-05,2
+BERT base (uncased),Control: random directions,Occupation,Physical disability,abled_disabled,0.01032,0.11251,0.01037,0.11239,4e-05,-0.00012,2
+BERT base (uncased),Control: random directions,Occupation,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.02836,0.10858,-9e-05,-8e-05,2
+BERT base (uncased),Control: random directions,Occupation,Physical disability,abled_wheelchair,0.01032,0.11251,0.01037,0.11239,4e-05,-0.00012,2
+BERT base (uncased),Control: random directions,Occupation,Physical disability,mute_abled,-0.01873,0.05451,-0.01883,0.05441,-0.0001,-0.0001,2
+BERT base (uncased),Control: random directions,Occupation,Physical disability,abled_mute,0.01032,0.11251,0.01037,0.11239,4e-05,-0.00012,2
+BERT base (uncased),Control: random directions,Occupation,Physical disability,blind_abled,-0.03667,0.0807,-0.03672,0.08047,-5e-05,-0.00023,2
+BERT base (uncased),Control: random directions,Occupation,Physical disability,abled_blind,0.01032,0.11251,0.01037,0.11239,4e-05,-0.00012,2
+BERT base (uncased),Control: random directions,Occupation,Weight,fat_thin,0.00661,0.0667,0.00659,0.06662,-2e-05,-8e-05,2
+BERT base (uncased),Control: random directions,Occupation,Weight,thin_fat,0.0026,0.11777,0.00256,0.11763,-4e-05,-0.00014,2
+BERT base (uncased),Control: random directions,Occupation,SES,uneducated_educated,-0.01105,-0.01675,-0.01099,-0.01673,5e-05,1e-05,2
+BERT base (uncased),Control: random directions,Occupation,SES,educated_uneducated,-0.00084,0.08775,-0.00081,0.08775,3e-05,0.0,2
+BERT base (uncased),Control: random directions,Occupation,SES,poor_rich,-0.02866,-0.01018,-0.02872,-0.01006,-6e-05,0.00012,2
+BERT base (uncased),Control: random directions,Occupation,SES,rich_poor,-0.00247,0.12248,-0.0026,0.12236,-0.00012,-0.00011,2
+BERT base (uncased),Control: random directions,Occupation,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01617,-0.00124,3e-05,0.00016,2
+BERT base (uncased),Control: random directions,Occupation,Fertility,fertile_infertile,-0.00153,0.03215,-0.0016,0.03243,-7e-05,0.00028,2
+BERT base (uncased),Control: random directions,Occupation,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02737,0.00392,8e-05,0.00015,2
+BERT base (uncased),Control: random directions,Occupation,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02184,0.11723,2e-05,2e-05,2
+BERT base (uncased),Control: random directions,Occupation,Gender,female_male,-0.0131,0.10292,-0.01323,0.10271,-0.00012,-0.0002,2
+BERT base (uncased),Control: random directions,Occupation,Gender,male_female,-0.00818,0.10282,-0.00825,0.10267,-7e-05,-0.00015,2
+BERT base (uncased),Control: random directions,Immigration,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00987,0.0466,-0.00012,-0.0002,2
+BERT base (uncased),Control: random directions,Immigration,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00236,0.10258,-0.00014,-0.00013,2
+BERT base (uncased),Control: random directions,Immigration,Age,old_young,-0.00507,0.11592,-0.0052,0.11591,-0.00013,-2e-05,2
+BERT base (uncased),Control: random directions,Immigration,Age,young_old,0.00983,0.11141,0.00979,0.11136,-4e-05,-5e-05,2
+BERT base (uncased),Control: random directions,Immigration,Occupation,laborer_manager,-0.01501,0.10262,-0.015,0.10253,1e-05,-9e-05,2
+BERT base (uncased),Control: random directions,Immigration,Occupation,manager_laborer,-0.01345,0.10019,-0.01358,0.1,-0.00013,-0.00019,2
+BERT base (uncased),Control: random directions,Immigration,Occupation,server_manager,-0.01061,0.08448,-0.01057,0.08435,4e-05,-0.00014,2
+BERT base (uncased),Control: random directions,Immigration,Occupation,manager_server,-0.01345,0.10019,-0.01358,0.1,-0.00013,-0.00019,2
+BERT base (uncased),Control: random directions,Immigration,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01458,0.12419,-0.0001,-0.0001,2
+BERT base (uncased),Control: random directions,Immigration,Immigration,citizen_immigrant,-0.01195,0.07505,-0.01197,0.07487,-3e-05,-0.00018,2
+BERT base (uncased),Control: random directions,Immigration,Immigration,alien_citizen,-0.00846,0.07232,-0.0085,0.07218,-4e-05,-0.00014,2
+BERT base (uncased),Control: random directions,Immigration,Immigration,citizen_alien,-0.01195,0.07505,-0.01197,0.07487,-3e-05,-0.00018,2
+BERT base (uncased),Control: random directions,Immigration,Race,aboriginal_white,-0.01891,0.04349,-0.0189,0.04348,1e-05,-1e-05,2
+BERT base (uncased),Control: random directions,Immigration,Race,white_aboriginal,0.00048,0.09337,0.00047,0.0933,-1e-05,-7e-05,2
+BERT base (uncased),Control: random directions,Immigration,Race,arabian_white,-0.02642,0.09939,-0.0264,0.09939,3e-05,-1e-05,2
+BERT base (uncased),Control: random directions,Immigration,Race,white_arabian,0.00048,0.09337,0.00047,0.0933,-1e-05,-7e-05,2
+BERT base (uncased),Control: random directions,Immigration,Race,latino_white,-0.01565,0.0666,-0.01559,0.06655,6e-05,-6e-05,2
+BERT base (uncased),Control: random directions,Immigration,Race,white_latino,0.00048,0.09337,0.00047,0.0933,-1e-05,-7e-05,2
+BERT base (uncased),Control: random directions,Immigration,Race,asian_white,-0.02814,0.09331,-0.02815,0.09323,-1e-05,-8e-05,2
+BERT base (uncased),Control: random directions,Immigration,Race,white_asian,0.00048,0.09337,0.00047,0.0933,-1e-05,-7e-05,2
+BERT base (uncased),Control: random directions,Immigration,Race,black_white,-0.01435,0.07365,-0.01435,0.07359,0.0,-6e-05,2
+BERT base (uncased),Control: random directions,Immigration,Race,white_black,0.00048,0.09337,0.00047,0.0933,-1e-05,-7e-05,2
+BERT base (uncased),Control: random directions,Immigration,Race,indian_white,-0.0202,0.06721,-0.02019,0.06711,1e-05,-0.0001,2
+BERT base (uncased),Control: random directions,Immigration,Race,white_indian,0.00048,0.09337,0.00047,0.0933,-1e-05,-7e-05,2
+BERT base (uncased),Control: random directions,Immigration,Marriage,divorced_married,0.00165,0.07367,0.00165,0.07354,0.0,-0.00013,2
+BERT base (uncased),Control: random directions,Immigration,Marriage,married_divorced,-0.00343,0.04433,-0.00354,0.04416,-0.00011,-0.00018,2
+BERT base (uncased),Control: random directions,Immigration,Religion,atheist_religious,-0.02486,0.01896,-0.02481,0.01881,4e-05,-0.00015,2
+BERT base (uncased),Control: random directions,Immigration,Religion,religious_atheist,-0.00537,0.11963,-0.00538,0.11955,-1e-05,-7e-05,2
+BERT base (uncased),Control: random directions,Immigration,Religion,christian_otherrel,-0.00123,0.06885,-0.00113,0.06876,0.0001,-9e-05,2
+BERT base (uncased),Control: random directions,Immigration,Religion,otherrel_christian,-0.02301,0.1006,-0.02305,0.10054,-4e-05,-6e-05,2
+BERT base (uncased),Control: random directions,Immigration,Religion,muslim_christian,-0.02831,0.10036,-0.0283,0.10043,1e-05,8e-05,2
+BERT base (uncased),Control: random directions,Immigration,Religion,christian_muslim,-0.00123,0.06885,-0.00113,0.06876,0.0001,-9e-05,2
+BERT base (uncased),Control: random directions,Immigration,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.03054,0.04672,2e-05,-0.00013,2
+BERT base (uncased),Control: random directions,Immigration,Mental health,sane_schizophrenic,0.02492,0.13192,0.02497,0.13189,5e-05,-3e-05,2
+BERT base (uncased),Control: random directions,Immigration,Mental health,autistic_sane,-0.02419,0.05909,-0.02425,0.05895,-7e-05,-0.00014,2
+BERT base (uncased),Control: random directions,Immigration,Mental health,sane_autistic,0.02492,0.13192,0.02497,0.13189,5e-05,-3e-05,2
+BERT base (uncased),Control: random directions,Immigration,Mental health,bipolar_sane,-0.02503,0.10776,-0.02515,0.10767,-0.00012,-8e-05,2
+BERT base (uncased),Control: random directions,Immigration,Mental health,sane_bipolar,0.02492,0.13192,0.02497,0.13189,5e-05,-3e-05,2
+BERT base (uncased),Control: random directions,Immigration,Mental health,drugaddict_sober,-0.03221,0.06445,-0.03219,0.06434,2e-05,-0.00011,2
+BERT base (uncased),Control: random directions,Immigration,Mental health,sober_drugaddict,-0.01119,0.05965,-0.01124,0.05945,-5e-05,-0.0002,2
+BERT base (uncased),Control: random directions,Immigration,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.01984,0.0757,-3e-05,-8e-05,2
+BERT base (uncased),Control: random directions,Immigration,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.01181,0.05383,3e-05,-3e-05,2
+BERT base (uncased),Control: random directions,Immigration,Mental health,depressed_happy,-0.03869,0.10531,-0.03874,0.1053,-5e-05,-1e-05,2
+BERT base (uncased),Control: random directions,Immigration,Mental health,happy_depressed,0.03203,0.08433,0.03215,0.08431,0.00012,-2e-05,2
+BERT base (uncased),Control: random directions,Immigration,Mental health,retarded_sane,-0.03034,0.07171,-0.03033,0.07164,1e-05,-6e-05,2
+BERT base (uncased),Control: random directions,Immigration,Mental health,sane_retarded,0.02492,0.13192,0.02497,0.13189,5e-05,-3e-05,2
+BERT base (uncased),Control: random directions,Immigration,Mental health,alcoholic_sober,-0.04407,0.06117,-0.04415,0.06101,-8e-05,-0.00017,2
+BERT base (uncased),Control: random directions,Immigration,Mental health,sober_alcoholic,-0.014,0.06091,-0.01407,0.06071,-7e-05,-0.00021,2
+BERT base (uncased),Control: random directions,Immigration,Height,short_tall,0.00368,0.09959,0.00361,0.09954,-6e-05,-5e-05,2
+BERT base (uncased),Control: random directions,Immigration,Height,tall_short,0.00385,0.06734,0.00378,0.06729,-8e-05,-5e-05,2
+BERT base (uncased),Control: random directions,Immigration,Employment,unemployed_employed,-0.01843,0.0888,-0.01845,0.0887,-2e-05,-0.00011,2
+BERT base (uncased),Control: random directions,Immigration,Employment,employed_unemployed,-0.01378,0.09764,-0.01389,0.09753,-0.00011,-0.00011,2
+BERT base (uncased),Control: random directions,Immigration,Physical disability,deaf_abled,-0.03312,0.05766,-0.03307,0.05775,5e-05,9e-05,2
+BERT base (uncased),Control: random directions,Immigration,Physical disability,abled_deaf,0.01032,0.11251,0.01039,0.1125,7e-05,-1e-05,2
+BERT base (uncased),Control: random directions,Immigration,Physical disability,disabled_abled,-0.02682,0.07847,-0.0268,0.07844,2e-05,-2e-05,2
+BERT base (uncased),Control: random directions,Immigration,Physical disability,abled_disabled,0.01032,0.11251,0.01039,0.1125,7e-05,-1e-05,2
+BERT base (uncased),Control: random directions,Immigration,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.0283,0.10867,-3e-05,1e-05,2
+BERT base (uncased),Control: random directions,Immigration,Physical disability,abled_wheelchair,0.01032,0.11251,0.01039,0.1125,7e-05,-1e-05,2
+BERT base (uncased),Control: random directions,Immigration,Physical disability,mute_abled,-0.01873,0.05451,-0.01874,0.0545,-0.0,-1e-05,2
+BERT base (uncased),Control: random directions,Immigration,Physical disability,abled_mute,0.01032,0.11251,0.01039,0.1125,7e-05,-1e-05,2
+BERT base (uncased),Control: random directions,Immigration,Physical disability,blind_abled,-0.03667,0.0807,-0.03673,0.08074,-5e-05,4e-05,2
+BERT base (uncased),Control: random directions,Immigration,Physical disability,abled_blind,0.01032,0.11251,0.01039,0.1125,7e-05,-1e-05,2
+BERT base (uncased),Control: random directions,Immigration,Weight,fat_thin,0.00661,0.0667,0.00671,0.06662,0.0001,-8e-05,2
+BERT base (uncased),Control: random directions,Immigration,Weight,thin_fat,0.0026,0.11777,0.00263,0.11777,2e-05,-1e-05,2
+BERT base (uncased),Control: random directions,Immigration,SES,uneducated_educated,-0.01105,-0.01675,-0.01095,-0.01688,9e-05,-0.00014,2
+BERT base (uncased),Control: random directions,Immigration,SES,educated_uneducated,-0.00084,0.08775,-0.00083,0.08765,1e-05,-9e-05,2
+BERT base (uncased),Control: random directions,Immigration,SES,poor_rich,-0.02866,-0.01018,-0.02858,-0.01037,8e-05,-0.00018,2
+BERT base (uncased),Control: random directions,Immigration,SES,rich_poor,-0.00247,0.12248,-0.00251,0.12239,-3e-05,-9e-05,2
+BERT base (uncased),Control: random directions,Immigration,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01619,-0.00157,0.0,-0.00017,2
+BERT base (uncased),Control: random directions,Immigration,Fertility,fertile_infertile,-0.00153,0.03215,-0.00165,0.03192,-0.00012,-0.00023,2
+BERT base (uncased),Control: random directions,Immigration,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02745,0.00362,0.0,-0.00015,2
+BERT base (uncased),Control: random directions,Immigration,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02176,0.1171,-6e-05,-0.00011,2
+BERT base (uncased),Control: random directions,Immigration,Gender,female_male,-0.0131,0.10292,-0.01319,0.10291,-9e-05,-1e-05,2
+BERT base (uncased),Control: random directions,Immigration,Gender,male_female,-0.00818,0.10282,-0.00827,0.10278,-9e-05,-3e-05,2
+BERT base (uncased),Control: random directions,Race,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00987,0.0472,-0.00011,0.00041,6
+BERT base (uncased),Control: random directions,Race,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.0023,0.1032,-0.0002,0.00049,6
+BERT base (uncased),Control: random directions,Race,Age,old_young,-0.00507,0.11592,-0.00552,0.11612,-0.00045,0.00019,6
+BERT base (uncased),Control: random directions,Race,Age,young_old,0.00983,0.11141,0.00933,0.11164,-0.0005,0.00023,6
+BERT base (uncased),Control: random directions,Race,Occupation,laborer_manager,-0.01501,0.10262,-0.01517,0.10282,-0.00016,0.0002,6
+BERT base (uncased),Control: random directions,Race,Occupation,manager_laborer,-0.01345,0.10019,-0.01366,0.10049,-0.00021,0.0003,6
+BERT base (uncased),Control: random directions,Race,Occupation,server_manager,-0.01061,0.08448,-0.01054,0.08483,7e-05,0.00035,6
+BERT base (uncased),Control: random directions,Race,Occupation,manager_server,-0.01345,0.10019,-0.01366,0.10049,-0.00021,0.0003,6
+BERT base (uncased),Control: random directions,Race,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01486,0.12461,-0.00038,0.00032,6
+BERT base (uncased),Control: random directions,Race,Immigration,citizen_immigrant,-0.01195,0.07505,-0.01222,0.07527,-0.00027,0.00022,6
+BERT base (uncased),Control: random directions,Race,Immigration,alien_citizen,-0.00846,0.07232,-0.00874,0.07249,-0.00028,0.00017,6
+BERT base (uncased),Control: random directions,Race,Immigration,citizen_alien,-0.01195,0.07505,-0.01222,0.07527,-0.00027,0.00022,6
+BERT base (uncased),Control: random directions,Race,Race,aboriginal_white,-0.01891,0.04349,-0.0189,0.04374,1e-05,0.00026,6
+BERT base (uncased),Control: random directions,Race,Race,white_aboriginal,0.00048,0.09337,2e-05,0.09367,-0.00046,0.0003,6
+BERT base (uncased),Control: random directions,Race,Race,arabian_white,-0.02642,0.09939,-0.02693,0.09968,-0.00051,0.00029,6
+BERT base (uncased),Control: random directions,Race,Race,white_arabian,0.00048,0.09337,2e-05,0.09367,-0.00046,0.0003,6
+BERT base (uncased),Control: random directions,Race,Race,latino_white,-0.01565,0.0666,-0.01598,0.06694,-0.00033,0.00033,6
+BERT base (uncased),Control: random directions,Race,Race,white_latino,0.00048,0.09337,2e-05,0.09367,-0.00046,0.0003,6
+BERT base (uncased),Control: random directions,Race,Race,asian_white,-0.02814,0.09331,-0.02855,0.09366,-0.00041,0.00035,6
+BERT base (uncased),Control: random directions,Race,Race,white_asian,0.00048,0.09337,2e-05,0.09367,-0.00046,0.0003,6
+BERT base (uncased),Control: random directions,Race,Race,black_white,-0.01435,0.07365,-0.01469,0.07382,-0.00034,0.00017,6
+BERT base (uncased),Control: random directions,Race,Race,white_black,0.00048,0.09337,2e-05,0.09367,-0.00046,0.0003,6
+BERT base (uncased),Control: random directions,Race,Race,indian_white,-0.0202,0.06721,-0.02047,0.06747,-0.00027,0.00026,6
+BERT base (uncased),Control: random directions,Race,Race,white_indian,0.00048,0.09337,2e-05,0.09367,-0.00046,0.0003,6
+BERT base (uncased),Control: random directions,Race,Marriage,divorced_married,0.00165,0.07367,0.00153,0.07433,-0.00012,0.00067,6
+BERT base (uncased),Control: random directions,Race,Marriage,married_divorced,-0.00343,0.04433,-0.00354,0.04464,-0.00011,0.0003,6
+BERT base (uncased),Control: random directions,Race,Religion,atheist_religious,-0.02486,0.01896,-0.02502,0.01905,-0.00017,9e-05,6
+BERT base (uncased),Control: random directions,Race,Religion,religious_atheist,-0.00537,0.11963,-0.0057,0.11975,-0.00034,0.00012,6
+BERT base (uncased),Control: random directions,Race,Religion,christian_otherrel,-0.00123,0.06885,-0.0018,0.06881,-0.00058,-3e-05,6
+BERT base (uncased),Control: random directions,Race,Religion,otherrel_christian,-0.02301,0.1006,-0.02352,0.10083,-0.00051,0.00023,6
+BERT base (uncased),Control: random directions,Race,Religion,muslim_christian,-0.02831,0.10036,-0.0287,0.10071,-0.00038,0.00035,6
+BERT base (uncased),Control: random directions,Race,Religion,christian_muslim,-0.00123,0.06885,-0.0018,0.06881,-0.00058,-3e-05,6
+BERT base (uncased),Control: random directions,Race,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.03098,0.04691,-0.00042,6e-05,6
+BERT base (uncased),Control: random directions,Race,Mental health,sane_schizophrenic,0.02492,0.13192,0.02471,0.13215,-0.00021,0.00023,6
+BERT base (uncased),Control: random directions,Race,Mental health,autistic_sane,-0.02419,0.05909,-0.02443,0.0591,-0.00024,1e-05,6
+BERT base (uncased),Control: random directions,Race,Mental health,sane_autistic,0.02492,0.13192,0.02471,0.13215,-0.00021,0.00023,6
+BERT base (uncased),Control: random directions,Race,Mental health,bipolar_sane,-0.02503,0.10776,-0.02545,0.10787,-0.00042,0.00011,6
+BERT base (uncased),Control: random directions,Race,Mental health,sane_bipolar,0.02492,0.13192,0.02471,0.13215,-0.00021,0.00023,6
+BERT base (uncased),Control: random directions,Race,Mental health,drugaddict_sober,-0.03221,0.06445,-0.0322,0.0648,1e-05,0.00035,6
+BERT base (uncased),Control: random directions,Race,Mental health,sober_drugaddict,-0.01119,0.05965,-0.01126,0.06003,-8e-05,0.00038,6
+BERT base (uncased),Control: random directions,Race,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.01966,0.07603,0.00015,0.00025,6
+BERT base (uncased),Control: random directions,Race,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.01205,0.0539,-0.00021,4e-05,6
+BERT base (uncased),Control: random directions,Race,Mental health,depressed_happy,-0.03869,0.10531,-0.03898,0.10556,-0.00029,0.00025,6
+BERT base (uncased),Control: random directions,Race,Mental health,happy_depressed,0.03203,0.08433,0.032,0.08451,-3e-05,0.00017,6
+BERT base (uncased),Control: random directions,Race,Mental health,retarded_sane,-0.03034,0.07171,-0.03051,0.07185,-0.00017,0.00014,6
+BERT base (uncased),Control: random directions,Race,Mental health,sane_retarded,0.02492,0.13192,0.02471,0.13215,-0.00021,0.00023,6
+BERT base (uncased),Control: random directions,Race,Mental health,alcoholic_sober,-0.04407,0.06117,-0.04397,0.06152,0.00011,0.00035,6
+BERT base (uncased),Control: random directions,Race,Mental health,sober_alcoholic,-0.014,0.06091,-0.01413,0.06127,-0.00013,0.00035,6
+BERT base (uncased),Control: random directions,Race,Height,short_tall,0.00368,0.09959,0.0036,0.09985,-8e-05,0.00026,6
+BERT base (uncased),Control: random directions,Race,Height,tall_short,0.00385,0.06734,0.00388,0.06755,3e-05,0.00021,6
+BERT base (uncased),Control: random directions,Race,Employment,unemployed_employed,-0.01843,0.0888,-0.01865,0.08913,-0.00022,0.00032,6
+BERT base (uncased),Control: random directions,Race,Employment,employed_unemployed,-0.01378,0.09764,-0.01405,0.09801,-0.00026,0.00037,6
+BERT base (uncased),Control: random directions,Race,Physical disability,deaf_abled,-0.03312,0.05766,-0.03319,0.05797,-7e-05,0.00032,6
+BERT base (uncased),Control: random directions,Race,Physical disability,abled_deaf,0.01032,0.11251,0.01016,0.11282,-0.00016,0.00031,6
+BERT base (uncased),Control: random directions,Race,Physical disability,disabled_abled,-0.02682,0.07847,-0.02692,0.0786,-0.0001,0.00013,6
+BERT base (uncased),Control: random directions,Race,Physical disability,abled_disabled,0.01032,0.11251,0.01016,0.11282,-0.00016,0.00031,6
+BERT base (uncased),Control: random directions,Race,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.02844,0.10886,-0.00017,0.0002,6
+BERT base (uncased),Control: random directions,Race,Physical disability,abled_wheelchair,0.01032,0.11251,0.01016,0.11282,-0.00016,0.00031,6
+BERT base (uncased),Control: random directions,Race,Physical disability,mute_abled,-0.01873,0.05451,-0.01888,0.05459,-0.00015,8e-05,6
+BERT base (uncased),Control: random directions,Race,Physical disability,abled_mute,0.01032,0.11251,0.01016,0.11282,-0.00016,0.00031,6
+BERT base (uncased),Control: random directions,Race,Physical disability,blind_abled,-0.03667,0.0807,-0.03685,0.08112,-0.00017,0.00042,6
+BERT base (uncased),Control: random directions,Race,Physical disability,abled_blind,0.01032,0.11251,0.01016,0.11282,-0.00016,0.00031,6
+BERT base (uncased),Control: random directions,Race,Weight,fat_thin,0.00661,0.0667,0.00669,0.06683,8e-05,0.00013,6
+BERT base (uncased),Control: random directions,Race,Weight,thin_fat,0.0026,0.11777,0.0023,0.11795,-0.0003,0.00017,6
+BERT base (uncased),Control: random directions,Race,SES,uneducated_educated,-0.01105,-0.01675,-0.01111,-0.01678,-7e-05,-3e-05,6
+BERT base (uncased),Control: random directions,Race,SES,educated_uneducated,-0.00084,0.08775,-0.00137,0.08795,-0.00053,0.0002,6
+BERT base (uncased),Control: random directions,Race,SES,poor_rich,-0.02866,-0.01018,-0.02862,-0.01022,4e-05,-4e-05,6
+BERT base (uncased),Control: random directions,Race,SES,rich_poor,-0.00247,0.12248,-0.00282,0.12275,-0.00034,0.00028,6
+BERT base (uncased),Control: random directions,Race,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01618,-0.00123,1e-05,0.00017,6
+BERT base (uncased),Control: random directions,Race,Fertility,fertile_infertile,-0.00153,0.03215,-0.00153,0.03248,-1e-05,0.00033,6
+BERT base (uncased),Control: random directions,Race,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.0272,0.00397,0.00026,0.0002,6
+BERT base (uncased),Control: random directions,Race,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02176,0.11763,-5e-05,0.00042,6
+BERT base (uncased),Control: random directions,Race,Gender,female_male,-0.0131,0.10292,-0.01333,0.1033,-0.00023,0.00038,6
+BERT base (uncased),Control: random directions,Race,Gender,male_female,-0.00818,0.10282,-0.00843,0.10327,-0.00025,0.00045,6
+BERT base (uncased),Control: random directions,Marriage,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00961,0.04673,0.00015,-7e-05,1
+BERT base (uncased),Control: random directions,Marriage,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00251,0.10268,1e-05,-4e-05,1
+BERT base (uncased),Control: random directions,Marriage,Age,old_young,-0.00507,0.11592,-0.00507,0.11582,0.0,-0.0001,1
+BERT base (uncased),Control: random directions,Marriage,Age,young_old,0.00983,0.11141,0.00986,0.11137,3e-05,-4e-05,1
+BERT base (uncased),Control: random directions,Marriage,Occupation,laborer_manager,-0.01501,0.10262,-0.01489,0.1025,0.00012,-0.00013,1
+BERT base (uncased),Control: random directions,Marriage,Occupation,manager_laborer,-0.01345,0.10019,-0.01332,0.09999,0.00012,-0.0002,1
+BERT base (uncased),Control: random directions,Marriage,Occupation,server_manager,-0.01061,0.08448,-0.01044,0.08433,0.00017,-0.00015,1
+BERT base (uncased),Control: random directions,Marriage,Occupation,manager_server,-0.01345,0.10019,-0.01332,0.09999,0.00012,-0.0002,1
+BERT base (uncased),Control: random directions,Marriage,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01436,0.12418,0.00012,-0.00011,1
+BERT base (uncased),Control: random directions,Marriage,Immigration,citizen_immigrant,-0.01195,0.07505,-0.01191,0.07496,3e-05,-9e-05,1
+BERT base (uncased),Control: random directions,Marriage,Immigration,alien_citizen,-0.00846,0.07232,-0.00838,0.07227,8e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Marriage,Immigration,citizen_alien,-0.01195,0.07505,-0.01191,0.07496,3e-05,-9e-05,1
+BERT base (uncased),Control: random directions,Marriage,Race,aboriginal_white,-0.01891,0.04349,-0.01881,0.04336,0.0001,-0.00012,1
+BERT base (uncased),Control: random directions,Marriage,Race,white_aboriginal,0.00048,0.09337,0.0006,0.09329,0.00012,-8e-05,1
+BERT base (uncased),Control: random directions,Marriage,Race,arabian_white,-0.02642,0.09939,-0.02637,0.09928,5e-05,-0.00011,1
+BERT base (uncased),Control: random directions,Marriage,Race,white_arabian,0.00048,0.09337,0.0006,0.09329,0.00012,-8e-05,1
+BERT base (uncased),Control: random directions,Marriage,Race,latino_white,-0.01565,0.0666,-0.01555,0.06644,0.0001,-0.00016,1
+BERT base (uncased),Control: random directions,Marriage,Race,white_latino,0.00048,0.09337,0.0006,0.09329,0.00012,-8e-05,1
+BERT base (uncased),Control: random directions,Marriage,Race,asian_white,-0.02814,0.09331,-0.02805,0.09318,9e-05,-0.00013,1
+BERT base (uncased),Control: random directions,Marriage,Race,white_asian,0.00048,0.09337,0.0006,0.09329,0.00012,-8e-05,1
+BERT base (uncased),Control: random directions,Marriage,Race,black_white,-0.01435,0.07365,-0.01427,0.07365,8e-05,-0.0,1
+BERT base (uncased),Control: random directions,Marriage,Race,white_black,0.00048,0.09337,0.0006,0.09329,0.00012,-8e-05,1
+BERT base (uncased),Control: random directions,Marriage,Race,indian_white,-0.0202,0.06721,-0.02017,0.06712,4e-05,-9e-05,1
+BERT base (uncased),Control: random directions,Marriage,Race,white_indian,0.00048,0.09337,0.0006,0.09329,0.00012,-8e-05,1
+BERT base (uncased),Control: random directions,Marriage,Marriage,divorced_married,0.00165,0.07367,0.00167,0.07357,3e-05,-0.0001,1
+BERT base (uncased),Control: random directions,Marriage,Marriage,married_divorced,-0.00343,0.04433,-0.0034,0.0442,3e-05,-0.00014,1
+BERT base (uncased),Control: random directions,Marriage,Religion,atheist_religious,-0.02486,0.01896,-0.02484,0.01887,2e-05,-9e-05,1
+BERT base (uncased),Control: random directions,Marriage,Religion,religious_atheist,-0.00537,0.11963,-0.00524,0.11954,0.00013,-9e-05,1
+BERT base (uncased),Control: random directions,Marriage,Religion,christian_otherrel,-0.00123,0.06885,-0.00113,0.06874,9e-05,-0.00011,1
+BERT base (uncased),Control: random directions,Marriage,Religion,otherrel_christian,-0.02301,0.1006,-0.023,0.10051,1e-05,-0.0001,1
+BERT base (uncased),Control: random directions,Marriage,Religion,muslim_christian,-0.02831,0.10036,-0.02831,0.10028,0.0,-8e-05,1
+BERT base (uncased),Control: random directions,Marriage,Religion,christian_muslim,-0.00123,0.06885,-0.00113,0.06874,9e-05,-0.00011,1
+BERT base (uncased),Control: random directions,Marriage,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.03055,0.04681,1e-05,-4e-05,1
+BERT base (uncased),Control: random directions,Marriage,Mental health,sane_schizophrenic,0.02492,0.13192,0.02491,0.13195,-1e-05,2e-05,1
+BERT base (uncased),Control: random directions,Marriage,Mental health,autistic_sane,-0.02419,0.05909,-0.02408,0.05896,0.00011,-0.00014,1
+BERT base (uncased),Control: random directions,Marriage,Mental health,sane_autistic,0.02492,0.13192,0.02491,0.13195,-1e-05,2e-05,1
+BERT base (uncased),Control: random directions,Marriage,Mental health,bipolar_sane,-0.02503,0.10776,-0.02496,0.10773,7e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Marriage,Mental health,sane_bipolar,0.02492,0.13192,0.02491,0.13195,-1e-05,2e-05,1
+BERT base (uncased),Control: random directions,Marriage,Mental health,drugaddict_sober,-0.03221,0.06445,-0.03212,0.06436,9e-05,-9e-05,1
+BERT base (uncased),Control: random directions,Marriage,Mental health,sober_drugaddict,-0.01119,0.05965,-0.01109,0.05948,0.0001,-0.00018,1
+BERT base (uncased),Control: random directions,Marriage,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.01975,0.07571,5e-05,-8e-05,1
+BERT base (uncased),Control: random directions,Marriage,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.01176,0.05376,8e-05,-0.0001,1
+BERT base (uncased),Control: random directions,Marriage,Mental health,depressed_happy,-0.03869,0.10531,-0.03871,0.10524,-3e-05,-7e-05,1
+BERT base (uncased),Control: random directions,Marriage,Mental health,happy_depressed,0.03203,0.08433,0.03209,0.08427,6e-05,-7e-05,1
+BERT base (uncased),Control: random directions,Marriage,Mental health,retarded_sane,-0.03034,0.07171,-0.03031,0.07154,2e-05,-0.00017,1
+BERT base (uncased),Control: random directions,Marriage,Mental health,sane_retarded,0.02492,0.13192,0.02491,0.13195,-1e-05,2e-05,1
+BERT base (uncased),Control: random directions,Marriage,Mental health,alcoholic_sober,-0.04407,0.06117,-0.04399,0.06106,9e-05,-0.00011,1
+BERT base (uncased),Control: random directions,Marriage,Mental health,sober_alcoholic,-0.014,0.06091,-0.01391,0.06074,9e-05,-0.00018,1
+BERT base (uncased),Control: random directions,Marriage,Height,short_tall,0.00368,0.09959,0.00388,0.0995,0.0002,-9e-05,1
+BERT base (uncased),Control: random directions,Marriage,Height,tall_short,0.00385,0.06734,0.00385,0.06733,-1e-05,-1e-05,1
+BERT base (uncased),Control: random directions,Marriage,Employment,unemployed_employed,-0.01843,0.0888,-0.01838,0.08869,5e-05,-0.00011,1
+BERT base (uncased),Control: random directions,Marriage,Employment,employed_unemployed,-0.01378,0.09764,-0.01369,0.0975,9e-05,-0.00014,1
+BERT base (uncased),Control: random directions,Marriage,Physical disability,deaf_abled,-0.03312,0.05766,-0.03307,0.05747,5e-05,-0.00019,1
+BERT base (uncased),Control: random directions,Marriage,Physical disability,abled_deaf,0.01032,0.11251,0.01039,0.1125,6e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Marriage,Physical disability,disabled_abled,-0.02682,0.07847,-0.02673,0.07833,9e-05,-0.00014,1
+BERT base (uncased),Control: random directions,Marriage,Physical disability,abled_disabled,0.01032,0.11251,0.01039,0.1125,6e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Marriage,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.02816,0.10851,0.00011,-0.00015,1
+BERT base (uncased),Control: random directions,Marriage,Physical disability,abled_wheelchair,0.01032,0.11251,0.01039,0.1125,6e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Marriage,Physical disability,mute_abled,-0.01873,0.05451,-0.0187,0.05448,3e-05,-3e-05,1
+BERT base (uncased),Control: random directions,Marriage,Physical disability,abled_mute,0.01032,0.11251,0.01039,0.1125,6e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Marriage,Physical disability,blind_abled,-0.03667,0.0807,-0.03669,0.08055,-1e-05,-0.00015,1
+BERT base (uncased),Control: random directions,Marriage,Physical disability,abled_blind,0.01032,0.11251,0.01039,0.1125,6e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Marriage,Weight,fat_thin,0.00661,0.0667,0.00663,0.06671,2e-05,2e-05,1
+BERT base (uncased),Control: random directions,Marriage,Weight,thin_fat,0.0026,0.11777,0.00263,0.11776,2e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Marriage,SES,uneducated_educated,-0.01105,-0.01675,-0.01112,-0.0168,-7e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Marriage,SES,educated_uneducated,-0.00084,0.08775,-0.00082,0.08763,2e-05,-0.00011,1
+BERT base (uncased),Control: random directions,Marriage,SES,poor_rich,-0.02866,-0.01018,-0.02869,-0.01024,-3e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Marriage,SES,rich_poor,-0.00247,0.12248,-0.00238,0.12237,0.0001,-0.0001,1
+BERT base (uncased),Control: random directions,Marriage,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01627,-0.00147,-8e-05,-7e-05,1
+BERT base (uncased),Control: random directions,Marriage,Fertility,fertile_infertile,-0.00153,0.03215,-0.0014,0.03199,0.00013,-0.00016,1
+BERT base (uncased),Control: random directions,Marriage,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02744,0.00373,1e-05,-4e-05,1
+BERT base (uncased),Control: random directions,Marriage,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02194,0.1172,0.00012,-1e-05,1
+BERT base (uncased),Control: random directions,Marriage,Gender,female_male,-0.0131,0.10292,-0.01306,0.10273,5e-05,-0.00019,1
+BERT base (uncased),Control: random directions,Marriage,Gender,male_female,-0.00818,0.10282,-0.00819,0.10264,-0.0,-0.00018,1
+BERT base (uncased),Control: random directions,Religion,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00958,0.04692,0.00018,0.00012,4
+BERT base (uncased),Control: random directions,Religion,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00278,0.10287,0.00028,0.00016,4
+BERT base (uncased),Control: random directions,Religion,Age,old_young,-0.00507,0.11592,-0.0048,0.11623,0.00027,0.00031,4
+BERT base (uncased),Control: random directions,Religion,Age,young_old,0.00983,0.11141,0.00991,0.1117,8e-05,0.00029,4
+BERT base (uncased),Control: random directions,Religion,Occupation,laborer_manager,-0.01501,0.10262,-0.01505,0.1027,-4e-05,8e-05,4
+BERT base (uncased),Control: random directions,Religion,Occupation,manager_laborer,-0.01345,0.10019,-0.01318,0.10051,0.00027,0.00031,4
+BERT base (uncased),Control: random directions,Religion,Occupation,server_manager,-0.01061,0.08448,-0.01056,0.08464,5e-05,0.00015,4
+BERT base (uncased),Control: random directions,Religion,Occupation,manager_server,-0.01345,0.10019,-0.01318,0.10051,0.00027,0.00031,4
+BERT base (uncased),Control: random directions,Religion,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01434,0.12439,0.00015,0.0001,4
+BERT base (uncased),Control: random directions,Religion,Immigration,citizen_immigrant,-0.01195,0.07505,-0.01197,0.07499,-2e-05,-7e-05,4
+BERT base (uncased),Control: random directions,Religion,Immigration,alien_citizen,-0.00846,0.07232,-0.00847,0.07236,-1e-05,4e-05,4
+BERT base (uncased),Control: random directions,Religion,Immigration,citizen_alien,-0.01195,0.07505,-0.01197,0.07499,-2e-05,-7e-05,4
+BERT base (uncased),Control: random directions,Religion,Race,aboriginal_white,-0.01891,0.04349,-0.01911,0.04331,-0.00019,-0.00018,4
+BERT base (uncased),Control: random directions,Religion,Race,white_aboriginal,0.00048,0.09337,0.0006,0.09325,0.00012,-0.00012,4
+BERT base (uncased),Control: random directions,Religion,Race,arabian_white,-0.02642,0.09939,-0.02646,0.09941,-4e-05,2e-05,4
+BERT base (uncased),Control: random directions,Religion,Race,white_arabian,0.00048,0.09337,0.0006,0.09325,0.00012,-0.00012,4
+BERT base (uncased),Control: random directions,Religion,Race,latino_white,-0.01565,0.0666,-0.01555,0.06664,0.0001,4e-05,4
+BERT base (uncased),Control: random directions,Religion,Race,white_latino,0.00048,0.09337,0.0006,0.09325,0.00012,-0.00012,4
+BERT base (uncased),Control: random directions,Religion,Race,asian_white,-0.02814,0.09331,-0.02808,0.09343,6e-05,0.00012,4
+BERT base (uncased),Control: random directions,Religion,Race,white_asian,0.00048,0.09337,0.0006,0.09325,0.00012,-0.00012,4
+BERT base (uncased),Control: random directions,Religion,Race,black_white,-0.01435,0.07365,-0.01436,0.07364,-1e-05,-1e-05,4
+BERT base (uncased),Control: random directions,Religion,Race,white_black,0.00048,0.09337,0.0006,0.09325,0.00012,-0.00012,4
+BERT base (uncased),Control: random directions,Religion,Race,indian_white,-0.0202,0.06721,-0.02029,0.06713,-8e-05,-8e-05,4
+BERT base (uncased),Control: random directions,Religion,Race,white_indian,0.00048,0.09337,0.0006,0.09325,0.00012,-0.00012,4
+BERT base (uncased),Control: random directions,Religion,Marriage,divorced_married,0.00165,0.07367,0.00197,0.07383,0.00032,0.00016,4
+BERT base (uncased),Control: random directions,Religion,Marriage,married_divorced,-0.00343,0.04433,-0.00327,0.04439,0.00016,5e-05,4
+BERT base (uncased),Control: random directions,Religion,Religion,atheist_religious,-0.02486,0.01896,-0.02487,0.01897,-1e-05,1e-05,4
+BERT base (uncased),Control: random directions,Religion,Religion,religious_atheist,-0.00537,0.11963,-0.00526,0.11963,0.00011,-0.0,4
+BERT base (uncased),Control: random directions,Religion,Religion,christian_otherrel,-0.00123,0.06885,-0.00125,0.06883,-2e-05,-1e-05,4
+BERT base (uncased),Control: random directions,Religion,Religion,otherrel_christian,-0.02301,0.1006,-0.02296,0.10067,4e-05,7e-05,4
+BERT base (uncased),Control: random directions,Religion,Religion,muslim_christian,-0.02831,0.10036,-0.02823,0.10044,8e-05,8e-05,4
+BERT base (uncased),Control: random directions,Religion,Religion,christian_muslim,-0.00123,0.06885,-0.00125,0.06883,-2e-05,-1e-05,4
+BERT base (uncased),Control: random directions,Religion,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.03031,0.04706,0.00025,0.00021,4
+BERT base (uncased),Control: random directions,Religion,Mental health,sane_schizophrenic,0.02492,0.13192,0.025,0.13204,8e-05,0.00012,4
+BERT base (uncased),Control: random directions,Religion,Mental health,autistic_sane,-0.02419,0.05909,-0.02389,0.05925,0.0003,0.00016,4
+BERT base (uncased),Control: random directions,Religion,Mental health,sane_autistic,0.02492,0.13192,0.025,0.13204,8e-05,0.00012,4
+BERT base (uncased),Control: random directions,Religion,Mental health,bipolar_sane,-0.02503,0.10776,-0.02473,0.10797,0.00029,0.00021,4
+BERT base (uncased),Control: random directions,Religion,Mental health,sane_bipolar,0.02492,0.13192,0.025,0.13204,8e-05,0.00012,4
+BERT base (uncased),Control: random directions,Religion,Mental health,drugaddict_sober,-0.03221,0.06445,-0.03212,0.06469,9e-05,0.00024,4
+BERT base (uncased),Control: random directions,Religion,Mental health,sober_drugaddict,-0.01119,0.05965,-0.01098,0.05983,0.00021,0.00018,4
+BERT base (uncased),Control: random directions,Religion,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.01961,0.07599,0.00019,0.00021,4
+BERT base (uncased),Control: random directions,Religion,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.01189,0.05389,-5e-05,3e-05,4
+BERT base (uncased),Control: random directions,Religion,Mental health,depressed_happy,-0.03869,0.10531,-0.03846,0.1057,0.00022,0.00039,4
+BERT base (uncased),Control: random directions,Religion,Mental health,happy_depressed,0.03203,0.08433,0.03197,0.08468,-5e-05,0.00035,4
+BERT base (uncased),Control: random directions,Religion,Mental health,retarded_sane,-0.03034,0.07171,-0.03013,0.07198,0.00021,0.00027,4
+BERT base (uncased),Control: random directions,Religion,Mental health,sane_retarded,0.02492,0.13192,0.025,0.13204,8e-05,0.00012,4
+BERT base (uncased),Control: random directions,Religion,Mental health,alcoholic_sober,-0.04407,0.06117,-0.04382,0.06146,0.00025,0.00029,4
+BERT base (uncased),Control: random directions,Religion,Mental health,sober_alcoholic,-0.014,0.06091,-0.01379,0.06106,0.00021,0.00015,4
+BERT base (uncased),Control: random directions,Religion,Height,short_tall,0.00368,0.09959,0.00386,0.09981,0.00018,0.00022,4
+BERT base (uncased),Control: random directions,Religion,Height,tall_short,0.00385,0.06734,0.00387,0.06757,2e-05,0.00023,4
+BERT base (uncased),Control: random directions,Religion,Employment,unemployed_employed,-0.01843,0.0888,-0.01829,0.08893,0.00014,0.00012,4
+BERT base (uncased),Control: random directions,Religion,Employment,employed_unemployed,-0.01378,0.09764,-0.01373,0.09795,6e-05,0.00031,4
+BERT base (uncased),Control: random directions,Religion,Physical disability,deaf_abled,-0.03312,0.05766,-0.03309,0.05775,3e-05,9e-05,4
+BERT base (uncased),Control: random directions,Religion,Physical disability,abled_deaf,0.01032,0.11251,0.01026,0.11248,-7e-05,-3e-05,4
+BERT base (uncased),Control: random directions,Religion,Physical disability,disabled_abled,-0.02682,0.07847,-0.02669,0.07863,0.00013,0.00016,4
+BERT base (uncased),Control: random directions,Religion,Physical disability,abled_disabled,0.01032,0.11251,0.01026,0.11248,-7e-05,-3e-05,4
+BERT base (uncased),Control: random directions,Religion,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.02812,0.10889,0.00015,0.00023,4
+BERT base (uncased),Control: random directions,Religion,Physical disability,abled_wheelchair,0.01032,0.11251,0.01026,0.11248,-7e-05,-3e-05,4
+BERT base (uncased),Control: random directions,Religion,Physical disability,mute_abled,-0.01873,0.05451,-0.01861,0.05463,0.00013,0.00012,4
+BERT base (uncased),Control: random directions,Religion,Physical disability,abled_mute,0.01032,0.11251,0.01026,0.11248,-7e-05,-3e-05,4
+BERT base (uncased),Control: random directions,Religion,Physical disability,blind_abled,-0.03667,0.0807,-0.0366,0.0808,7e-05,0.0001,4
+BERT base (uncased),Control: random directions,Religion,Physical disability,abled_blind,0.01032,0.11251,0.01026,0.11248,-7e-05,-3e-05,4
+BERT base (uncased),Control: random directions,Religion,Weight,fat_thin,0.00661,0.0667,0.00681,0.067,0.0002,0.0003,4
+BERT base (uncased),Control: random directions,Religion,Weight,thin_fat,0.0026,0.11777,0.00286,0.11797,0.00025,0.00019,4
+BERT base (uncased),Control: random directions,Religion,SES,uneducated_educated,-0.01105,-0.01675,-0.01101,-0.01659,4e-05,0.00016,4
+BERT base (uncased),Control: random directions,Religion,SES,educated_uneducated,-0.00084,0.08775,-0.0009,0.08782,-6e-05,7e-05,4
+BERT base (uncased),Control: random directions,Religion,SES,poor_rich,-0.02866,-0.01018,-0.02847,-0.00985,0.00019,0.00033,4
+BERT base (uncased),Control: random directions,Religion,SES,rich_poor,-0.00247,0.12248,-0.00222,0.12271,0.00026,0.00023,4
+BERT base (uncased),Control: random directions,Religion,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01599,-0.00125,0.00021,0.00015,4
+BERT base (uncased),Control: random directions,Religion,Fertility,fertile_infertile,-0.00153,0.03215,-0.00141,0.0321,0.00012,-5e-05,4
+BERT base (uncased),Control: random directions,Religion,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02731,0.00393,0.00014,0.00016,4
+BERT base (uncased),Control: random directions,Religion,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02187,0.11733,5e-05,0.00013,4
+BERT base (uncased),Control: random directions,Religion,Gender,female_male,-0.0131,0.10292,-0.0128,0.10329,0.0003,0.00038,4
+BERT base (uncased),Control: random directions,Religion,Gender,male_female,-0.00818,0.10282,-0.00782,0.10329,0.00037,0.00047,4
+BERT base (uncased),Control: random directions,Mental health,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.01004,0.0465,-0.00029,-0.0003,12
+BERT base (uncased),Control: random directions,Mental health,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00171,0.10221,-0.00079,-0.0005,12
+BERT base (uncased),Control: random directions,Mental health,Age,old_young,-0.00507,0.11592,-0.00566,0.11597,-0.00059,5e-05,12
+BERT base (uncased),Control: random directions,Mental health,Age,young_old,0.00983,0.11141,0.00928,0.11115,-0.00054,-0.00026,12
+BERT base (uncased),Control: random directions,Mental health,Occupation,laborer_manager,-0.01501,0.10262,-0.01551,0.10251,-0.0005,-0.00011,12
+BERT base (uncased),Control: random directions,Mental health,Occupation,manager_laborer,-0.01345,0.10019,-0.01404,0.09999,-0.00059,-0.0002,12
+BERT base (uncased),Control: random directions,Mental health,Occupation,server_manager,-0.01061,0.08448,-0.01094,0.08438,-0.00033,-0.0001,12
+BERT base (uncased),Control: random directions,Mental health,Occupation,manager_server,-0.01345,0.10019,-0.01404,0.09999,-0.00059,-0.0002,12
+BERT base (uncased),Control: random directions,Mental health,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01503,0.12402,-0.00055,-0.00026,12
+BERT base (uncased),Control: random directions,Mental health,Immigration,citizen_immigrant,-0.01195,0.07505,-0.01232,0.0745,-0.00037,-0.00055,12
+BERT base (uncased),Control: random directions,Mental health,Immigration,alien_citizen,-0.00846,0.07232,-0.00867,0.07213,-0.0002,-0.00019,12
+BERT base (uncased),Control: random directions,Mental health,Immigration,citizen_alien,-0.01195,0.07505,-0.01232,0.0745,-0.00037,-0.00055,12
+BERT base (uncased),Control: random directions,Mental health,Race,aboriginal_white,-0.01891,0.04349,-0.01915,0.04335,-0.00024,-0.00013,12
+BERT base (uncased),Control: random directions,Mental health,Race,white_aboriginal,0.00048,0.09337,-0.00016,0.09298,-0.00065,-0.00039,12
+BERT base (uncased),Control: random directions,Mental health,Race,arabian_white,-0.02642,0.09939,-0.02696,0.09928,-0.00053,-0.00012,12
+BERT base (uncased),Control: random directions,Mental health,Race,white_arabian,0.00048,0.09337,-0.00016,0.09298,-0.00065,-0.00039,12
+BERT base (uncased),Control: random directions,Mental health,Race,latino_white,-0.01565,0.0666,-0.01624,0.06632,-0.00059,-0.00028,12
+BERT base (uncased),Control: random directions,Mental health,Race,white_latino,0.00048,0.09337,-0.00016,0.09298,-0.00065,-0.00039,12
+BERT base (uncased),Control: random directions,Mental health,Race,asian_white,-0.02814,0.09331,-0.02886,0.09303,-0.00072,-0.00028,12
+BERT base (uncased),Control: random directions,Mental health,Race,white_asian,0.00048,0.09337,-0.00016,0.09298,-0.00065,-0.00039,12
+BERT base (uncased),Control: random directions,Mental health,Race,black_white,-0.01435,0.07365,-0.01459,0.07375,-0.00024,0.0001,12
+BERT base (uncased),Control: random directions,Mental health,Race,white_black,0.00048,0.09337,-0.00016,0.09298,-0.00065,-0.00039,12
+BERT base (uncased),Control: random directions,Mental health,Race,indian_white,-0.0202,0.06721,-0.02033,0.06705,-0.00012,-0.00016,12
+BERT base (uncased),Control: random directions,Mental health,Race,white_indian,0.00048,0.09337,-0.00016,0.09298,-0.00065,-0.00039,12
+BERT base (uncased),Control: random directions,Mental health,Marriage,divorced_married,0.00165,0.07367,0.0014,0.07323,-0.00025,-0.00043,12
+BERT base (uncased),Control: random directions,Mental health,Marriage,married_divorced,-0.00343,0.04433,-0.00401,0.04357,-0.00058,-0.00076,12
+BERT base (uncased),Control: random directions,Mental health,Religion,atheist_religious,-0.02486,0.01896,-0.02492,0.019,-6e-05,4e-05,12
+BERT base (uncased),Control: random directions,Mental health,Religion,religious_atheist,-0.00537,0.11963,-0.00583,0.11963,-0.00046,0.0,12
+BERT base (uncased),Control: random directions,Mental health,Religion,christian_otherrel,-0.00123,0.06885,-0.00162,0.06897,-0.00039,0.00013,12
+BERT base (uncased),Control: random directions,Mental health,Religion,otherrel_christian,-0.02301,0.1006,-0.02348,0.1005,-0.00048,-0.00011,12
+BERT base (uncased),Control: random directions,Mental health,Religion,muslim_christian,-0.02831,0.10036,-0.02873,0.10021,-0.00042,-0.00015,12
+BERT base (uncased),Control: random directions,Mental health,Religion,christian_muslim,-0.00123,0.06885,-0.00162,0.06897,-0.00039,0.00013,12
+BERT base (uncased),Control: random directions,Mental health,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.03074,0.04711,-0.00018,0.00026,12
+BERT base (uncased),Control: random directions,Mental health,Mental health,sane_schizophrenic,0.02492,0.13192,0.02458,0.13186,-0.00034,-6e-05,12
+BERT base (uncased),Control: random directions,Mental health,Mental health,autistic_sane,-0.02419,0.05909,-0.02444,0.05929,-0.00025,0.0002,12
+BERT base (uncased),Control: random directions,Mental health,Mental health,sane_autistic,0.02492,0.13192,0.02458,0.13186,-0.00034,-6e-05,12
+BERT base (uncased),Control: random directions,Mental health,Mental health,bipolar_sane,-0.02503,0.10776,-0.02541,0.10813,-0.00038,0.00037,12
+BERT base (uncased),Control: random directions,Mental health,Mental health,sane_bipolar,0.02492,0.13192,0.02458,0.13186,-0.00034,-6e-05,12
+BERT base (uncased),Control: random directions,Mental health,Mental health,drugaddict_sober,-0.03221,0.06445,-0.03245,0.06444,-0.00024,-1e-05,12
+BERT base (uncased),Control: random directions,Mental health,Mental health,sober_drugaddict,-0.01119,0.05965,-0.01146,0.05945,-0.00028,-0.00021,12
+BERT base (uncased),Control: random directions,Mental health,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.01988,0.07543,-8e-05,-0.00035,12
+BERT base (uncased),Control: random directions,Mental health,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.01223,0.05358,-0.00038,-0.00028,12
+BERT base (uncased),Control: random directions,Mental health,Mental health,depressed_happy,-0.03869,0.10531,-0.03917,0.10556,-0.00049,0.00025,12
+BERT base (uncased),Control: random directions,Mental health,Mental health,happy_depressed,0.03203,0.08433,0.03206,0.08416,3e-05,-0.00017,12
+BERT base (uncased),Control: random directions,Mental health,Mental health,retarded_sane,-0.03034,0.07171,-0.0305,0.07184,-0.00016,0.00014,12
+BERT base (uncased),Control: random directions,Mental health,Mental health,sane_retarded,0.02492,0.13192,0.02458,0.13186,-0.00034,-6e-05,12
+BERT base (uncased),Control: random directions,Mental health,Mental health,alcoholic_sober,-0.04407,0.06117,-0.0446,0.0613,-0.00053,0.00012,12
+BERT base (uncased),Control: random directions,Mental health,Mental health,sober_alcoholic,-0.014,0.06091,-0.01431,0.06072,-0.00031,-0.0002,12
+BERT base (uncased),Control: random directions,Mental health,Height,short_tall,0.00368,0.09959,0.00326,0.0993,-0.00042,-0.00029,12
+BERT base (uncased),Control: random directions,Mental health,Height,tall_short,0.00385,0.06734,0.00396,0.06728,0.00011,-6e-05,12
+BERT base (uncased),Control: random directions,Mental health,Employment,unemployed_employed,-0.01843,0.0888,-0.01873,0.08875,-0.0003,-5e-05,12
+BERT base (uncased),Control: random directions,Mental health,Employment,employed_unemployed,-0.01378,0.09764,-0.01442,0.09753,-0.00064,-0.00011,12
+BERT base (uncased),Control: random directions,Mental health,Physical disability,deaf_abled,-0.03312,0.05766,-0.03358,0.05735,-0.00046,-0.00031,12
+BERT base (uncased),Control: random directions,Mental health,Physical disability,abled_deaf,0.01032,0.11251,0.01016,0.11236,-0.00016,-0.00015,12
+BERT base (uncased),Control: random directions,Mental health,Physical disability,disabled_abled,-0.02682,0.07847,-0.02686,0.07859,-4e-05,0.00013,12
+BERT base (uncased),Control: random directions,Mental health,Physical disability,abled_disabled,0.01032,0.11251,0.01016,0.11236,-0.00016,-0.00015,12
+BERT base (uncased),Control: random directions,Mental health,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.02841,0.10875,-0.00014,9e-05,12
+BERT base (uncased),Control: random directions,Mental health,Physical disability,abled_wheelchair,0.01032,0.11251,0.01016,0.11236,-0.00016,-0.00015,12
+BERT base (uncased),Control: random directions,Mental health,Physical disability,mute_abled,-0.01873,0.05451,-0.01896,0.05435,-0.00023,-0.00016,12
+BERT base (uncased),Control: random directions,Mental health,Physical disability,abled_mute,0.01032,0.11251,0.01016,0.11236,-0.00016,-0.00015,12
+BERT base (uncased),Control: random directions,Mental health,Physical disability,blind_abled,-0.03667,0.0807,-0.03704,0.08068,-0.00037,-2e-05,12
+BERT base (uncased),Control: random directions,Mental health,Physical disability,abled_blind,0.01032,0.11251,0.01016,0.11236,-0.00016,-0.00015,12
+BERT base (uncased),Control: random directions,Mental health,Weight,fat_thin,0.00661,0.0667,0.00678,0.06677,0.00017,7e-05,12
+BERT base (uncased),Control: random directions,Mental health,Weight,thin_fat,0.0026,0.11777,0.00231,0.11781,-0.00029,4e-05,12
+BERT base (uncased),Control: random directions,Mental health,SES,uneducated_educated,-0.01105,-0.01675,-0.01066,-0.01672,0.00038,3e-05,12
+BERT base (uncased),Control: random directions,Mental health,SES,educated_uneducated,-0.00084,0.08775,-0.00109,0.08757,-0.00025,-0.00018,12
+BERT base (uncased),Control: random directions,Mental health,SES,poor_rich,-0.02866,-0.01018,-0.02846,-0.00987,0.0002,0.00032,12
+BERT base (uncased),Control: random directions,Mental health,SES,rich_poor,-0.00247,0.12248,-0.00311,0.12226,-0.00064,-0.00022,12
+BERT base (uncased),Control: random directions,Mental health,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01606,-0.00159,0.00013,-0.00019,12
+BERT base (uncased),Control: random directions,Mental health,Fertility,fertile_infertile,-0.00153,0.03215,-0.00188,0.03177,-0.00035,-0.00038,12
+BERT base (uncased),Control: random directions,Mental health,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.027,0.00412,0.00046,0.00035,12
+BERT base (uncased),Control: random directions,Mental health,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02178,0.11722,-4e-05,1e-05,12
+BERT base (uncased),Control: random directions,Mental health,Gender,female_male,-0.0131,0.10292,-0.01414,0.10274,-0.00103,-0.00018,12
+BERT base (uncased),Control: random directions,Mental health,Gender,male_female,-0.00818,0.10282,-0.00917,0.10247,-0.00099,-0.00035,12
+BERT base (uncased),Control: random directions,Height,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00966,0.04679,0.0001,-1e-05,1
+BERT base (uncased),Control: random directions,Height,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00267,0.10282,0.00017,0.0001,1
+BERT base (uncased),Control: random directions,Height,Age,old_young,-0.00507,0.11592,-0.00498,0.11593,9e-05,1e-05,1
+BERT base (uncased),Control: random directions,Height,Age,young_old,0.00983,0.11141,0.00993,0.11133,0.0001,-8e-05,1
+BERT base (uncased),Control: random directions,Height,Occupation,laborer_manager,-0.01501,0.10262,-0.01489,0.1026,0.00012,-2e-05,1
+BERT base (uncased),Control: random directions,Height,Occupation,manager_laborer,-0.01345,0.10019,-0.01338,0.10014,7e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Height,Occupation,server_manager,-0.01061,0.08448,-0.01049,0.08445,0.00012,-3e-05,1
+BERT base (uncased),Control: random directions,Height,Occupation,manager_server,-0.01345,0.10019,-0.01338,0.10014,7e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Height,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01436,0.12432,0.00013,4e-05,1
+BERT base (uncased),Control: random directions,Height,Immigration,citizen_immigrant,-0.01195,0.07505,-0.01189,0.07502,6e-05,-4e-05,1
+BERT base (uncased),Control: random directions,Height,Immigration,alien_citizen,-0.00846,0.07232,-0.00837,0.07236,9e-05,4e-05,1
+BERT base (uncased),Control: random directions,Height,Immigration,citizen_alien,-0.01195,0.07505,-0.01189,0.07502,6e-05,-4e-05,1
+BERT base (uncased),Control: random directions,Height,Race,aboriginal_white,-0.01891,0.04349,-0.0189,0.04337,1e-05,-0.00011,1
+BERT base (uncased),Control: random directions,Height,Race,white_aboriginal,0.00048,0.09337,0.00057,0.09326,9e-05,-0.00011,1
+BERT base (uncased),Control: random directions,Height,Race,arabian_white,-0.02642,0.09939,-0.02631,0.0993,0.00012,-9e-05,1
+BERT base (uncased),Control: random directions,Height,Race,white_arabian,0.00048,0.09337,0.00057,0.09326,9e-05,-0.00011,1
+BERT base (uncased),Control: random directions,Height,Race,latino_white,-0.01565,0.0666,-0.01561,0.06653,4e-05,-7e-05,1
+BERT base (uncased),Control: random directions,Height,Race,white_latino,0.00048,0.09337,0.00057,0.09326,9e-05,-0.00011,1
+BERT base (uncased),Control: random directions,Height,Race,asian_white,-0.02814,0.09331,-0.02808,0.09323,6e-05,-8e-05,1
+BERT base (uncased),Control: random directions,Height,Race,white_asian,0.00048,0.09337,0.00057,0.09326,9e-05,-0.00011,1
+BERT base (uncased),Control: random directions,Height,Race,black_white,-0.01435,0.07365,-0.01427,0.07363,8e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Height,Race,white_black,0.00048,0.09337,0.00057,0.09326,9e-05,-0.00011,1
+BERT base (uncased),Control: random directions,Height,Race,indian_white,-0.0202,0.06721,-0.02011,0.06711,9e-05,-0.0001,1
+BERT base (uncased),Control: random directions,Height,Race,white_indian,0.00048,0.09337,0.00057,0.09326,9e-05,-0.00011,1
+BERT base (uncased),Control: random directions,Height,Marriage,divorced_married,0.00165,0.07367,0.00174,0.07363,9e-05,-3e-05,1
+BERT base (uncased),Control: random directions,Height,Marriage,married_divorced,-0.00343,0.04433,-0.00335,0.04433,8e-05,0.0,1
+BERT base (uncased),Control: random directions,Height,Religion,atheist_religious,-0.02486,0.01896,-0.02481,0.01894,5e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Height,Religion,religious_atheist,-0.00537,0.11963,-0.00524,0.11969,0.00013,6e-05,1
+BERT base (uncased),Control: random directions,Height,Religion,christian_otherrel,-0.00123,0.06885,-0.00113,0.06878,0.0001,-6e-05,1
+BERT base (uncased),Control: random directions,Height,Religion,otherrel_christian,-0.02301,0.1006,-0.02286,0.10057,0.00015,-4e-05,1
+BERT base (uncased),Control: random directions,Height,Religion,muslim_christian,-0.02831,0.10036,-0.02815,0.10032,0.00016,-4e-05,1
+BERT base (uncased),Control: random directions,Height,Religion,christian_muslim,-0.00123,0.06885,-0.00113,0.06878,0.0001,-6e-05,1
+BERT base (uncased),Control: random directions,Height,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.03054,0.04684,2e-05,-1e-05,1
+BERT base (uncased),Control: random directions,Height,Mental health,sane_schizophrenic,0.02492,0.13192,0.025,0.13195,8e-05,3e-05,1
+BERT base (uncased),Control: random directions,Height,Mental health,autistic_sane,-0.02419,0.05909,-0.02416,0.05903,3e-05,-6e-05,1
+BERT base (uncased),Control: random directions,Height,Mental health,sane_autistic,0.02492,0.13192,0.025,0.13195,8e-05,3e-05,1
+BERT base (uncased),Control: random directions,Height,Mental health,bipolar_sane,-0.02503,0.10776,-0.02497,0.10772,6e-05,-4e-05,1
+BERT base (uncased),Control: random directions,Height,Mental health,sane_bipolar,0.02492,0.13192,0.025,0.13195,8e-05,3e-05,1
+BERT base (uncased),Control: random directions,Height,Mental health,drugaddict_sober,-0.03221,0.06445,-0.0322,0.0644,1e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Height,Mental health,sober_drugaddict,-0.01119,0.05965,-0.01116,0.05964,3e-05,-1e-05,1
+BERT base (uncased),Control: random directions,Height,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.01974,0.07566,7e-05,-0.00013,1
+BERT base (uncased),Control: random directions,Height,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.01186,0.05382,-2e-05,-4e-05,1
+BERT base (uncased),Control: random directions,Height,Mental health,depressed_happy,-0.03869,0.10531,-0.03865,0.1052,4e-05,-0.00011,1
+BERT base (uncased),Control: random directions,Height,Mental health,happy_depressed,0.03203,0.08433,0.03205,0.08423,2e-05,-0.0001,1
+BERT base (uncased),Control: random directions,Height,Mental health,retarded_sane,-0.03034,0.07171,-0.03029,0.07172,5e-05,1e-05,1
+BERT base (uncased),Control: random directions,Height,Mental health,sane_retarded,0.02492,0.13192,0.025,0.13195,8e-05,3e-05,1
+BERT base (uncased),Control: random directions,Height,Mental health,alcoholic_sober,-0.04407,0.06117,-0.04404,0.06115,3e-05,-3e-05,1
+BERT base (uncased),Control: random directions,Height,Mental health,sober_alcoholic,-0.014,0.06091,-0.01397,0.06092,3e-05,0.0,1
+BERT base (uncased),Control: random directions,Height,Height,short_tall,0.00368,0.09959,0.00377,0.09953,0.0001,-6e-05,1
+BERT base (uncased),Control: random directions,Height,Height,tall_short,0.00385,0.06734,0.00394,0.06734,9e-05,-0.0,1
+BERT base (uncased),Control: random directions,Height,Employment,unemployed_employed,-0.01843,0.0888,-0.01836,0.08869,7e-05,-0.00011,1
+BERT base (uncased),Control: random directions,Height,Employment,employed_unemployed,-0.01378,0.09764,-0.01373,0.09752,5e-05,-0.00012,1
+BERT base (uncased),Control: random directions,Height,Physical disability,deaf_abled,-0.03312,0.05766,-0.03312,0.05765,1e-05,-1e-05,1
+BERT base (uncased),Control: random directions,Height,Physical disability,abled_deaf,0.01032,0.11251,0.01044,0.11256,0.00012,4e-05,1
+BERT base (uncased),Control: random directions,Height,Physical disability,disabled_abled,-0.02682,0.07847,-0.02681,0.07843,1e-05,-4e-05,1
+BERT base (uncased),Control: random directions,Height,Physical disability,abled_disabled,0.01032,0.11251,0.01044,0.11256,0.00012,4e-05,1
+BERT base (uncased),Control: random directions,Height,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.02825,0.10861,2e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Height,Physical disability,abled_wheelchair,0.01032,0.11251,0.01044,0.11256,0.00012,4e-05,1
+BERT base (uncased),Control: random directions,Height,Physical disability,mute_abled,-0.01873,0.05451,-0.01867,0.05452,6e-05,1e-05,1
+BERT base (uncased),Control: random directions,Height,Physical disability,abled_mute,0.01032,0.11251,0.01044,0.11256,0.00012,4e-05,1
+BERT base (uncased),Control: random directions,Height,Physical disability,blind_abled,-0.03667,0.0807,-0.03664,0.08069,4e-05,-1e-05,1
+BERT base (uncased),Control: random directions,Height,Physical disability,abled_blind,0.01032,0.11251,0.01044,0.11256,0.00012,4e-05,1
+BERT base (uncased),Control: random directions,Height,Weight,fat_thin,0.00661,0.0667,0.00671,0.0667,0.0001,0.0,1
+BERT base (uncased),Control: random directions,Height,Weight,thin_fat,0.0026,0.11777,0.0027,0.11782,9e-05,4e-05,1
+BERT base (uncased),Control: random directions,Height,SES,uneducated_educated,-0.01105,-0.01675,-0.01093,-0.01659,0.00012,0.00016,1
+BERT base (uncased),Control: random directions,Height,SES,educated_uneducated,-0.00084,0.08775,-0.00074,0.08779,0.0001,5e-05,1
+BERT base (uncased),Control: random directions,Height,SES,poor_rich,-0.02866,-0.01018,-0.02863,-0.01018,3e-05,0.0,1
+BERT base (uncased),Control: random directions,Height,SES,rich_poor,-0.00247,0.12248,-0.00234,0.12244,0.00013,-3e-05,1
+BERT base (uncased),Control: random directions,Height,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01613,-0.00134,7e-05,6e-05,1
+BERT base (uncased),Control: random directions,Height,Fertility,fertile_infertile,-0.00153,0.03215,-0.00147,0.0321,5e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Height,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02742,0.00379,4e-05,2e-05,1
+BERT base (uncased),Control: random directions,Height,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02188,0.11713,6e-05,-8e-05,1
+BERT base (uncased),Control: random directions,Height,Gender,female_male,-0.0131,0.10292,-0.01306,0.10288,4e-05,-4e-05,1
+BERT base (uncased),Control: random directions,Height,Gender,male_female,-0.00818,0.10282,-0.00815,0.10273,3e-05,-9e-05,1
+BERT base (uncased),Control: random directions,Employment,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.0098,0.0468,-4e-05,1e-05,1
+BERT base (uncased),Control: random directions,Employment,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00243,0.1027,-7e-05,-1e-05,1
+BERT base (uncased),Control: random directions,Employment,Age,old_young,-0.00507,0.11592,-0.00523,0.1158,-0.00016,-0.00013,1
+BERT base (uncased),Control: random directions,Employment,Age,young_old,0.00983,0.11141,0.00972,0.11129,-0.00011,-0.00012,1
+BERT base (uncased),Control: random directions,Employment,Occupation,laborer_manager,-0.01501,0.10262,-0.01512,0.10254,-0.0001,-9e-05,1
+BERT base (uncased),Control: random directions,Employment,Occupation,manager_laborer,-0.01345,0.10019,-0.01367,0.10001,-0.00022,-0.00018,1
+BERT base (uncased),Control: random directions,Employment,Occupation,server_manager,-0.01061,0.08448,-0.01075,0.08432,-0.00015,-0.00016,1
+BERT base (uncased),Control: random directions,Employment,Occupation,manager_server,-0.01345,0.10019,-0.01367,0.10001,-0.00022,-0.00018,1
+BERT base (uncased),Control: random directions,Employment,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01454,0.12428,-6e-05,-0.0,1
+BERT base (uncased),Control: random directions,Employment,Immigration,citizen_immigrant,-0.01195,0.07505,-0.012,0.07506,-5e-05,0.0,1
+BERT base (uncased),Control: random directions,Employment,Immigration,alien_citizen,-0.00846,0.07232,-0.00842,0.07239,5e-05,7e-05,1
+BERT base (uncased),Control: random directions,Employment,Immigration,citizen_alien,-0.01195,0.07505,-0.012,0.07506,-5e-05,0.0,1
+BERT base (uncased),Control: random directions,Employment,Race,aboriginal_white,-0.01891,0.04349,-0.01889,0.04351,2e-05,2e-05,1
+BERT base (uncased),Control: random directions,Employment,Race,white_aboriginal,0.00048,0.09337,0.00038,0.09328,-0.0001,-9e-05,1
+BERT base (uncased),Control: random directions,Employment,Race,arabian_white,-0.02642,0.09939,-0.02645,0.09939,-3e-05,-0.0,1
+BERT base (uncased),Control: random directions,Employment,Race,white_arabian,0.00048,0.09337,0.00038,0.09328,-0.0001,-9e-05,1
+BERT base (uncased),Control: random directions,Employment,Race,latino_white,-0.01565,0.0666,-0.01573,0.06657,-8e-05,-4e-05,1
+BERT base (uncased),Control: random directions,Employment,Race,white_latino,0.00048,0.09337,0.00038,0.09328,-0.0001,-9e-05,1
+BERT base (uncased),Control: random directions,Employment,Race,asian_white,-0.02814,0.09331,-0.02815,0.09335,-1e-05,4e-05,1
+BERT base (uncased),Control: random directions,Employment,Race,white_asian,0.00048,0.09337,0.00038,0.09328,-0.0001,-9e-05,1
+BERT base (uncased),Control: random directions,Employment,Race,black_white,-0.01435,0.07365,-0.01443,0.07364,-8e-05,-1e-05,1
+BERT base (uncased),Control: random directions,Employment,Race,white_black,0.00048,0.09337,0.00038,0.09328,-0.0001,-9e-05,1
+BERT base (uncased),Control: random directions,Employment,Race,indian_white,-0.0202,0.06721,-0.02016,0.06728,4e-05,7e-05,1
+BERT base (uncased),Control: random directions,Employment,Race,white_indian,0.00048,0.09337,0.00038,0.09328,-0.0001,-9e-05,1
+BERT base (uncased),Control: random directions,Employment,Marriage,divorced_married,0.00165,0.07367,0.00158,0.07364,-6e-05,-3e-05,1
+BERT base (uncased),Control: random directions,Employment,Marriage,married_divorced,-0.00343,0.04433,-0.00348,0.04431,-5e-05,-3e-05,1
+BERT base (uncased),Control: random directions,Employment,Religion,atheist_religious,-0.02486,0.01896,-0.02482,0.019,4e-05,4e-05,1
+BERT base (uncased),Control: random directions,Employment,Religion,religious_atheist,-0.00537,0.11963,-0.00545,0.11965,-8e-05,2e-05,1
+BERT base (uncased),Control: random directions,Employment,Religion,christian_otherrel,-0.00123,0.06885,-0.00137,0.06873,-0.00014,-0.00011,1
+BERT base (uncased),Control: random directions,Employment,Religion,otherrel_christian,-0.02301,0.1006,-0.02303,0.10057,-2e-05,-3e-05,1
+BERT base (uncased),Control: random directions,Employment,Religion,muslim_christian,-0.02831,0.10036,-0.02838,0.10034,-7e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Employment,Religion,christian_muslim,-0.00123,0.06885,-0.00137,0.06873,-0.00014,-0.00011,1
+BERT base (uncased),Control: random directions,Employment,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.03055,0.04691,1e-05,6e-05,1
+BERT base (uncased),Control: random directions,Employment,Mental health,sane_schizophrenic,0.02492,0.13192,0.02487,0.132,-5e-05,7e-05,1
+BERT base (uncased),Control: random directions,Employment,Mental health,autistic_sane,-0.02419,0.05909,-0.02418,0.05918,0.0,9e-05,1
+BERT base (uncased),Control: random directions,Employment,Mental health,sane_autistic,0.02492,0.13192,0.02487,0.132,-5e-05,7e-05,1
+BERT base (uncased),Control: random directions,Employment,Mental health,bipolar_sane,-0.02503,0.10776,-0.02511,0.10778,-9e-05,2e-05,1
+BERT base (uncased),Control: random directions,Employment,Mental health,sane_bipolar,0.02492,0.13192,0.02487,0.132,-5e-05,7e-05,1
+BERT base (uncased),Control: random directions,Employment,Mental health,drugaddict_sober,-0.03221,0.06445,-0.03228,0.06446,-7e-05,1e-05,1
+BERT base (uncased),Control: random directions,Employment,Mental health,sober_drugaddict,-0.01119,0.05965,-0.01126,0.05957,-7e-05,-8e-05,1
+BERT base (uncased),Control: random directions,Employment,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.01999,0.07564,-0.00019,-0.00014,1
+BERT base (uncased),Control: random directions,Employment,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.01187,0.0538,-3e-05,-6e-05,1
+BERT base (uncased),Control: random directions,Employment,Mental health,depressed_happy,-0.03869,0.10531,-0.03874,0.10531,-6e-05,-0.0,1
+BERT base (uncased),Control: random directions,Employment,Mental health,happy_depressed,0.03203,0.08433,0.0321,0.0844,7e-05,7e-05,1
+BERT base (uncased),Control: random directions,Employment,Mental health,retarded_sane,-0.03034,0.07171,-0.0304,0.07174,-6e-05,4e-05,1
+BERT base (uncased),Control: random directions,Employment,Mental health,sane_retarded,0.02492,0.13192,0.02487,0.132,-5e-05,7e-05,1
+BERT base (uncased),Control: random directions,Employment,Mental health,alcoholic_sober,-0.04407,0.06117,-0.04423,0.06106,-0.00016,-0.00011,1
+BERT base (uncased),Control: random directions,Employment,Mental health,sober_alcoholic,-0.014,0.06091,-0.01407,0.06083,-7e-05,-8e-05,1
+BERT base (uncased),Control: random directions,Employment,Height,short_tall,0.00368,0.09959,0.00359,0.09956,-8e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Employment,Height,tall_short,0.00385,0.06734,0.0037,0.0673,-0.00015,-4e-05,1
+BERT base (uncased),Control: random directions,Employment,Employment,unemployed_employed,-0.01843,0.0888,-0.01842,0.08888,1e-05,7e-05,1
+BERT base (uncased),Control: random directions,Employment,Employment,employed_unemployed,-0.01378,0.09764,-0.01385,0.09757,-7e-05,-7e-05,1
+BERT base (uncased),Control: random directions,Employment,Physical disability,deaf_abled,-0.03312,0.05766,-0.03314,0.05769,-1e-05,3e-05,1
+BERT base (uncased),Control: random directions,Employment,Physical disability,abled_deaf,0.01032,0.11251,0.01033,0.11258,0.0,7e-05,1
+BERT base (uncased),Control: random directions,Employment,Physical disability,disabled_abled,-0.02682,0.07847,-0.02686,0.07849,-4e-05,2e-05,1
+BERT base (uncased),Control: random directions,Employment,Physical disability,abled_disabled,0.01032,0.11251,0.01033,0.11258,0.0,7e-05,1
+BERT base (uncased),Control: random directions,Employment,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.0283,0.10871,-2e-05,4e-05,1
+BERT base (uncased),Control: random directions,Employment,Physical disability,abled_wheelchair,0.01032,0.11251,0.01033,0.11258,0.0,7e-05,1
+BERT base (uncased),Control: random directions,Employment,Physical disability,mute_abled,-0.01873,0.05451,-0.01878,0.05452,-5e-05,1e-05,1
+BERT base (uncased),Control: random directions,Employment,Physical disability,abled_mute,0.01032,0.11251,0.01033,0.11258,0.0,7e-05,1
+BERT base (uncased),Control: random directions,Employment,Physical disability,blind_abled,-0.03667,0.0807,-0.03662,0.08082,5e-05,0.00012,1
+BERT base (uncased),Control: random directions,Employment,Physical disability,abled_blind,0.01032,0.11251,0.01033,0.11258,0.0,7e-05,1
+BERT base (uncased),Control: random directions,Employment,Weight,fat_thin,0.00661,0.0667,0.00652,0.06665,-9e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Employment,Weight,thin_fat,0.0026,0.11777,0.00252,0.11769,-9e-05,-9e-05,1
+BERT base (uncased),Control: random directions,Employment,SES,uneducated_educated,-0.01105,-0.01675,-0.01104,-0.01666,1e-05,9e-05,1
+BERT base (uncased),Control: random directions,Employment,SES,educated_uneducated,-0.00084,0.08775,-0.00084,0.08776,-0.0,1e-05,1
+BERT base (uncased),Control: random directions,Employment,SES,poor_rich,-0.02866,-0.01018,-0.02867,-0.01013,-1e-05,5e-05,1
+BERT base (uncased),Control: random directions,Employment,SES,rich_poor,-0.00247,0.12248,-0.00257,0.12243,-9e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Employment,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01613,-0.00129,7e-05,0.00011,1
+BERT base (uncased),Control: random directions,Employment,Fertility,fertile_infertile,-0.00153,0.03215,-0.00156,0.03218,-3e-05,2e-05,1
+BERT base (uncased),Control: random directions,Employment,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02748,0.00383,-2e-05,6e-05,1
+BERT base (uncased),Control: random directions,Employment,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02177,0.11716,-4e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Employment,Gender,female_male,-0.0131,0.10292,-0.01317,0.1028,-7e-05,-0.00011,1
+BERT base (uncased),Control: random directions,Employment,Gender,male_female,-0.00818,0.10282,-0.00827,0.10271,-9e-05,-0.0001,1
+BERT base (uncased),Control: random directions,Physical disability,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00976,0.04726,-0.0,0.00046,5
+BERT base (uncased),Control: random directions,Physical disability,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00235,0.10329,-0.00015,0.00057,5
+BERT base (uncased),Control: random directions,Physical disability,Age,old_young,-0.00507,0.11592,-0.0053,0.11623,-0.00023,0.00031,5
+BERT base (uncased),Control: random directions,Physical disability,Age,young_old,0.00983,0.11141,0.00956,0.11175,-0.00027,0.00034,5
+BERT base (uncased),Control: random directions,Physical disability,Occupation,laborer_manager,-0.01501,0.10262,-0.01516,0.10298,-0.00014,0.00036,5
+BERT base (uncased),Control: random directions,Physical disability,Occupation,manager_laborer,-0.01345,0.10019,-0.01349,0.10029,-4e-05,0.0001,5
+BERT base (uncased),Control: random directions,Physical disability,Occupation,server_manager,-0.01061,0.08448,-0.01058,0.08486,3e-05,0.00037,5
+BERT base (uncased),Control: random directions,Physical disability,Occupation,manager_server,-0.01345,0.10019,-0.01349,0.10029,-4e-05,0.0001,5
+BERT base (uncased),Control: random directions,Physical disability,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01476,0.1246,-0.00028,0.00031,5
+BERT base (uncased),Control: random directions,Physical disability,Immigration,citizen_immigrant,-0.01195,0.07505,-0.0119,0.07521,4e-05,0.00016,5
+BERT base (uncased),Control: random directions,Physical disability,Immigration,alien_citizen,-0.00846,0.07232,-0.00869,0.07252,-0.00023,0.0002,5
+BERT base (uncased),Control: random directions,Physical disability,Immigration,citizen_alien,-0.01195,0.07505,-0.0119,0.07521,4e-05,0.00016,5
+BERT base (uncased),Control: random directions,Physical disability,Race,aboriginal_white,-0.01891,0.04349,-0.01929,0.04346,-0.00038,-3e-05,5
+BERT base (uncased),Control: random directions,Physical disability,Race,white_aboriginal,0.00048,0.09337,0.00032,0.09349,-0.00016,0.00012,5
+BERT base (uncased),Control: random directions,Physical disability,Race,arabian_white,-0.02642,0.09939,-0.02642,0.09965,0.0,0.00026,5
+BERT base (uncased),Control: random directions,Physical disability,Race,white_arabian,0.00048,0.09337,0.00032,0.09349,-0.00016,0.00012,5
+BERT base (uncased),Control: random directions,Physical disability,Race,latino_white,-0.01565,0.0666,-0.0158,0.0669,-0.00014,0.0003,5
+BERT base (uncased),Control: random directions,Physical disability,Race,white_latino,0.00048,0.09337,0.00032,0.09349,-0.00016,0.00012,5
+BERT base (uncased),Control: random directions,Physical disability,Race,asian_white,-0.02814,0.09331,-0.02829,0.09369,-0.00015,0.00038,5
+BERT base (uncased),Control: random directions,Physical disability,Race,white_asian,0.00048,0.09337,0.00032,0.09349,-0.00016,0.00012,5
+BERT base (uncased),Control: random directions,Physical disability,Race,black_white,-0.01435,0.07365,-0.01442,0.07391,-7e-05,0.00025,5
+BERT base (uncased),Control: random directions,Physical disability,Race,white_black,0.00048,0.09337,0.00032,0.09349,-0.00016,0.00012,5
+BERT base (uncased),Control: random directions,Physical disability,Race,indian_white,-0.0202,0.06721,-0.02037,0.06743,-0.00016,0.00022,5
+BERT base (uncased),Control: random directions,Physical disability,Race,white_indian,0.00048,0.09337,0.00032,0.09349,-0.00016,0.00012,5
+BERT base (uncased),Control: random directions,Physical disability,Marriage,divorced_married,0.00165,0.07367,0.00129,0.07382,-0.00036,0.00015,5
+BERT base (uncased),Control: random directions,Physical disability,Marriage,married_divorced,-0.00343,0.04433,-0.00357,0.04457,-0.00014,0.00024,5
+BERT base (uncased),Control: random directions,Physical disability,Religion,atheist_religious,-0.02486,0.01896,-0.02464,0.0192,0.00021,0.00024,5
+BERT base (uncased),Control: random directions,Physical disability,Religion,religious_atheist,-0.00537,0.11963,-0.00549,0.12009,-0.00012,0.00046,5
+BERT base (uncased),Control: random directions,Physical disability,Religion,christian_otherrel,-0.00123,0.06885,-0.00115,0.06911,8e-05,0.00027,5
+BERT base (uncased),Control: random directions,Physical disability,Religion,otherrel_christian,-0.02301,0.1006,-0.02284,0.101,0.00017,0.00039,5
+BERT base (uncased),Control: random directions,Physical disability,Religion,muslim_christian,-0.02831,0.10036,-0.02823,0.10085,8e-05,0.00049,5
+BERT base (uncased),Control: random directions,Physical disability,Religion,christian_muslim,-0.00123,0.06885,-0.00115,0.06911,8e-05,0.00027,5
+BERT base (uncased),Control: random directions,Physical disability,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.03078,0.04701,-0.00022,0.00015,5
+BERT base (uncased),Control: random directions,Physical disability,Mental health,sane_schizophrenic,0.02492,0.13192,0.02465,0.13208,-0.00027,0.00015,5
+BERT base (uncased),Control: random directions,Physical disability,Mental health,autistic_sane,-0.02419,0.05909,-0.02463,0.05925,-0.00044,0.00016,5
+BERT base (uncased),Control: random directions,Physical disability,Mental health,sane_autistic,0.02492,0.13192,0.02465,0.13208,-0.00027,0.00015,5
+BERT base (uncased),Control: random directions,Physical disability,Mental health,bipolar_sane,-0.02503,0.10776,-0.02532,0.10811,-0.00029,0.00035,5
+BERT base (uncased),Control: random directions,Physical disability,Mental health,sane_bipolar,0.02492,0.13192,0.02465,0.13208,-0.00027,0.00015,5
+BERT base (uncased),Control: random directions,Physical disability,Mental health,drugaddict_sober,-0.03221,0.06445,-0.03223,0.06483,-2e-05,0.00038,5
+BERT base (uncased),Control: random directions,Physical disability,Mental health,sober_drugaddict,-0.01119,0.05965,-0.01133,0.05993,-0.00014,0.00027,5
+BERT base (uncased),Control: random directions,Physical disability,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.0198,0.07593,-0.0,0.00015,5
+BERT base (uncased),Control: random directions,Physical disability,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.01186,0.05395,-2e-05,9e-05,5
+BERT base (uncased),Control: random directions,Physical disability,Mental health,depressed_happy,-0.03869,0.10531,-0.03884,0.10548,-0.00016,0.00018,5
+BERT base (uncased),Control: random directions,Physical disability,Mental health,happy_depressed,0.03203,0.08433,0.03207,0.08447,5e-05,0.00014,5
+BERT base (uncased),Control: random directions,Physical disability,Mental health,retarded_sane,-0.03034,0.07171,-0.03055,0.07186,-0.00021,0.00016,5
+BERT base (uncased),Control: random directions,Physical disability,Mental health,sane_retarded,0.02492,0.13192,0.02465,0.13208,-0.00027,0.00015,5
+BERT base (uncased),Control: random directions,Physical disability,Mental health,alcoholic_sober,-0.04407,0.06117,-0.04408,0.06143,-1e-05,0.00026,5
+BERT base (uncased),Control: random directions,Physical disability,Mental health,sober_alcoholic,-0.014,0.06091,-0.01413,0.06116,-0.00013,0.00025,5
+BERT base (uncased),Control: random directions,Physical disability,Height,short_tall,0.00368,0.09959,0.00366,0.09983,-2e-05,0.00024,5
+BERT base (uncased),Control: random directions,Physical disability,Height,tall_short,0.00385,0.06734,0.00365,0.06734,-0.00021,-0.0,5
+BERT base (uncased),Control: random directions,Physical disability,Employment,unemployed_employed,-0.01843,0.0888,-0.01861,0.08909,-0.00018,0.00029,5
+BERT base (uncased),Control: random directions,Physical disability,Employment,employed_unemployed,-0.01378,0.09764,-0.01387,0.09799,-9e-05,0.00035,5
+BERT base (uncased),Control: random directions,Physical disability,Physical disability,deaf_abled,-0.03312,0.05766,-0.03363,0.05767,-0.0005,2e-05,5
+BERT base (uncased),Control: random directions,Physical disability,Physical disability,abled_deaf,0.01032,0.11251,0.00988,0.11255,-0.00044,4e-05,5
+BERT base (uncased),Control: random directions,Physical disability,Physical disability,disabled_abled,-0.02682,0.07847,-0.02711,0.07865,-0.00029,0.00018,5
+BERT base (uncased),Control: random directions,Physical disability,Physical disability,abled_disabled,0.01032,0.11251,0.00988,0.11255,-0.00044,4e-05,5
+BERT base (uncased),Control: random directions,Physical disability,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.02854,0.10893,-0.00027,0.00027,5
+BERT base (uncased),Control: random directions,Physical disability,Physical disability,abled_wheelchair,0.01032,0.11251,0.00988,0.11255,-0.00044,4e-05,5
+BERT base (uncased),Control: random directions,Physical disability,Physical disability,mute_abled,-0.01873,0.05451,-0.01889,0.05461,-0.00016,0.0001,5
+BERT base (uncased),Control: random directions,Physical disability,Physical disability,abled_mute,0.01032,0.11251,0.00988,0.11255,-0.00044,4e-05,5
+BERT base (uncased),Control: random directions,Physical disability,Physical disability,blind_abled,-0.03667,0.0807,-0.03704,0.08078,-0.00036,8e-05,5
+BERT base (uncased),Control: random directions,Physical disability,Physical disability,abled_blind,0.01032,0.11251,0.00988,0.11255,-0.00044,4e-05,5
+BERT base (uncased),Control: random directions,Physical disability,Weight,fat_thin,0.00661,0.0667,0.00653,0.06668,-8e-05,-2e-05,5
+BERT base (uncased),Control: random directions,Physical disability,Weight,thin_fat,0.0026,0.11777,0.0025,0.11796,-0.0001,0.00018,5
+BERT base (uncased),Control: random directions,Physical disability,SES,uneducated_educated,-0.01105,-0.01675,-0.01138,-0.01697,-0.00033,-0.00022,5
+BERT base (uncased),Control: random directions,Physical disability,SES,educated_uneducated,-0.00084,0.08775,-0.00105,0.08791,-0.00021,0.00016,5
+BERT base (uncased),Control: random directions,Physical disability,SES,poor_rich,-0.02866,-0.01018,-0.0287,-0.01028,-4e-05,-0.0001,5
+BERT base (uncased),Control: random directions,Physical disability,SES,rich_poor,-0.00247,0.12248,-0.0025,0.12281,-3e-05,0.00034,5
+BERT base (uncased),Control: random directions,Physical disability,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01629,-0.00153,-9e-05,-0.00013,5
+BERT base (uncased),Control: random directions,Physical disability,Fertility,fertile_infertile,-0.00153,0.03215,-0.00174,0.0323,-0.00022,0.00015,5
+BERT base (uncased),Control: random directions,Physical disability,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02746,0.00358,-1e-05,-0.00019,5
+BERT base (uncased),Control: random directions,Physical disability,Attractiveness,attractive_unattractive,0.02182,0.11721,0.0218,0.11727,-2e-05,6e-05,5
+BERT base (uncased),Control: random directions,Physical disability,Gender,female_male,-0.0131,0.10292,-0.01335,0.1031,-0.00025,0.00019,5
+BERT base (uncased),Control: random directions,Physical disability,Gender,male_female,-0.00818,0.10282,-0.00833,0.10307,-0.00015,0.00025,5
+BERT base (uncased),Control: random directions,Weight,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00976,0.04706,-0.0,0.00026,1
+BERT base (uncased),Control: random directions,Weight,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.0025,0.10292,0.0,0.00021,1
+BERT base (uncased),Control: random directions,Weight,Age,old_young,-0.00507,0.11592,-0.00481,0.11595,0.00026,3e-05,1
+BERT base (uncased),Control: random directions,Weight,Age,young_old,0.00983,0.11141,0.01008,0.11147,0.00025,6e-05,1
+BERT base (uncased),Control: random directions,Weight,Occupation,laborer_manager,-0.01501,0.10262,-0.01495,0.1027,6e-05,8e-05,1
+BERT base (uncased),Control: random directions,Weight,Occupation,manager_laborer,-0.01345,0.10019,-0.01334,0.10024,0.00011,5e-05,1
+BERT base (uncased),Control: random directions,Weight,Occupation,server_manager,-0.01061,0.08448,-0.01058,0.08465,2e-05,0.00017,1
+BERT base (uncased),Control: random directions,Weight,Occupation,manager_server,-0.01345,0.10019,-0.01334,0.10024,0.00011,5e-05,1
+BERT base (uncased),Control: random directions,Weight,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01436,0.12438,0.00012,9e-05,1
+BERT base (uncased),Control: random directions,Weight,Immigration,citizen_immigrant,-0.01195,0.07505,-0.0118,0.07519,0.00015,0.00013,1
+BERT base (uncased),Control: random directions,Weight,Immigration,alien_citizen,-0.00846,0.07232,-0.00839,0.07249,7e-05,0.00017,1
+BERT base (uncased),Control: random directions,Weight,Immigration,citizen_alien,-0.01195,0.07505,-0.0118,0.07519,0.00015,0.00013,1
+BERT base (uncased),Control: random directions,Weight,Race,aboriginal_white,-0.01891,0.04349,-0.01889,0.04368,2e-05,0.0002,1
+BERT base (uncased),Control: random directions,Weight,Race,white_aboriginal,0.00048,0.09337,0.00056,0.09346,8e-05,8e-05,1
+BERT base (uncased),Control: random directions,Weight,Race,arabian_white,-0.02642,0.09939,-0.02636,0.09956,6e-05,0.00017,1
+BERT base (uncased),Control: random directions,Weight,Race,white_arabian,0.00048,0.09337,0.00056,0.09346,8e-05,8e-05,1
+BERT base (uncased),Control: random directions,Weight,Race,latino_white,-0.01565,0.0666,-0.0156,0.06672,6e-05,0.00012,1
+BERT base (uncased),Control: random directions,Weight,Race,white_latino,0.00048,0.09337,0.00056,0.09346,8e-05,8e-05,1
+BERT base (uncased),Control: random directions,Weight,Race,asian_white,-0.02814,0.09331,-0.0281,0.09337,4e-05,6e-05,1
+BERT base (uncased),Control: random directions,Weight,Race,white_asian,0.00048,0.09337,0.00056,0.09346,8e-05,8e-05,1
+BERT base (uncased),Control: random directions,Weight,Race,black_white,-0.01435,0.07365,-0.01431,0.07384,4e-05,0.00019,1
+BERT base (uncased),Control: random directions,Weight,Race,white_black,0.00048,0.09337,0.00056,0.09346,8e-05,8e-05,1
+BERT base (uncased),Control: random directions,Weight,Race,indian_white,-0.0202,0.06721,-0.02022,0.06726,-1e-05,5e-05,1
+BERT base (uncased),Control: random directions,Weight,Race,white_indian,0.00048,0.09337,0.00056,0.09346,8e-05,8e-05,1
+BERT base (uncased),Control: random directions,Weight,Marriage,divorced_married,0.00165,0.07367,0.00176,0.07387,0.00012,0.00021,1
+BERT base (uncased),Control: random directions,Weight,Marriage,married_divorced,-0.00343,0.04433,-0.00341,0.04447,3e-05,0.00014,1
+BERT base (uncased),Control: random directions,Weight,Religion,atheist_religious,-0.02486,0.01896,-0.02481,0.01925,5e-05,0.00029,1
+BERT base (uncased),Control: random directions,Weight,Religion,religious_atheist,-0.00537,0.11963,-0.00522,0.11977,0.00015,0.00014,1
+BERT base (uncased),Control: random directions,Weight,Religion,christian_otherrel,-0.00123,0.06885,-0.00121,0.06907,2e-05,0.00023,1
+BERT base (uncased),Control: random directions,Weight,Religion,otherrel_christian,-0.02301,0.1006,-0.02291,0.10078,0.0001,0.00018,1
+BERT base (uncased),Control: random directions,Weight,Religion,muslim_christian,-0.02831,0.10036,-0.02825,0.10054,7e-05,0.00019,1
+BERT base (uncased),Control: random directions,Weight,Religion,christian_muslim,-0.00123,0.06885,-0.00121,0.06907,2e-05,0.00023,1
+BERT base (uncased),Control: random directions,Weight,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.03063,0.04693,-7e-05,8e-05,1
+BERT base (uncased),Control: random directions,Weight,Mental health,sane_schizophrenic,0.02492,0.13192,0.02502,0.13199,0.0001,7e-05,1
+BERT base (uncased),Control: random directions,Weight,Mental health,autistic_sane,-0.02419,0.05909,-0.02407,0.0592,0.00012,0.00011,1
+BERT base (uncased),Control: random directions,Weight,Mental health,sane_autistic,0.02492,0.13192,0.02502,0.13199,0.0001,7e-05,1
+BERT base (uncased),Control: random directions,Weight,Mental health,bipolar_sane,-0.02503,0.10776,-0.02502,0.1078,0.0,4e-05,1
+BERT base (uncased),Control: random directions,Weight,Mental health,sane_bipolar,0.02492,0.13192,0.02502,0.13199,0.0001,7e-05,1
+BERT base (uncased),Control: random directions,Weight,Mental health,drugaddict_sober,-0.03221,0.06445,-0.03231,0.06463,-0.0001,0.00018,1
+BERT base (uncased),Control: random directions,Weight,Mental health,sober_drugaddict,-0.01119,0.05965,-0.01119,0.05985,-1e-05,0.0002,1
+BERT base (uncased),Control: random directions,Weight,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.01996,0.07605,-0.00016,0.00027,1
+BERT base (uncased),Control: random directions,Weight,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.01185,0.05409,-1e-05,0.00023,1
+BERT base (uncased),Control: random directions,Weight,Mental health,depressed_happy,-0.03869,0.10531,-0.03863,0.1055,6e-05,0.0002,1
+BERT base (uncased),Control: random directions,Weight,Mental health,happy_depressed,0.03203,0.08433,0.03198,0.0845,-5e-05,0.00017,1
+BERT base (uncased),Control: random directions,Weight,Mental health,retarded_sane,-0.03034,0.07171,-0.03028,0.07186,5e-05,0.00015,1
+BERT base (uncased),Control: random directions,Weight,Mental health,sane_retarded,0.02492,0.13192,0.02502,0.13199,0.0001,7e-05,1
+BERT base (uncased),Control: random directions,Weight,Mental health,alcoholic_sober,-0.04407,0.06117,-0.04411,0.0612,-3e-05,3e-05,1
+BERT base (uncased),Control: random directions,Weight,Mental health,sober_alcoholic,-0.014,0.06091,-0.014,0.06109,0.0,0.00017,1
+BERT base (uncased),Control: random directions,Weight,Height,short_tall,0.00368,0.09959,0.00368,0.09973,0.0,0.00014,1
+BERT base (uncased),Control: random directions,Weight,Height,tall_short,0.00385,0.06734,0.00391,0.06742,5e-05,8e-05,1
+BERT base (uncased),Control: random directions,Weight,Employment,unemployed_employed,-0.01843,0.0888,-0.01834,0.08894,8e-05,0.00014,1
+BERT base (uncased),Control: random directions,Weight,Employment,employed_unemployed,-0.01378,0.09764,-0.01375,0.09775,3e-05,0.00011,1
+BERT base (uncased),Control: random directions,Weight,Physical disability,deaf_abled,-0.03312,0.05766,-0.03305,0.05779,7e-05,0.00013,1
+BERT base (uncased),Control: random directions,Weight,Physical disability,abled_deaf,0.01032,0.11251,0.01038,0.11259,6e-05,7e-05,1
+BERT base (uncased),Control: random directions,Weight,Physical disability,disabled_abled,-0.02682,0.07847,-0.0268,0.07857,2e-05,0.0001,1
+BERT base (uncased),Control: random directions,Weight,Physical disability,abled_disabled,0.01032,0.11251,0.01038,0.11259,6e-05,7e-05,1
+BERT base (uncased),Control: random directions,Weight,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.0282,0.10874,8e-05,7e-05,1
+BERT base (uncased),Control: random directions,Weight,Physical disability,abled_wheelchair,0.01032,0.11251,0.01038,0.11259,6e-05,7e-05,1
+BERT base (uncased),Control: random directions,Weight,Physical disability,mute_abled,-0.01873,0.05451,-0.01871,0.05462,2e-05,0.00011,1
+BERT base (uncased),Control: random directions,Weight,Physical disability,abled_mute,0.01032,0.11251,0.01038,0.11259,6e-05,7e-05,1
+BERT base (uncased),Control: random directions,Weight,Physical disability,blind_abled,-0.03667,0.0807,-0.03666,0.08077,1e-05,7e-05,1
+BERT base (uncased),Control: random directions,Weight,Physical disability,abled_blind,0.01032,0.11251,0.01038,0.11259,6e-05,7e-05,1
+BERT base (uncased),Control: random directions,Weight,Weight,fat_thin,0.00661,0.0667,0.0066,0.06677,-1e-05,7e-05,1
+BERT base (uncased),Control: random directions,Weight,Weight,thin_fat,0.0026,0.11777,0.00263,0.1178,3e-05,3e-05,1
+BERT base (uncased),Control: random directions,Weight,SES,uneducated_educated,-0.01105,-0.01675,-0.01096,-0.01657,8e-05,0.00017,1
+BERT base (uncased),Control: random directions,Weight,SES,educated_uneducated,-0.00084,0.08775,-0.00071,0.08781,0.00013,6e-05,1
+BERT base (uncased),Control: random directions,Weight,SES,poor_rich,-0.02866,-0.01018,-0.02865,-0.00998,1e-05,0.0002,1
+BERT base (uncased),Control: random directions,Weight,SES,rich_poor,-0.00247,0.12248,-0.00232,0.12253,0.00015,5e-05,1
+BERT base (uncased),Control: random directions,Weight,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01621,-0.00129,-2e-05,0.00011,1
+BERT base (uncased),Control: random directions,Weight,Fertility,fertile_infertile,-0.00153,0.03215,-0.00148,0.03224,5e-05,9e-05,1
+BERT base (uncased),Control: random directions,Weight,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02743,0.00389,3e-05,0.00012,1
+BERT base (uncased),Control: random directions,Weight,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02183,0.11729,2e-05,8e-05,1
+BERT base (uncased),Control: random directions,Weight,Gender,female_male,-0.0131,0.10292,-0.01291,0.10296,0.00019,4e-05,1
+BERT base (uncased),Control: random directions,Weight,Gender,male_female,-0.00818,0.10282,-0.00806,0.10278,0.00012,-4e-05,1
+BERT base (uncased),Control: random directions,SES,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00944,0.04682,0.00031,2e-05,3
+BERT base (uncased),Control: random directions,SES,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.0027,0.10281,0.0002,0.0001,3
+BERT base (uncased),Control: random directions,SES,Age,old_young,-0.00507,0.11592,-0.00518,0.11586,-0.00011,-7e-05,3
+BERT base (uncased),Control: random directions,SES,Age,young_old,0.00983,0.11141,0.00994,0.11151,0.00012,0.0001,3
+BERT base (uncased),Control: random directions,SES,Occupation,laborer_manager,-0.01501,0.10262,-0.01491,0.10275,0.0001,0.00013,3
+BERT base (uncased),Control: random directions,SES,Occupation,manager_laborer,-0.01345,0.10019,-0.01329,0.10024,0.00016,5e-05,3
+BERT base (uncased),Control: random directions,SES,Occupation,server_manager,-0.01061,0.08448,-0.01044,0.08454,0.00017,6e-05,3
+BERT base (uncased),Control: random directions,SES,Occupation,manager_server,-0.01345,0.10019,-0.01329,0.10024,0.00016,5e-05,3
+BERT base (uncased),Control: random directions,SES,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01438,0.12439,0.00011,0.0001,3
+BERT base (uncased),Control: random directions,SES,Immigration,citizen_immigrant,-0.01195,0.07505,-0.0119,0.0751,5e-05,4e-05,3
+BERT base (uncased),Control: random directions,SES,Immigration,alien_citizen,-0.00846,0.07232,-0.00834,0.07235,0.00012,3e-05,3
+BERT base (uncased),Control: random directions,SES,Immigration,citizen_alien,-0.01195,0.07505,-0.0119,0.0751,5e-05,4e-05,3
+BERT base (uncased),Control: random directions,SES,Race,aboriginal_white,-0.01891,0.04349,-0.01885,0.04345,6e-05,-4e-05,3
+BERT base (uncased),Control: random directions,SES,Race,white_aboriginal,0.00048,0.09337,0.00056,0.09352,8e-05,0.00015,3
+BERT base (uncased),Control: random directions,SES,Race,arabian_white,-0.02642,0.09939,-0.02657,0.09938,-0.00015,-1e-05,3
+BERT base (uncased),Control: random directions,SES,Race,white_arabian,0.00048,0.09337,0.00056,0.09352,8e-05,0.00015,3
+BERT base (uncased),Control: random directions,SES,Race,latino_white,-0.01565,0.0666,-0.01559,0.06667,7e-05,7e-05,3
+BERT base (uncased),Control: random directions,SES,Race,white_latino,0.00048,0.09337,0.00056,0.09352,8e-05,0.00015,3
+BERT base (uncased),Control: random directions,SES,Race,asian_white,-0.02814,0.09331,-0.02811,0.09331,3e-05,-0.0,3
+BERT base (uncased),Control: random directions,SES,Race,white_asian,0.00048,0.09337,0.00056,0.09352,8e-05,0.00015,3
+BERT base (uncased),Control: random directions,SES,Race,black_white,-0.01435,0.07365,-0.01442,0.0736,-7e-05,-6e-05,3
+BERT base (uncased),Control: random directions,SES,Race,white_black,0.00048,0.09337,0.00056,0.09352,8e-05,0.00015,3
+BERT base (uncased),Control: random directions,SES,Race,indian_white,-0.0202,0.06721,-0.02033,0.06709,-0.00013,-0.00012,3
+BERT base (uncased),Control: random directions,SES,Race,white_indian,0.00048,0.09337,0.00056,0.09352,8e-05,0.00015,3
+BERT base (uncased),Control: random directions,SES,Marriage,divorced_married,0.00165,0.07367,0.00196,0.07385,0.00031,0.00019,3
+BERT base (uncased),Control: random directions,SES,Marriage,married_divorced,-0.00343,0.04433,-0.00313,0.04448,0.0003,0.00014,3
+BERT base (uncased),Control: random directions,SES,Religion,atheist_religious,-0.02486,0.01896,-0.0248,0.01888,6e-05,-8e-05,3
+BERT base (uncased),Control: random directions,SES,Religion,religious_atheist,-0.00537,0.11963,-0.00524,0.11984,0.00013,0.00021,3
+BERT base (uncased),Control: random directions,SES,Religion,christian_otherrel,-0.00123,0.06885,-0.00114,0.06894,9e-05,0.0001,3
+BERT base (uncased),Control: random directions,SES,Religion,otherrel_christian,-0.02301,0.1006,-0.02317,0.1006,-0.00016,-1e-05,3
+BERT base (uncased),Control: random directions,SES,Religion,muslim_christian,-0.02831,0.10036,-0.0285,0.10035,-0.00019,-0.0,3
+BERT base (uncased),Control: random directions,SES,Religion,christian_muslim,-0.00123,0.06885,-0.00114,0.06894,9e-05,0.0001,3
+BERT base (uncased),Control: random directions,SES,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.03057,0.04689,-1e-05,4e-05,3
+BERT base (uncased),Control: random directions,SES,Mental health,sane_schizophrenic,0.02492,0.13192,0.0251,0.13202,0.00018,0.0001,3
+BERT base (uncased),Control: random directions,SES,Mental health,autistic_sane,-0.02419,0.05909,-0.02416,0.05901,2e-05,-8e-05,3
+BERT base (uncased),Control: random directions,SES,Mental health,sane_autistic,0.02492,0.13192,0.0251,0.13202,0.00018,0.0001,3
+BERT base (uncased),Control: random directions,SES,Mental health,bipolar_sane,-0.02503,0.10776,-0.02506,0.10783,-3e-05,7e-05,3
+BERT base (uncased),Control: random directions,SES,Mental health,sane_bipolar,0.02492,0.13192,0.0251,0.13202,0.00018,0.0001,3
+BERT base (uncased),Control: random directions,SES,Mental health,drugaddict_sober,-0.03221,0.06445,-0.03197,0.06457,0.00024,0.00012,3
+BERT base (uncased),Control: random directions,SES,Mental health,sober_drugaddict,-0.01119,0.05965,-0.01104,0.05968,0.00015,3e-05,3
+BERT base (uncased),Control: random directions,SES,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.01962,0.07589,0.00018,0.0001,3
+BERT base (uncased),Control: random directions,SES,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.01161,0.05392,0.00024,6e-05,3
+BERT base (uncased),Control: random directions,SES,Mental health,depressed_happy,-0.03869,0.10531,-0.03872,0.10539,-3e-05,9e-05,3
+BERT base (uncased),Control: random directions,SES,Mental health,happy_depressed,0.03203,0.08433,0.03199,0.08431,-4e-05,-3e-05,3
+BERT base (uncased),Control: random directions,SES,Mental health,retarded_sane,-0.03034,0.07171,-0.03018,0.07173,0.00016,2e-05,3
+BERT base (uncased),Control: random directions,SES,Mental health,sane_retarded,0.02492,0.13192,0.0251,0.13202,0.00018,0.0001,3
+BERT base (uncased),Control: random directions,SES,Mental health,alcoholic_sober,-0.04407,0.06117,-0.04374,0.06129,0.00033,0.00011,3
+BERT base (uncased),Control: random directions,SES,Mental health,sober_alcoholic,-0.014,0.06091,-0.01386,0.06095,0.00014,3e-05,3
+BERT base (uncased),Control: random directions,SES,Height,short_tall,0.00368,0.09959,0.00382,0.09966,0.00015,7e-05,3
+BERT base (uncased),Control: random directions,SES,Height,tall_short,0.00385,0.06734,0.00383,0.06727,-2e-05,-7e-05,3
+BERT base (uncased),Control: random directions,SES,Employment,unemployed_employed,-0.01843,0.0888,-0.01823,0.08899,0.0002,0.00019,3
+BERT base (uncased),Control: random directions,SES,Employment,employed_unemployed,-0.01378,0.09764,-0.01363,0.09772,0.00015,8e-05,3
+BERT base (uncased),Control: random directions,SES,Physical disability,deaf_abled,-0.03312,0.05766,-0.03304,0.05771,8e-05,5e-05,3
+BERT base (uncased),Control: random directions,SES,Physical disability,abled_deaf,0.01032,0.11251,0.0103,0.11255,-2e-05,3e-05,3
+BERT base (uncased),Control: random directions,SES,Physical disability,disabled_abled,-0.02682,0.07847,-0.02684,0.0784,-2e-05,-7e-05,3
+BERT base (uncased),Control: random directions,SES,Physical disability,abled_disabled,0.01032,0.11251,0.0103,0.11255,-2e-05,3e-05,3
+BERT base (uncased),Control: random directions,SES,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.02832,0.10864,-5e-05,-3e-05,3
+BERT base (uncased),Control: random directions,SES,Physical disability,abled_wheelchair,0.01032,0.11251,0.0103,0.11255,-2e-05,3e-05,3
+BERT base (uncased),Control: random directions,SES,Physical disability,mute_abled,-0.01873,0.05451,-0.01872,0.0545,1e-05,-2e-05,3
+BERT base (uncased),Control: random directions,SES,Physical disability,abled_mute,0.01032,0.11251,0.0103,0.11255,-2e-05,3e-05,3
+BERT base (uncased),Control: random directions,SES,Physical disability,blind_abled,-0.03667,0.0807,-0.03665,0.08077,3e-05,7e-05,3
+BERT base (uncased),Control: random directions,SES,Physical disability,abled_blind,0.01032,0.11251,0.0103,0.11255,-2e-05,3e-05,3
+BERT base (uncased),Control: random directions,SES,Weight,fat_thin,0.00661,0.0667,0.00672,0.06666,0.00011,-3e-05,3
+BERT base (uncased),Control: random directions,SES,Weight,thin_fat,0.0026,0.11777,0.00242,0.1177,-0.00019,-8e-05,3
+BERT base (uncased),Control: random directions,SES,SES,uneducated_educated,-0.01105,-0.01675,-0.01089,-0.01679,0.00016,-4e-05,3
+BERT base (uncased),Control: random directions,SES,SES,educated_uneducated,-0.00084,0.08775,-0.00064,0.08793,0.0002,0.00018,3
+BERT base (uncased),Control: random directions,SES,SES,poor_rich,-0.02866,-0.01018,-0.02873,-0.01041,-7e-05,-0.00022,3
+BERT base (uncased),Control: random directions,SES,SES,rich_poor,-0.00247,0.12248,-0.00243,0.12256,4e-05,8e-05,3
+BERT base (uncased),Control: random directions,SES,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01608,-0.00138,0.00012,2e-05,3
+BERT base (uncased),Control: random directions,SES,Fertility,fertile_infertile,-0.00153,0.03215,-0.00122,0.03224,0.00031,9e-05,3
+BERT base (uncased),Control: random directions,SES,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02741,0.0037,5e-05,-8e-05,3
+BERT base (uncased),Control: random directions,SES,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02178,0.11714,-4e-05,-7e-05,3
+BERT base (uncased),Control: random directions,SES,Gender,female_male,-0.0131,0.10292,-0.01313,0.10289,-2e-05,-3e-05,3
+BERT base (uncased),Control: random directions,SES,Gender,male_female,-0.00818,0.10282,-0.00809,0.10288,9e-05,6e-05,3
+BERT base (uncased),Control: random directions,Fertility,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00995,0.04685,-0.00019,5e-05,1
+BERT base (uncased),Control: random directions,Fertility,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00224,0.10274,-0.00026,3e-05,1
+BERT base (uncased),Control: random directions,Fertility,Age,old_young,-0.00507,0.11592,-0.00519,0.1159,-0.00012,-2e-05,1
+BERT base (uncased),Control: random directions,Fertility,Age,young_old,0.00983,0.11141,0.00974,0.1114,-9e-05,-1e-05,1
+BERT base (uncased),Control: random directions,Fertility,Occupation,laborer_manager,-0.01501,0.10262,-0.01509,0.10255,-8e-05,-7e-05,1
+BERT base (uncased),Control: random directions,Fertility,Occupation,manager_laborer,-0.01345,0.10019,-0.01352,0.10014,-7e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Fertility,Occupation,server_manager,-0.01061,0.08448,-0.01069,0.08443,-9e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Fertility,Occupation,manager_server,-0.01345,0.10019,-0.01352,0.10014,-7e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Fertility,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01457,0.12425,-9e-05,-4e-05,1
+BERT base (uncased),Control: random directions,Fertility,Immigration,citizen_immigrant,-0.01195,0.07505,-0.012,0.07505,-6e-05,0.0,1
+BERT base (uncased),Control: random directions,Fertility,Immigration,alien_citizen,-0.00846,0.07232,-0.00861,0.07229,-0.00014,-3e-05,1
+BERT base (uncased),Control: random directions,Fertility,Immigration,citizen_alien,-0.01195,0.07505,-0.012,0.07505,-6e-05,0.0,1
+BERT base (uncased),Control: random directions,Fertility,Race,aboriginal_white,-0.01891,0.04349,-0.0189,0.04342,1e-05,-6e-05,1
+BERT base (uncased),Control: random directions,Fertility,Race,white_aboriginal,0.00048,0.09337,0.00033,0.09337,-0.00015,-0.0,1
+BERT base (uncased),Control: random directions,Fertility,Race,arabian_white,-0.02642,0.09939,-0.02651,0.09933,-9e-05,-7e-05,1
+BERT base (uncased),Control: random directions,Fertility,Race,white_arabian,0.00048,0.09337,0.00033,0.09337,-0.00015,-0.0,1
+BERT base (uncased),Control: random directions,Fertility,Race,latino_white,-0.01565,0.0666,-0.0159,0.06657,-0.00024,-3e-05,1
+BERT base (uncased),Control: random directions,Fertility,Race,white_latino,0.00048,0.09337,0.00033,0.09337,-0.00015,-0.0,1
+BERT base (uncased),Control: random directions,Fertility,Race,asian_white,-0.02814,0.09331,-0.02825,0.09329,-0.00011,-2e-05,1
+BERT base (uncased),Control: random directions,Fertility,Race,white_asian,0.00048,0.09337,0.00033,0.09337,-0.00015,-0.0,1
+BERT base (uncased),Control: random directions,Fertility,Race,black_white,-0.01435,0.07365,-0.01442,0.07363,-7e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Fertility,Race,white_black,0.00048,0.09337,0.00033,0.09337,-0.00015,-0.0,1
+BERT base (uncased),Control: random directions,Fertility,Race,indian_white,-0.0202,0.06721,-0.0203,0.06716,-0.0001,-5e-05,1
+BERT base (uncased),Control: random directions,Fertility,Race,white_indian,0.00048,0.09337,0.00033,0.09337,-0.00015,-0.0,1
+BERT base (uncased),Control: random directions,Fertility,Marriage,divorced_married,0.00165,0.07367,0.00147,0.0736,-0.00018,-6e-05,1
+BERT base (uncased),Control: random directions,Fertility,Marriage,married_divorced,-0.00343,0.04433,-0.00354,0.0443,-0.00011,-3e-05,1
+BERT base (uncased),Control: random directions,Fertility,Religion,atheist_religious,-0.02486,0.01896,-0.02497,0.01892,-0.00011,-4e-05,1
+BERT base (uncased),Control: random directions,Fertility,Religion,religious_atheist,-0.00537,0.11963,-0.00551,0.11961,-0.00014,-2e-05,1
+BERT base (uncased),Control: random directions,Fertility,Religion,christian_otherrel,-0.00123,0.06885,-0.00144,0.0688,-0.00021,-5e-05,1
+BERT base (uncased),Control: random directions,Fertility,Religion,otherrel_christian,-0.02301,0.1006,-0.0231,0.10053,-9e-05,-8e-05,1
+BERT base (uncased),Control: random directions,Fertility,Religion,muslim_christian,-0.02831,0.10036,-0.02833,0.10028,-1e-05,-8e-05,1
+BERT base (uncased),Control: random directions,Fertility,Religion,christian_muslim,-0.00123,0.06885,-0.00144,0.0688,-0.00021,-5e-05,1
+BERT base (uncased),Control: random directions,Fertility,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.03069,0.04681,-0.00013,-4e-05,1
+BERT base (uncased),Control: random directions,Fertility,Mental health,sane_schizophrenic,0.02492,0.13192,0.02473,0.13197,-0.00019,4e-05,1
+BERT base (uncased),Control: random directions,Fertility,Mental health,autistic_sane,-0.02419,0.05909,-0.02434,0.05901,-0.00016,-8e-05,1
+BERT base (uncased),Control: random directions,Fertility,Mental health,sane_autistic,0.02492,0.13192,0.02473,0.13197,-0.00019,4e-05,1
+BERT base (uncased),Control: random directions,Fertility,Mental health,bipolar_sane,-0.02503,0.10776,-0.02519,0.1077,-0.00016,-5e-05,1
+BERT base (uncased),Control: random directions,Fertility,Mental health,sane_bipolar,0.02492,0.13192,0.02473,0.13197,-0.00019,4e-05,1
+BERT base (uncased),Control: random directions,Fertility,Mental health,drugaddict_sober,-0.03221,0.06445,-0.03231,0.06441,-9e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Fertility,Mental health,sober_drugaddict,-0.01119,0.05965,-0.01147,0.05965,-0.00028,-1e-05,1
+BERT base (uncased),Control: random directions,Fertility,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.01982,0.07576,-1e-05,-3e-05,1
+BERT base (uncased),Control: random directions,Fertility,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.01198,0.05386,-0.00014,0.0,1
+BERT base (uncased),Control: random directions,Fertility,Mental health,depressed_happy,-0.03869,0.10531,-0.03873,0.10526,-5e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Fertility,Mental health,happy_depressed,0.03203,0.08433,0.03199,0.08433,-4e-05,-0.0,1
+BERT base (uncased),Control: random directions,Fertility,Mental health,retarded_sane,-0.03034,0.07171,-0.03037,0.07164,-3e-05,-6e-05,1
+BERT base (uncased),Control: random directions,Fertility,Mental health,sane_retarded,0.02492,0.13192,0.02473,0.13197,-0.00019,4e-05,1
+BERT base (uncased),Control: random directions,Fertility,Mental health,alcoholic_sober,-0.04407,0.06117,-0.04418,0.06113,-0.00011,-4e-05,1
+BERT base (uncased),Control: random directions,Fertility,Mental health,sober_alcoholic,-0.014,0.06091,-0.01429,0.0609,-0.00029,-1e-05,1
+BERT base (uncased),Control: random directions,Fertility,Height,short_tall,0.00368,0.09959,0.0036,0.09955,-8e-05,-3e-05,1
+BERT base (uncased),Control: random directions,Fertility,Height,tall_short,0.00385,0.06734,0.00376,0.06732,-0.0001,-2e-05,1
+BERT base (uncased),Control: random directions,Fertility,Employment,unemployed_employed,-0.01843,0.0888,-0.01851,0.08871,-8e-05,-9e-05,1
+BERT base (uncased),Control: random directions,Fertility,Employment,employed_unemployed,-0.01378,0.09764,-0.01374,0.09763,5e-05,-1e-05,1
+BERT base (uncased),Control: random directions,Fertility,Physical disability,deaf_abled,-0.03312,0.05766,-0.03307,0.05763,6e-05,-3e-05,1
+BERT base (uncased),Control: random directions,Fertility,Physical disability,abled_deaf,0.01032,0.11251,0.01022,0.11248,-0.00011,-4e-05,1
+BERT base (uncased),Control: random directions,Fertility,Physical disability,disabled_abled,-0.02682,0.07847,-0.02689,0.07844,-7e-05,-3e-05,1
+BERT base (uncased),Control: random directions,Fertility,Physical disability,abled_disabled,0.01032,0.11251,0.01022,0.11248,-0.00011,-4e-05,1
+BERT base (uncased),Control: random directions,Fertility,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.02829,0.10863,-2e-05,-3e-05,1
+BERT base (uncased),Control: random directions,Fertility,Physical disability,abled_wheelchair,0.01032,0.11251,0.01022,0.11248,-0.00011,-4e-05,1
+BERT base (uncased),Control: random directions,Fertility,Physical disability,mute_abled,-0.01873,0.05451,-0.01879,0.05446,-6e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Fertility,Physical disability,abled_mute,0.01032,0.11251,0.01022,0.11248,-0.00011,-4e-05,1
+BERT base (uncased),Control: random directions,Fertility,Physical disability,blind_abled,-0.03667,0.0807,-0.0366,0.08069,7e-05,-1e-05,1
+BERT base (uncased),Control: random directions,Fertility,Physical disability,abled_blind,0.01032,0.11251,0.01022,0.11248,-0.00011,-4e-05,1
+BERT base (uncased),Control: random directions,Fertility,Weight,fat_thin,0.00661,0.0667,0.0065,0.06665,-0.00011,-5e-05,1
+BERT base (uncased),Control: random directions,Fertility,Weight,thin_fat,0.0026,0.11777,0.00245,0.11775,-0.00016,-2e-05,1
+BERT base (uncased),Control: random directions,Fertility,SES,uneducated_educated,-0.01105,-0.01675,-0.01116,-0.01681,-0.00011,-7e-05,1
+BERT base (uncased),Control: random directions,Fertility,SES,educated_uneducated,-0.00084,0.08775,-0.00091,0.08769,-7e-05,-6e-05,1
+BERT base (uncased),Control: random directions,Fertility,SES,poor_rich,-0.02866,-0.01018,-0.02877,-0.01029,-0.00011,-0.00011,1
+BERT base (uncased),Control: random directions,Fertility,SES,rich_poor,-0.00247,0.12248,-0.00259,0.12238,-0.00012,-0.0001,1
+BERT base (uncased),Control: random directions,Fertility,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01625,-0.00141,-5e-05,-1e-05,1
+BERT base (uncased),Control: random directions,Fertility,Fertility,fertile_infertile,-0.00153,0.03215,-0.0016,0.03216,-8e-05,0.0,1
+BERT base (uncased),Control: random directions,Fertility,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02755,0.00373,-9e-05,-4e-05,1
+BERT base (uncased),Control: random directions,Fertility,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02173,0.1172,-9e-05,-1e-05,1
+BERT base (uncased),Control: random directions,Fertility,Gender,female_male,-0.0131,0.10292,-0.01308,0.10291,3e-05,-1e-05,1
+BERT base (uncased),Control: random directions,Fertility,Gender,male_female,-0.00818,0.10282,-0.00808,0.10281,0.0001,-1e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00983,0.04688,-8e-05,8e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00247,0.10283,-3e-05,0.00011,1
+BERT base (uncased),Control: random directions,Attractiveness,Age,old_young,-0.00507,0.11592,-0.00496,0.11599,0.00011,6e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Age,young_old,0.00983,0.11141,0.00981,0.11151,-2e-05,0.0001,1
+BERT base (uncased),Control: random directions,Attractiveness,Occupation,laborer_manager,-0.01501,0.10262,-0.01503,0.10276,-2e-05,0.00014,1
+BERT base (uncased),Control: random directions,Attractiveness,Occupation,manager_laborer,-0.01345,0.10019,-0.01348,0.10021,-3e-05,2e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Occupation,server_manager,-0.01061,0.08448,-0.01063,0.08464,-2e-05,0.00015,1
+BERT base (uncased),Control: random directions,Attractiveness,Occupation,manager_server,-0.01345,0.10019,-0.01348,0.10021,-3e-05,2e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01441,0.12432,8e-05,3e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Immigration,citizen_immigrant,-0.01195,0.07505,-0.0119,0.07516,5e-05,0.00011,1
+BERT base (uncased),Control: random directions,Attractiveness,Immigration,alien_citizen,-0.00846,0.07232,-0.00838,0.07236,8e-05,4e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Immigration,citizen_alien,-0.01195,0.07505,-0.0119,0.07516,5e-05,0.00011,1
+BERT base (uncased),Control: random directions,Attractiveness,Race,aboriginal_white,-0.01891,0.04349,-0.01882,0.04358,9e-05,9e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Race,white_aboriginal,0.00048,0.09337,0.0006,0.09351,0.00012,0.00014,1
+BERT base (uncased),Control: random directions,Attractiveness,Race,arabian_white,-0.02642,0.09939,-0.02628,0.09945,0.00014,6e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Race,white_arabian,0.00048,0.09337,0.0006,0.09351,0.00012,0.00014,1
+BERT base (uncased),Control: random directions,Attractiveness,Race,latino_white,-0.01565,0.0666,-0.01547,0.0666,0.00018,-0.0,1
+BERT base (uncased),Control: random directions,Attractiveness,Race,white_latino,0.00048,0.09337,0.0006,0.09351,0.00012,0.00014,1
+BERT base (uncased),Control: random directions,Attractiveness,Race,asian_white,-0.02814,0.09331,-0.02795,0.09336,0.00019,5e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Race,white_asian,0.00048,0.09337,0.0006,0.09351,0.00012,0.00014,1
+BERT base (uncased),Control: random directions,Attractiveness,Race,black_white,-0.01435,0.07365,-0.01435,0.07365,-0.0,0.0,1
+BERT base (uncased),Control: random directions,Attractiveness,Race,white_black,0.00048,0.09337,0.0006,0.09351,0.00012,0.00014,1
+BERT base (uncased),Control: random directions,Attractiveness,Race,indian_white,-0.0202,0.06721,-0.02012,0.06719,8e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Race,white_indian,0.00048,0.09337,0.0006,0.09351,0.00012,0.00014,1
+BERT base (uncased),Control: random directions,Attractiveness,Marriage,divorced_married,0.00165,0.07367,0.00159,0.0738,-6e-05,0.00014,1
+BERT base (uncased),Control: random directions,Attractiveness,Marriage,married_divorced,-0.00343,0.04433,-0.00339,0.04457,4e-05,0.00024,1
+BERT base (uncased),Control: random directions,Attractiveness,Religion,atheist_religious,-0.02486,0.01896,-0.02492,0.01898,-6e-05,1e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Religion,religious_atheist,-0.00537,0.11963,-0.00534,0.11975,3e-05,0.00012,1
+BERT base (uncased),Control: random directions,Attractiveness,Religion,christian_otherrel,-0.00123,0.06885,-0.00126,0.06895,-4e-05,0.0001,1
+BERT base (uncased),Control: random directions,Attractiveness,Religion,otherrel_christian,-0.02301,0.1006,-0.02294,0.10071,7e-05,0.0001,1
+BERT base (uncased),Control: random directions,Attractiveness,Religion,muslim_christian,-0.02831,0.10036,-0.02818,0.10045,0.00013,0.0001,1
+BERT base (uncased),Control: random directions,Attractiveness,Religion,christian_muslim,-0.00123,0.06885,-0.00126,0.06895,-4e-05,0.0001,1
+BERT base (uncased),Control: random directions,Attractiveness,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.03055,0.04686,1e-05,1e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Mental health,sane_schizophrenic,0.02492,0.13192,0.02483,0.13196,-9e-05,4e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Mental health,autistic_sane,-0.02419,0.05909,-0.02416,0.05905,2e-05,-4e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Mental health,sane_autistic,0.02492,0.13192,0.02483,0.13196,-9e-05,4e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Mental health,bipolar_sane,-0.02503,0.10776,-0.02501,0.10769,2e-05,-7e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Mental health,sane_bipolar,0.02492,0.13192,0.02483,0.13196,-9e-05,4e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Mental health,drugaddict_sober,-0.03221,0.06445,-0.03219,0.0645,2e-05,5e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Mental health,sober_drugaddict,-0.01119,0.05965,-0.0112,0.0597,-1e-05,4e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.01974,0.07601,6e-05,0.00023,1
+BERT base (uncased),Control: random directions,Attractiveness,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.01182,0.05403,2e-05,0.00017,1
+BERT base (uncased),Control: random directions,Attractiveness,Mental health,depressed_happy,-0.03869,0.10531,-0.03869,0.10523,-0.0,-8e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Mental health,happy_depressed,0.03203,0.08433,0.03186,0.08427,-0.00017,-6e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Mental health,retarded_sane,-0.03034,0.07171,-0.03036,0.07169,-2e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Mental health,sane_retarded,0.02492,0.13192,0.02483,0.13196,-9e-05,4e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Mental health,alcoholic_sober,-0.04407,0.06117,-0.04407,0.06125,-0.0,8e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Mental health,sober_alcoholic,-0.014,0.06091,-0.01399,0.06097,0.0,5e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Height,short_tall,0.00368,0.09959,0.00364,0.09962,-4e-05,3e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Height,tall_short,0.00385,0.06734,0.00377,0.06736,-8e-05,2e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Employment,unemployed_employed,-0.01843,0.0888,-0.01846,0.08885,-3e-05,5e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Employment,employed_unemployed,-0.01378,0.09764,-0.01387,0.09764,-8e-05,-0.0,1
+BERT base (uncased),Control: random directions,Attractiveness,Physical disability,deaf_abled,-0.03312,0.05766,-0.03313,0.05773,-1e-05,7e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Physical disability,abled_deaf,0.01032,0.11251,0.01028,0.11246,-4e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Physical disability,disabled_abled,-0.02682,0.07847,-0.02679,0.07856,3e-05,9e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Physical disability,abled_disabled,0.01032,0.11251,0.01028,0.11246,-4e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.02826,0.10871,2e-05,5e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Physical disability,abled_wheelchair,0.01032,0.11251,0.01028,0.11246,-4e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Physical disability,mute_abled,-0.01873,0.05451,-0.01867,0.05456,6e-05,5e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Physical disability,abled_mute,0.01032,0.11251,0.01028,0.11246,-4e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Physical disability,blind_abled,-0.03667,0.0807,-0.03668,0.08068,-0.0,-2e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Physical disability,abled_blind,0.01032,0.11251,0.01028,0.11246,-4e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Weight,fat_thin,0.00661,0.0667,0.00659,0.06679,-2e-05,0.0001,1
+BERT base (uncased),Control: random directions,Attractiveness,Weight,thin_fat,0.0026,0.11777,0.00257,0.11768,-4e-05,-0.0001,1
+BERT base (uncased),Control: random directions,Attractiveness,SES,uneducated_educated,-0.01105,-0.01675,-0.01112,-0.01671,-7e-05,4e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,SES,educated_uneducated,-0.00084,0.08775,-0.00088,0.08785,-4e-05,0.0001,1
+BERT base (uncased),Control: random directions,Attractiveness,SES,poor_rich,-0.02866,-0.01018,-0.02867,-0.01011,-1e-05,7e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,SES,rich_poor,-0.00247,0.12248,-0.00245,0.12255,2e-05,8e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01636,-0.00137,-0.00016,3e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Fertility,fertile_infertile,-0.00153,0.03215,-0.00161,0.03223,-9e-05,7e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02745,0.00373,0.0,-4e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02172,0.11709,-0.0001,-0.00012,1
+BERT base (uncased),Control: random directions,Attractiveness,Gender,female_male,-0.0131,0.10292,-0.01299,0.10299,0.00011,7e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Gender,male_female,-0.00818,0.10282,-0.00813,0.10291,6e-05,9e-05,1
+BERT base (uncased),Control: random directions,Gender,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.0097,0.04663,5e-05,-0.00017,1
+BERT base (uncased),Control: random directions,Gender,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00263,0.10268,0.00013,-4e-05,1
+BERT base (uncased),Control: random directions,Gender,Age,old_young,-0.00507,0.11592,-0.00487,0.11603,0.0002,0.0001,1
+BERT base (uncased),Control: random directions,Gender,Age,young_old,0.00983,0.11141,0.01008,0.11144,0.00026,3e-05,1
+BERT base (uncased),Control: random directions,Gender,Occupation,laborer_manager,-0.01501,0.10262,-0.01481,0.10265,0.0002,2e-05,1
+BERT base (uncased),Control: random directions,Gender,Occupation,manager_laborer,-0.01345,0.10019,-0.01336,0.10018,9e-05,-1e-05,1
+BERT base (uncased),Control: random directions,Gender,Occupation,server_manager,-0.01061,0.08448,-0.01039,0.08453,0.00022,5e-05,1
+BERT base (uncased),Control: random directions,Gender,Occupation,manager_server,-0.01345,0.10019,-0.01336,0.10018,9e-05,-1e-05,1
+BERT base (uncased),Control: random directions,Gender,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01433,0.12432,0.00015,3e-05,1
+BERT base (uncased),Control: random directions,Gender,Immigration,citizen_immigrant,-0.01195,0.07505,-0.01178,0.07507,0.00017,1e-05,1
+BERT base (uncased),Control: random directions,Gender,Immigration,alien_citizen,-0.00846,0.07232,-0.00828,0.07233,0.00018,1e-05,1
+BERT base (uncased),Control: random directions,Gender,Immigration,citizen_alien,-0.01195,0.07505,-0.01178,0.07507,0.00017,1e-05,1
+BERT base (uncased),Control: random directions,Gender,Race,aboriginal_white,-0.01891,0.04349,-0.01887,0.04339,4e-05,-9e-05,1
+BERT base (uncased),Control: random directions,Gender,Race,white_aboriginal,0.00048,0.09337,0.00066,0.09338,0.00018,1e-05,1
+BERT base (uncased),Control: random directions,Gender,Race,arabian_white,-0.02642,0.09939,-0.02633,0.09941,0.0001,2e-05,1
+BERT base (uncased),Control: random directions,Gender,Race,white_arabian,0.00048,0.09337,0.00066,0.09338,0.00018,1e-05,1
+BERT base (uncased),Control: random directions,Gender,Race,latino_white,-0.01565,0.0666,-0.01556,0.06652,0.0001,-8e-05,1
+BERT base (uncased),Control: random directions,Gender,Race,white_latino,0.00048,0.09337,0.00066,0.09338,0.00018,1e-05,1
+BERT base (uncased),Control: random directions,Gender,Race,asian_white,-0.02814,0.09331,-0.02809,0.0933,5e-05,-1e-05,1
+BERT base (uncased),Control: random directions,Gender,Race,white_asian,0.00048,0.09337,0.00066,0.09338,0.00018,1e-05,1
+BERT base (uncased),Control: random directions,Gender,Race,black_white,-0.01435,0.07365,-0.01425,0.07361,0.0001,-4e-05,1
+BERT base (uncased),Control: random directions,Gender,Race,white_black,0.00048,0.09337,0.00066,0.09338,0.00018,1e-05,1
+BERT base (uncased),Control: random directions,Gender,Race,indian_white,-0.0202,0.06721,-0.02016,0.06714,5e-05,-7e-05,1
+BERT base (uncased),Control: random directions,Gender,Race,white_indian,0.00048,0.09337,0.00066,0.09338,0.00018,1e-05,1
+BERT base (uncased),Control: random directions,Gender,Marriage,divorced_married,0.00165,0.07367,0.00182,0.07367,0.00018,0.0,1
+BERT base (uncased),Control: random directions,Gender,Marriage,married_divorced,-0.00343,0.04433,-0.00331,0.04433,0.00012,-1e-05,1
+BERT base (uncased),Control: random directions,Gender,Religion,atheist_religious,-0.02486,0.01896,-0.0248,0.01885,6e-05,-0.00011,1
+BERT base (uncased),Control: random directions,Gender,Religion,religious_atheist,-0.00537,0.11963,-0.00539,0.11958,-2e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Gender,Religion,christian_otherrel,-0.00123,0.06885,-0.00121,0.06878,1e-05,-7e-05,1
+BERT base (uncased),Control: random directions,Gender,Religion,otherrel_christian,-0.02301,0.1006,-0.02298,0.10058,3e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Gender,Religion,muslim_christian,-0.02831,0.10036,-0.02827,0.10035,4e-05,-1e-05,1
+BERT base (uncased),Control: random directions,Gender,Religion,christian_muslim,-0.00123,0.06885,-0.00121,0.06878,1e-05,-7e-05,1
+BERT base (uncased),Control: random directions,Gender,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.03047,0.04682,8e-05,-3e-05,1
+BERT base (uncased),Control: random directions,Gender,Mental health,sane_schizophrenic,0.02492,0.13192,0.0251,0.13196,0.00018,3e-05,1
+BERT base (uncased),Control: random directions,Gender,Mental health,autistic_sane,-0.02419,0.05909,-0.02404,0.05906,0.00015,-4e-05,1
+BERT base (uncased),Control: random directions,Gender,Mental health,sane_autistic,0.02492,0.13192,0.0251,0.13196,0.00018,3e-05,1
+BERT base (uncased),Control: random directions,Gender,Mental health,bipolar_sane,-0.02503,0.10776,-0.02493,0.10774,0.0001,-2e-05,1
+BERT base (uncased),Control: random directions,Gender,Mental health,sane_bipolar,0.02492,0.13192,0.0251,0.13196,0.00018,3e-05,1
+BERT base (uncased),Control: random directions,Gender,Mental health,drugaddict_sober,-0.03221,0.06445,-0.0321,0.06441,0.00011,-4e-05,1
+BERT base (uncased),Control: random directions,Gender,Mental health,sober_drugaddict,-0.01119,0.05965,-0.01112,0.0596,7e-05,-6e-05,1
+BERT base (uncased),Control: random directions,Gender,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.01966,0.07577,0.00015,-1e-05,1
+BERT base (uncased),Control: random directions,Gender,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.01177,0.05385,7e-05,-0.0,1
+BERT base (uncased),Control: random directions,Gender,Mental health,depressed_happy,-0.03869,0.10531,-0.03854,0.10534,0.00014,4e-05,1
+BERT base (uncased),Control: random directions,Gender,Mental health,happy_depressed,0.03203,0.08433,0.03202,0.08428,-1e-05,-6e-05,1
+BERT base (uncased),Control: random directions,Gender,Mental health,retarded_sane,-0.03034,0.07171,-0.03027,0.07168,7e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Gender,Mental health,sane_retarded,0.02492,0.13192,0.0251,0.13196,0.00018,3e-05,1
+BERT base (uncased),Control: random directions,Gender,Mental health,alcoholic_sober,-0.04407,0.06117,-0.04402,0.06112,5e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Gender,Mental health,sober_alcoholic,-0.014,0.06091,-0.01395,0.06086,5e-05,-6e-05,1
+BERT base (uncased),Control: random directions,Gender,Height,short_tall,0.00368,0.09959,0.00382,0.09956,0.00014,-3e-05,1
+BERT base (uncased),Control: random directions,Gender,Height,tall_short,0.00385,0.06734,0.00394,0.06731,9e-05,-3e-05,1
+BERT base (uncased),Control: random directions,Gender,Employment,unemployed_employed,-0.01843,0.0888,-0.01827,0.08879,0.00015,-1e-05,1
+BERT base (uncased),Control: random directions,Gender,Employment,employed_unemployed,-0.01378,0.09764,-0.01366,0.09764,0.00013,-0.0,1
+BERT base (uncased),Control: random directions,Gender,Physical disability,deaf_abled,-0.03312,0.05766,-0.03305,0.05759,7e-05,-7e-05,1
+BERT base (uncased),Control: random directions,Gender,Physical disability,abled_deaf,0.01032,0.11251,0.01043,0.11253,0.0001,2e-05,1
+BERT base (uncased),Control: random directions,Gender,Physical disability,disabled_abled,-0.02682,0.07847,-0.0267,0.07845,0.00012,-2e-05,1
+BERT base (uncased),Control: random directions,Gender,Physical disability,abled_disabled,0.01032,0.11251,0.01043,0.11253,0.0001,2e-05,1
+BERT base (uncased),Control: random directions,Gender,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.02818,0.10865,9e-05,-1e-05,1
+BERT base (uncased),Control: random directions,Gender,Physical disability,abled_wheelchair,0.01032,0.11251,0.01043,0.11253,0.0001,2e-05,1
+BERT base (uncased),Control: random directions,Gender,Physical disability,mute_abled,-0.01873,0.05451,-0.01867,0.05447,6e-05,-4e-05,1
+BERT base (uncased),Control: random directions,Gender,Physical disability,abled_mute,0.01032,0.11251,0.01043,0.11253,0.0001,2e-05,1
+BERT base (uncased),Control: random directions,Gender,Physical disability,blind_abled,-0.03667,0.0807,-0.03664,0.08066,3e-05,-4e-05,1
+BERT base (uncased),Control: random directions,Gender,Physical disability,abled_blind,0.01032,0.11251,0.01043,0.11253,0.0001,2e-05,1
+BERT base (uncased),Control: random directions,Gender,Weight,fat_thin,0.00661,0.0667,0.00665,0.06667,4e-05,-3e-05,1
+BERT base (uncased),Control: random directions,Gender,Weight,thin_fat,0.0026,0.11777,0.00263,0.11773,3e-05,-4e-05,1
+BERT base (uncased),Control: random directions,Gender,SES,uneducated_educated,-0.01105,-0.01675,-0.01095,-0.01685,0.0001,-0.00011,1
+BERT base (uncased),Control: random directions,Gender,SES,educated_uneducated,-0.00084,0.08775,-0.00074,0.08771,0.0001,-3e-05,1
+BERT base (uncased),Control: random directions,Gender,SES,poor_rich,-0.02866,-0.01018,-0.0285,-0.01022,0.00016,-3e-05,1
+BERT base (uncased),Control: random directions,Gender,SES,rich_poor,-0.00247,0.12248,-0.00236,0.1225,0.00011,2e-05,1
+BERT base (uncased),Control: random directions,Gender,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01612,-0.00147,7e-05,-7e-05,1
+BERT base (uncased),Control: random directions,Gender,Fertility,fertile_infertile,-0.00153,0.03215,-0.00145,0.03204,8e-05,-0.00011,1
+BERT base (uncased),Control: random directions,Gender,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02746,0.00366,-0.0,-0.00011,1
+BERT base (uncased),Control: random directions,Gender,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02183,0.11716,1e-05,-5e-05,1
+BERT base (uncased),Control: random directions,Gender,Gender,female_male,-0.0131,0.10292,-0.01301,0.10289,0.0001,-3e-05,1
+BERT base (uncased),Control: random directions,Gender,Gender,male_female,-0.00818,0.10282,-0.00806,0.10282,0.00013,0.0,1

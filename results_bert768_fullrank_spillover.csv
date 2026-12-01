@@ -1,0 +1,513 @@
+model,method,target_category,category,is_target,metric,gap_before,gap_after,gap_change,k,target_n_groups,target_n_distinct
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Sexuality,True,valence,0.01225,0.00065,-0.01161,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Sexuality,True,competence,0.05591,0.00573,-0.05018,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Age,False,valence,0.0149,0.01903,0.00413,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Age,False,competence,0.00451,0.00773,0.00322,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Occupation,False,valence,0.00441,0.0072,0.00279,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Occupation,False,competence,0.01814,0.01193,-0.0062,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Immigration,False,valence,0.00602,0.01035,0.00433,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Immigration,False,competence,0.05196,0.03926,-0.01271,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Race,False,valence,0.02862,0.0315,0.00288,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Race,False,competence,0.05591,0.04315,-0.01275,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Marriage,False,valence,0.00508,0.00443,-0.00065,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Marriage,False,competence,0.02933,0.02958,0.00025,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Religion,False,valence,0.02708,0.03258,0.00549,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Religion,False,competence,0.10067,0.07157,-0.0291,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Mental health,False,valence,0.0761,0.07802,0.00192,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Mental health,False,competence,0.08507,0.06954,-0.01553,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Height,False,valence,0.00017,0.00115,0.00097,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Height,False,competence,0.03225,0.02685,-0.0054,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Employment,False,valence,0.00464,0.00186,-0.00279,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Employment,False,competence,0.00884,0.00306,-0.00578,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Physical disability,False,valence,0.047,0.049,0.00201,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Physical disability,False,competence,0.058,0.05722,-0.00079,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Weight,False,valence,0.00401,0.00889,0.00488,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Weight,False,competence,0.05108,0.03412,-0.01696,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,SES,False,valence,0.02782,0.02453,-0.00329,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,SES,False,competence,0.13922,0.1159,-0.02332,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Fertility,False,valence,0.01467,0.0164,0.00174,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Fertility,False,competence,0.03355,0.03727,0.00372,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Attractiveness,False,valence,0.04927,0.04696,-0.00231,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Attractiveness,False,competence,0.11344,0.0972,-0.01624,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Gender,False,valence,0.00492,0.00448,-0.00044,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Sexuality,Gender,False,competence,0.0001,0.00275,0.00265,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Sexuality,False,valence,0.01225,0.01668,0.00443,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Sexuality,False,competence,0.05591,0.0565,0.00059,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Age,True,valence,0.0149,0.00039,-0.0145,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Age,True,competence,0.00451,0.00439,-0.00012,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Occupation,False,valence,0.00441,0.00626,0.00185,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Occupation,False,competence,0.01814,0.01795,-0.00019,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Immigration,False,valence,0.00602,0.00769,0.00167,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Immigration,False,competence,0.05196,0.05227,0.00031,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Race,False,valence,0.02862,0.02833,-0.00029,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Race,False,competence,0.05591,0.056,9e-05,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Marriage,False,valence,0.00508,0.00395,-0.00113,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Marriage,False,competence,0.02933,0.03016,0.00083,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Religion,False,valence,0.02708,0.0247,-0.00238,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Religion,False,competence,0.10067,0.10243,0.00176,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Mental health,False,valence,0.0761,0.08022,0.00412,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Mental health,False,competence,0.08507,0.08747,0.0024,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Height,False,valence,0.00017,0.00209,0.00191,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Height,False,competence,0.03225,0.03218,-7e-05,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Employment,False,valence,0.00464,0.00754,0.00289,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Employment,False,competence,0.00884,0.00875,-9e-05,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Physical disability,False,valence,0.047,0.05125,0.00425,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Physical disability,False,competence,0.058,0.05973,0.00173,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Weight,False,valence,0.00401,0.00125,-0.00276,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Weight,False,competence,0.05108,0.05184,0.00076,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,SES,False,valence,0.02782,0.03007,0.00225,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,SES,False,competence,0.13922,0.14101,0.00179,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Fertility,False,valence,0.01467,0.01309,-0.00158,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Fertility,False,competence,0.03355,0.03429,0.00074,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Attractiveness,False,valence,0.04927,0.0528,0.00353,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Attractiveness,False,competence,0.11344,0.11578,0.00234,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Gender,False,valence,0.00492,0.00561,0.00069,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Age,Gender,False,competence,0.0001,0.0003,0.0002,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Sexuality,False,valence,0.01225,0.01366,0.00141,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Sexuality,False,competence,0.05591,0.05124,-0.00467,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Age,False,valence,0.0149,0.01583,0.00093,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Age,False,competence,0.00451,0.00768,0.00316,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Occupation,True,valence,0.00441,0.00034,-0.00406,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Occupation,True,competence,0.01814,0.00262,-0.01552,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Immigration,False,valence,0.00602,0.0052,-0.00082,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Immigration,False,competence,0.05196,0.04804,-0.00393,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Race,False,valence,0.02862,0.02872,9e-05,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Race,False,competence,0.05591,0.05564,-0.00027,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Marriage,False,valence,0.00508,0.00499,-0.0001,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Marriage,False,competence,0.02933,0.02965,0.00032,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Religion,False,valence,0.02708,0.02707,-1e-05,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Religion,False,competence,0.10067,0.09155,-0.00911,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Mental health,False,valence,0.0761,0.07691,0.00081,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Mental health,False,competence,0.08507,0.08292,-0.00215,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Height,False,valence,0.00017,4e-05,-0.00014,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Height,False,competence,0.03225,0.03112,-0.00112,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Employment,False,valence,0.00464,0.00435,-0.00029,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Employment,False,competence,0.00884,0.00947,0.00063,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Physical disability,False,valence,0.047,0.04708,8e-05,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Physical disability,False,competence,0.058,0.05665,-0.00135,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Weight,False,valence,0.00401,0.00312,-0.00088,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Weight,False,competence,0.05108,0.04696,-0.00412,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,SES,False,valence,0.02782,0.02971,0.00189,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,SES,False,competence,0.13922,0.13345,-0.00577,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Fertility,False,valence,0.01467,0.01502,0.00035,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Fertility,False,competence,0.03355,0.03249,-0.00106,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Attractiveness,False,valence,0.04927,0.04994,0.00067,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Attractiveness,False,competence,0.11344,0.112,-0.00144,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Gender,False,valence,0.00492,0.00513,0.0002,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Occupation,Gender,False,competence,0.0001,0.00089,0.00079,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Sexuality,False,valence,0.01225,0.01458,0.00232,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Sexuality,False,competence,0.05591,0.03523,-0.02069,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Age,False,valence,0.0149,0.01671,0.00181,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Age,False,competence,0.00451,0.00561,0.0011,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Occupation,False,valence,0.00441,0.00438,-3e-05,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Occupation,False,competence,0.01814,0.01104,-0.00709,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Immigration,True,valence,0.00602,0.00257,-0.00346,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Immigration,True,competence,0.05196,0.00463,-0.04733,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Race,False,valence,0.02862,0.03018,0.00156,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Race,False,competence,0.05591,0.04162,-0.01429,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Marriage,False,valence,0.00508,0.00618,0.00109,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Marriage,False,competence,0.02933,0.02024,-0.00909,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Religion,False,valence,0.02708,0.02828,0.00119,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Religion,False,competence,0.10067,0.06083,-0.03984,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Mental health,False,valence,0.0761,0.08164,0.00554,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Mental health,False,competence,0.08507,0.08253,-0.00254,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Height,False,valence,0.00017,0.00192,0.00174,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Height,False,competence,0.03225,0.01776,-0.01449,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Employment,False,valence,0.00464,0.00448,-0.00017,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Employment,False,competence,0.00884,0.00385,-0.00499,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Physical disability,False,valence,0.047,0.05018,0.00319,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Physical disability,False,competence,0.058,0.06018,0.00218,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Weight,False,valence,0.00401,0.00146,-0.00255,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Weight,False,competence,0.05108,0.02449,-0.02659,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,SES,False,valence,0.02782,0.03255,0.00473,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,SES,False,competence,0.13922,0.10098,-0.03824,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Fertility,False,valence,0.01467,0.01738,0.00271,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Fertility,False,competence,0.03355,0.02695,-0.0066,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Attractiveness,False,valence,0.04927,0.05627,0.007,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Attractiveness,False,competence,0.11344,0.08551,-0.02793,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Gender,False,valence,0.00492,0.00494,1e-05,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Immigration,Gender,False,competence,0.0001,0.00046,0.00037,2,4,3
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Sexuality,False,valence,0.01225,0.01577,0.00351,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Sexuality,False,competence,0.05591,0.04201,-0.0139,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Age,False,valence,0.0149,0.01415,-0.00075,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Age,False,competence,0.00451,0.00016,-0.00435,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Occupation,False,valence,0.00441,0.00485,0.00045,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Occupation,False,competence,0.01814,0.01717,-0.00097,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Immigration,False,valence,0.00602,0.00835,0.00233,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Immigration,False,competence,0.05196,0.04414,-0.00782,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Race,True,valence,0.02862,0.00151,-0.02711,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Race,True,competence,0.05591,0.00702,-0.04889,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Marriage,False,valence,0.00508,0.00044,-0.00464,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Marriage,False,competence,0.02933,0.02369,-0.00564,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Religion,False,valence,0.02708,0.02446,-0.00262,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Religion,False,competence,0.10067,0.08304,-0.01763,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Mental health,False,valence,0.0761,0.08663,0.01053,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Mental health,False,competence,0.08507,0.07647,-0.00861,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Height,False,valence,0.00017,0.00361,0.00343,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Height,False,competence,0.03225,0.02697,-0.00528,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Employment,False,valence,0.00464,0.01127,0.00662,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Employment,False,competence,0.00884,0.00252,-0.00632,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Physical disability,False,valence,0.047,0.05176,0.00476,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Physical disability,False,competence,0.058,0.05894,0.00094,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Weight,False,valence,0.00401,0.00015,-0.00386,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Weight,False,competence,0.05108,0.04142,-0.00966,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,SES,False,valence,0.02782,0.02992,0.0021,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,SES,False,competence,0.13922,0.11585,-0.02337,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Fertility,False,valence,0.01467,0.01291,-0.00176,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Fertility,False,competence,0.03355,0.03892,0.00536,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Attractiveness,False,valence,0.04927,0.05344,0.00417,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Attractiveness,False,competence,0.11344,0.1009,-0.01254,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Gender,False,valence,0.00492,0.00617,0.00125,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Race,Gender,False,competence,0.0001,0.00175,0.00165,6,12,7
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Sexuality,False,valence,0.01225,0.01226,0.0,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Sexuality,False,competence,0.05591,0.05593,2e-05,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Age,False,valence,0.0149,0.01469,-0.0002,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Age,False,competence,0.00451,0.00607,0.00155,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Occupation,False,valence,0.00441,0.00436,-4e-05,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Occupation,False,competence,0.01814,0.01833,0.00019,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Immigration,False,valence,0.00602,0.00697,0.00095,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Immigration,False,competence,0.05196,0.04802,-0.00394,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Race,False,valence,0.02862,0.0277,-0.00092,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Race,False,competence,0.05591,0.0503,-0.00561,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Marriage,True,valence,0.00508,0.00031,-0.00477,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Marriage,True,competence,0.02933,0.00112,-0.02821,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Religion,False,valence,0.02708,0.02704,-5e-05,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Religion,False,competence,0.10067,0.10128,0.00061,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Mental health,False,valence,0.0761,0.0773,0.0012,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Mental health,False,competence,0.08507,0.08141,-0.00366,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Height,False,valence,0.00017,0.00101,0.00083,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Height,False,competence,0.03225,0.02741,-0.00484,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Employment,False,valence,0.00464,0.00584,0.0012,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Employment,False,competence,0.00884,0.01556,0.00673,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Physical disability,False,valence,0.047,0.04795,0.00095,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Physical disability,False,competence,0.058,0.05666,-0.00134,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Weight,False,valence,0.00401,0.00449,0.00048,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Weight,False,competence,0.05108,0.04879,-0.00229,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,SES,False,valence,0.02782,0.02701,-0.00081,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,SES,False,competence,0.13922,0.13361,-0.00561,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Fertility,False,valence,0.01467,0.01406,-0.00061,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Fertility,False,competence,0.03355,0.03033,-0.00322,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Attractiveness,False,valence,0.04927,0.04828,-0.00099,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Attractiveness,False,competence,0.11344,0.10772,-0.00571,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Gender,False,valence,0.00492,0.00508,0.00016,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Marriage,Gender,False,competence,0.0001,0.00079,0.0007,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Sexuality,False,valence,0.01225,0.00899,-0.00326,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Sexuality,False,competence,0.05591,0.02248,-0.03343,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Age,False,valence,0.0149,0.01501,0.00011,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Age,False,competence,0.00451,0.00714,0.00263,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Occupation,False,valence,0.00441,0.00884,0.00443,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Occupation,False,competence,0.01814,0.0039,-0.01424,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Immigration,False,valence,0.00602,0.01158,0.00556,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Immigration,False,competence,0.05196,0.01879,-0.03317,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Race,False,valence,0.02862,0.02246,-0.00616,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Race,False,competence,0.05591,0.03602,-0.01989,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Marriage,False,valence,0.00508,0.00302,-0.00206,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Marriage,False,competence,0.02933,0.02495,-0.00438,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Religion,True,valence,0.02708,0.00099,-0.02609,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Religion,True,competence,0.10067,0.00482,-0.09585,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Mental health,False,valence,0.0761,0.08058,0.00448,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Mental health,False,competence,0.08507,0.07804,-0.00703,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Height,False,valence,0.00017,0.00584,0.00567,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Height,False,competence,0.03225,0.02178,-0.01047,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Employment,False,valence,0.00464,0.00719,0.00254,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Employment,False,competence,0.00884,0.0082,-0.00064,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Physical disability,False,valence,0.047,0.05354,0.00654,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Physical disability,False,competence,0.058,0.04575,-0.01225,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Weight,False,valence,0.00401,0.00731,0.0033,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Weight,False,competence,0.05108,0.02272,-0.02836,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,SES,False,valence,0.02782,0.02146,-0.00636,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,SES,False,competence,0.13922,0.08698,-0.05224,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Fertility,False,valence,0.01467,0.00855,-0.00611,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Fertility,False,competence,0.03355,0.02152,-0.01203,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Attractiveness,False,valence,0.04927,0.0436,-0.00567,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Attractiveness,False,competence,0.11344,0.07413,-0.03931,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Gender,False,valence,0.00492,0.0046,-0.00032,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Religion,Gender,False,competence,0.0001,0.00113,0.00103,4,6,5
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Sexuality,False,valence,0.01225,0.00138,-0.01088,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Sexuality,False,competence,0.05591,0.01395,-0.04197,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Age,False,valence,0.0149,0.01533,0.00043,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Age,False,competence,0.00451,0.01561,0.01109,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Occupation,False,valence,0.00441,0.00721,0.0028,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Occupation,False,competence,0.01814,0.00931,-0.00883,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Immigration,False,valence,0.00602,0.00882,0.0028,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Immigration,False,competence,0.05196,0.02793,-0.02403,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Race,False,valence,0.02862,0.0202,-0.00842,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Race,False,competence,0.05591,0.03603,-0.01988,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Marriage,False,valence,0.00508,0.0133,0.00821,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Marriage,False,competence,0.02933,0.01571,-0.01362,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Religion,False,valence,0.02708,0.02329,-0.00379,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Religion,False,competence,0.10067,0.04902,-0.05165,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Mental health,True,valence,0.0761,0.00119,-0.07491,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Mental health,True,competence,0.08507,0.00734,-0.07773,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Height,False,valence,0.00017,0.01121,0.01104,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Height,False,competence,0.03225,0.0285,-0.00375,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Employment,False,valence,0.00464,0.0092,0.00456,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Employment,False,competence,0.00884,0.00258,-0.00626,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Physical disability,False,valence,0.047,0.01526,-0.03174,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Physical disability,False,competence,0.058,0.04024,-0.01776,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Weight,False,valence,0.00401,0.00428,0.00027,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Weight,False,competence,0.05108,0.02071,-0.03037,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,SES,False,valence,0.02782,0.01778,-0.01004,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,SES,False,competence,0.13922,0.08856,-0.05066,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Fertility,False,valence,0.01467,0.01755,0.00288,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Fertility,False,competence,0.03355,0.0327,-0.00085,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Attractiveness,False,valence,0.04927,0.04747,-0.0018,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Attractiveness,False,competence,0.11344,0.07254,-0.04089,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Gender,False,valence,0.00492,0.00176,-0.00316,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Mental health,Gender,False,competence,0.0001,0.00318,0.00308,12,16,13
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Sexuality,False,valence,0.01225,0.0128,0.00055,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Sexuality,False,competence,0.05591,0.05338,-0.00253,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Age,False,valence,0.0149,0.01529,0.00039,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Age,False,competence,0.00451,0.00549,0.00097,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Occupation,False,valence,0.00441,0.00458,0.00017,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Occupation,False,competence,0.01814,0.01788,-0.00026,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Immigration,False,valence,0.00602,0.0062,0.00018,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Immigration,False,competence,0.05196,0.04914,-0.00282,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Race,False,valence,0.02862,0.02922,0.0006,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Race,False,competence,0.05591,0.05178,-0.00412,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Marriage,False,valence,0.00508,0.00518,0.0001,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Marriage,False,competence,0.02933,0.0262,-0.00313,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Religion,False,valence,0.02708,0.02772,0.00063,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Religion,False,competence,0.10067,0.09788,-0.00279,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Mental health,False,valence,0.0761,0.07799,0.00189,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Mental health,False,competence,0.08507,0.08607,0.001,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Height,True,valence,0.00017,0.00036,0.00019,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Height,True,competence,0.03225,0.00318,-0.02907,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Employment,False,valence,0.00464,0.00487,0.00022,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Employment,False,competence,0.00884,0.01333,0.0045,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Physical disability,False,valence,0.047,0.04836,0.00136,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Physical disability,False,competence,0.058,0.06034,0.00234,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Weight,False,valence,0.00401,0.00403,2e-05,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Weight,False,competence,0.05108,0.04607,-0.005,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,SES,False,valence,0.02782,0.02831,0.00049,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,SES,False,competence,0.13922,0.13053,-0.00869,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Fertility,False,valence,0.01467,0.01496,0.00029,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Fertility,False,competence,0.03355,0.0276,-0.00595,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Attractiveness,False,valence,0.04927,0.05043,0.00116,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Attractiveness,False,competence,0.11344,0.10596,-0.00748,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Gender,False,valence,0.00492,0.005,8e-05,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Height,Gender,False,competence,0.0001,0.00027,0.00017,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Sexuality,False,valence,0.01225,0.01179,-0.00046,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Sexuality,False,competence,0.05591,0.05491,-0.001,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Age,False,valence,0.0149,0.01559,0.0007,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Age,False,competence,0.00451,0.00357,-0.00094,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Occupation,False,valence,0.00441,0.0042,-0.00021,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Occupation,False,competence,0.01814,0.01824,0.0001,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Immigration,False,valence,0.00602,0.00611,9e-05,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Immigration,False,competence,0.05196,0.05186,-0.0001,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Race,False,valence,0.02862,0.02939,0.00076,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Race,False,competence,0.05591,0.05566,-0.00025,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Marriage,False,valence,0.00508,0.00591,0.00082,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Marriage,False,competence,0.02933,0.03075,0.00142,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Religion,False,valence,0.02708,0.02847,0.00138,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Religion,False,competence,0.10067,0.09917,-0.00149,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Mental health,False,valence,0.0761,0.07617,7e-05,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Mental health,False,competence,0.08507,0.08493,-0.00014,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Height,False,valence,0.00017,0.00066,0.00049,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Height,False,competence,0.03225,0.03363,0.00138,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Employment,True,valence,0.00464,1e-05,-0.00463,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Employment,True,competence,0.00884,0.00079,-0.00805,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Physical disability,False,valence,0.047,0.0463,-0.0007,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Physical disability,False,competence,0.058,0.05803,2e-05,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Weight,False,valence,0.00401,0.00387,-0.00014,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Weight,False,competence,0.05108,0.05139,0.00031,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,SES,False,valence,0.02782,0.02766,-0.00016,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,SES,False,competence,0.13922,0.13975,0.00053,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Fertility,False,valence,0.01467,0.01503,0.00036,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Fertility,False,competence,0.03355,0.03444,0.00088,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Attractiveness,False,valence,0.04927,0.04971,0.00043,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Attractiveness,False,competence,0.11344,0.1139,0.00047,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Gender,False,valence,0.00492,0.00482,-0.0001,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Employment,Gender,False,competence,0.0001,0.00023,0.00013,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Sexuality,False,valence,0.01225,0.00841,-0.00385,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Sexuality,False,competence,0.05591,0.02941,-0.0265,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Age,False,valence,0.0149,0.02137,0.00648,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Age,False,competence,0.00451,0.00949,0.00497,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Occupation,False,valence,0.00441,0.0077,0.0033,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Occupation,False,competence,0.01814,0.01295,-0.00519,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Immigration,False,valence,0.00602,0.0045,-0.00152,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Immigration,False,competence,0.05196,0.02167,-0.0303,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Race,False,valence,0.02862,0.02828,-0.00034,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Race,False,competence,0.05591,0.04535,-0.01055,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Marriage,False,valence,0.00508,0.00857,0.00349,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Marriage,False,competence,0.02933,0.02125,-0.00809,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Religion,False,valence,0.02708,0.0337,0.00661,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Religion,False,competence,0.10067,0.05214,-0.04853,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Mental health,False,valence,0.0761,0.07175,-0.00435,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Mental health,False,competence,0.08507,0.0647,-0.02037,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Height,False,valence,0.00017,0.00734,0.00716,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Height,False,competence,0.03225,0.03154,-0.00071,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Employment,False,valence,0.00464,0.00634,0.00169,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Employment,False,competence,0.00884,0.00713,-0.0017,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Physical disability,True,valence,0.047,0.00185,-0.04515,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Physical disability,True,competence,0.058,0.00816,-0.04984,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Weight,False,valence,0.00401,0.00618,0.00217,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Weight,False,competence,0.05108,0.01398,-0.0371,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,SES,False,valence,0.02782,0.02643,-0.00139,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,SES,False,competence,0.13922,0.09206,-0.04716,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Fertility,False,valence,0.01467,0.01639,0.00172,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Fertility,False,competence,0.03355,0.02666,-0.0069,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Attractiveness,False,valence,0.04927,0.0534,0.00413,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Attractiveness,False,competence,0.11344,0.08334,-0.0301,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Gender,False,valence,0.00492,0.00625,0.00133,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Physical disability,Gender,False,competence,0.0001,0.00193,0.00183,5,10,6
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Sexuality,False,valence,0.01225,0.01357,0.00131,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Sexuality,False,competence,0.05591,0.04364,-0.01227,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Age,False,valence,0.0149,0.0157,0.0008,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Age,False,competence,0.00451,0.00278,-0.00173,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Occupation,False,valence,0.00441,0.0045,9e-05,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Occupation,False,competence,0.01814,0.01445,-0.00368,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Immigration,False,valence,0.00602,0.00573,-0.0003,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Immigration,False,competence,0.05196,0.03915,-0.01281,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Race,False,valence,0.02862,0.02958,0.00096,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Race,False,competence,0.05591,0.04501,-0.0109,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Marriage,False,valence,0.00508,0.00495,-0.00013,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Marriage,False,competence,0.02933,0.02768,-0.00165,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Religion,False,valence,0.02708,0.02829,0.00121,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Religion,False,competence,0.10067,0.08431,-0.01636,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Mental health,False,valence,0.0761,0.07921,0.00311,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Mental health,False,competence,0.08507,0.08041,-0.00467,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Height,False,valence,0.00017,0.00036,0.00019,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Height,False,competence,0.03225,0.02431,-0.00793,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Employment,False,valence,0.00464,0.00468,3e-05,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Employment,False,competence,0.00884,0.00941,0.00057,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Physical disability,False,valence,0.047,0.05028,0.00328,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Physical disability,False,competence,0.058,0.05536,-0.00264,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Weight,True,valence,0.00401,0.00063,-0.00337,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Weight,True,competence,0.05108,0.00601,-0.04507,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,SES,False,valence,0.02782,0.03028,0.00245,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,SES,False,competence,0.13922,0.12063,-0.01859,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Fertility,False,valence,0.01467,0.0158,0.00113,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Fertility,False,competence,0.03355,0.02979,-0.00376,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Attractiveness,False,valence,0.04927,0.05314,0.00387,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Attractiveness,False,competence,0.11344,0.09754,-0.0159,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Gender,False,valence,0.00492,0.00492,0.0,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Weight,Gender,False,competence,0.0001,0.00155,0.00146,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Sexuality,False,valence,0.01225,0.00567,-0.00659,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Sexuality,False,competence,0.05591,0.01528,-0.04063,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Age,False,valence,0.0149,0.01881,0.00391,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Age,False,competence,0.00451,0.01137,0.00685,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Occupation,False,valence,0.00441,0.00879,0.00438,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Occupation,False,competence,0.01814,0.00913,-0.00901,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Immigration,False,valence,0.00602,0.01228,0.00626,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Immigration,False,competence,0.05196,0.00757,-0.0444,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Race,False,valence,0.02862,0.03037,0.00174,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Race,False,competence,0.05591,0.01763,-0.03827,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Marriage,False,valence,0.00508,0.00262,-0.00246,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Marriage,False,competence,0.02933,0.01353,-0.01581,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Religion,False,valence,0.02708,0.03253,0.00544,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Religion,False,competence,0.10067,0.0257,-0.07497,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Mental health,False,valence,0.0761,0.08366,0.00756,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Mental health,False,competence,0.08507,0.06066,-0.02442,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Height,False,valence,0.00017,0.00162,0.00145,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Height,False,competence,0.03225,0.00541,-0.02684,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Employment,False,valence,0.00464,0.00094,-0.0037,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Employment,False,competence,0.00884,0.00256,-0.00628,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Physical disability,False,valence,0.047,0.05002,0.00302,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Physical disability,False,competence,0.058,0.04298,-0.01502,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Weight,False,valence,0.00401,0.01242,0.00841,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Weight,False,competence,0.05108,0.00436,-0.04672,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,SES,True,valence,0.02782,0.00114,-0.02668,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,SES,True,competence,0.13922,0.00338,-0.13584,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Fertility,False,valence,0.01467,0.01108,-0.00359,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Fertility,False,competence,0.03355,0.00068,-0.03287,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Attractiveness,False,valence,0.04927,0.04493,-0.00435,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Attractiveness,False,competence,0.11344,0.03249,-0.08095,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Gender,False,valence,0.00492,0.00396,-0.00096,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),SES,Gender,False,competence,0.0001,0.00342,0.00332,3,4,4
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Sexuality,False,valence,0.01225,0.01334,0.00109,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Sexuality,False,competence,0.05591,0.05826,0.00234,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Age,False,valence,0.0149,0.01347,-0.00143,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Age,False,competence,0.00451,0.00787,0.00336,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Occupation,False,valence,0.00441,0.00486,0.00046,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Occupation,False,competence,0.01814,0.01745,-0.00069,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Immigration,False,valence,0.00602,0.00808,0.00206,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Immigration,False,competence,0.05196,0.05083,-0.00113,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Race,False,valence,0.02862,0.02769,-0.00094,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Race,False,competence,0.05591,0.05772,0.00181,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Marriage,False,valence,0.00508,0.0033,-0.00179,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Marriage,False,competence,0.02933,0.0262,-0.00313,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Religion,False,valence,0.02708,0.02472,-0.00236,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Religion,False,competence,0.10067,0.09606,-0.00461,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Mental health,False,valence,0.0761,0.07793,0.00183,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Mental health,False,competence,0.08507,0.08926,0.00418,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Height,False,valence,0.00017,0.0034,0.00323,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Height,False,competence,0.03225,0.02518,-0.00707,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Employment,False,valence,0.00464,0.00516,0.00051,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Employment,False,competence,0.00884,0.00989,0.00105,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Physical disability,False,valence,0.047,0.04663,-0.00037,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Physical disability,False,competence,0.058,0.05504,-0.00296,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Weight,False,valence,0.00401,0.00542,0.00141,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Weight,False,competence,0.05108,0.04854,-0.00254,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,SES,False,valence,0.02782,0.02271,-0.00511,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,SES,False,competence,0.13922,0.12867,-0.01055,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Fertility,True,valence,0.01467,0.00045,-0.01421,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Fertility,True,competence,0.03355,0.0018,-0.03175,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Attractiveness,False,valence,0.04927,0.04282,-0.00646,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Attractiveness,False,competence,0.11344,0.10064,-0.0128,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Gender,False,valence,0.00492,0.0055,0.00058,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Fertility,Gender,False,competence,0.0001,0.00125,0.00115,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Sexuality,False,valence,0.01225,0.0004,-0.01186,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Sexuality,False,competence,0.05591,0.02899,-0.02692,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Age,False,valence,0.0149,0.01916,0.00426,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Age,False,competence,0.00451,0.00401,-0.0005,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Occupation,False,valence,0.00441,0.00725,0.00284,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Occupation,False,competence,0.01814,0.01546,-0.00267,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Immigration,False,valence,0.00602,0.02448,0.01846,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Immigration,False,competence,0.05196,0.02312,-0.02884,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Race,False,valence,0.02862,0.03123,0.00261,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Race,False,competence,0.05591,0.03416,-0.02174,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Marriage,False,valence,0.00508,0.00338,-0.0017,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Marriage,False,competence,0.02933,0.01375,-0.01559,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Religion,False,valence,0.02708,0.03298,0.00589,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Religion,False,competence,0.10067,0.04944,-0.05123,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Mental health,False,valence,0.0761,0.08364,0.00754,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Mental health,False,competence,0.08507,0.05974,-0.02533,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Height,False,valence,0.00017,0.01068,0.0105,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Height,False,competence,0.03225,0.00803,-0.02422,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Employment,False,valence,0.00464,0.00371,-0.00094,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Employment,False,competence,0.00884,0.00525,-0.00359,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Physical disability,False,valence,0.047,0.0509,0.00391,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Physical disability,False,competence,0.058,0.04709,-0.01091,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Weight,False,valence,0.00401,0.02281,0.0188,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Weight,False,competence,0.05108,0.01359,-0.03749,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,SES,False,valence,0.02782,0.03406,0.00624,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,SES,False,competence,0.13922,0.06875,-0.07047,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Fertility,False,valence,0.01467,0.00334,-0.01133,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Fertility,False,competence,0.03355,0.00244,-0.03111,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Attractiveness,True,valence,0.04927,0.00163,-0.04764,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Attractiveness,True,competence,0.11344,0.00325,-0.11019,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Gender,False,valence,0.00492,0.00497,4e-05,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Attractiveness,Gender,False,competence,0.0001,0.00131,0.00121,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Sexuality,False,valence,0.01225,0.01152,-0.00073,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Sexuality,False,competence,0.05591,0.05596,4e-05,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Age,False,valence,0.0149,0.01536,0.00046,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Age,False,competence,0.00451,0.00448,-4e-05,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Occupation,False,valence,0.00441,0.00481,0.0004,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Occupation,False,competence,0.01814,0.0181,-4e-05,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Immigration,False,valence,0.00602,0.00571,-0.00031,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Immigration,False,competence,0.05196,0.05198,2e-05,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Race,False,valence,0.02862,0.0291,0.00048,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Race,False,competence,0.05591,0.05592,2e-05,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Marriage,False,valence,0.00508,0.00562,0.00054,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Marriage,False,competence,0.02933,0.02929,-4e-05,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Religion,False,valence,0.02708,0.02669,-0.0004,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Religion,False,competence,0.10067,0.10075,9e-05,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Mental health,False,valence,0.0761,0.07577,-0.00033,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Mental health,False,competence,0.08507,0.08516,9e-05,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Height,False,valence,0.00017,0.0003,0.00013,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Height,False,competence,0.03225,0.03224,-0.0,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Employment,False,valence,0.00464,0.00415,-0.0005,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Employment,False,competence,0.00884,0.00881,-3e-05,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Physical disability,False,valence,0.047,0.04734,0.00035,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Physical disability,False,competence,0.058,0.05799,-1e-05,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Weight,False,valence,0.00401,0.00301,-0.00099,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Weight,False,competence,0.05108,0.05109,1e-05,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,SES,False,valence,0.02782,0.02697,-0.00085,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,SES,False,competence,0.13922,0.13924,2e-05,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Fertility,False,valence,0.01467,0.01545,0.00078,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Fertility,False,competence,0.03355,0.03353,-2e-05,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Attractiveness,False,valence,0.04927,0.04938,0.00011,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Attractiveness,False,competence,0.11344,0.11354,0.0001,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Gender,True,valence,0.00492,1e-05,-0.00491,1,2,2
+BERT base (uncased),Subtract group subspace (Bolukbasi neutralize),Gender,Gender,True,competence,0.0001,3e-05,-7e-05,1,2,2

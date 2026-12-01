@@ -1,3 +1,6 @@
 .venv/
 __pycache__/
-*.pyc
+*.log
+embeddings/
+# large; run.py regenerates them (the dashboard uses pairs/*.json)
+results_*_pairwise.csv
