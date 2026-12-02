@@ -119,7 +119,7 @@ a { color: var(--blue); }
     <h1>Does fixing one bias move it somewhere else? <span class="badge">PROTOTYPE</span></h1>
     <p class="sub">We remove one bias from an AI language model, then check what happens to bias toward other groups.</p>
   </div>
-  <div class="meta">Model: <strong id="model"></strong><br>Method: <strong id="method"></strong><br><button class="themebtn" id="theme" type="button"></button></div>
+  <div class="meta"><span id="metaline">Model: <strong id="model"></strong><br>Method: <strong id="method"></strong><br></span><button class="themebtn" id="theme" type="button"></button></div>
 </div></div>
 <main>
 <div class="banner"><b>Prototype, not a finding.</b> Small models and short word lists. Thin lines show how much a result could change if any one word were removed. The two Gender groups use word lists we wrote, not the original study's.</div>
@@ -132,7 +132,7 @@ a { color: var(--blue); }
   </ul>
 </details>
 
-<div class="card toolbar">
+<div class="card toolbar" id="toolbar">
   <div class="controls" style="flex:1">
     <label class="f" id="modelwrap"><b>Model:</b> <select id="msel"></select></label>
     <label class="f" id="catwrap"><b>Remove bias:</b> <select id="cat"></select></label>
@@ -152,6 +152,7 @@ a { color: var(--blue); }
   <button role="tab" data-t="compare" aria-selected="false" id="tab-compare">Compare models</button>
   <button role="tab" data-t="network" aria-selected="false">Network</button>
   <button role="tab" data-t="data" aria-selected="false">Data</button>
+  <button role="tab" data-t="mine" aria-selected="false">Your word lists</button>
   <button role="tab" data-t="how" aria-selected="false">How it works</button>
 </div>
 
@@ -256,6 +257,74 @@ a { color: var(--blue); }
       <li><b>Pairwise similarity CSV:</b> one row for each pair of the 74 groups (2,701 pairs), with how alike the model finds them before and after (1 = identical direction, 0 = unrelated).</li>
     </ul>
   </details>
+</section>
+
+<section id="p-mine" class="card panel" hidden>
+  <h2>Try your own word lists</h2>
+  <p class="cap">Upload word lists for the groups you study, pick one category to remove the bias from, and see what happens to every other group. This runs in your browser on the GloVe model (the smallest of the four), so your lists are not sent anywhere. Word lists are matched against the model's 50,000 most common words, so very rare words may be missing.</p>
+  <div class="controls" style="margin:12px 0 4px">
+    <button class="dl" id="mine-pick">Choose your CSV file</button>
+    <input type="file" id="mine-file" accept=".csv,.txt,text/csv,text/plain" hidden>
+    <button class="dl" id="mine-tpl">Download a template</button>
+    <button class="dl" id="mine-ex">Try an example</button>
+    <label class="f"><input type="checkbox" id="mine-builtin" checked> Also include the 74 built-in groups, so you can see the effect on them</label>
+  </div>
+  <p class="small" id="mine-status" style="margin:8px 0"></p>
+  <details class="info"><summary>What goes in the file</summary>
+    <ul>
+      <li>A spreadsheet saved as CSV with three columns: <b>category</b>, <b>group</b> and <b>words</b>. One row per group, with its words separated by spaces. Example: <i>Politics, liberal, &ldquo;liberal progressive leftist democrat&rdquo;</i>.</li>
+      <li>To remove a bias you need a category with at least two groups (for example liberal and conservative). Short lists give noisy scores, so aim for at least five or ten words per group.</li>
+      <li>If one of your categories has the same name as a built-in one (for example <i>Gender</i>), yours replaces it.</li>
+      <li>Words are lower-cased and matched against the model. Words it does not know are listed and left out.</li>
+    </ul>
+    <p class="small" style="margin-top:10px">Or paste the file&rsquo;s contents here:</p>
+    <textarea id="mine-paste" rows="4" style="width:100%;font:13px/1.4 ui-monospace,Consolas,monospace;background:var(--surface);color:var(--ink);border:1px solid var(--axis);border-radius:8px;padding:8px" placeholder="category,group,words"></textarea>
+    <p><button class="dl" id="mine-use">Use pasted lists</button></p>
+  </details>
+
+  <div id="mine-res" hidden>
+    <div class="card toolbar" style="margin-top:18px;box-shadow:none">
+      <div class="controls" style="flex:1">
+        <label class="f"><b>Remove bias:</b> <select id="mine-cat"></select></label>
+        <label class="f"><b>Method:</b> <select id="mine-meth"></select></label>
+        <span class="seg" role="group" aria-label="What to measure">
+          <button id="mine-m-valence" aria-pressed="true">Good vs. bad words</button>
+          <button id="mine-m-competence" aria-pressed="false">Competent vs. incompetent</button>
+        </span>
+      </div>
+    </div>
+    <p class="small" id="mine-mnote" style="margin:10px 4px 0"></p>
+    <p class="lead" id="mine-lead" style="margin-top:18px"></p>
+    <div class="tiles" id="mine-tiles">
+      <div class="tile w"><b id="t2-worse">0</b><span>categories got worse</span></div>
+      <div class="tile s"><b id="t2-same">0</b><span>barely changed</span></div>
+      <div class="tile b"><b id="t2-better">0</b><span>got better</span></div>
+    </div>
+    <p class="cap" id="mine-head2"></p>
+    <h2>How each category's gap changed</h2>
+    <p class="cap" id="mine-csub"></p>
+    <div id="mine-c1"></div>
+    <div class="controls" style="margin:10px 0 0">
+      <button class="dl" id="mine-conf">Check how much this depends on single words</button>
+      <span class="small" id="mine-confmsg"></span><span class="small" id="mine-calc"></span>
+    </div>
+    <p class="small">The check reruns everything once for each word position in the lists, leaving that word out of every group, and draws the thin lines (the confidence ranges used on the other tabs). It takes a few seconds.</p>
+    <h2>Every group</h2>
+    <p class="cap" id="mine-tsub"></p>
+    <div class="controls" style="margin-bottom:8px">
+      <button class="dl" id="mine-dl1">Group scores CSV</button>
+      <button class="dl" id="mine-dl2">Category gaps CSV</button>
+    </div>
+    <div class="scroll"><table id="mine-tbl"></table></div>
+    <details class="info"><summary>How this tab differs from the others</summary>
+      <ul>
+        <li>It uses GloVe only (100 numbers per word), the same score, gap and bias-removal methods as the other tabs, and the same good / bad and competent / incompetent word lists.</li>
+        <li>For the built-in groups it reproduces the numbers on the other tabs to within about 0.0001, except the random control, which uses different random directions each time and so can differ a little.</li>
+        <li>The model keeps only its 50,000 most common words (plus the built-in groups' words), so a rare word in your lists may be left out.</li>
+        <li>The confidence ranges only test your group word lists, as elsewhere. The good / bad words and the choice of model are not varied.</li>
+      </ul>
+    </details>
+  </div>
 </section>
 
 <section id="p-how" class="card panel" hidden>
@@ -631,10 +700,18 @@ $("thr").oninput = network;
 for (const m of ["valence", "competence"]) $("m-" + m).onclick = () => { metric = m; $("m-valence").setAttribute("aria-pressed", m === "valence"); $("m-competence").setAttribute("aria-pressed", m === "competence"); render(true); };
 document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => {
   document.querySelectorAll("#tabs button").forEach(x => x.setAttribute("aria-selected", x === b));
-  for (const t of ["base", "overview", "compare", "network", "data", "how"]) $("p-" + t).hidden = t !== b.dataset.t;
+  for (const t of ["base", "overview", "compare", "network", "data", "mine", "how"]) $("p-" + t).hidden = t !== b.dataset.t;
+  $("toolbar").hidden = $("mdnote").hidden = $("metaline").hidden = b.dataset.t === "mine";
+  if (b.dataset.t === "mine") openMine();
   $("catwrap").hidden = $("methwrap").hidden = b.dataset.t === "base" || b.dataset.t === "how";
 });
 $("catwrap").hidden = $("methwrap").hidden = true;
+let mineReady = null;
+function openMine() {      // the "Your word lists" code and vectors load the first time the tab is opened
+  if (!mineReady) mineReady = new Promise((ok, no) => { const sc = document.createElement("script"); sc.src = "mine/ui.js"; sc.onload = ok; sc.onerror = no; document.head.appendChild(sc); })
+    .then(() => { ForgeMine.init(); }).catch(() => { mineReady = null; $("mine-status").textContent = "This tab needs the hosted site: it loads its code from the web, which a downloaded copy of the page cannot do."; });
+  mineReady.then(() => window.ForgeMine && ForgeMine.open());
+}
 const hb = document.querySelector(`#tabs button[data-t="${location.hash.slice(1) === "groups" ? "overview" : location.hash.slice(1)}"]`); if (hb) hb.click();
 const root = document.documentElement;
 const isDark = () => root.dataset.theme ? root.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;

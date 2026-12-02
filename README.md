@@ -41,12 +41,14 @@ python build_dashboard.py  # builds index.html from the results
 ## Files
 
 - `forge_bias.py` - scoring, subspace removal, before/after tables
+- `make_vocab.py` - exports the GloVe vectors the "Your word lists" tab needs (`mine/`)
 - `embed_models.py` - makes the BERT and Qwen word vectors (saved in `embeddings/`, not committed)
 - `run.py` - runs every model with every method
 - `confidence.py` - leave-one-out confidence ranges for every model and method
 - `build_dashboard.py`, `dashboard_template_v4.html` - build the single-file dashboard (`index.html`)
 - `dashboard_template_v2.html` - the more technical single-model page (`forge_dashboard_v2.html`)
 - `pairs/` - pairwise similarity before and after, per model and method, loaded by the dashboard on demand
+- `mine/` - the dashboard's "Your word lists" tab: `engine.js` re-implements the pipeline in the browser (checked against the Python results to about 0.0001; INLP's folds and the random control use a different random number generator), `ui.js` is the tab, `glove_vocab.bin/.json` are GloVe vectors for the 50,000 most common words plus the built-in group words (16-bit floats, ~10 MB), written by `make_vocab.py`. Visitors upload a CSV of their own groups; nothing leaves the browser. GloVe only.
 - `data/groups_72.csv` - the 72 groups: category, group, words
 - `data/groups_added.csv` - groups we added ourselves (currently the two Gender groups). If you have a better word list, replace this file, rerun `run.py` and `confidence.py`, then `build_dashboard.py`.
 - `results_<model>_<fullrank|k3|hard|inlp|leace|partial|random|toppc>_<scores|pairwise|spillover>.csv` - outputs
