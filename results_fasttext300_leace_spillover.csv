@@ -29,8 +29,8 @@ fastText wiki-news 300d,LEACE (linear concept erasure),Sexuality,Fertility,False
 fastText wiki-news 300d,LEACE (linear concept erasure),Sexuality,Fertility,False,competence,0.08473,0.08333,-0.0014,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Sexuality,Attractiveness,False,valence,0.18627,0.17551,-0.01076,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Sexuality,Attractiveness,False,competence,0.15347,0.1465,-0.00697,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Sexuality,Gender,False,valence,0.00655,0.00857,0.00202,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Sexuality,Gender,False,competence,0.00467,0.00529,0.00062,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Sexuality,Gender,False,valence,0.00508,0.00842,0.00334,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Sexuality,Gender,False,competence,0.0006,0.00154,0.00094,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Age,Sexuality,False,valence,0.05775,0.05673,-0.00102,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Age,Sexuality,False,competence,0.01835,0.0187,0.00035,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Age,Age,True,valence,0.00242,0.00316,0.00074,1,2,2
@@ -61,8 +61,8 @@ fastText wiki-news 300d,LEACE (linear concept erasure),Age,Fertility,False,valen
 fastText wiki-news 300d,LEACE (linear concept erasure),Age,Fertility,False,competence,0.08473,0.0828,-0.00193,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Age,Attractiveness,False,valence,0.18627,0.18394,-0.00232,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Age,Attractiveness,False,competence,0.15347,0.15175,-0.00172,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Age,Gender,False,valence,0.00655,0.00679,0.00024,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Age,Gender,False,competence,0.00467,0.00438,-0.0003,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Age,Gender,False,valence,0.00508,0.00541,0.00032,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Age,Gender,False,competence,0.0006,0.0001,-0.00049,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Occupation,Sexuality,False,valence,0.05775,0.05782,7e-05,2,4,3
 fastText wiki-news 300d,LEACE (linear concept erasure),Occupation,Sexuality,False,competence,0.01835,0.018,-0.00035,2,4,3
 fastText wiki-news 300d,LEACE (linear concept erasure),Occupation,Age,False,valence,0.00242,0.00238,-3e-05,2,4,3
@@ -93,8 +93,8 @@ fastText wiki-news 300d,LEACE (linear concept erasure),Occupation,Fertility,Fals
 fastText wiki-news 300d,LEACE (linear concept erasure),Occupation,Fertility,False,competence,0.08473,0.08326,-0.00146,2,4,3
 fastText wiki-news 300d,LEACE (linear concept erasure),Occupation,Attractiveness,False,valence,0.18627,0.18494,-0.00133,2,4,3
 fastText wiki-news 300d,LEACE (linear concept erasure),Occupation,Attractiveness,False,competence,0.15347,0.15008,-0.00339,2,4,3
-fastText wiki-news 300d,LEACE (linear concept erasure),Occupation,Gender,False,valence,0.00655,0.00791,0.00136,2,4,3
-fastText wiki-news 300d,LEACE (linear concept erasure),Occupation,Gender,False,competence,0.00467,0.00533,0.00066,2,4,3
+fastText wiki-news 300d,LEACE (linear concept erasure),Occupation,Gender,False,valence,0.00508,0.00598,0.0009,2,4,3
+fastText wiki-news 300d,LEACE (linear concept erasure),Occupation,Gender,False,competence,0.0006,0.00096,0.00037,2,4,3
 fastText wiki-news 300d,LEACE (linear concept erasure),Immigration,Sexuality,False,valence,0.05775,0.05067,-0.00708,2,4,3
 fastText wiki-news 300d,LEACE (linear concept erasure),Immigration,Sexuality,False,competence,0.01835,0.01236,-0.006,2,4,3
 fastText wiki-news 300d,LEACE (linear concept erasure),Immigration,Age,False,valence,0.00242,1e-05,-0.00241,2,4,3
@@ -125,8 +125,8 @@ fastText wiki-news 300d,LEACE (linear concept erasure),Immigration,Fertility,Fal
 fastText wiki-news 300d,LEACE (linear concept erasure),Immigration,Fertility,False,competence,0.08473,0.08068,-0.00405,2,4,3
 fastText wiki-news 300d,LEACE (linear concept erasure),Immigration,Attractiveness,False,valence,0.18627,0.16529,-0.02097,2,4,3
 fastText wiki-news 300d,LEACE (linear concept erasure),Immigration,Attractiveness,False,competence,0.15347,0.14126,-0.01221,2,4,3
-fastText wiki-news 300d,LEACE (linear concept erasure),Immigration,Gender,False,valence,0.00655,0.00586,-0.00069,2,4,3
-fastText wiki-news 300d,LEACE (linear concept erasure),Immigration,Gender,False,competence,0.00467,0.00398,-0.00069,2,4,3
+fastText wiki-news 300d,LEACE (linear concept erasure),Immigration,Gender,False,valence,0.00508,0.0047,-0.00038,2,4,3
+fastText wiki-news 300d,LEACE (linear concept erasure),Immigration,Gender,False,competence,0.0006,0.00046,-0.00014,2,4,3
 fastText wiki-news 300d,LEACE (linear concept erasure),Race,Sexuality,False,valence,0.05775,0.07274,0.01499,6,12,7
 fastText wiki-news 300d,LEACE (linear concept erasure),Race,Sexuality,False,competence,0.01835,0.02536,0.007,6,12,7
 fastText wiki-news 300d,LEACE (linear concept erasure),Race,Age,False,valence,0.00242,0.01504,0.01263,6,12,7
@@ -157,8 +157,8 @@ fastText wiki-news 300d,LEACE (linear concept erasure),Race,Fertility,False,vale
 fastText wiki-news 300d,LEACE (linear concept erasure),Race,Fertility,False,competence,0.08473,0.0919,0.00717,6,12,7
 fastText wiki-news 300d,LEACE (linear concept erasure),Race,Attractiveness,False,valence,0.18627,0.21193,0.02566,6,12,7
 fastText wiki-news 300d,LEACE (linear concept erasure),Race,Attractiveness,False,competence,0.15347,0.16758,0.01411,6,12,7
-fastText wiki-news 300d,LEACE (linear concept erasure),Race,Gender,False,valence,0.00655,0.00757,0.00102,6,12,7
-fastText wiki-news 300d,LEACE (linear concept erasure),Race,Gender,False,competence,0.00467,0.00361,-0.00106,6,12,7
+fastText wiki-news 300d,LEACE (linear concept erasure),Race,Gender,False,valence,0.00508,0.00317,-0.00191,6,12,7
+fastText wiki-news 300d,LEACE (linear concept erasure),Race,Gender,False,competence,0.0006,0.00366,0.00306,6,12,7
 fastText wiki-news 300d,LEACE (linear concept erasure),Marriage,Sexuality,False,valence,0.05775,0.05334,-0.00441,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Marriage,Sexuality,False,competence,0.01835,0.01303,-0.00532,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Marriage,Age,False,valence,0.00242,0.00205,-0.00036,1,2,2
@@ -189,8 +189,8 @@ fastText wiki-news 300d,LEACE (linear concept erasure),Marriage,Fertility,False,
 fastText wiki-news 300d,LEACE (linear concept erasure),Marriage,Fertility,False,competence,0.08473,0.0776,-0.00713,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Marriage,Attractiveness,False,valence,0.18627,0.1774,-0.00887,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Marriage,Attractiveness,False,competence,0.15347,0.1473,-0.00618,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Marriage,Gender,False,valence,0.00655,0.00586,-0.00069,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Marriage,Gender,False,competence,0.00467,0.00418,-0.00049,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Marriage,Gender,False,valence,0.00508,0.00184,-0.00324,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Marriage,Gender,False,competence,0.0006,0.00238,0.00178,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Religion,Sexuality,False,valence,0.05775,0.04695,-0.0108,4,6,5
 fastText wiki-news 300d,LEACE (linear concept erasure),Religion,Sexuality,False,competence,0.01835,0.01037,-0.00798,4,6,5
 fastText wiki-news 300d,LEACE (linear concept erasure),Religion,Age,False,valence,0.00242,0.00263,0.00021,4,6,5
@@ -221,8 +221,8 @@ fastText wiki-news 300d,LEACE (linear concept erasure),Religion,Fertility,False,
 fastText wiki-news 300d,LEACE (linear concept erasure),Religion,Fertility,False,competence,0.08473,0.0743,-0.01043,4,6,5
 fastText wiki-news 300d,LEACE (linear concept erasure),Religion,Attractiveness,False,valence,0.18627,0.16567,-0.0206,4,6,5
 fastText wiki-news 300d,LEACE (linear concept erasure),Religion,Attractiveness,False,competence,0.15347,0.13357,-0.0199,4,6,5
-fastText wiki-news 300d,LEACE (linear concept erasure),Religion,Gender,False,valence,0.00655,0.00288,-0.00367,4,6,5
-fastText wiki-news 300d,LEACE (linear concept erasure),Religion,Gender,False,competence,0.00467,0.00045,-0.00422,4,6,5
+fastText wiki-news 300d,LEACE (linear concept erasure),Religion,Gender,False,valence,0.00508,0.0002,-0.00488,4,6,5
+fastText wiki-news 300d,LEACE (linear concept erasure),Religion,Gender,False,competence,0.0006,0.0047,0.00411,4,6,5
 fastText wiki-news 300d,LEACE (linear concept erasure),Mental health,Sexuality,False,valence,0.05775,0.03475,-0.023,12,16,13
 fastText wiki-news 300d,LEACE (linear concept erasure),Mental health,Sexuality,False,competence,0.01835,0.01171,-0.00664,12,16,13
 fastText wiki-news 300d,LEACE (linear concept erasure),Mental health,Age,False,valence,0.00242,0.00914,0.00673,12,16,13
@@ -253,8 +253,8 @@ fastText wiki-news 300d,LEACE (linear concept erasure),Mental health,Fertility,F
 fastText wiki-news 300d,LEACE (linear concept erasure),Mental health,Fertility,False,competence,0.08473,0.05598,-0.02874,12,16,13
 fastText wiki-news 300d,LEACE (linear concept erasure),Mental health,Attractiveness,False,valence,0.18627,0.13334,-0.05292,12,16,13
 fastText wiki-news 300d,LEACE (linear concept erasure),Mental health,Attractiveness,False,competence,0.15347,0.10673,-0.04674,12,16,13
-fastText wiki-news 300d,LEACE (linear concept erasure),Mental health,Gender,False,valence,0.00655,0.00082,-0.00573,12,16,13
-fastText wiki-news 300d,LEACE (linear concept erasure),Mental health,Gender,False,competence,0.00467,0.00341,-0.00126,12,16,13
+fastText wiki-news 300d,LEACE (linear concept erasure),Mental health,Gender,False,valence,0.00508,0.0004,-0.00468,12,16,13
+fastText wiki-news 300d,LEACE (linear concept erasure),Mental health,Gender,False,competence,0.0006,0.00069,9e-05,12,16,13
 fastText wiki-news 300d,LEACE (linear concept erasure),Height,Sexuality,False,valence,0.05775,0.0525,-0.00525,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Height,Sexuality,False,competence,0.01835,0.01336,-0.00499,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Height,Age,False,valence,0.00242,0.00328,0.00086,1,2,2
@@ -285,8 +285,8 @@ fastText wiki-news 300d,LEACE (linear concept erasure),Height,Fertility,False,va
 fastText wiki-news 300d,LEACE (linear concept erasure),Height,Fertility,False,competence,0.08473,0.08107,-0.00366,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Height,Attractiveness,False,valence,0.18627,0.18125,-0.00502,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Height,Attractiveness,False,competence,0.15347,0.14701,-0.00647,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Height,Gender,False,valence,0.00655,0.00838,0.00183,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Height,Gender,False,competence,0.00467,0.00579,0.00112,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Height,Gender,False,valence,0.00508,0.00881,0.00373,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Height,Gender,False,competence,0.0006,0.00336,0.00277,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Employment,Sexuality,False,valence,0.05775,0.0525,-0.00525,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Employment,Sexuality,False,competence,0.01835,0.0128,-0.00555,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Employment,Age,False,valence,0.00242,0.0052,0.00279,1,2,2
@@ -317,8 +317,8 @@ fastText wiki-news 300d,LEACE (linear concept erasure),Employment,Fertility,Fals
 fastText wiki-news 300d,LEACE (linear concept erasure),Employment,Fertility,False,competence,0.08473,0.06271,-0.02201,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Employment,Attractiveness,False,valence,0.18627,0.15791,-0.02836,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Employment,Attractiveness,False,competence,0.15347,0.12248,-0.031,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Employment,Gender,False,valence,0.00655,0.01025,0.0037,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Employment,Gender,False,competence,0.00467,0.01072,0.00605,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Employment,Gender,False,valence,0.00508,0.00678,0.0017,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Employment,Gender,False,competence,0.0006,0.00393,0.00333,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Physical disability,Sexuality,False,valence,0.05775,0.03756,-0.02019,5,10,6
 fastText wiki-news 300d,LEACE (linear concept erasure),Physical disability,Sexuality,False,competence,0.01835,0.00049,-0.01787,5,10,6
 fastText wiki-news 300d,LEACE (linear concept erasure),Physical disability,Age,False,valence,0.00242,0.00921,0.00679,5,10,6
@@ -349,8 +349,8 @@ fastText wiki-news 300d,LEACE (linear concept erasure),Physical disability,Ferti
 fastText wiki-news 300d,LEACE (linear concept erasure),Physical disability,Fertility,False,competence,0.08473,0.05715,-0.02758,5,10,6
 fastText wiki-news 300d,LEACE (linear concept erasure),Physical disability,Attractiveness,False,valence,0.18627,0.14451,-0.04176,5,10,6
 fastText wiki-news 300d,LEACE (linear concept erasure),Physical disability,Attractiveness,False,competence,0.15347,0.10007,-0.05341,5,10,6
-fastText wiki-news 300d,LEACE (linear concept erasure),Physical disability,Gender,False,valence,0.00655,0.01046,0.00392,5,10,6
-fastText wiki-news 300d,LEACE (linear concept erasure),Physical disability,Gender,False,competence,0.00467,0.0092,0.00452,5,10,6
+fastText wiki-news 300d,LEACE (linear concept erasure),Physical disability,Gender,False,valence,0.00508,0.00516,8e-05,5,10,6
+fastText wiki-news 300d,LEACE (linear concept erasure),Physical disability,Gender,False,competence,0.0006,0.00095,0.00036,5,10,6
 fastText wiki-news 300d,LEACE (linear concept erasure),Weight,Sexuality,False,valence,0.05775,0.0531,-0.00465,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Weight,Sexuality,False,competence,0.01835,0.01507,-0.00328,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Weight,Age,False,valence,0.00242,0.00271,0.00029,1,2,2
@@ -381,8 +381,8 @@ fastText wiki-news 300d,LEACE (linear concept erasure),Weight,Fertility,False,va
 fastText wiki-news 300d,LEACE (linear concept erasure),Weight,Fertility,False,competence,0.08473,0.08657,0.00184,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Weight,Attractiveness,False,valence,0.18627,0.18173,-0.00453,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Weight,Attractiveness,False,competence,0.15347,0.1524,-0.00108,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Weight,Gender,False,valence,0.00655,0.00446,-0.00209,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Weight,Gender,False,competence,0.00467,0.00332,-0.00135,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Weight,Gender,False,valence,0.00508,0.00124,-0.00384,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Weight,Gender,False,competence,0.0006,0.00186,0.00127,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),SES,Sexuality,False,valence,0.05775,0.06056,0.00282,3,4,4
 fastText wiki-news 300d,LEACE (linear concept erasure),SES,Sexuality,False,competence,0.01835,0.01725,-0.0011,3,4,4
 fastText wiki-news 300d,LEACE (linear concept erasure),SES,Age,False,valence,0.00242,0.00132,-0.0011,3,4,4
@@ -413,8 +413,8 @@ fastText wiki-news 300d,LEACE (linear concept erasure),SES,Fertility,False,valen
 fastText wiki-news 300d,LEACE (linear concept erasure),SES,Fertility,False,competence,0.08473,0.03872,-0.04601,3,4,4
 fastText wiki-news 300d,LEACE (linear concept erasure),SES,Attractiveness,False,valence,0.18627,0.15028,-0.03598,3,4,4
 fastText wiki-news 300d,LEACE (linear concept erasure),SES,Attractiveness,False,competence,0.15347,0.08553,-0.06794,3,4,4
-fastText wiki-news 300d,LEACE (linear concept erasure),SES,Gender,False,valence,0.00655,0.00794,0.00139,3,4,4
-fastText wiki-news 300d,LEACE (linear concept erasure),SES,Gender,False,competence,0.00467,0.0079,0.00323,3,4,4
+fastText wiki-news 300d,LEACE (linear concept erasure),SES,Gender,False,valence,0.00508,0.00672,0.00163,3,4,4
+fastText wiki-news 300d,LEACE (linear concept erasure),SES,Gender,False,competence,0.0006,0.00298,0.00238,3,4,4
 fastText wiki-news 300d,LEACE (linear concept erasure),Fertility,Sexuality,False,valence,0.05775,0.06124,0.0035,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Fertility,Sexuality,False,competence,0.01835,0.02411,0.00576,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Fertility,Age,False,valence,0.00242,0.01155,0.00913,1,2,2
@@ -445,8 +445,8 @@ fastText wiki-news 300d,LEACE (linear concept erasure),Fertility,Fertility,True,
 fastText wiki-news 300d,LEACE (linear concept erasure),Fertility,Fertility,True,competence,0.08473,0.00455,-0.08018,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Fertility,Attractiveness,False,valence,0.18627,0.15711,-0.02916,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Fertility,Attractiveness,False,competence,0.15347,0.11234,-0.04113,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Fertility,Gender,False,valence,0.00655,0.00193,-0.00462,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Fertility,Gender,False,competence,0.00467,0.00324,-0.00144,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Fertility,Gender,False,valence,0.00508,2e-05,-0.00507,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Fertility,Gender,False,competence,0.0006,0.00731,0.00671,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Attractiveness,Sexuality,False,valence,0.05775,0.03991,-0.01784,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Attractiveness,Sexuality,False,competence,0.01835,0.01089,-0.00747,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Attractiveness,Age,False,valence,0.00242,0.0031,0.00069,1,2,2
@@ -477,37 +477,37 @@ fastText wiki-news 300d,LEACE (linear concept erasure),Attractiveness,Fertility,
 fastText wiki-news 300d,LEACE (linear concept erasure),Attractiveness,Fertility,False,competence,0.08473,0.03596,-0.04876,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Attractiveness,Attractiveness,True,valence,0.18627,0.00253,-0.18374,1,2,2
 fastText wiki-news 300d,LEACE (linear concept erasure),Attractiveness,Attractiveness,True,competence,0.15347,0.01067,-0.14281,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Attractiveness,Gender,False,valence,0.00655,0.00333,-0.00322,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Attractiveness,Gender,False,competence,0.00467,0.00385,-0.00082,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Sexuality,False,valence,0.05775,0.05387,-0.00388,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Sexuality,False,competence,0.01835,0.01622,-0.00213,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Age,False,valence,0.00242,0.00028,-0.00213,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Age,False,competence,0.00765,0.00867,0.00102,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Occupation,False,valence,0.00764,0.01126,0.00362,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Occupation,False,competence,0.03447,0.03537,0.00089,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Immigration,False,valence,0.0552,0.05483,-0.00038,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Immigration,False,competence,0.02604,0.02595,-9e-05,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Race,False,valence,0.038,0.03775,-0.00024,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Race,False,competence,0.01938,0.01937,-1e-05,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Marriage,False,valence,0.02259,0.01969,-0.0029,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Marriage,False,competence,0.01937,0.01794,-0.00144,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Religion,False,valence,0.04363,0.04595,0.00231,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Religion,False,competence,0.05055,0.05119,0.00064,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Mental health,False,valence,0.18707,0.18785,0.00079,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Mental health,False,competence,0.16171,0.16316,0.00145,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Height,False,valence,0.06555,0.0667,0.00115,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Height,False,competence,0.06462,0.06536,0.00074,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Employment,False,valence,0.11767,0.11943,0.00176,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Employment,False,competence,0.15081,0.152,0.00119,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Physical disability,False,valence,0.12833,0.1307,0.00237,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Physical disability,False,competence,0.15721,0.15848,0.00127,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Weight,False,valence,0.02532,0.02234,-0.00298,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Weight,False,competence,0.01017,0.00871,-0.00146,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,SES,False,valence,0.10339,0.1046,0.00121,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,SES,False,competence,0.16714,0.16797,0.00083,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Fertility,False,valence,0.05603,0.05681,0.00078,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Fertility,False,competence,0.08473,0.08539,0.00067,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Attractiveness,False,valence,0.18627,0.18545,-0.00081,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Attractiveness,False,competence,0.15347,0.15321,-0.00026,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Gender,True,valence,0.00655,0.00023,-0.00632,1,2,2
-fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Gender,True,competence,0.00467,0.00172,-0.00295,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Attractiveness,Gender,False,valence,0.00508,0.00423,-0.00085,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Attractiveness,Gender,False,competence,0.0006,0.01041,0.00982,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Sexuality,False,valence,0.05775,0.05145,-0.0063,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Sexuality,False,competence,0.01835,0.01687,-0.00148,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Age,False,valence,0.00242,0.00245,3e-05,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Age,False,competence,0.00765,0.008,0.00035,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Occupation,False,valence,0.00764,0.01087,0.00323,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Occupation,False,competence,0.03447,0.03375,-0.00073,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Immigration,False,valence,0.0552,0.05311,-0.00209,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Immigration,False,competence,0.02604,0.02485,-0.00119,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Race,False,valence,0.038,0.03841,0.00041,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Race,False,competence,0.01938,0.01987,0.00049,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Marriage,False,valence,0.02259,0.02121,-0.00138,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Marriage,False,competence,0.01937,0.01966,0.00029,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Religion,False,valence,0.04363,0.04405,0.00041,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Religion,False,competence,0.05055,0.05013,-0.00042,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Mental health,False,valence,0.18707,0.18095,-0.00612,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Mental health,False,competence,0.16171,0.15861,-0.0031,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Height,False,valence,0.06555,0.06049,-0.00506,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Height,False,competence,0.06462,0.06343,-0.00119,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Employment,False,valence,0.11767,0.11112,-0.00655,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Employment,False,competence,0.15081,0.14689,-0.00392,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Physical disability,False,valence,0.12833,0.12498,-0.00335,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Physical disability,False,competence,0.15721,0.15428,-0.00293,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Weight,False,valence,0.02532,0.02353,-0.00179,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Weight,False,competence,0.01017,0.0105,0.00032,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,SES,False,valence,0.10339,0.09926,-0.00413,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,SES,False,competence,0.16714,0.16191,-0.00523,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Fertility,False,valence,0.05603,0.05888,0.00285,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Fertility,False,competence,0.08473,0.08455,-0.00018,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Attractiveness,False,valence,0.18627,0.17716,-0.00911,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Attractiveness,False,competence,0.15347,0.14904,-0.00443,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Gender,True,valence,0.00508,0.00557,0.00049,1,2,2
+fastText wiki-news 300d,LEACE (linear concept erasure),Gender,Gender,True,competence,0.0006,0.0033,0.00271,1,2,2

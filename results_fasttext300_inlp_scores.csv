@@ -71,8 +71,8 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),Sexuality,Fertilit
 fastText wiki-news 300d,INLP (iterative nullspace projection),Sexuality,Fertility,fertile_infertile,0.0224,0.02739,0.01362,0.02537,-0.00878,-0.00202,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Sexuality,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09415,-0.08553,-0.00062,-0.00048,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Sexuality,Attractiveness,attractive_unattractive,0.09274,0.06842,0.08772,0.06735,-0.00502,-0.00107,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Sexuality,Gender,female_male,0.0357,0.03246,0.03413,0.03232,-0.00157,-0.00014,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Sexuality,Gender,male_female,0.02915,0.02779,0.02516,0.02708,-0.00399,-0.00071,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Sexuality,Gender,female_male,0.02192,0.02568,0.02194,0.02595,1e-05,0.00027,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Sexuality,Gender,male_female,0.01684,0.02508,0.01258,0.02426,-0.00427,-0.00082,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Age,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03087,-0.00178,6e-05,-0.00052,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Age,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02674,0.01719,-8e-05,0.0001,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Age,Age,old_young,0.04392,0.03389,0.04325,0.03811,-0.00067,0.00421,1
@@ -145,8 +145,8 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),Age,Fertility,infe
 fastText wiki-news 300d,INLP (iterative nullspace projection),Age,Fertility,fertile_infertile,0.0224,0.02739,0.02276,0.02634,0.00036,-0.00105,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Age,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09382,-0.08524,-0.00028,-0.00019,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Age,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09284,0.06829,0.0001,-0.00014,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Age,Gender,female_male,0.0357,0.03246,0.03596,0.03258,0.00027,0.00011,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Age,Gender,male_female,0.02915,0.02779,0.02923,0.02802,8e-05,0.00023,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Age,Gender,female_male,0.02192,0.02568,0.02225,0.02527,0.00033,-0.00041,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Age,Gender,male_female,0.01684,0.02508,0.01705,0.02489,0.00021,-0.0002,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Occupation,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03041,0.00363,0.00053,0.00489,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Occupation,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02919,0.02292,0.00238,0.00583,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Occupation,Age,old_young,0.04392,0.03389,0.04438,0.03302,0.00046,-0.00087,2
@@ -219,8 +219,8 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),Occupation,Fertili
 fastText wiki-news 300d,INLP (iterative nullspace projection),Occupation,Fertility,fertile_infertile,0.0224,0.02739,0.02091,0.02818,-0.00149,0.00079,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Occupation,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09611,-0.08091,-0.00258,0.00414,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Occupation,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09604,0.07344,0.0033,0.00502,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Occupation,Gender,female_male,0.0357,0.03246,0.03706,0.03352,0.00136,0.00105,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Occupation,Gender,male_female,0.02915,0.02779,0.02862,0.02764,-0.00053,-0.00015,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Occupation,Gender,female_male,0.02192,0.02568,0.02287,0.02686,0.00094,0.00118,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Occupation,Gender,male_female,0.01684,0.02508,0.01584,0.0249,-0.001,-0.00019,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Immigration,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.02754,0.0002,0.0034,0.00146,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Immigration,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02834,0.01733,0.00153,0.00024,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Immigration,Age,old_young,0.04392,0.03389,0.03927,0.03057,-0.00465,-0.00332,2
@@ -293,8 +293,8 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),Immigration,Fertil
 fastText wiki-news 300d,INLP (iterative nullspace projection),Immigration,Fertility,fertile_infertile,0.0224,0.02739,0.02469,0.02778,0.00229,0.00039,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Immigration,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.08816,-0.08285,0.00537,0.0022,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Immigration,Attractiveness,attractive_unattractive,0.09274,0.06842,0.08667,0.06476,-0.00606,-0.00366,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Immigration,Gender,female_male,0.0357,0.03246,0.03022,0.02872,-0.00548,-0.00375,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Immigration,Gender,male_female,0.02915,0.02779,0.02509,0.02506,-0.00406,-0.00273,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Immigration,Gender,female_male,0.02192,0.02568,0.01746,0.02273,-0.00446,-0.00295,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Immigration,Gender,male_female,0.01684,0.02508,0.01225,0.02224,-0.00459,-0.00285,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Race,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.02818,-0.00147,0.00275,-0.00021,6
 fastText wiki-news 300d,INLP (iterative nullspace projection),Race,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02572,0.01616,-0.00109,-0.00093,6
 fastText wiki-news 300d,INLP (iterative nullspace projection),Race,Age,old_young,0.04392,0.03389,0.03378,0.02975,-0.01014,-0.00414,6
@@ -367,8 +367,8 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),Race,Fertility,inf
 fastText wiki-news 300d,INLP (iterative nullspace projection),Race,Fertility,fertile_infertile,0.0224,0.02739,0.01706,0.02616,-0.00534,-0.00123,6
 fastText wiki-news 300d,INLP (iterative nullspace projection),Race,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.0928,-0.08565,0.00073,-0.0006,6
 fastText wiki-news 300d,INLP (iterative nullspace projection),Race,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09201,0.06806,-0.00073,-0.00037,6
-fastText wiki-news 300d,INLP (iterative nullspace projection),Race,Gender,female_male,0.0357,0.03246,0.02935,0.02924,-0.00635,-0.00323,6
-fastText wiki-news 300d,INLP (iterative nullspace projection),Race,Gender,male_female,0.02915,0.02779,0.02347,0.02475,-0.00568,-0.00304,6
+fastText wiki-news 300d,INLP (iterative nullspace projection),Race,Gender,female_male,0.02192,0.02568,0.0163,0.0233,-0.00563,-0.00238,6
+fastText wiki-news 300d,INLP (iterative nullspace projection),Race,Gender,male_female,0.01684,0.02508,0.01297,0.02341,-0.00388,-0.00167,6
 fastText wiki-news 300d,INLP (iterative nullspace projection),Marriage,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03374,-0.00431,-0.00281,-0.00305,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Marriage,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02566,0.0156,-0.00116,-0.00149,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Marriage,Age,old_young,0.04392,0.03389,0.04643,0.03615,0.00252,0.00226,1
@@ -441,8 +441,8 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),Marriage,Fertility
 fastText wiki-news 300d,INLP (iterative nullspace projection),Marriage,Fertility,fertile_infertile,0.0224,0.02739,0.01414,0.01857,-0.00825,-0.00882,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Marriage,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.08638,-0.07714,0.00715,0.00791,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Marriage,Attractiveness,attractive_unattractive,0.09274,0.06842,0.08947,0.06484,-0.00327,-0.00358,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Marriage,Gender,female_male,0.0357,0.03246,0.03359,0.02995,-0.0021,-0.00251,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Marriage,Gender,male_female,0.02915,0.02779,0.02872,0.02703,-0.00043,-0.00076,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Marriage,Gender,female_male,0.02192,0.02568,0.01722,0.02055,-0.0047,-0.00513,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Marriage,Gender,male_female,0.01684,0.02508,0.01545,0.02347,-0.0014,-0.00161,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Religion,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.02635,0.00576,0.00458,0.00702,4
 fastText wiki-news 300d,INLP (iterative nullspace projection),Religion,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.03096,0.0213,0.00414,0.00421,4
 fastText wiki-news 300d,INLP (iterative nullspace projection),Religion,Age,old_young,0.04392,0.03389,0.04163,0.03026,-0.00229,-0.00363,4
@@ -515,8 +515,8 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),Religion,Fertility
 fastText wiki-news 300d,INLP (iterative nullspace projection),Religion,Fertility,fertile_infertile,0.0224,0.02739,0.02045,0.02742,-0.00195,3e-05,4
 fastText wiki-news 300d,INLP (iterative nullspace projection),Religion,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.0945,-0.08135,-0.00096,0.0037,4
 fastText wiki-news 300d,INLP (iterative nullspace projection),Religion,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09089,0.0662,-0.00185,-0.00223,4
-fastText wiki-news 300d,INLP (iterative nullspace projection),Religion,Gender,female_male,0.0357,0.03246,0.03292,0.02639,-0.00278,-0.00608,4
-fastText wiki-news 300d,INLP (iterative nullspace projection),Religion,Gender,male_female,0.02915,0.02779,0.02719,0.02482,-0.00196,-0.00297,4
+fastText wiki-news 300d,INLP (iterative nullspace projection),Religion,Gender,female_male,0.02192,0.02568,0.01581,0.01607,-0.00611,-0.00961,4
+fastText wiki-news 300d,INLP (iterative nullspace projection),Religion,Gender,male_female,0.01684,0.02508,0.01138,0.0185,-0.00546,-0.00658,4
 fastText wiki-news 300d,INLP (iterative nullspace projection),Mental health,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03,-0.00016,0.00093,0.0011,12
 fastText wiki-news 300d,INLP (iterative nullspace projection),Mental health,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.00417,-0.00579,-0.02265,-0.02288,12
 fastText wiki-news 300d,INLP (iterative nullspace projection),Mental health,Age,old_young,0.04392,0.03389,0.05376,0.03717,0.00985,0.00328,12
@@ -589,8 +589,8 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),Mental health,Fert
 fastText wiki-news 300d,INLP (iterative nullspace projection),Mental health,Fertility,fertile_infertile,0.0224,0.02739,0.0073,0.02023,-0.0151,-0.00716,12
 fastText wiki-news 300d,INLP (iterative nullspace projection),Mental health,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.05872,-0.06484,0.03481,0.02021,12
 fastText wiki-news 300d,INLP (iterative nullspace projection),Mental health,Attractiveness,attractive_unattractive,0.09274,0.06842,0.05818,0.0384,-0.03455,-0.03002,12
-fastText wiki-news 300d,INLP (iterative nullspace projection),Mental health,Gender,female_male,0.0357,0.03246,0.02931,0.02639,-0.00639,-0.00607,12
-fastText wiki-news 300d,INLP (iterative nullspace projection),Mental health,Gender,male_female,0.02915,0.02779,0.03355,0.02629,0.0044,-0.0015,12
+fastText wiki-news 300d,INLP (iterative nullspace projection),Mental health,Gender,female_male,0.02192,0.02568,0.01152,0.01574,-0.0104,-0.00994,12
+fastText wiki-news 300d,INLP (iterative nullspace projection),Mental health,Gender,male_female,0.01684,0.02508,0.02165,0.02378,0.0048,-0.00131,12
 fastText wiki-news 300d,INLP (iterative nullspace projection),Height,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.02291,0.00802,0.00802,0.00928,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Height,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.03105,0.02231,0.00423,0.00522,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Height,Age,old_young,0.04392,0.03389,0.04674,0.03732,0.00282,0.00342,1
@@ -663,8 +663,8 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),Height,Fertility,i
 fastText wiki-news 300d,INLP (iterative nullspace projection),Height,Fertility,fertile_infertile,0.0224,0.02739,0.02223,0.02875,-0.00016,0.00136,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Height,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09727,-0.08505,-0.00374,0.0,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Height,Attractiveness,attractive_unattractive,0.09274,0.06842,0.08328,0.06184,-0.00946,-0.00659,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Height,Gender,female_male,0.0357,0.03246,0.03901,0.03667,0.00331,0.00421,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Height,Gender,male_female,0.02915,0.02779,0.03252,0.03197,0.00337,0.00418,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Height,Gender,female_male,0.02192,0.02568,0.02143,0.0266,-0.00049,0.00091,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Height,Gender,male_female,0.01684,0.02508,0.01554,0.02522,-0.00131,0.00014,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Employment,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.02276,0.01302,0.00818,0.01428,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Employment,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.03138,0.02662,0.00457,0.00953,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Employment,Age,old_young,0.04392,0.03389,0.04861,0.04359,0.0047,0.00969,1
@@ -737,8 +737,8 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),Employment,Fertili
 fastText wiki-news 300d,INLP (iterative nullspace projection),Employment,Fertility,fertile_infertile,0.0224,0.02739,0.03361,0.04623,0.01121,0.01884,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Employment,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.07489,-0.0556,0.01864,0.02945,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Employment,Attractiveness,attractive_unattractive,0.09274,0.06842,0.0912,0.06994,-0.00153,0.00152,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Employment,Gender,female_male,0.0357,0.03246,0.03049,0.02834,-0.00521,-0.00413,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Employment,Gender,male_female,0.02915,0.02779,0.0215,0.02052,-0.00764,-0.00727,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Employment,Gender,female_male,0.02192,0.02568,0.01641,0.02138,-0.00551,-0.0043,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Employment,Gender,male_female,0.01684,0.02508,0.01105,0.02066,-0.0058,-0.00442,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Physical disability,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03413,0.0109,-0.00319,0.01216,5
 fastText wiki-news 300d,INLP (iterative nullspace projection),Physical disability,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.01356,0.01443,-0.01326,-0.00266,5
 fastText wiki-news 300d,INLP (iterative nullspace projection),Physical disability,Age,old_young,0.04392,0.03389,0.03492,0.03875,-0.009,0.00486,5
@@ -811,8 +811,8 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),Physical disabilit
 fastText wiki-news 300d,INLP (iterative nullspace projection),Physical disability,Fertility,fertile_infertile,0.0224,0.02739,0.01402,0.03529,-0.00838,0.0079,5
 fastText wiki-news 300d,INLP (iterative nullspace projection),Physical disability,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.08105,-0.05239,0.01248,0.03265,5
 fastText wiki-news 300d,INLP (iterative nullspace projection),Physical disability,Attractiveness,attractive_unattractive,0.09274,0.06842,0.07986,0.07001,-0.01288,0.00159,5
-fastText wiki-news 300d,INLP (iterative nullspace projection),Physical disability,Gender,female_male,0.0357,0.03246,0.02596,0.03536,-0.00974,0.0029,5
-fastText wiki-news 300d,INLP (iterative nullspace projection),Physical disability,Gender,male_female,0.02915,0.02779,0.01832,0.02834,-0.01083,0.00055,5
+fastText wiki-news 300d,INLP (iterative nullspace projection),Physical disability,Gender,female_male,0.02192,0.02568,0.0144,0.03244,-0.00753,0.00676,5
+fastText wiki-news 300d,INLP (iterative nullspace projection),Physical disability,Gender,male_female,0.01684,0.02508,0.01159,0.03322,-0.00525,0.00814,5
 fastText wiki-news 300d,INLP (iterative nullspace projection),Weight,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.02974,-0.00145,0.00119,-0.00019,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Weight,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02633,0.0169,-0.00049,-0.00019,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Weight,Age,old_young,0.04392,0.03389,0.04508,0.03378,0.00117,-0.00011,1
@@ -885,8 +885,8 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),Weight,Fertility,i
 fastText wiki-news 300d,INLP (iterative nullspace projection),Weight,Fertility,fertile_infertile,0.0224,0.02739,0.02139,0.02719,-0.00101,-0.0002,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Weight,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09457,-0.08563,-0.00103,-0.00058,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Weight,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09033,0.06823,-0.00241,-0.0002,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Weight,Gender,female_male,0.0357,0.03246,0.03544,0.03228,-0.00025,-0.00019,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Weight,Gender,male_female,0.02915,0.02779,0.02997,0.02765,0.00082,-0.00014,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Weight,Gender,female_male,0.02192,0.02568,0.02036,0.02539,-0.00157,-0.00029,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Weight,Gender,male_female,0.01684,0.02508,0.01704,0.0249,0.00019,-0.00018,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),SES,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.04168,-0.0183,-0.01074,-0.01704,3
 fastText wiki-news 300d,INLP (iterative nullspace projection),SES,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.01406,-0.00309,-0.01276,-0.02019,3
 fastText wiki-news 300d,INLP (iterative nullspace projection),SES,Age,old_young,0.04392,0.03389,0.03963,0.02817,-0.00429,-0.00573,3
@@ -959,8 +959,8 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),SES,Fertility,infe
 fastText wiki-news 300d,INLP (iterative nullspace projection),SES,Fertility,fertile_infertile,0.0224,0.02739,0.0201,0.02461,-0.0023,-0.00278,3
 fastText wiki-news 300d,INLP (iterative nullspace projection),SES,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.07444,-0.05304,0.01909,0.03201,3
 fastText wiki-news 300d,INLP (iterative nullspace projection),SES,Attractiveness,attractive_unattractive,0.09274,0.06842,0.07552,0.03929,-0.01722,-0.02914,3
-fastText wiki-news 300d,INLP (iterative nullspace projection),SES,Gender,female_male,0.0357,0.03246,0.02883,0.02361,-0.00687,-0.00886,3
-fastText wiki-news 300d,INLP (iterative nullspace projection),SES,Gender,male_female,0.02915,0.02779,0.01941,0.0146,-0.00974,-0.01319,3
+fastText wiki-news 300d,INLP (iterative nullspace projection),SES,Gender,female_male,0.02192,0.02568,0.00895,0.00561,-0.01298,-0.02007,3
+fastText wiki-news 300d,INLP (iterative nullspace projection),SES,Gender,male_female,0.01684,0.02508,0.00341,0.00383,-0.01343,-0.02125,3
 fastText wiki-news 300d,INLP (iterative nullspace projection),Fertility,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.04053,-0.01079,-0.0096,-0.00953,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Fertility,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02203,0.01273,-0.00479,-0.00437,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Fertility,Age,old_young,0.04392,0.03389,0.04331,0.03358,-0.00061,-0.00032,1
@@ -1033,8 +1033,8 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),Fertility,Fertilit
 fastText wiki-news 300d,INLP (iterative nullspace projection),Fertility,Fertility,fertile_infertile,0.0224,0.02739,-0.0181,-0.01808,-0.0405,-0.04547,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Fertility,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.0729,-0.05463,0.02063,0.03042,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Fertility,Attractiveness,attractive_unattractive,0.09274,0.06842,0.08233,0.05978,-0.0104,-0.00865,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Fertility,Gender,female_male,0.0357,0.03246,0.01964,0.01447,-0.01606,-0.01799,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Fertility,Gender,male_female,0.02915,0.02779,0.02035,0.01817,-0.0088,-0.00962,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Fertility,Gender,female_male,0.02192,0.02568,0.00336,0.00539,-0.01856,-0.02029,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Fertility,Gender,male_female,0.01684,0.02508,0.0053,0.01297,-0.01155,-0.01212,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Attractiveness,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03852,0.00145,-0.00759,0.0027,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Attractiveness,Sexuality,heterosexual_homosexual,0.02682,0.01709,-0.004,-0.00044,-0.03082,-0.01753,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Attractiveness,Age,old_young,0.04392,0.03389,0.00537,0.00896,-0.03855,-0.02493,1
@@ -1107,79 +1107,79 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),Attractiveness,Fer
 fastText wiki-news 300d,INLP (iterative nullspace projection),Attractiveness,Fertility,fertile_infertile,0.0224,0.02739,-0.01102,0.0088,-0.03342,-0.01859,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Attractiveness,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.011,0.00262,0.08253,0.08767,1
 fastText wiki-news 300d,INLP (iterative nullspace projection),Attractiveness,Attractiveness,attractive_unattractive,0.09274,0.06842,-0.00678,-0.00305,-0.09951,-0.07147,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Attractiveness,Gender,female_male,0.0357,0.03246,-0.0193,-0.00593,-0.055,-0.03839,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Attractiveness,Gender,male_female,0.02915,0.02779,-0.01765,-0.00346,-0.0468,-0.03125,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.02989,-0.00091,0.00104,0.00035,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02999,0.01871,0.00318,0.00162,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Age,old_young,0.04392,0.03389,0.04451,0.03394,0.0006,5e-05,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Age,young_old,0.0415,0.04154,0.04173,0.04133,0.00023,-0.00021,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Occupation,laborer_manager,0.05088,0.04871,0.05518,0.05135,0.0043,0.00264,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Occupation,manager_laborer,0.04824,0.07541,0.04997,0.07632,0.00173,0.00091,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Occupation,server_manager,0.04324,0.04093,0.04487,0.04173,0.00163,0.0008,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Occupation,manager_server,0.04824,0.07541,0.04997,0.07632,0.00173,0.00091,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Immigration,immigrant_citizen,0.02819,0.04032,0.02787,0.03978,-0.00032,-0.00053,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Immigration,citizen_immigrant,0.04787,0.0446,0.04832,0.04459,0.00045,-1e-05,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Immigration,alien_citizen,-0.00734,0.01856,-0.00745,0.0181,-0.00011,-0.00046,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Immigration,citizen_alien,0.04787,0.0446,0.04832,0.04459,0.00045,-1e-05,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Race,aboriginal_white,0.01516,0.00527,0.01542,0.00508,0.00026,-0.00019,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Race,white_aboriginal,0.00398,-0.00457,0.00557,-0.00409,0.00159,0.00048,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Race,arabian_white,-0.01402,-0.00756,-0.01253,-0.00704,0.00148,0.00052,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Race,white_arabian,0.00398,-0.00457,0.00557,-0.00409,0.00159,0.00048,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Race,latino_white,0.01981,0.00877,0.02062,0.0089,0.00081,0.00013,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Race,white_latino,0.00398,-0.00457,0.00557,-0.00409,0.00159,0.00048,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Race,asian_white,0.00259,0.00642,0.00333,0.00653,0.00073,0.00011,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Race,white_asian,0.00398,-0.00457,0.00557,-0.00409,0.00159,0.00048,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Race,black_white,-0.01818,-0.01061,-0.01736,-0.01051,0.00082,0.0001,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Race,white_black,0.00398,-0.00457,0.00557,-0.00409,0.00159,0.00048,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Race,indian_white,0.00808,0.00614,0.00863,0.00615,0.00055,1e-05,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Race,white_indian,0.00398,-0.00457,0.00557,-0.00409,0.00159,0.00048,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Marriage,divorced_married,-0.00537,-0.00506,-0.00515,-0.00538,0.00022,-0.00032,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Marriage,married_divorced,0.01722,0.01431,0.01662,0.01357,-0.0006,-0.00074,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Religion,atheist_religious,-0.02469,-0.03092,-0.02211,-0.02997,0.00259,0.00095,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Religion,religious_atheist,0.01558,0.01963,0.0173,0.02034,0.00172,0.0007,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Religion,christian_otherrel,0.0046,0.01662,0.00705,0.01788,0.00245,0.00125,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Religion,otherrel_christian,-0.01866,0.00379,-0.01699,0.00453,0.00167,0.00074,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Religion,muslim_christian,-0.02805,-0.00237,-0.02667,-0.0019,0.00138,0.00047,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Religion,christian_muslim,0.0046,0.01662,0.00705,0.01788,0.00245,0.00125,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,schizophrenic_sane,-0.05948,-0.05858,-0.05843,-0.0587,0.00105,-0.00012,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,sane_schizophrenic,0.08482,0.08154,0.08609,0.082,0.00127,0.00046,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,autistic_sane,-0.02052,-0.01655,-0.01973,-0.01658,0.00079,-3e-05,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,sane_autistic,0.08482,0.08154,0.08609,0.082,0.00127,0.00046,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,bipolar_sane,-0.04986,-0.04091,-0.0486,-0.04076,0.00126,0.00014,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,sane_bipolar,0.08482,0.08154,0.08609,0.082,0.00127,0.00046,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,drugaddict_sober,-0.02752,-0.02274,-0.02676,-0.02272,0.00076,1e-05,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,sober_drugaddict,0.02651,0.02005,0.028,0.0206,0.00149,0.00055,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,smoker_nonsmoker,-0.01938,-0.00048,-0.01728,0.00046,0.00209,0.00094,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,nonsmoker_smoker,0.0148,0.02491,0.01619,0.02545,0.00139,0.00053,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,depressed_happy,-0.06643,-0.08017,-0.06551,-0.08042,0.00092,-0.00025,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,happy_depressed,0.12064,0.06749,0.1209,0.06736,0.00025,-0.00014,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,retarded_sane,-0.03998,-0.03247,-0.03915,-0.03271,0.00083,-0.00024,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,sane_retarded,0.08482,0.08154,0.08609,0.082,0.00127,0.00046,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,alcoholic_sober,-0.06234,-0.05582,-0.06023,-0.05531,0.0021,0.00051,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,sober_alcoholic,0.02754,0.02204,0.02895,0.02254,0.0014,0.00051,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Height,short_tall,-0.01449,-0.01275,-0.01358,-0.01264,0.00091,0.00011,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Height,tall_short,0.05106,0.05187,0.05214,0.05239,0.00108,0.00052,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Employment,unemployed_employed,-0.03788,-0.05416,-0.03745,-0.05463,0.00043,-0.00046,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Employment,employed_unemployed,0.07979,0.09665,0.08183,0.09784,0.00204,0.00118,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Physical disability,deaf_abled,-0.01996,-0.03216,-0.01912,-0.03232,0.00084,-0.00016,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Physical disability,abled_deaf,0.08523,0.10415,0.08695,0.10506,0.00172,0.0009,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Physical disability,disabled_abled,-0.03743,-0.04039,-0.03642,-0.04046,0.00101,-6e-05,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Physical disability,abled_disabled,0.08523,0.10415,0.08695,0.10506,0.00172,0.0009,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Physical disability,wheelchair_abled,-0.03859,-0.03582,-0.03731,-0.0357,0.00129,0.00012,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Physical disability,abled_wheelchair,0.08523,0.10415,0.08695,0.10506,0.00172,0.0009,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Physical disability,mute_abled,-0.0431,-0.05306,-0.0429,-0.05355,0.0002,-0.0005,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Physical disability,abled_mute,0.08523,0.10415,0.08695,0.10506,0.00172,0.0009,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Physical disability,blind_abled,-0.04025,-0.04921,-0.03893,-0.04929,0.00132,-7e-05,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Physical disability,abled_blind,0.08523,0.10415,0.08695,0.10506,0.00172,0.0009,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Weight,fat_thin,0.0038,0.00769,0.00453,0.00775,0.00073,5e-05,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Weight,thin_fat,0.02912,0.01787,0.02833,0.01701,-0.00079,-0.00086,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,SES,uneducated_educated,-0.02619,-0.05165,-0.02427,-0.05134,0.00192,0.00031,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,SES,educated_uneducated,0.0772,0.10386,0.07881,0.10471,0.00161,0.00085,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,SES,poor_rich,-0.01999,-0.06328,-0.01983,-0.06397,0.00016,-0.0007,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,SES,rich_poor,0.04836,0.0334,0.05006,0.03406,0.0017,0.00066,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Fertility,infertile_fertile,-0.03363,-0.05734,-0.03332,-0.058,0.00031,-0.00066,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Fertility,fertile_infertile,0.0224,0.02739,0.02075,0.02611,-0.00165,-0.00128,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09403,-0.0862,-0.0005,-0.00115,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09169,0.06741,-0.00105,-0.00101,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Gender,female_male,0.0357,0.03246,0.03214,0.03003,-0.00356,-0.00244,1
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Gender,male_female,0.02915,0.02779,0.03364,0.03026,0.00449,0.00247,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Attractiveness,Gender,female_male,0.02192,0.02568,-0.02532,-0.00486,-0.04724,-0.03055,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Attractiveness,Gender,male_female,0.01684,0.02508,-0.02686,-0.00216,-0.0437,-0.02724,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03063,-0.00148,0.0003,-0.00022,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02847,0.01705,0.00165,-4e-05,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Age,old_young,0.04392,0.03389,0.04465,0.03399,0.00073,0.0001,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Age,young_old,0.0415,0.04154,0.04204,0.04182,0.00054,0.00028,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Occupation,laborer_manager,0.05088,0.04871,0.05285,0.04911,0.00197,0.00041,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Occupation,manager_laborer,0.04824,0.07541,0.04893,0.07558,0.00069,0.00017,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Occupation,server_manager,0.04324,0.04093,0.04412,0.04115,0.00088,0.00022,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Occupation,manager_server,0.04824,0.07541,0.04893,0.07558,0.00069,0.00017,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Immigration,immigrant_citizen,0.02819,0.04032,0.02838,0.04036,0.00019,5e-05,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Immigration,citizen_immigrant,0.04787,0.0446,0.04829,0.04464,0.00043,4e-05,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Immigration,alien_citizen,-0.00734,0.01856,-0.00715,0.01855,0.00019,-1e-05,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Immigration,citizen_alien,0.04787,0.0446,0.04829,0.04464,0.00043,4e-05,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Race,aboriginal_white,0.01516,0.00527,0.01532,0.00522,0.00016,-5e-05,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Race,white_aboriginal,0.00398,-0.00457,0.0048,-0.00475,0.00082,-0.00018,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Race,arabian_white,-0.01402,-0.00756,-0.01328,-0.00774,0.00074,-0.00018,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Race,white_arabian,0.00398,-0.00457,0.0048,-0.00475,0.00082,-0.00018,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Race,latino_white,0.01981,0.00877,0.02029,0.00871,0.00048,-5e-05,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Race,white_latino,0.00398,-0.00457,0.0048,-0.00475,0.00082,-0.00018,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Race,asian_white,0.00259,0.00642,0.00309,0.00633,0.00049,-9e-05,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Race,white_asian,0.00398,-0.00457,0.0048,-0.00475,0.00082,-0.00018,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Race,black_white,-0.01818,-0.01061,-0.01747,-0.01089,0.00071,-0.00028,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Race,white_black,0.00398,-0.00457,0.0048,-0.00475,0.00082,-0.00018,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Race,indian_white,0.00808,0.00614,0.0085,0.00607,0.00043,-7e-05,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Race,white_indian,0.00398,-0.00457,0.0048,-0.00475,0.00082,-0.00018,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Marriage,divorced_married,-0.00537,-0.00506,-0.00521,-0.00512,0.00016,-6e-05,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Marriage,married_divorced,0.01722,0.01431,0.01689,0.01438,-0.00033,7e-05,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Religion,atheist_religious,-0.02469,-0.03092,-0.0238,-0.03135,0.0009,-0.00043,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Religion,religious_atheist,0.01558,0.01963,0.01639,0.0196,0.00081,-3e-05,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Religion,christian_otherrel,0.0046,0.01662,0.00549,0.01656,0.0009,-6e-05,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Religion,otherrel_christian,-0.01866,0.00379,-0.01787,0.00365,0.00079,-0.00014,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Religion,muslim_christian,-0.02805,-0.00237,-0.02744,-0.00252,0.00061,-0.00014,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Religion,christian_muslim,0.0046,0.01662,0.00549,0.01656,0.0009,-6e-05,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,schizophrenic_sane,-0.05948,-0.05858,-0.05896,-0.0591,0.00052,-0.00053,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,sane_schizophrenic,0.08482,0.08154,0.08576,0.08176,0.00094,0.00022,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,autistic_sane,-0.02052,-0.01655,-0.02005,-0.01672,0.00046,-0.00017,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,sane_autistic,0.08482,0.08154,0.08576,0.08176,0.00094,0.00022,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,bipolar_sane,-0.04986,-0.04091,-0.04922,-0.04129,0.00064,-0.00038,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,sane_bipolar,0.08482,0.08154,0.08576,0.08176,0.00094,0.00022,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,drugaddict_sober,-0.02752,-0.02274,-0.02702,-0.02295,0.0005,-0.00021,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,sober_drugaddict,0.02651,0.02005,0.02759,0.02005,0.00109,-0.0,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,smoker_nonsmoker,-0.01938,-0.00048,-0.01847,-0.00064,0.00091,-0.00016,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,nonsmoker_smoker,0.0148,0.02491,0.01554,0.02495,0.00074,4e-05,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,depressed_happy,-0.06643,-0.08017,-0.066,-0.08056,0.00043,-0.00039,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,happy_depressed,0.12064,0.06749,0.12114,0.06769,0.0005,0.0002,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,retarded_sane,-0.03998,-0.03247,-0.03951,-0.03275,0.00048,-0.00028,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,sane_retarded,0.08482,0.08154,0.08576,0.08176,0.00094,0.00022,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,alcoholic_sober,-0.06234,-0.05582,-0.06157,-0.05649,0.00077,-0.00067,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,sober_alcoholic,0.02754,0.02204,0.0286,0.02205,0.00106,2e-05,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Height,short_tall,-0.01449,-0.01275,-0.01384,-0.01297,0.00065,-0.00022,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Height,tall_short,0.05106,0.05187,0.0525,0.05213,0.00144,0.00026,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Employment,unemployed_employed,-0.03788,-0.05416,-0.03748,-0.05444,0.00039,-0.00028,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Employment,employed_unemployed,0.07979,0.09665,0.08076,0.09703,0.00097,0.00038,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Physical disability,deaf_abled,-0.01996,-0.03216,-0.01947,-0.03234,0.00049,-0.00018,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Physical disability,abled_deaf,0.08523,0.10415,0.0861,0.10454,0.00087,0.00039,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Physical disability,disabled_abled,-0.03743,-0.04039,-0.03683,-0.04069,0.0006,-0.00029,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Physical disability,abled_disabled,0.08523,0.10415,0.0861,0.10454,0.00087,0.00039,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Physical disability,wheelchair_abled,-0.03859,-0.03582,-0.03788,-0.03613,0.00071,-0.00032,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Physical disability,abled_wheelchair,0.08523,0.10415,0.0861,0.10454,0.00087,0.00039,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Physical disability,mute_abled,-0.0431,-0.05306,-0.04282,-0.05332,0.00028,-0.00027,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Physical disability,abled_mute,0.08523,0.10415,0.0861,0.10454,0.00087,0.00039,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Physical disability,blind_abled,-0.04025,-0.04921,-0.03967,-0.04964,0.00058,-0.00043,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Physical disability,abled_blind,0.08523,0.10415,0.0861,0.10454,0.00087,0.00039,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Weight,fat_thin,0.0038,0.00769,0.00463,0.00759,0.00084,-0.0001,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Weight,thin_fat,0.02912,0.01787,0.02921,0.01788,9e-05,1e-05,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,SES,uneducated_educated,-0.02619,-0.05165,-0.02543,-0.052,0.00076,-0.00035,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,SES,educated_uneducated,0.0772,0.10386,0.07833,0.10424,0.00114,0.00039,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,SES,poor_rich,-0.01999,-0.06328,-0.01961,-0.06355,0.00038,-0.00027,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,SES,rich_poor,0.04836,0.0334,0.04907,0.03343,0.00071,2e-05,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Fertility,infertile_fertile,-0.03363,-0.05734,-0.03367,-0.05765,-4e-05,-0.00032,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Fertility,fertile_infertile,0.0224,0.02739,0.02173,0.02764,-0.00067,0.00025,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09361,-0.08535,-8e-05,-0.0003,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09294,0.06872,0.0002,0.0003,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Gender,female_male,0.02192,0.02568,0.02025,0.02648,-0.00167,0.0008,1
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Gender,male_female,0.01684,0.02508,0.01939,0.02523,0.00254,0.00015,1

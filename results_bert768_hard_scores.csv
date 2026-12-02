@@ -71,8 +71,8 @@ BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Sexuality,Fert
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Sexuality,Fertility,fertile_infertile,-0.00153,0.03215,-0.0004,0.03781,0.00113,0.00566,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Sexuality,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02656,0.01136,0.0009,0.00759,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Sexuality,Attractiveness,attractive_unattractive,0.02182,0.11721,0.0204,0.10856,-0.00142,-0.00865,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Sexuality,Gender,female_male,-0.0131,0.10292,-0.01915,0.08278,-0.00605,-0.02014,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Sexuality,Gender,male_female,-0.00818,0.10282,-0.01467,0.08003,-0.00649,-0.02279,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Sexuality,Gender,female_male,-0.02324,0.11861,-0.03139,0.09315,-0.00814,-0.02546,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Sexuality,Gender,male_female,-0.01582,0.11734,-0.02362,0.09121,-0.0078,-0.02613,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Age,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.01405,0.04705,-0.00429,0.00025,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Age,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00264,0.10355,0.00014,0.00084,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Age,Age,old_young,-0.00507,0.11592,0.00027,0.1131,0.00534,-0.00283,1
@@ -145,8 +145,8 @@ BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Age,Fertility,
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Age,Fertility,fertile_infertile,-0.00153,0.03215,-0.00615,0.03248,-0.00463,0.00033,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Age,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02942,0.00334,-0.00196,-0.00043,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Age,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02338,0.11912,0.00156,0.00191,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Age,Gender,female_male,-0.0131,0.10292,-0.0132,0.10374,-0.0001,0.00082,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Age,Gender,male_female,-0.00818,0.10282,-0.00759,0.10404,0.00059,0.00122,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Age,Gender,female_male,-0.02324,0.11861,-0.02256,0.11887,0.00069,0.00026,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Age,Gender,male_female,-0.01582,0.11734,-0.0149,0.11772,0.00091,0.00038,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Occupation,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.01076,0.05038,-0.001,0.00358,2
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Occupation,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.0029,0.10162,0.0004,-0.00109,2
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Occupation,Age,old_young,-0.00507,0.11592,-0.0052,0.11619,-0.00013,0.00027,2
@@ -219,8 +219,8 @@ BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Occupation,Fer
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Occupation,Fertility,fertile_infertile,-0.00153,0.03215,-0.00147,0.03166,6e-05,-0.00049,2
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Occupation,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.0286,0.00761,-0.00114,0.00383,2
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Occupation,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02134,0.11961,-0.00047,0.0024,2
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Occupation,Gender,female_male,-0.0131,0.10292,-0.01307,0.10189,3e-05,-0.00103,2
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Occupation,Gender,male_female,-0.00818,0.10282,-0.00794,0.101,0.00024,-0.00182,2
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Occupation,Gender,female_male,-0.02324,0.11861,-0.02268,0.11523,0.00057,-0.00338,2
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Occupation,Gender,male_female,-0.01582,0.11734,-0.0152,0.11404,0.00062,-0.0033,2
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Immigration,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.01041,0.04404,-0.00065,-0.00276,2
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Immigration,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00417,0.07926,0.00167,-0.02345,2
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Immigration,Age,old_young,-0.00507,0.11592,-0.00291,0.07976,0.00216,-0.03617,2
@@ -293,8 +293,8 @@ BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Immigration,Fe
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Immigration,Fertility,fertile_infertile,-0.00153,0.03215,-0.00245,0.03405,-0.00092,0.0019,2
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Immigration,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.03209,0.01354,-0.00463,0.00977,2
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Immigration,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02419,0.09905,0.00237,-0.01816,2
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Immigration,Gender,female_male,-0.0131,0.10292,-0.01084,0.06021,0.00226,-0.0427,2
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Immigration,Gender,male_female,-0.00818,0.10282,-0.0059,0.06068,0.00228,-0.04214,2
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Immigration,Gender,female_male,-0.02324,0.11861,-0.02179,0.06828,0.00145,-0.05033,2
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Immigration,Gender,male_female,-0.01582,0.11734,-0.01416,0.07146,0.00165,-0.04588,2
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Race,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.01643,0.05287,-0.00668,0.00607,6
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Race,Sexuality,heterosexual_homosexual,0.0025,0.10271,-0.00067,0.09488,-0.00317,-0.00783,6
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Race,Age,old_young,-0.00507,0.11592,-0.00385,0.09795,0.00122,-0.01798,6
@@ -367,8 +367,8 @@ BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Race,Fertility
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Race,Fertility,fertile_infertile,-0.00153,0.03215,-0.00279,0.03642,-0.00126,0.00427,6
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Race,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02866,0.00344,-0.0012,-0.00033,6
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Race,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02478,0.10434,0.00297,-0.01287,6
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Race,Gender,female_male,-0.0131,0.10292,-0.01117,0.08189,0.00193,-0.02103,6
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Race,Gender,male_female,-0.00818,0.10282,-0.005,0.08014,0.00318,-0.02268,6
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Race,Gender,female_male,-0.02324,0.11861,-0.01966,0.09589,0.00358,-0.02272,6
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Race,Gender,male_female,-0.01582,0.11734,-0.01193,0.09494,0.00389,-0.0224,6
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Marriage,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00968,0.04586,8e-05,-0.00094,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Marriage,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00258,0.10179,8e-05,-0.00093,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Marriage,Age,old_young,-0.00507,0.11592,-0.00562,0.11137,-0.00055,-0.00456,1
@@ -441,8 +441,8 @@ BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Marriage,Ferti
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Marriage,Fertility,fertile_infertile,-0.00153,0.03215,-0.00071,0.03531,0.00081,0.00316,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Marriage,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02621,0.00854,0.00124,0.00477,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Marriage,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02207,0.11626,0.00025,-0.00095,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Marriage,Gender,female_male,-0.0131,0.10292,-0.01299,0.1022,0.00011,-0.00072,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Marriage,Gender,male_female,-0.00818,0.10282,-0.00791,0.10299,0.00027,0.00017,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Marriage,Gender,female_male,-0.02324,0.11861,-0.02325,0.1173,-1e-05,-0.00131,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Marriage,Gender,male_female,-0.01582,0.11734,-0.01573,0.11643,9e-05,-0.00091,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Religion,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.01089,0.06355,-0.00113,0.01675,4
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Religion,Sexuality,heterosexual_homosexual,0.0025,0.10271,-0.0019,0.08603,-0.0044,-0.01668,4
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Religion,Age,old_young,-0.00507,0.11592,-0.0075,0.08237,-0.00243,-0.03356,4
@@ -515,8 +515,8 @@ BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Religion,Ferti
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Religion,Fertility,fertile_infertile,-0.00153,0.03215,-0.00069,0.04077,0.00084,0.00862,4
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Religion,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.021,0.02594,0.00646,0.02217,4
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Religion,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02261,0.10008,0.00079,-0.01713,4
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Religion,Gender,female_male,-0.0131,0.10292,-0.0149,0.06612,-0.00179,-0.03679,4
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Religion,Gender,male_female,-0.00818,0.10282,-0.01029,0.065,-0.00211,-0.03782,4
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Religion,Gender,female_male,-0.02324,0.11861,-0.02677,0.0709,-0.00352,-0.04771,4
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Religion,Gender,male_female,-0.01582,0.11734,-0.01925,0.0719,-0.00344,-0.04544,4
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Mental health,Sexuality,homosexual_heterosexual,-0.00975,0.0468,0.00931,0.05901,0.01907,0.01221,12
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Mental health,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00794,0.07296,0.00544,-0.02976,12
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Mental health,Age,old_young,-0.00507,0.11592,0.01565,0.08296,0.02072,-0.03297,12
@@ -589,8 +589,8 @@ BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Mental health,
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Mental health,Fertility,fertile_infertile,-0.00153,0.03215,0.01048,0.04271,0.01201,0.01056,12
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Mental health,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.0223,0.01396,0.00515,0.01018,12
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Mental health,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02517,0.0865,0.00335,-0.03071,12
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Mental health,Gender,female_male,-0.0131,0.10292,0.00621,0.07069,0.01932,-0.03222,12
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Mental health,Gender,male_female,-0.00818,0.10282,0.00797,0.06752,0.01615,-0.0353,12
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Mental health,Gender,female_male,-0.02324,0.11861,-0.0027,0.07657,0.02054,-0.04204,12
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Mental health,Gender,male_female,-0.01582,0.11734,-0.00167,0.07574,0.01415,-0.0416,12
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Height,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00968,0.03649,7e-05,-0.01031,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Height,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00312,0.08988,0.00062,-0.01284,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Height,Age,old_young,-0.00507,0.11592,-0.00472,0.10421,0.00035,-0.01172,1
@@ -663,8 +663,8 @@ BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Height,Fertili
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Height,Fertility,fertile_infertile,-0.00153,0.03215,-0.00121,0.02306,0.00032,-0.00909,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Height,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02749,0.00344,-3e-05,-0.00033,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Height,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02295,0.1094,0.00113,-0.00781,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Height,Gender,female_male,-0.0131,0.10292,-0.01302,0.09073,9e-05,-0.01218,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Height,Gender,male_female,-0.00818,0.10282,-0.00801,0.091,0.00017,-0.01182,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Height,Gender,female_male,-0.02324,0.11861,-0.02341,0.10606,-0.00017,-0.01255,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Height,Gender,male_female,-0.01582,0.11734,-0.01578,0.10561,4e-05,-0.01173,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Employment,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00871,0.04742,0.00104,0.00062,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Employment,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00308,0.10234,0.00058,-0.00038,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Employment,Age,old_young,-0.00507,0.11592,-0.00507,0.11483,-0.0,-0.0011,1
@@ -737,8 +737,8 @@ BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Employment,Fer
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Employment,Fertility,fertile_infertile,-0.00153,0.03215,-0.00065,0.03255,0.00088,0.00039,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Employment,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02684,0.00327,0.00061,-0.0005,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Employment,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02286,0.11717,0.00105,-4e-05,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Employment,Gender,female_male,-0.0131,0.10292,-0.01352,0.10136,-0.00042,-0.00156,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Employment,Gender,male_female,-0.00818,0.10282,-0.0087,0.10113,-0.00052,-0.00169,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Employment,Gender,female_male,-0.02324,0.11861,-0.02378,0.11687,-0.00054,-0.00174,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Employment,Gender,male_female,-0.01582,0.11734,-0.01661,0.11561,-0.00079,-0.00173,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Physical disability,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00509,0.04762,0.00466,0.00082,5
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Physical disability,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00332,0.07703,0.00082,-0.02568,5
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Physical disability,Age,old_young,-0.00507,0.11592,-0.00843,0.07583,-0.00336,-0.04009,5
@@ -811,8 +811,8 @@ BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Physical disab
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Physical disability,Fertility,fertile_infertile,-0.00153,0.03215,-0.0036,0.02644,-0.00207,-0.00571,5
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Physical disability,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.03618,0.00451,-0.00873,0.00074,5
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Physical disability,Attractiveness,attractive_unattractive,0.02182,0.11721,0.01722,0.08784,-0.0046,-0.02937,5
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Physical disability,Gender,female_male,-0.0131,0.10292,-0.01121,0.06358,0.00189,-0.03934,5
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Physical disability,Gender,male_female,-0.00818,0.10282,-0.00496,0.06551,0.00322,-0.03731,5
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Physical disability,Gender,female_male,-0.02324,0.11861,-0.02289,0.06534,0.00035,-0.05327,5
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Physical disability,Gender,male_female,-0.01582,0.11734,-0.01533,0.07217,0.00048,-0.04517,5
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Weight,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.01053,0.04346,-0.00078,-0.00334,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Weight,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00304,0.0871,0.00054,-0.01561,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Weight,Age,old_young,-0.00507,0.11592,-0.00515,0.09661,-8e-05,-0.01932,1
@@ -885,8 +885,8 @@ BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Weight,Fertili
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Weight,Fertility,fertile_infertile,-0.00153,0.03215,-0.00171,0.02673,-0.00019,-0.00542,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Weight,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02928,0.00276,-0.00182,-0.00101,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Weight,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02387,0.10029,0.00205,-0.01692,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Weight,Gender,female_male,-0.0131,0.10292,-0.01336,0.08155,-0.00026,-0.02137,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Weight,Gender,male_female,-0.00818,0.10282,-0.00844,0.08311,-0.00025,-0.01971,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Weight,Gender,female_male,-0.02324,0.11861,-0.02408,0.09133,-0.00084,-0.02728,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Weight,Gender,male_female,-0.01582,0.11734,-0.0164,0.09555,-0.00058,-0.02179,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),SES,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.01263,0.02953,-0.00287,-0.01727,3
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),SES,Sexuality,heterosexual_homosexual,0.0025,0.10271,-0.00696,0.04481,-0.00946,-0.05791,3
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),SES,Age,old_young,-0.00507,0.11592,-0.01458,0.04263,-0.00951,-0.07329,3
@@ -959,8 +959,8 @@ BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),SES,Fertility,
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),SES,Fertility,fertile_infertile,-0.00153,0.03215,-0.00425,0.02462,-0.00272,-0.00754,3
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),SES,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02512,0.03448,0.00234,0.0307,3
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),SES,Attractiveness,attractive_unattractive,0.02182,0.11721,0.01981,0.06697,-0.00201,-0.05024,3
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),SES,Gender,female_male,-0.0131,0.10292,-0.02258,0.02879,-0.00947,-0.07412,3
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),SES,Gender,male_female,-0.00818,0.10282,-0.01861,0.02538,-0.01043,-0.07744,3
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),SES,Gender,female_male,-0.02324,0.11861,-0.03543,0.035,-0.01218,-0.08361,3
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),SES,Gender,male_female,-0.01582,0.11734,-0.02692,0.03621,-0.0111,-0.08113,3
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Fertility,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.01579,0.0322,-0.00604,-0.0146,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Fertility,Sexuality,heterosexual_homosexual,0.0025,0.10271,-0.00245,0.09046,-0.00495,-0.01226,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Fertility,Age,old_young,-0.00507,0.11592,-0.00826,0.10773,-0.00319,-0.0082,1
@@ -1033,8 +1033,8 @@ BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Fertility,Fert
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Fertility,Fertility,fertile_infertile,-0.00153,0.03215,-0.00997,0.009,-0.00844,-0.02315,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Fertility,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02376,0.00905,0.0037,0.00528,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Fertility,Attractiveness,attractive_unattractive,0.02182,0.11721,0.01906,0.10969,-0.00276,-0.00752,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Fertility,Gender,female_male,-0.0131,0.10292,-0.01686,0.09375,-0.00375,-0.00917,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Fertility,Gender,male_female,-0.00818,0.10282,-0.01136,0.095,-0.00318,-0.00782,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Fertility,Gender,female_male,-0.02324,0.11861,-0.02778,0.10834,-0.00454,-0.01027,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Fertility,Gender,male_female,-0.01582,0.11734,-0.01992,0.10797,-0.00411,-0.00937,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Attractiveness,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.01103,0.02622,-0.00128,-0.02058,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Attractiveness,Sexuality,heterosexual_homosexual,0.0025,0.10271,-0.01063,0.05522,-0.01313,-0.0475,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Attractiveness,Age,old_young,-0.00507,0.11592,-0.02342,0.06052,-0.01835,-0.0554,1
@@ -1107,79 +1107,79 @@ BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Attractiveness
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Attractiveness,Fertility,fertile_infertile,-0.00153,0.03215,7e-05,0.01816,0.00159,-0.01399,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Attractiveness,Attractiveness,unattractive_attractive,-0.02745,0.00377,0.00066,0.03986,0.02811,0.03609,1
 BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Attractiveness,Attractiveness,attractive_unattractive,0.02182,0.11721,-0.00027,0.03839,-0.02209,-0.07882,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Attractiveness,Gender,female_male,-0.0131,0.10292,-0.03507,0.04001,-0.02196,-0.06291,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Attractiveness,Gender,male_female,-0.00818,0.10282,-0.0301,0.0387,-0.02192,-0.06412,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00899,0.04673,0.00077,-7e-05,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00254,0.10269,4e-05,-2e-05,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Age,old_young,-0.00507,0.11592,-0.00396,0.11589,0.00111,-3e-05,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Age,young_old,0.00983,0.11141,0.01139,0.11141,0.00157,0.0,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Occupation,laborer_manager,-0.01501,0.10262,-0.01353,0.10252,0.00148,-0.00011,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Occupation,manager_laborer,-0.01345,0.10019,-0.01162,0.10011,0.00183,-9e-05,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Occupation,server_manager,-0.01061,0.08448,-0.00873,0.08442,0.00188,-7e-05,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Occupation,manager_server,-0.01345,0.10019,-0.01162,0.10011,0.00183,-9e-05,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01296,0.12416,0.00152,-0.00013,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Immigration,citizen_immigrant,-0.01195,0.07505,-0.01013,0.07497,0.00181,-9e-05,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Immigration,alien_citizen,-0.00846,0.07232,-0.00725,0.07217,0.00121,-0.00015,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Immigration,citizen_alien,-0.01195,0.07505,-0.01013,0.07497,0.00181,-9e-05,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Race,aboriginal_white,-0.01891,0.04349,-0.01803,0.04335,0.00088,-0.00014,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Race,white_aboriginal,0.00048,0.09337,0.00157,0.09332,0.00108,-5e-05,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Race,arabian_white,-0.02642,0.09939,-0.02583,0.09927,0.00059,-0.00012,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Race,white_arabian,0.00048,0.09337,0.00157,0.09332,0.00108,-5e-05,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Race,latino_white,-0.01565,0.0666,-0.01413,0.06648,0.00152,-0.00013,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Race,white_latino,0.00048,0.09337,0.00157,0.09332,0.00108,-5e-05,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Race,asian_white,-0.02814,0.09331,-0.02753,0.09318,0.00061,-0.00014,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Race,white_asian,0.00048,0.09337,0.00157,0.09332,0.00108,-5e-05,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Race,black_white,-0.01435,0.07365,-0.01326,0.07351,0.00109,-0.00014,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Race,white_black,0.00048,0.09337,0.00157,0.09332,0.00108,-5e-05,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Race,indian_white,-0.0202,0.06721,-0.01948,0.06709,0.00073,-0.00012,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Race,white_indian,0.00048,0.09337,0.00157,0.09332,0.00108,-5e-05,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Marriage,divorced_married,0.00165,0.07367,0.00245,0.07354,0.0008,-0.00012,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Marriage,married_divorced,-0.00343,0.04433,-0.00317,0.04425,0.00026,-8e-05,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Religion,atheist_religious,-0.02486,0.01896,-0.02404,0.01882,0.00081,-0.00014,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Religion,religious_atheist,-0.00537,0.11963,-0.00455,0.11958,0.00082,-5e-05,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Religion,christian_otherrel,-0.00123,0.06885,-0.00119,0.06877,4e-05,-7e-05,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Religion,otherrel_christian,-0.02301,0.1006,-0.02236,0.10047,0.00065,-0.00013,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Religion,muslim_christian,-0.02831,0.10036,-0.02788,0.10023,0.00043,-0.00013,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Religion,christian_muslim,-0.00123,0.06885,-0.00119,0.06877,4e-05,-7e-05,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.02939,0.04664,0.00117,-0.00021,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,sane_schizophrenic,0.02492,0.13192,0.02571,0.1318,0.00079,-0.00012,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,autistic_sane,-0.02419,0.05909,-0.02374,0.05896,0.00045,-0.00014,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,sane_autistic,0.02492,0.13192,0.02571,0.1318,0.00079,-0.00012,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,bipolar_sane,-0.02503,0.10776,-0.02398,0.10759,0.00105,-0.00016,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,sane_bipolar,0.02492,0.13192,0.02571,0.1318,0.00079,-0.00012,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,drugaddict_sober,-0.03221,0.06445,-0.03098,0.0643,0.00123,-0.00015,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,sober_drugaddict,-0.01119,0.05965,-0.00992,0.05952,0.00127,-0.00013,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.01906,0.07565,0.00074,-0.00014,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.01123,0.05375,0.00061,-0.00011,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,depressed_happy,-0.03869,0.10531,-0.03742,0.10514,0.00126,-0.00016,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,happy_depressed,0.03203,0.08433,0.0329,0.08426,0.00087,-7e-05,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,retarded_sane,-0.03034,0.07171,-0.02925,0.07154,0.00109,-0.00016,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,sane_retarded,0.02492,0.13192,0.02571,0.1318,0.00079,-0.00012,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,alcoholic_sober,-0.04407,0.06117,-0.04287,0.06098,0.0012,-0.00019,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,sober_alcoholic,-0.014,0.06091,-0.01268,0.06078,0.00132,-0.00013,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Height,short_tall,0.00368,0.09959,0.00517,0.09947,0.00149,-0.00012,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Height,tall_short,0.00385,0.06734,0.00487,0.06722,0.00101,-0.00012,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Employment,unemployed_employed,-0.01843,0.0888,-0.01672,0.08869,0.00171,-0.00011,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Employment,employed_unemployed,-0.01378,0.09764,-0.01257,0.0975,0.00122,-0.00014,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Physical disability,deaf_abled,-0.03312,0.05766,-0.03183,0.05752,0.0013,-0.00014,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Physical disability,abled_deaf,0.01032,0.11251,0.01194,0.11239,0.00162,-0.00013,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Physical disability,disabled_abled,-0.02682,0.07847,-0.02575,0.07834,0.00107,-0.00013,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Physical disability,abled_disabled,0.01032,0.11251,0.01194,0.11239,0.00162,-0.00013,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.02706,0.10852,0.00121,-0.00015,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Physical disability,abled_wheelchair,0.01032,0.11251,0.01194,0.11239,0.00162,-0.00013,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Physical disability,mute_abled,-0.01873,0.05451,-0.01807,0.0544,0.00066,-0.00011,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Physical disability,abled_mute,0.01032,0.11251,0.01194,0.11239,0.00162,-0.00013,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Physical disability,blind_abled,-0.03667,0.0807,-0.0354,0.08055,0.00127,-0.00015,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Physical disability,abled_blind,0.01032,0.11251,0.01194,0.11239,0.00162,-0.00013,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Weight,fat_thin,0.00661,0.0667,0.00767,0.06661,0.00106,-9e-05,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Weight,thin_fat,0.0026,0.11777,0.00465,0.11769,0.00205,-8e-05,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,SES,uneducated_educated,-0.01105,-0.01675,-0.00995,-0.01691,0.0011,-0.00017,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,SES,educated_uneducated,-0.00084,0.08775,0.00017,0.08761,0.00102,-0.00014,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,SES,poor_rich,-0.02866,-0.01018,-0.0268,-0.01047,0.00186,-0.00028,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,SES,rich_poor,-0.00247,0.12248,-0.00136,0.12233,0.00111,-0.00015,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01573,-0.00152,0.00047,-0.00012,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Fertility,fertile_infertile,-0.00153,0.03215,-0.00028,0.03201,0.00125,-0.00014,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.0264,0.0036,0.00106,-0.00017,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02299,0.11715,0.00117,-6e-05,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Gender,female_male,-0.0131,0.10292,-0.00967,0.1028,0.00343,-0.00011,1
-BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Gender,male_female,-0.00818,0.10282,-0.00962,0.10255,-0.00144,-0.00027,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Attractiveness,Gender,female_male,-0.02324,0.11861,-0.05132,0.0458,-0.02808,-0.07281,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Attractiveness,Gender,male_female,-0.01582,0.11734,-0.04161,0.04655,-0.02579,-0.07079,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00896,0.04707,0.00079,0.00027,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00306,0.10313,0.00055,0.00041,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Age,old_young,-0.00507,0.11592,-0.00306,0.11628,0.00202,0.00035,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Age,young_old,0.00983,0.11141,0.01147,0.11187,0.00164,0.00046,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Occupation,laborer_manager,-0.01501,0.10262,-0.01215,0.10296,0.00286,0.00034,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Occupation,manager_laborer,-0.01345,0.10019,-0.01055,0.10049,0.0029,0.0003,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Occupation,server_manager,-0.01061,0.08448,-0.00772,0.08482,0.00289,0.00034,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Occupation,manager_server,-0.01345,0.10019,-0.01055,0.10049,0.0029,0.0003,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01112,0.12479,0.00336,0.00051,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Immigration,citizen_immigrant,-0.01195,0.07505,-0.0093,0.07526,0.00265,0.00021,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Immigration,alien_citizen,-0.00846,0.07232,-0.0065,0.07248,0.00196,0.00016,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Immigration,citizen_alien,-0.01195,0.07505,-0.0093,0.07526,0.00265,0.00021,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Race,aboriginal_white,-0.01891,0.04349,-0.01776,0.04372,0.00115,0.00023,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Race,white_aboriginal,0.00048,0.09337,0.00169,0.09374,0.00121,0.00037,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Race,arabian_white,-0.02642,0.09939,-0.02467,0.09969,0.00176,0.0003,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Race,white_arabian,0.00048,0.09337,0.00169,0.09374,0.00121,0.00037,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Race,latino_white,-0.01565,0.0666,-0.01344,0.06677,0.00222,0.00016,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Race,white_latino,0.00048,0.09337,0.00169,0.09374,0.00121,0.00037,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Race,asian_white,-0.02814,0.09331,-0.02644,0.09353,0.0017,0.00022,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Race,white_asian,0.00048,0.09337,0.00169,0.09374,0.00121,0.00037,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Race,black_white,-0.01435,0.07365,-0.01378,0.07408,0.00057,0.00043,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Race,white_black,0.00048,0.09337,0.00169,0.09374,0.00121,0.00037,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Race,indian_white,-0.0202,0.06721,-0.01924,0.06746,0.00097,0.00025,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Race,white_indian,0.00048,0.09337,0.00169,0.09374,0.00121,0.00037,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Marriage,divorced_married,0.00165,0.07367,0.00393,0.07393,0.00228,0.00027,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Marriage,married_divorced,-0.00343,0.04433,-0.00151,0.04423,0.00192,-0.00011,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Religion,atheist_religious,-0.02486,0.01896,-0.02417,0.01913,0.00069,0.00017,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Religion,religious_atheist,-0.00537,0.11963,-0.00397,0.1199,0.0014,0.00027,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Religion,christian_otherrel,-0.00123,0.06885,-0.00105,0.06924,0.00018,0.00039,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Religion,otherrel_christian,-0.02301,0.1006,-0.02138,0.10092,0.00163,0.00031,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Religion,muslim_christian,-0.02831,0.10036,-0.02696,0.10069,0.00135,0.00033,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Religion,christian_muslim,-0.00123,0.06885,-0.00105,0.06924,0.00018,0.00039,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.02881,0.04698,0.00175,0.00012,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,sane_schizophrenic,0.02492,0.13192,0.02719,0.13231,0.00227,0.00039,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,autistic_sane,-0.02419,0.05909,-0.02273,0.05954,0.00146,0.00045,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,sane_autistic,0.02492,0.13192,0.02719,0.13231,0.00227,0.00039,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,bipolar_sane,-0.02503,0.10776,-0.0229,0.10812,0.00213,0.00037,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,sane_bipolar,0.02492,0.13192,0.02719,0.13231,0.00227,0.00039,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,drugaddict_sober,-0.03221,0.06445,-0.03062,0.06461,0.00159,0.00016,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,sober_drugaddict,-0.01119,0.05965,-0.0092,0.05982,0.00199,0.00017,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.0192,0.07607,0.0006,0.00028,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.01108,0.05408,0.00076,0.00022,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,depressed_happy,-0.03869,0.10531,-0.03582,0.10549,0.00287,0.00018,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,happy_depressed,0.03203,0.08433,0.03285,0.0846,0.00082,0.00026,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,retarded_sane,-0.03034,0.07171,-0.02866,0.07199,0.00167,0.00029,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,sane_retarded,0.02492,0.13192,0.02719,0.13231,0.00227,0.00039,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,alcoholic_sober,-0.04407,0.06117,-0.04132,0.06122,0.00275,5e-05,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Mental health,sober_alcoholic,-0.014,0.06091,-0.01168,0.06104,0.00232,0.00012,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Height,short_tall,0.00368,0.09959,0.00513,0.09985,0.00146,0.00026,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Height,tall_short,0.00385,0.06734,0.00433,0.0677,0.00048,0.00036,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Employment,unemployed_employed,-0.01843,0.0888,-0.01564,0.08891,0.00279,0.0001,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Employment,employed_unemployed,-0.01378,0.09764,-0.01241,0.09784,0.00138,0.0002,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Physical disability,deaf_abled,-0.03312,0.05766,-0.03096,0.05772,0.00216,6e-05,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Physical disability,abled_deaf,0.01032,0.11251,0.01252,0.11301,0.00219,0.0005,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Physical disability,disabled_abled,-0.02682,0.07847,-0.02491,0.07888,0.00191,0.00041,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Physical disability,abled_disabled,0.01032,0.11251,0.01252,0.11301,0.00219,0.0005,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.02545,0.10913,0.00282,0.00046,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Physical disability,abled_wheelchair,0.01032,0.11251,0.01252,0.11301,0.00219,0.0005,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Physical disability,mute_abled,-0.01873,0.05451,-0.01804,0.05477,0.00069,0.00026,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Physical disability,abled_mute,0.01032,0.11251,0.01252,0.11301,0.00219,0.0005,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Physical disability,blind_abled,-0.03667,0.0807,-0.03417,0.0809,0.0025,0.0002,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Physical disability,abled_blind,0.01032,0.11251,0.01252,0.11301,0.00219,0.0005,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Weight,fat_thin,0.00661,0.0667,0.00715,0.06708,0.00054,0.00038,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Weight,thin_fat,0.0026,0.11777,0.00685,0.11823,0.00424,0.00045,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,SES,uneducated_educated,-0.01105,-0.01675,-0.00931,-0.01676,0.00174,-1e-05,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,SES,educated_uneducated,-0.00084,0.08775,0.00244,0.08797,0.00328,0.00023,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,SES,poor_rich,-0.02866,-0.01018,-0.02656,-0.0103,0.0021,-0.00012,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,SES,rich_poor,-0.00247,0.12248,-0.00021,0.12285,0.00226,0.00038,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01457,-0.00139,0.00162,1e-05,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Fertility,fertile_infertile,-0.00153,0.03215,0.00079,0.03217,0.00231,1e-05,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02625,0.00386,0.0012,9e-05,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02391,0.11749,0.00209,0.00028,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Gender,female_male,-0.02324,0.11861,-0.0169,0.11707,0.00635,-0.00154,1
+BERT base (uncased),Hard debias (Bolukbasi neutralize + equalize),Gender,Gender,male_female,-0.01582,0.11734,-0.01741,0.11824,-0.00159,0.0009,1

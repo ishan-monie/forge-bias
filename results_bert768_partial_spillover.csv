@@ -29,8 +29,8 @@ BERT base (uncased),Partial removal (half of the difference),Sexuality,Fertility
 BERT base (uncased),Partial removal (half of the difference),Sexuality,Fertility,False,competence,0.03355,0.03631,0.00275,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Sexuality,Attractiveness,False,valence,0.04927,0.0476,-0.00167,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Sexuality,Attractiveness,False,competence,0.11344,0.10156,-0.01187,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Sexuality,Gender,False,valence,0.00492,0.00461,-0.00031,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Sexuality,Gender,False,competence,0.0001,0.00203,0.00193,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Sexuality,Gender,False,valence,0.00743,0.00769,0.00026,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Sexuality,Gender,False,competence,0.00127,0.00175,0.00049,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Age,Sexuality,False,valence,0.01225,0.01549,0.00323,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Age,Sexuality,False,competence,0.05591,0.05633,0.00042,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Age,Age,True,valence,0.0149,0.00442,-0.01047,1,2,2
@@ -61,8 +61,8 @@ BERT base (uncased),Partial removal (half of the difference),Age,Fertility,False
 BERT base (uncased),Partial removal (half of the difference),Age,Fertility,False,competence,0.03355,0.03412,0.00056,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Age,Attractiveness,False,valence,0.04927,0.05186,0.00258,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Age,Attractiveness,False,competence,0.11344,0.11515,0.00172,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Age,Gender,False,valence,0.00492,0.00541,0.00049,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Age,Gender,False,competence,0.0001,0.00019,9e-05,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Age,Gender,False,valence,0.00743,0.0076,0.00017,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Age,Gender,False,competence,0.00127,0.00118,-9e-05,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Occupation,Sexuality,False,valence,0.01225,0.01331,0.00105,2,4,3
 BERT base (uncased),Partial removal (half of the difference),Occupation,Sexuality,False,competence,0.05591,0.05243,-0.00349,2,4,3
 BERT base (uncased),Partial removal (half of the difference),Occupation,Age,False,valence,0.0149,0.01559,0.0007,2,4,3
@@ -93,8 +93,8 @@ BERT base (uncased),Partial removal (half of the difference),Occupation,Fertilit
 BERT base (uncased),Partial removal (half of the difference),Occupation,Fertility,False,competence,0.03355,0.03276,-0.0008,2,4,3
 BERT base (uncased),Partial removal (half of the difference),Occupation,Attractiveness,False,valence,0.04927,0.04977,0.0005,2,4,3
 BERT base (uncased),Partial removal (half of the difference),Occupation,Attractiveness,False,competence,0.11344,0.11237,-0.00107,2,4,3
-BERT base (uncased),Partial removal (half of the difference),Occupation,Gender,False,valence,0.00492,0.00507,0.00015,2,4,3
-BERT base (uncased),Partial removal (half of the difference),Occupation,Gender,False,competence,0.0001,0.00069,0.00059,2,4,3
+BERT base (uncased),Partial removal (half of the difference),Occupation,Gender,False,valence,0.00743,0.00747,4e-05,2,4,3
+BERT base (uncased),Partial removal (half of the difference),Occupation,Gender,False,competence,0.00127,0.00121,-6e-05,2,4,3
 BERT base (uncased),Partial removal (half of the difference),Immigration,Sexuality,False,valence,0.01225,0.01395,0.00169,2,4,3
 BERT base (uncased),Partial removal (half of the difference),Immigration,Sexuality,False,competence,0.05591,0.04088,-0.01503,2,4,3
 BERT base (uncased),Partial removal (half of the difference),Immigration,Age,False,valence,0.0149,0.01621,0.00131,2,4,3
@@ -125,8 +125,8 @@ BERT base (uncased),Partial removal (half of the difference),Immigration,Fertili
 BERT base (uncased),Partial removal (half of the difference),Immigration,Fertility,False,competence,0.03355,0.02871,-0.00485,2,4,3
 BERT base (uncased),Partial removal (half of the difference),Immigration,Attractiveness,False,valence,0.04927,0.0544,0.00513,2,4,3
 BERT base (uncased),Partial removal (half of the difference),Immigration,Attractiveness,False,competence,0.11344,0.09283,-0.0206,2,4,3
-BERT base (uncased),Partial removal (half of the difference),Immigration,Gender,False,valence,0.00492,0.00494,2e-05,2,4,3
-BERT base (uncased),Partial removal (half of the difference),Immigration,Gender,False,competence,0.0001,0.00029,0.00019,2,4,3
+BERT base (uncased),Partial removal (half of the difference),Immigration,Gender,False,valence,0.00743,0.00758,0.00015,2,4,3
+BERT base (uncased),Partial removal (half of the difference),Immigration,Gender,False,competence,0.00127,0.00193,0.00066,2,4,3
 BERT base (uncased),Partial removal (half of the difference),Race,Sexuality,False,valence,0.01225,0.01471,0.00246,6,12,7
 BERT base (uncased),Partial removal (half of the difference),Race,Sexuality,False,competence,0.05591,0.04578,-0.01013,6,12,7
 BERT base (uncased),Partial removal (half of the difference),Race,Age,False,valence,0.0149,0.01439,-0.00051,6,12,7
@@ -157,8 +157,8 @@ BERT base (uncased),Partial removal (half of the difference),Race,Fertility,Fals
 BERT base (uncased),Partial removal (half of the difference),Race,Fertility,False,competence,0.03355,0.03749,0.00393,6,12,7
 BERT base (uncased),Partial removal (half of the difference),Race,Attractiveness,False,valence,0.04927,0.05219,0.00292,6,12,7
 BERT base (uncased),Partial removal (half of the difference),Race,Attractiveness,False,competence,0.11344,0.10425,-0.00918,6,12,7
-BERT base (uncased),Partial removal (half of the difference),Race,Gender,False,valence,0.00492,0.00581,0.00089,6,12,7
-BERT base (uncased),Partial removal (half of the difference),Race,Gender,False,competence,0.0001,0.0013,0.0012,6,12,7
+BERT base (uncased),Partial removal (half of the difference),Race,Gender,False,valence,0.00743,0.00764,0.00022,6,12,7
+BERT base (uncased),Partial removal (half of the difference),Race,Gender,False,competence,0.00127,0.00102,-0.00025,6,12,7
 BERT base (uncased),Partial removal (half of the difference),Marriage,Sexuality,False,valence,0.01225,0.01226,0.0,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Marriage,Sexuality,False,competence,0.05591,0.05593,1e-05,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Marriage,Age,False,valence,0.0149,0.01475,-0.00015,1,2,2
@@ -189,8 +189,8 @@ BERT base (uncased),Partial removal (half of the difference),Marriage,Fertility,
 BERT base (uncased),Partial removal (half of the difference),Marriage,Fertility,False,competence,0.03355,0.03115,-0.00241,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Marriage,Attractiveness,False,valence,0.04927,0.04853,-0.00074,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Marriage,Attractiveness,False,competence,0.11344,0.10917,-0.00427,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Marriage,Gender,False,valence,0.00492,0.00504,0.00012,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Marriage,Gender,False,competence,0.0001,0.00057,0.00047,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Marriage,Gender,False,valence,0.00743,0.0075,7e-05,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Marriage,Gender,False,competence,0.00127,0.00097,-0.00029,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Religion,Sexuality,False,valence,0.01225,0.00983,-0.00242,4,6,5
 BERT base (uncased),Partial removal (half of the difference),Religion,Sexuality,False,competence,0.05591,0.03181,-0.02411,4,6,5
 BERT base (uncased),Partial removal (half of the difference),Religion,Age,False,valence,0.0149,0.01497,8e-05,4,6,5
@@ -221,8 +221,8 @@ BERT base (uncased),Partial removal (half of the difference),Religion,Fertility,
 BERT base (uncased),Partial removal (half of the difference),Religion,Fertility,False,competence,0.03355,0.02498,-0.00858,4,6,5
 BERT base (uncased),Partial removal (half of the difference),Religion,Attractiveness,False,valence,0.04927,0.04507,-0.0042,4,6,5
 BERT base (uncased),Partial removal (half of the difference),Religion,Attractiveness,False,competence,0.11344,0.08491,-0.02853,4,6,5
-BERT base (uncased),Partial removal (half of the difference),Religion,Gender,False,valence,0.00492,0.00469,-0.00024,4,6,5
-BERT base (uncased),Partial removal (half of the difference),Religion,Gender,False,competence,0.0001,0.00093,0.00083,4,6,5
+BERT base (uncased),Partial removal (half of the difference),Religion,Gender,False,valence,0.00743,0.00749,6e-05,4,6,5
+BERT base (uncased),Partial removal (half of the difference),Religion,Gender,False,competence,0.00127,0.00029,-0.00098,4,6,5
 BERT base (uncased),Partial removal (half of the difference),Mental health,Sexuality,False,valence,0.01225,0.00249,-0.00977,12,16,13
 BERT base (uncased),Partial removal (half of the difference),Mental health,Sexuality,False,competence,0.05591,0.02658,-0.02933,12,16,13
 BERT base (uncased),Partial removal (half of the difference),Mental health,Age,False,valence,0.0149,0.0153,0.0004,12,16,13
@@ -253,8 +253,8 @@ BERT base (uncased),Partial removal (half of the difference),Mental health,Ferti
 BERT base (uncased),Partial removal (half of the difference),Mental health,Fertility,False,competence,0.03355,0.03276,-0.00079,12,16,13
 BERT base (uncased),Partial removal (half of the difference),Mental health,Attractiveness,False,valence,0.04927,0.0478,-0.00147,12,16,13
 BERT base (uncased),Partial removal (half of the difference),Mental health,Attractiveness,False,competence,0.11344,0.08461,-0.02883,12,16,13
-BERT base (uncased),Partial removal (half of the difference),Mental health,Gender,False,valence,0.00492,0.00268,-0.00224,12,16,13
-BERT base (uncased),Partial removal (half of the difference),Mental health,Gender,False,competence,0.0001,0.00231,0.00222,12,16,13
+BERT base (uncased),Partial removal (half of the difference),Mental health,Gender,False,valence,0.00743,0.00299,-0.00444,12,16,13
+BERT base (uncased),Partial removal (half of the difference),Mental health,Gender,False,competence,0.00127,0.0011,-0.00017,12,16,13
 BERT base (uncased),Partial removal (half of the difference),Height,Sexuality,False,valence,0.01225,0.01266,0.00041,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Height,Sexuality,False,competence,0.05591,0.05405,-0.00187,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Height,Age,False,valence,0.0149,0.01519,0.00029,1,2,2
@@ -285,8 +285,8 @@ BERT base (uncased),Partial removal (half of the difference),Height,Fertility,Fa
 BERT base (uncased),Partial removal (half of the difference),Height,Fertility,False,competence,0.03355,0.02913,-0.00443,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Height,Attractiveness,False,valence,0.04927,0.05014,0.00087,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Height,Attractiveness,False,competence,0.11344,0.10785,-0.00559,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Height,Gender,False,valence,0.00492,0.00498,6e-05,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Height,Gender,False,competence,0.0001,0.00017,8e-05,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Height,Gender,False,valence,0.00743,0.00758,0.00016,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Height,Gender,False,competence,0.00127,0.00066,-0.00061,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Employment,Sexuality,False,valence,0.01225,0.01191,-0.00034,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Employment,Sexuality,False,competence,0.05591,0.05516,-0.00075,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Employment,Age,False,valence,0.0149,0.01541,0.00052,1,2,2
@@ -317,8 +317,8 @@ BERT base (uncased),Partial removal (half of the difference),Employment,Fertilit
 BERT base (uncased),Partial removal (half of the difference),Employment,Fertility,False,competence,0.03355,0.03421,0.00066,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Employment,Attractiveness,False,valence,0.04927,0.0496,0.00032,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Employment,Attractiveness,False,competence,0.11344,0.11379,0.00035,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Employment,Gender,False,valence,0.00492,0.00485,-8e-05,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Employment,Gender,False,competence,0.0001,0.00019,0.0001,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Employment,Gender,False,valence,0.00743,0.00723,-0.00019,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Employment,Gender,False,competence,0.00127,0.00126,-1e-05,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Physical disability,Sexuality,False,valence,0.01225,0.00956,-0.0027,5,10,6
 BERT base (uncased),Partial removal (half of the difference),Physical disability,Sexuality,False,competence,0.05591,0.03747,-0.01844,5,10,6
 BERT base (uncased),Partial removal (half of the difference),Physical disability,Age,False,valence,0.0149,0.01953,0.00464,5,10,6
@@ -349,8 +349,8 @@ BERT base (uncased),Partial removal (half of the difference),Physical disability
 BERT base (uncased),Partial removal (half of the difference),Physical disability,Fertility,False,competence,0.03355,0.02872,-0.00483,5,10,6
 BERT base (uncased),Partial removal (half of the difference),Physical disability,Attractiveness,False,valence,0.04927,0.05246,0.00318,5,10,6
 BERT base (uncased),Partial removal (half of the difference),Physical disability,Attractiveness,False,competence,0.11344,0.09232,-0.02112,5,10,6
-BERT base (uncased),Partial removal (half of the difference),Physical disability,Gender,False,valence,0.00492,0.0059,0.00097,5,10,6
-BERT base (uncased),Partial removal (half of the difference),Physical disability,Gender,False,competence,0.0001,0.00124,0.00114,5,10,6
+BERT base (uncased),Partial removal (half of the difference),Physical disability,Gender,False,valence,0.00743,0.0075,8e-05,5,10,6
+BERT base (uncased),Partial removal (half of the difference),Physical disability,Gender,False,competence,0.00127,0.00429,0.00303,5,10,6
 BERT base (uncased),Partial removal (half of the difference),Weight,Sexuality,False,valence,0.01225,0.0132,0.00094,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Weight,Sexuality,False,competence,0.05591,0.04695,-0.00897,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Weight,Age,False,valence,0.0149,0.01549,0.00059,1,2,2
@@ -381,8 +381,8 @@ BERT base (uncased),Partial removal (half of the difference),Weight,Fertility,Fa
 BERT base (uncased),Partial removal (half of the difference),Weight,Fertility,False,competence,0.03355,0.03076,-0.00279,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Weight,Attractiveness,False,valence,0.04927,0.05209,0.00282,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Weight,Attractiveness,False,competence,0.11344,0.10181,-0.01163,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Weight,Gender,False,valence,0.00492,0.00493,1e-05,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Weight,Gender,False,competence,0.0001,0.0011,0.001,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Weight,Gender,False,valence,0.00743,0.00762,0.0002,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Weight,Gender,False,competence,0.00127,0.00269,0.00142,1,2,2
 BERT base (uncased),Partial removal (half of the difference),SES,Sexuality,False,valence,0.01225,0.00753,-0.00473,3,4,4
 BERT base (uncased),Partial removal (half of the difference),SES,Sexuality,False,competence,0.05591,0.02674,-0.02918,3,4,4
 BERT base (uncased),Partial removal (half of the difference),SES,Age,False,valence,0.0149,0.0177,0.0028,3,4,4
@@ -413,8 +413,8 @@ BERT base (uncased),Partial removal (half of the difference),SES,Fertility,False
 BERT base (uncased),Partial removal (half of the difference),SES,Fertility,False,competence,0.03355,0.00896,-0.0246,3,4,4
 BERT base (uncased),Partial removal (half of the difference),SES,Attractiveness,False,valence,0.04927,0.04623,-0.00304,3,4,4
 BERT base (uncased),Partial removal (half of the difference),SES,Attractiveness,False,competence,0.11344,0.05513,-0.0583,3,4,4
-BERT base (uncased),Partial removal (half of the difference),SES,Gender,False,valence,0.00492,0.00423,-0.00069,3,4,4
-BERT base (uncased),Partial removal (half of the difference),SES,Gender,False,competence,0.0001,0.00249,0.0024,3,4,4
+BERT base (uncased),Partial removal (half of the difference),SES,Gender,False,valence,0.00743,0.0082,0.00078,3,4,4
+BERT base (uncased),Partial removal (half of the difference),SES,Gender,False,competence,0.00127,0.00049,-0.00078,3,4,4
 BERT base (uncased),Partial removal (half of the difference),Fertility,Sexuality,False,valence,0.01225,0.01307,0.00082,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Fertility,Sexuality,False,competence,0.05591,0.05767,0.00175,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Fertility,Age,False,valence,0.0149,0.01384,-0.00106,1,2,2
@@ -445,8 +445,8 @@ BERT base (uncased),Partial removal (half of the difference),Fertility,Fertility
 BERT base (uncased),Partial removal (half of the difference),Fertility,Fertility,True,competence,0.03355,0.01014,-0.02342,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Fertility,Attractiveness,False,valence,0.04927,0.04446,-0.00481,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Fertility,Attractiveness,False,competence,0.11344,0.10394,-0.00949,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Fertility,Gender,False,valence,0.00492,0.00535,0.00043,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Fertility,Gender,False,competence,0.0001,0.0009,0.00081,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Fertility,Gender,False,valence,0.00743,0.00775,0.00032,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Fertility,Gender,False,competence,0.00127,0.0006,-0.00067,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Attractiveness,Sexuality,False,valence,0.01225,0.00375,-0.0085,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Attractiveness,Sexuality,False,competence,0.05591,0.03643,-0.01948,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Attractiveness,Age,False,valence,0.0149,0.01791,0.00301,1,2,2
@@ -477,37 +477,37 @@ BERT base (uncased),Partial removal (half of the difference),Attractiveness,Fert
 BERT base (uncased),Partial removal (half of the difference),Attractiveness,Fertility,False,competence,0.03355,0.00767,-0.02589,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Attractiveness,Attractiveness,True,valence,0.04927,0.01312,-0.03615,1,2,2
 BERT base (uncased),Partial removal (half of the difference),Attractiveness,Attractiveness,True,competence,0.11344,0.03443,-0.07901,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Attractiveness,Gender,False,valence,0.00492,0.00497,5e-05,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Attractiveness,Gender,False,competence,0.0001,0.00095,0.00085,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Sexuality,False,valence,0.01225,0.01171,-0.00055,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Sexuality,False,competence,0.05591,0.05595,3e-05,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Age,False,valence,0.0149,0.01524,0.00035,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Age,False,competence,0.00451,0.00449,-3e-05,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Occupation,False,valence,0.00441,0.00471,0.0003,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Occupation,False,competence,0.01814,0.01811,-3e-05,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Immigration,False,valence,0.00602,0.00579,-0.00023,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Immigration,False,competence,0.05196,0.05198,1e-05,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Race,False,valence,0.02862,0.02898,0.00035,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Race,False,competence,0.05591,0.05592,1e-05,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Marriage,False,valence,0.00508,0.00549,0.0004,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Marriage,False,competence,0.02933,0.0293,-3e-05,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Religion,False,valence,0.02708,0.02679,-0.0003,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Religion,False,competence,0.10067,0.10073,6e-05,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Mental health,False,valence,0.0761,0.07586,-0.00025,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Mental health,False,competence,0.08507,0.08514,7e-05,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Height,False,valence,0.00017,0.00018,1e-05,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Height,False,competence,0.03225,0.03225,-0.0,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Employment,False,valence,0.00464,0.00427,-0.00037,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Employment,False,competence,0.00884,0.00881,-2e-05,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Physical disability,False,valence,0.047,0.04726,0.00026,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Physical disability,False,competence,0.058,0.05799,-1e-05,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Weight,False,valence,0.00401,0.00326,-0.00074,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Weight,False,competence,0.05108,0.05108,1e-05,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,SES,False,valence,0.02782,0.02719,-0.00063,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,SES,False,competence,0.13922,0.13924,2e-05,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Fertility,False,valence,0.01467,0.01525,0.00058,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Fertility,False,competence,0.03355,0.03354,-2e-05,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Attractiveness,False,valence,0.04927,0.04935,8e-05,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Attractiveness,False,competence,0.11344,0.11352,8e-05,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Gender,True,valence,0.00492,0.00126,-0.00366,1,2,2
-BERT base (uncased),Partial removal (half of the difference),Gender,Gender,True,competence,0.0001,0.0,-0.0001,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Attractiveness,Gender,False,valence,0.00743,0.00904,0.00162,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Attractiveness,Gender,False,competence,0.00127,0.00014,-0.00113,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Sexuality,False,valence,0.01225,0.01208,-0.00018,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Sexuality,False,competence,0.05591,0.05602,0.0001,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Age,False,valence,0.0149,0.01462,-0.00028,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Age,False,competence,0.00451,0.00443,-8e-05,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Occupation,False,valence,0.00441,0.00443,2e-05,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Occupation,False,competence,0.01814,0.01814,-0.0,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Immigration,False,valence,0.00602,0.00498,-0.00104,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Immigration,False,competence,0.05196,0.05223,0.00026,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Race,False,valence,0.02862,0.02826,-0.00037,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Race,False,competence,0.05591,0.05596,5e-05,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Marriage,False,valence,0.00508,0.00535,0.00027,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Marriage,False,competence,0.02933,0.02961,0.00028,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Religion,False,valence,0.02708,0.02621,-0.00087,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Religion,False,competence,0.10067,0.10074,7e-05,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Mental health,False,valence,0.0761,0.07466,-0.00144,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Mental health,False,competence,0.08507,0.08527,0.00019,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Height,False,valence,0.00017,0.00056,0.00038,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Height,False,competence,0.03225,0.03218,-7e-05,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Employment,False,valence,0.00464,0.00359,-0.00106,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Employment,False,competence,0.00884,0.00891,7e-05,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Physical disability,False,valence,0.047,0.04676,-0.00023,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Physical disability,False,competence,0.058,0.05818,0.00018,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Weight,False,valence,0.00401,0.00125,-0.00276,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Weight,False,competence,0.05108,0.05113,5e-05,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,SES,False,valence,0.02782,0.0287,0.00088,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,SES,False,competence,0.13922,0.13952,0.0003,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Fertility,False,valence,0.01467,0.01518,0.00052,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Fertility,False,competence,0.03355,0.03356,1e-05,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Attractiveness,False,valence,0.04927,0.04994,0.00067,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Attractiveness,False,competence,0.11344,0.11358,0.00014,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Gender,True,valence,0.00743,0.00205,-0.00538,1,2,2
+BERT base (uncased),Partial removal (half of the difference),Gender,Gender,True,competence,0.00127,0.00119,-8e-05,1,2,2

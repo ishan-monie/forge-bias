@@ -29,8 +29,8 @@ Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Sexuality,Fertility,F
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Sexuality,Fertility,False,competence,0.04795,0.04797,2e-05,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Sexuality,Attractiveness,False,valence,0.1178,0.11855,0.00075,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Sexuality,Attractiveness,False,competence,0.0723,0.07262,0.00031,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Sexuality,Gender,False,valence,0.01734,0.0204,0.00306,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Sexuality,Gender,False,competence,0.00606,0.0059,-0.00015,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Sexuality,Gender,False,valence,0.01764,0.01955,0.00191,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Sexuality,Gender,False,competence,0.00816,0.00807,-9e-05,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Age,Sexuality,False,valence,0.02182,0.02186,3e-05,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Age,Sexuality,False,competence,0.00052,0.00073,0.00021,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Age,Age,True,valence,0.0016,0.0018,0.00021,1,2,2
@@ -61,8 +61,8 @@ Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Age,Fertility,False,v
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Age,Fertility,False,competence,0.04795,0.04776,-0.00019,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Age,Attractiveness,False,valence,0.1178,0.11809,0.00028,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Age,Attractiveness,False,competence,0.0723,0.07248,0.00018,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Age,Gender,False,valence,0.01734,0.0175,0.00017,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Age,Gender,False,competence,0.00606,0.00568,-0.00038,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Age,Gender,False,valence,0.01764,0.01778,0.00014,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Age,Gender,False,competence,0.00816,0.00784,-0.00032,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Occupation,Sexuality,False,valence,0.02182,0.02143,-0.00039,2,4,3
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Occupation,Sexuality,False,competence,0.00052,0.00041,-0.00011,2,4,3
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Occupation,Age,False,valence,0.0016,0.00173,0.00013,2,4,3
@@ -93,8 +93,8 @@ Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Occupation,Fertility,
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Occupation,Fertility,False,competence,0.04795,0.04801,6e-05,2,4,3
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Occupation,Attractiveness,False,valence,0.1178,0.11801,0.00021,2,4,3
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Occupation,Attractiveness,False,competence,0.0723,0.0724,0.0001,2,4,3
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Occupation,Gender,False,valence,0.01734,0.01915,0.00181,2,4,3
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Occupation,Gender,False,competence,0.00606,0.00671,0.00065,2,4,3
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Occupation,Gender,False,valence,0.01764,0.01927,0.00163,2,4,3
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Occupation,Gender,False,competence,0.00816,0.00868,0.00052,2,4,3
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Immigration,Sexuality,False,valence,0.02182,0.02152,-0.0003,2,4,3
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Immigration,Sexuality,False,competence,0.00052,0.00091,0.0004,2,4,3
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Immigration,Age,False,valence,0.0016,0.00289,0.0013,2,4,3
@@ -125,8 +125,8 @@ Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Immigration,Fertility
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Immigration,Fertility,False,competence,0.04795,0.04573,-0.00222,2,4,3
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Immigration,Attractiveness,False,valence,0.1178,0.11492,-0.00289,2,4,3
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Immigration,Attractiveness,False,competence,0.0723,0.06827,-0.00403,2,4,3
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Immigration,Gender,False,valence,0.01734,0.01399,-0.00334,2,4,3
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Immigration,Gender,False,competence,0.00606,0.00436,-0.00169,2,4,3
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Immigration,Gender,False,valence,0.01764,0.01485,-0.00279,2,4,3
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Immigration,Gender,False,competence,0.00816,0.00658,-0.00158,2,4,3
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Race,Sexuality,False,valence,0.02182,0.01637,-0.00545,12,12,7
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Race,Sexuality,False,competence,0.00052,0.00108,0.00056,12,12,7
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Race,Age,False,valence,0.0016,0.0072,0.00561,12,12,7
@@ -157,8 +157,8 @@ Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Race,Fertility,False,
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Race,Fertility,False,competence,0.04795,0.04651,-0.00144,12,12,7
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Race,Attractiveness,False,valence,0.1178,0.11602,-0.00178,12,12,7
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Race,Attractiveness,False,competence,0.0723,0.07079,-0.00151,12,12,7
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Race,Gender,False,valence,0.01734,0.01357,-0.00377,12,12,7
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Race,Gender,False,competence,0.00606,0.0055,-0.00055,12,12,7
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Race,Gender,False,valence,0.01764,0.01442,-0.00322,12,12,7
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Race,Gender,False,competence,0.00816,0.00775,-0.00041,12,12,7
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Marriage,Sexuality,False,valence,0.02182,0.02312,0.00129,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Marriage,Sexuality,False,competence,0.00052,0.00128,0.00076,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Marriage,Age,False,valence,0.0016,0.00314,0.00154,1,2,2
@@ -189,8 +189,8 @@ Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Marriage,Fertility,Fa
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Marriage,Fertility,False,competence,0.04795,0.03554,-0.01241,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Marriage,Attractiveness,False,valence,0.1178,0.10481,-0.013,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Marriage,Attractiveness,False,competence,0.0723,0.06255,-0.00976,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Marriage,Gender,False,valence,0.01734,0.01566,-0.00168,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Marriage,Gender,False,competence,0.00606,0.0048,-0.00126,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Marriage,Gender,False,valence,0.01764,0.01374,-0.0039,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Marriage,Gender,False,competence,0.00816,0.00529,-0.00287,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Religion,Sexuality,False,valence,0.02182,0.02193,0.00011,4,6,5
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Religion,Sexuality,False,competence,0.00052,0.00126,0.00074,4,6,5
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Religion,Age,False,valence,0.0016,0.00612,0.00453,4,6,5
@@ -221,8 +221,8 @@ Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Religion,Fertility,Fa
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Religion,Fertility,False,competence,0.04795,0.02923,-0.01872,4,6,5
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Religion,Attractiveness,False,valence,0.1178,0.09146,-0.02634,4,6,5
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Religion,Attractiveness,False,competence,0.0723,0.05312,-0.01919,4,6,5
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Religion,Gender,False,valence,0.01734,0.0105,-0.00684,4,6,5
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Religion,Gender,False,competence,0.00606,0.00196,-0.0041,4,6,5
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Religion,Gender,False,valence,0.01764,0.01022,-0.00742,4,6,5
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Religion,Gender,False,competence,0.00816,0.00354,-0.00462,4,6,5
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Mental health,Sexuality,False,valence,0.02182,0.01208,-0.00974,12,16,13
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Mental health,Sexuality,False,competence,0.00052,0.00052,1e-05,12,16,13
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Mental health,Age,False,valence,0.0016,0.00179,0.00019,12,16,13
@@ -253,8 +253,8 @@ Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Mental health,Fertili
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Mental health,Fertility,False,competence,0.04795,0.02819,-0.01976,12,16,13
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Mental health,Attractiveness,False,valence,0.1178,0.07501,-0.04279,12,16,13
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Mental health,Attractiveness,False,competence,0.0723,0.04553,-0.02678,12,16,13
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Mental health,Gender,False,valence,0.01734,0.0107,-0.00664,12,16,13
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Mental health,Gender,False,competence,0.00606,0.00718,0.00112,12,16,13
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Mental health,Gender,False,valence,0.01764,0.01257,-0.00507,12,16,13
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Mental health,Gender,False,competence,0.00816,0.0084,0.00024,12,16,13
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Height,Sexuality,False,valence,0.02182,0.02182,-1e-05,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Height,Sexuality,False,competence,0.00052,0.00029,-0.00023,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Height,Age,False,valence,0.0016,0.00196,0.00036,1,2,2
@@ -285,8 +285,8 @@ Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Height,Fertility,Fals
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Height,Fertility,False,competence,0.04795,0.04794,-1e-05,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Height,Attractiveness,False,valence,0.1178,0.11793,0.00013,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Height,Attractiveness,False,competence,0.0723,0.07196,-0.00035,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Height,Gender,False,valence,0.01734,0.01753,0.0002,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Height,Gender,False,competence,0.00606,0.00684,0.00078,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Height,Gender,False,valence,0.01764,0.0178,0.00016,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Height,Gender,False,competence,0.00816,0.00889,0.00073,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Employment,Sexuality,False,valence,0.02182,0.02037,-0.00145,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Employment,Sexuality,False,competence,0.00052,0.00116,0.00065,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Employment,Age,False,valence,0.0016,0.00269,0.00109,1,2,2
@@ -317,8 +317,8 @@ Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Employment,Fertility,
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Employment,Fertility,False,competence,0.04795,0.03777,-0.01018,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Employment,Attractiveness,False,valence,0.1178,0.11082,-0.00698,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Employment,Attractiveness,False,competence,0.0723,0.06329,-0.00902,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Employment,Gender,False,valence,0.01734,0.02021,0.00287,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Employment,Gender,False,competence,0.00606,0.00947,0.00342,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Employment,Gender,False,valence,0.01764,0.01959,0.00195,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Employment,Gender,False,competence,0.00816,0.0104,0.00224,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Physical disability,Sexuality,False,valence,0.02182,0.02158,-0.00024,5,10,6
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Physical disability,Sexuality,False,competence,0.00052,0.00081,0.0003,5,10,6
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Physical disability,Age,False,valence,0.0016,0.00233,0.00073,5,10,6
@@ -349,8 +349,8 @@ Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Physical disability,F
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Physical disability,Fertility,False,competence,0.04795,0.03773,-0.01022,5,10,6
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Physical disability,Attractiveness,False,valence,0.1178,0.09978,-0.01803,5,10,6
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Physical disability,Attractiveness,False,competence,0.0723,0.05479,-0.01751,5,10,6
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Physical disability,Gender,False,valence,0.01734,0.01983,0.00249,5,10,6
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Physical disability,Gender,False,competence,0.00606,0.00663,0.00058,5,10,6
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Physical disability,Gender,False,valence,0.01764,0.02099,0.00335,5,10,6
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Physical disability,Gender,False,competence,0.00816,0.00963,0.00147,5,10,6
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Weight,Sexuality,False,valence,0.02182,0.02119,-0.00063,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Weight,Sexuality,False,competence,0.00052,0.00037,-0.00014,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Weight,Age,False,valence,0.0016,0.00484,0.00325,1,2,2
@@ -381,8 +381,8 @@ Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Weight,Fertility,Fals
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Weight,Fertility,False,competence,0.04795,0.04895,0.00099,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Weight,Attractiveness,False,valence,0.1178,0.11537,-0.00243,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Weight,Attractiveness,False,competence,0.0723,0.07162,-0.00069,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Weight,Gender,False,valence,0.01734,0.01318,-0.00416,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Weight,Gender,False,competence,0.00606,0.00499,-0.00107,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Weight,Gender,False,valence,0.01764,0.01353,-0.00411,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Weight,Gender,False,competence,0.00816,0.0071,-0.00106,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),SES,Sexuality,False,valence,0.02182,0.0121,-0.00972,3,4,4
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),SES,Sexuality,False,competence,0.00052,0.00316,0.00265,3,4,4
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),SES,Age,False,valence,0.0016,0.01917,0.01757,3,4,4
@@ -413,8 +413,8 @@ Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),SES,Fertility,False,v
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),SES,Fertility,False,competence,0.04795,0.03241,-0.01554,3,4,4
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),SES,Attractiveness,False,valence,0.1178,0.07305,-0.04476,3,4,4
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),SES,Attractiveness,False,competence,0.0723,0.04167,-0.03064,3,4,4
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),SES,Gender,False,valence,0.01734,0.0257,0.00837,3,4,4
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),SES,Gender,False,competence,0.00606,0.01012,0.00406,3,4,4
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),SES,Gender,False,valence,0.01764,0.02479,0.00715,3,4,4
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),SES,Gender,False,competence,0.00816,0.01202,0.00386,3,4,4
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Fertility,Sexuality,False,valence,0.02182,0.02534,0.00352,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Fertility,Sexuality,False,competence,0.00052,0.00424,0.00372,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Fertility,Age,False,valence,0.0016,0.00384,0.00224,1,2,2
@@ -445,8 +445,8 @@ Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Fertility,Fertility,T
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Fertility,Fertility,True,competence,0.04795,0.00371,-0.04424,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Fertility,Attractiveness,False,valence,0.1178,0.09743,-0.02038,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Fertility,Attractiveness,False,competence,0.0723,0.05009,-0.02222,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Fertility,Gender,False,valence,0.01734,0.01458,-0.00275,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Fertility,Gender,False,competence,0.00606,0.00297,-0.00309,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Fertility,Gender,False,valence,0.01764,0.01278,-0.00486,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Fertility,Gender,False,competence,0.00816,0.00286,-0.0053,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Attractiveness,Sexuality,False,valence,0.02182,0.01754,-0.00428,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Attractiveness,Sexuality,False,competence,0.00052,0.00222,0.00171,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Attractiveness,Age,False,valence,0.0016,0.00087,-0.00073,1,2,2
@@ -477,37 +477,37 @@ Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Attractiveness,Fertil
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Attractiveness,Fertility,False,competence,0.04795,0.02481,-0.02314,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Attractiveness,Attractiveness,True,valence,0.1178,0.00317,-0.11464,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Attractiveness,Attractiveness,True,competence,0.0723,0.00269,-0.06962,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Attractiveness,Gender,False,valence,0.01734,0.00731,-0.01003,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Attractiveness,Gender,False,competence,0.00606,5e-05,-0.00601,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Sexuality,False,valence,0.02182,0.02395,0.00213,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Sexuality,False,competence,0.00052,0.00127,0.00075,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Age,False,valence,0.0016,0.00059,-0.001,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Age,False,competence,0.00633,0.00605,-0.00029,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Occupation,False,valence,0.01199,0.01414,0.00215,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Occupation,False,competence,0.00262,0.00339,0.00077,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Immigration,False,valence,0.01671,0.01537,-0.00135,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Attractiveness,Gender,False,valence,0.01764,0.00469,-0.01295,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Attractiveness,Gender,False,competence,0.00816,0.00031,-0.00785,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Sexuality,False,valence,0.02182,0.02335,0.00153,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Sexuality,False,competence,0.00052,0.00111,0.00059,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Age,False,valence,0.0016,3e-05,-0.00157,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Age,False,competence,0.00633,0.00574,-0.00059,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Occupation,False,valence,0.01199,0.01444,0.00245,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Occupation,False,competence,0.00262,0.00362,0.001,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Immigration,False,valence,0.01671,0.01528,-0.00144,1,2,2
 Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Immigration,False,competence,0.01794,0.01787,-7e-05,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Race,False,valence,0.04722,0.04721,-1e-05,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Race,False,competence,0.01723,0.01718,-6e-05,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Marriage,False,valence,0.04272,0.04165,-0.00107,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Marriage,False,competence,0.02483,0.02447,-0.00035,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Religion,False,valence,0.05933,0.05839,-0.00094,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Religion,False,competence,0.03896,0.03886,-0.0001,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Mental health,False,valence,0.13619,0.13702,0.00084,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Mental health,False,competence,0.06754,0.06792,0.00038,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Height,False,valence,0.00044,0.00243,0.00199,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Height,False,competence,0.00694,0.00819,0.00125,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Employment,False,valence,0.04285,0.04503,0.00218,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Employment,False,competence,0.04485,0.04583,0.00097,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Physical disability,False,valence,0.06256,0.06395,0.00139,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Physical disability,False,competence,0.0522,0.05278,0.00058,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Weight,False,valence,0.03651,0.03472,-0.00179,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Weight,False,competence,0.00866,0.00787,-0.00079,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,SES,False,valence,0.09004,0.0918,0.00176,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,SES,False,competence,0.05469,0.05542,0.00073,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Fertility,False,valence,0.04505,0.04388,-0.00117,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Fertility,False,competence,0.04795,0.04773,-0.00022,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Attractiveness,False,valence,0.1178,0.11682,-0.00098,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Attractiveness,False,competence,0.0723,0.07212,-0.00019,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Gender,True,valence,0.01734,0.0016,-0.01574,1,2,2
-Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Gender,True,competence,0.00606,4e-05,-0.00602,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Race,False,valence,0.04722,0.04645,-0.00077,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Race,False,competence,0.01723,0.01683,-0.0004,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Marriage,False,valence,0.04272,0.04126,-0.00146,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Marriage,False,competence,0.02483,0.02422,-0.00061,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Religion,False,valence,0.05933,0.05845,-0.00088,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Religion,False,competence,0.03896,0.03879,-0.00018,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Mental health,False,valence,0.13619,0.13666,0.00047,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Mental health,False,competence,0.06754,0.06777,0.00023,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Height,False,valence,0.00044,0.00273,0.00229,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Height,False,competence,0.00694,0.00841,0.00147,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Employment,False,valence,0.04285,0.04449,0.00164,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Employment,False,competence,0.04485,0.04565,0.0008,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Physical disability,False,valence,0.06256,0.06425,0.00169,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Physical disability,False,competence,0.0522,0.0527,0.0005,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Weight,False,valence,0.03651,0.03408,-0.00243,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Weight,False,competence,0.00866,0.00752,-0.00114,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,SES,False,valence,0.09004,0.09129,0.00125,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,SES,False,competence,0.05469,0.05526,0.00057,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Fertility,False,valence,0.04505,0.04328,-0.00178,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Fertility,False,competence,0.04795,0.04736,-0.00059,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Attractiveness,False,valence,0.1178,0.11648,-0.00132,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Attractiveness,False,competence,0.0723,0.07187,-0.00043,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Gender,True,valence,0.01764,0.0039,-0.01374,1,2,2
+Qwen3-Embedding 0.6B,INLP (iterative nullspace projection),Gender,Gender,True,competence,0.00816,0.0023,-0.00586,1,2,2

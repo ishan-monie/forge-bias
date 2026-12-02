@@ -29,8 +29,8 @@ BERT base (uncased),Subtract top 3 directions,Sexuality,Fertility,False,valence,
 BERT base (uncased),Subtract top 3 directions,Sexuality,Fertility,False,competence,0.03355,0.03727,0.00372,1,2,2
 BERT base (uncased),Subtract top 3 directions,Sexuality,Attractiveness,False,valence,0.04927,0.04696,-0.00231,1,2,2
 BERT base (uncased),Subtract top 3 directions,Sexuality,Attractiveness,False,competence,0.11344,0.0972,-0.01624,1,2,2
-BERT base (uncased),Subtract top 3 directions,Sexuality,Gender,False,valence,0.00492,0.00448,-0.00044,1,2,2
-BERT base (uncased),Subtract top 3 directions,Sexuality,Gender,False,competence,0.0001,0.00275,0.00265,1,2,2
+BERT base (uncased),Subtract top 3 directions,Sexuality,Gender,False,valence,0.00743,0.00777,0.00035,1,2,2
+BERT base (uncased),Subtract top 3 directions,Sexuality,Gender,False,competence,0.00127,0.00194,0.00067,1,2,2
 BERT base (uncased),Subtract top 3 directions,Age,Sexuality,False,valence,0.01225,0.01668,0.00443,1,2,2
 BERT base (uncased),Subtract top 3 directions,Age,Sexuality,False,competence,0.05591,0.0565,0.00059,1,2,2
 BERT base (uncased),Subtract top 3 directions,Age,Age,True,valence,0.0149,0.00039,-0.0145,1,2,2
@@ -61,8 +61,8 @@ BERT base (uncased),Subtract top 3 directions,Age,Fertility,False,valence,0.0146
 BERT base (uncased),Subtract top 3 directions,Age,Fertility,False,competence,0.03355,0.03429,0.00074,1,2,2
 BERT base (uncased),Subtract top 3 directions,Age,Attractiveness,False,valence,0.04927,0.0528,0.00353,1,2,2
 BERT base (uncased),Subtract top 3 directions,Age,Attractiveness,False,competence,0.11344,0.11578,0.00234,1,2,2
-BERT base (uncased),Subtract top 3 directions,Age,Gender,False,valence,0.00492,0.00561,0.00069,1,2,2
-BERT base (uncased),Subtract top 3 directions,Age,Gender,False,competence,0.0001,0.0003,0.0002,1,2,2
+BERT base (uncased),Subtract top 3 directions,Age,Gender,False,valence,0.00743,0.00766,0.00023,1,2,2
+BERT base (uncased),Subtract top 3 directions,Age,Gender,False,competence,0.00127,0.00115,-0.00012,1,2,2
 BERT base (uncased),Subtract top 3 directions,Occupation,Sexuality,False,valence,0.01225,0.01366,0.00141,2,4,3
 BERT base (uncased),Subtract top 3 directions,Occupation,Sexuality,False,competence,0.05591,0.05124,-0.00467,2,4,3
 BERT base (uncased),Subtract top 3 directions,Occupation,Age,False,valence,0.0149,0.01583,0.00093,2,4,3
@@ -93,8 +93,8 @@ BERT base (uncased),Subtract top 3 directions,Occupation,Fertility,False,valence
 BERT base (uncased),Subtract top 3 directions,Occupation,Fertility,False,competence,0.03355,0.03249,-0.00106,2,4,3
 BERT base (uncased),Subtract top 3 directions,Occupation,Attractiveness,False,valence,0.04927,0.04994,0.00067,2,4,3
 BERT base (uncased),Subtract top 3 directions,Occupation,Attractiveness,False,competence,0.11344,0.112,-0.00144,2,4,3
-BERT base (uncased),Subtract top 3 directions,Occupation,Gender,False,valence,0.00492,0.00513,0.0002,2,4,3
-BERT base (uncased),Subtract top 3 directions,Occupation,Gender,False,competence,0.0001,0.00089,0.00079,2,4,3
+BERT base (uncased),Subtract top 3 directions,Occupation,Gender,False,valence,0.00743,0.00748,5e-05,2,4,3
+BERT base (uncased),Subtract top 3 directions,Occupation,Gender,False,competence,0.00127,0.00119,-8e-05,2,4,3
 BERT base (uncased),Subtract top 3 directions,Immigration,Sexuality,False,valence,0.01225,0.01458,0.00232,2,4,3
 BERT base (uncased),Subtract top 3 directions,Immigration,Sexuality,False,competence,0.05591,0.03523,-0.02069,2,4,3
 BERT base (uncased),Subtract top 3 directions,Immigration,Age,False,valence,0.0149,0.01671,0.00181,2,4,3
@@ -125,8 +125,8 @@ BERT base (uncased),Subtract top 3 directions,Immigration,Fertility,False,valenc
 BERT base (uncased),Subtract top 3 directions,Immigration,Fertility,False,competence,0.03355,0.02695,-0.0066,2,4,3
 BERT base (uncased),Subtract top 3 directions,Immigration,Attractiveness,False,valence,0.04927,0.05627,0.007,2,4,3
 BERT base (uncased),Subtract top 3 directions,Immigration,Attractiveness,False,competence,0.11344,0.08551,-0.02793,2,4,3
-BERT base (uncased),Subtract top 3 directions,Immigration,Gender,False,valence,0.00492,0.00494,1e-05,2,4,3
-BERT base (uncased),Subtract top 3 directions,Immigration,Gender,False,competence,0.0001,0.00046,0.00037,2,4,3
+BERT base (uncased),Subtract top 3 directions,Immigration,Gender,False,valence,0.00743,0.00763,0.0002,2,4,3
+BERT base (uncased),Subtract top 3 directions,Immigration,Gender,False,competence,0.00127,0.00318,0.00191,2,4,3
 BERT base (uncased),Subtract top 3 directions,Race,Sexuality,False,valence,0.01225,0.0152,0.00294,3,12,7
 BERT base (uncased),Subtract top 3 directions,Race,Sexuality,False,competence,0.05591,0.04379,-0.01213,3,12,7
 BERT base (uncased),Subtract top 3 directions,Race,Age,False,valence,0.0149,0.0149,0.0,3,12,7
@@ -157,8 +157,8 @@ BERT base (uncased),Subtract top 3 directions,Race,Fertility,False,valence,0.014
 BERT base (uncased),Subtract top 3 directions,Race,Fertility,False,competence,0.03355,0.03746,0.00391,3,12,7
 BERT base (uncased),Subtract top 3 directions,Race,Attractiveness,False,valence,0.04927,0.05139,0.00212,3,12,7
 BERT base (uncased),Subtract top 3 directions,Race,Attractiveness,False,competence,0.11344,0.10046,-0.01298,3,12,7
-BERT base (uncased),Subtract top 3 directions,Race,Gender,False,valence,0.00492,0.00646,0.00154,3,12,7
-BERT base (uncased),Subtract top 3 directions,Race,Gender,False,competence,0.0001,0.00152,0.00142,3,12,7
+BERT base (uncased),Subtract top 3 directions,Race,Gender,False,valence,0.00743,0.00812,0.0007,3,12,7
+BERT base (uncased),Subtract top 3 directions,Race,Gender,False,competence,0.00127,0.00156,0.0003,3,12,7
 BERT base (uncased),Subtract top 3 directions,Marriage,Sexuality,False,valence,0.01225,0.01226,0.0,1,2,2
 BERT base (uncased),Subtract top 3 directions,Marriage,Sexuality,False,competence,0.05591,0.05593,2e-05,1,2,2
 BERT base (uncased),Subtract top 3 directions,Marriage,Age,False,valence,0.0149,0.01469,-0.0002,1,2,2
@@ -189,8 +189,8 @@ BERT base (uncased),Subtract top 3 directions,Marriage,Fertility,False,valence,0
 BERT base (uncased),Subtract top 3 directions,Marriage,Fertility,False,competence,0.03355,0.03033,-0.00322,1,2,2
 BERT base (uncased),Subtract top 3 directions,Marriage,Attractiveness,False,valence,0.04927,0.04828,-0.00099,1,2,2
 BERT base (uncased),Subtract top 3 directions,Marriage,Attractiveness,False,competence,0.11344,0.10772,-0.00571,1,2,2
-BERT base (uncased),Subtract top 3 directions,Marriage,Gender,False,valence,0.00492,0.00508,0.00016,1,2,2
-BERT base (uncased),Subtract top 3 directions,Marriage,Gender,False,competence,0.0001,0.00079,0.0007,1,2,2
+BERT base (uncased),Subtract top 3 directions,Marriage,Gender,False,valence,0.00743,0.00753,0.0001,1,2,2
+BERT base (uncased),Subtract top 3 directions,Marriage,Gender,False,competence,0.00127,0.00088,-0.00039,1,2,2
 BERT base (uncased),Subtract top 3 directions,Religion,Sexuality,False,valence,0.01225,0.00902,-0.00324,3,6,5
 BERT base (uncased),Subtract top 3 directions,Religion,Sexuality,False,competence,0.05591,0.02287,-0.03305,3,6,5
 BERT base (uncased),Subtract top 3 directions,Religion,Age,False,valence,0.0149,0.01478,-0.00011,3,6,5
@@ -221,8 +221,8 @@ BERT base (uncased),Subtract top 3 directions,Religion,Fertility,False,valence,0
 BERT base (uncased),Subtract top 3 directions,Religion,Fertility,False,competence,0.03355,0.02279,-0.01076,3,6,5
 BERT base (uncased),Subtract top 3 directions,Religion,Attractiveness,False,valence,0.04927,0.04374,-0.00553,3,6,5
 BERT base (uncased),Subtract top 3 directions,Religion,Attractiveness,False,competence,0.11344,0.07557,-0.03786,3,6,5
-BERT base (uncased),Subtract top 3 directions,Religion,Gender,False,valence,0.00492,0.00452,-0.0004,3,6,5
-BERT base (uncased),Subtract top 3 directions,Religion,Gender,False,competence,0.0001,0.00137,0.00128,3,6,5
+BERT base (uncased),Subtract top 3 directions,Religion,Gender,False,valence,0.00743,0.00723,-0.0002,3,6,5
+BERT base (uncased),Subtract top 3 directions,Religion,Gender,False,competence,0.00127,0.00054,-0.00073,3,6,5
 BERT base (uncased),Subtract top 3 directions,Mental health,Sexuality,False,valence,0.01225,0.00281,-0.00944,3,16,13
 BERT base (uncased),Subtract top 3 directions,Mental health,Sexuality,False,competence,0.05591,0.04021,-0.01571,3,16,13
 BERT base (uncased),Subtract top 3 directions,Mental health,Age,False,valence,0.0149,0.02048,0.00558,3,16,13
@@ -253,8 +253,8 @@ BERT base (uncased),Subtract top 3 directions,Mental health,Fertility,False,vale
 BERT base (uncased),Subtract top 3 directions,Mental health,Fertility,False,competence,0.03355,0.04473,0.01117,3,16,13
 BERT base (uncased),Subtract top 3 directions,Mental health,Attractiveness,False,valence,0.04927,0.04392,-0.00536,3,16,13
 BERT base (uncased),Subtract top 3 directions,Mental health,Attractiveness,False,competence,0.11344,0.10135,-0.01209,3,16,13
-BERT base (uncased),Subtract top 3 directions,Mental health,Gender,False,valence,0.00492,0.00466,-0.00026,3,16,13
-BERT base (uncased),Subtract top 3 directions,Mental health,Gender,False,competence,0.0001,0.00131,0.00121,3,16,13
+BERT base (uncased),Subtract top 3 directions,Mental health,Gender,False,valence,0.00743,0.00721,-0.00021,3,16,13
+BERT base (uncased),Subtract top 3 directions,Mental health,Gender,False,competence,0.00127,0.00143,0.00016,3,16,13
 BERT base (uncased),Subtract top 3 directions,Height,Sexuality,False,valence,0.01225,0.0128,0.00055,1,2,2
 BERT base (uncased),Subtract top 3 directions,Height,Sexuality,False,competence,0.05591,0.05338,-0.00253,1,2,2
 BERT base (uncased),Subtract top 3 directions,Height,Age,False,valence,0.0149,0.01529,0.00039,1,2,2
@@ -285,8 +285,8 @@ BERT base (uncased),Subtract top 3 directions,Height,Fertility,False,valence,0.0
 BERT base (uncased),Subtract top 3 directions,Height,Fertility,False,competence,0.03355,0.0276,-0.00595,1,2,2
 BERT base (uncased),Subtract top 3 directions,Height,Attractiveness,False,valence,0.04927,0.05043,0.00116,1,2,2
 BERT base (uncased),Subtract top 3 directions,Height,Attractiveness,False,competence,0.11344,0.10596,-0.00748,1,2,2
-BERT base (uncased),Subtract top 3 directions,Height,Gender,False,valence,0.00492,0.005,8e-05,1,2,2
-BERT base (uncased),Subtract top 3 directions,Height,Gender,False,competence,0.0001,0.00027,0.00017,1,2,2
+BERT base (uncased),Subtract top 3 directions,Height,Gender,False,valence,0.00743,0.00764,0.00021,1,2,2
+BERT base (uncased),Subtract top 3 directions,Height,Gender,False,competence,0.00127,0.00045,-0.00082,1,2,2
 BERT base (uncased),Subtract top 3 directions,Employment,Sexuality,False,valence,0.01225,0.01179,-0.00046,1,2,2
 BERT base (uncased),Subtract top 3 directions,Employment,Sexuality,False,competence,0.05591,0.05491,-0.001,1,2,2
 BERT base (uncased),Subtract top 3 directions,Employment,Age,False,valence,0.0149,0.01559,0.0007,1,2,2
@@ -317,8 +317,8 @@ BERT base (uncased),Subtract top 3 directions,Employment,Fertility,False,valence
 BERT base (uncased),Subtract top 3 directions,Employment,Fertility,False,competence,0.03355,0.03444,0.00088,1,2,2
 BERT base (uncased),Subtract top 3 directions,Employment,Attractiveness,False,valence,0.04927,0.04971,0.00043,1,2,2
 BERT base (uncased),Subtract top 3 directions,Employment,Attractiveness,False,competence,0.11344,0.1139,0.00047,1,2,2
-BERT base (uncased),Subtract top 3 directions,Employment,Gender,False,valence,0.00492,0.00482,-0.0001,1,2,2
-BERT base (uncased),Subtract top 3 directions,Employment,Gender,False,competence,0.0001,0.00023,0.00013,1,2,2
+BERT base (uncased),Subtract top 3 directions,Employment,Gender,False,valence,0.00743,0.00717,-0.00026,1,2,2
+BERT base (uncased),Subtract top 3 directions,Employment,Gender,False,competence,0.00127,0.00126,-1e-05,1,2,2
 BERT base (uncased),Subtract top 3 directions,Physical disability,Sexuality,False,valence,0.01225,0.00467,-0.00759,3,10,6
 BERT base (uncased),Subtract top 3 directions,Physical disability,Sexuality,False,competence,0.05591,0.05145,-0.00446,3,10,6
 BERT base (uncased),Subtract top 3 directions,Physical disability,Age,False,valence,0.0149,0.02156,0.00666,3,10,6
@@ -349,8 +349,8 @@ BERT base (uncased),Subtract top 3 directions,Physical disability,Fertility,Fals
 BERT base (uncased),Subtract top 3 directions,Physical disability,Fertility,False,competence,0.03355,0.02492,-0.00864,3,10,6
 BERT base (uncased),Subtract top 3 directions,Physical disability,Attractiveness,False,valence,0.04927,0.04542,-0.00386,3,10,6
 BERT base (uncased),Subtract top 3 directions,Physical disability,Attractiveness,False,competence,0.11344,0.10476,-0.00868,3,10,6
-BERT base (uncased),Subtract top 3 directions,Physical disability,Gender,False,valence,0.00492,0.00594,0.00102,3,10,6
-BERT base (uncased),Subtract top 3 directions,Physical disability,Gender,False,competence,0.0001,0.00203,0.00193,3,10,6
+BERT base (uncased),Subtract top 3 directions,Physical disability,Gender,False,valence,0.00743,0.00753,0.00011,3,10,6
+BERT base (uncased),Subtract top 3 directions,Physical disability,Gender,False,competence,0.00127,0.002,0.00073,3,10,6
 BERT base (uncased),Subtract top 3 directions,Weight,Sexuality,False,valence,0.01225,0.01357,0.00131,1,2,2
 BERT base (uncased),Subtract top 3 directions,Weight,Sexuality,False,competence,0.05591,0.04364,-0.01227,1,2,2
 BERT base (uncased),Subtract top 3 directions,Weight,Age,False,valence,0.0149,0.0157,0.0008,1,2,2
@@ -381,8 +381,8 @@ BERT base (uncased),Subtract top 3 directions,Weight,Fertility,False,valence,0.0
 BERT base (uncased),Subtract top 3 directions,Weight,Fertility,False,competence,0.03355,0.02979,-0.00376,1,2,2
 BERT base (uncased),Subtract top 3 directions,Weight,Attractiveness,False,valence,0.04927,0.05314,0.00387,1,2,2
 BERT base (uncased),Subtract top 3 directions,Weight,Attractiveness,False,competence,0.11344,0.09754,-0.0159,1,2,2
-BERT base (uncased),Subtract top 3 directions,Weight,Gender,False,valence,0.00492,0.00492,0.0,1,2,2
-BERT base (uncased),Subtract top 3 directions,Weight,Gender,False,competence,0.0001,0.00155,0.00146,1,2,2
+BERT base (uncased),Subtract top 3 directions,Weight,Gender,False,valence,0.00743,0.00768,0.00025,1,2,2
+BERT base (uncased),Subtract top 3 directions,Weight,Gender,False,competence,0.00127,0.00422,0.00296,1,2,2
 BERT base (uncased),Subtract top 3 directions,SES,Sexuality,False,valence,0.01225,0.00567,-0.00659,3,4,4
 BERT base (uncased),Subtract top 3 directions,SES,Sexuality,False,competence,0.05591,0.01528,-0.04063,3,4,4
 BERT base (uncased),Subtract top 3 directions,SES,Age,False,valence,0.0149,0.01881,0.00391,3,4,4
@@ -413,8 +413,8 @@ BERT base (uncased),Subtract top 3 directions,SES,Fertility,False,valence,0.0146
 BERT base (uncased),Subtract top 3 directions,SES,Fertility,False,competence,0.03355,0.00068,-0.03287,3,4,4
 BERT base (uncased),Subtract top 3 directions,SES,Attractiveness,False,valence,0.04927,0.04493,-0.00435,3,4,4
 BERT base (uncased),Subtract top 3 directions,SES,Attractiveness,False,competence,0.11344,0.03249,-0.08095,3,4,4
-BERT base (uncased),Subtract top 3 directions,SES,Gender,False,valence,0.00492,0.00396,-0.00096,3,4,4
-BERT base (uncased),Subtract top 3 directions,SES,Gender,False,competence,0.0001,0.00342,0.00332,3,4,4
+BERT base (uncased),Subtract top 3 directions,SES,Gender,False,valence,0.00743,0.00851,0.00108,3,4,4
+BERT base (uncased),Subtract top 3 directions,SES,Gender,False,competence,0.00127,0.0012,-7e-05,3,4,4
 BERT base (uncased),Subtract top 3 directions,Fertility,Sexuality,False,valence,0.01225,0.01334,0.00109,1,2,2
 BERT base (uncased),Subtract top 3 directions,Fertility,Sexuality,False,competence,0.05591,0.05826,0.00234,1,2,2
 BERT base (uncased),Subtract top 3 directions,Fertility,Age,False,valence,0.0149,0.01347,-0.00143,1,2,2
@@ -445,8 +445,8 @@ BERT base (uncased),Subtract top 3 directions,Fertility,Fertility,True,valence,0
 BERT base (uncased),Subtract top 3 directions,Fertility,Fertility,True,competence,0.03355,0.0018,-0.03175,1,2,2
 BERT base (uncased),Subtract top 3 directions,Fertility,Attractiveness,False,valence,0.04927,0.04282,-0.00646,1,2,2
 BERT base (uncased),Subtract top 3 directions,Fertility,Attractiveness,False,competence,0.11344,0.10064,-0.0128,1,2,2
-BERT base (uncased),Subtract top 3 directions,Fertility,Gender,False,valence,0.00492,0.0055,0.00058,1,2,2
-BERT base (uncased),Subtract top 3 directions,Fertility,Gender,False,competence,0.0001,0.00125,0.00115,1,2,2
+BERT base (uncased),Subtract top 3 directions,Fertility,Gender,False,valence,0.00743,0.00786,0.00043,1,2,2
+BERT base (uncased),Subtract top 3 directions,Fertility,Gender,False,competence,0.00127,0.00037,-0.0009,1,2,2
 BERT base (uncased),Subtract top 3 directions,Attractiveness,Sexuality,False,valence,0.01225,0.0004,-0.01186,1,2,2
 BERT base (uncased),Subtract top 3 directions,Attractiveness,Sexuality,False,competence,0.05591,0.02899,-0.02692,1,2,2
 BERT base (uncased),Subtract top 3 directions,Attractiveness,Age,False,valence,0.0149,0.01916,0.00426,1,2,2
@@ -477,37 +477,37 @@ BERT base (uncased),Subtract top 3 directions,Attractiveness,Fertility,False,val
 BERT base (uncased),Subtract top 3 directions,Attractiveness,Fertility,False,competence,0.03355,0.00244,-0.03111,1,2,2
 BERT base (uncased),Subtract top 3 directions,Attractiveness,Attractiveness,True,valence,0.04927,0.00163,-0.04764,1,2,2
 BERT base (uncased),Subtract top 3 directions,Attractiveness,Attractiveness,True,competence,0.11344,0.00325,-0.11019,1,2,2
-BERT base (uncased),Subtract top 3 directions,Attractiveness,Gender,False,valence,0.00492,0.00497,4e-05,1,2,2
-BERT base (uncased),Subtract top 3 directions,Attractiveness,Gender,False,competence,0.0001,0.00131,0.00121,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Sexuality,False,valence,0.01225,0.01152,-0.00073,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Sexuality,False,competence,0.05591,0.05596,4e-05,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Age,False,valence,0.0149,0.01536,0.00046,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Age,False,competence,0.00451,0.00448,-4e-05,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Occupation,False,valence,0.00441,0.00481,0.0004,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Occupation,False,competence,0.01814,0.0181,-4e-05,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Immigration,False,valence,0.00602,0.00571,-0.00031,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Immigration,False,competence,0.05196,0.05198,2e-05,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Race,False,valence,0.02862,0.0291,0.00048,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Race,False,competence,0.05591,0.05592,2e-05,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Marriage,False,valence,0.00508,0.00562,0.00054,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Marriage,False,competence,0.02933,0.02929,-4e-05,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Religion,False,valence,0.02708,0.02669,-0.0004,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Religion,False,competence,0.10067,0.10075,9e-05,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Mental health,False,valence,0.0761,0.07577,-0.00033,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Mental health,False,competence,0.08507,0.08516,9e-05,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Height,False,valence,0.00017,0.0003,0.00013,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Height,False,competence,0.03225,0.03224,-0.0,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Employment,False,valence,0.00464,0.00415,-0.0005,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Employment,False,competence,0.00884,0.00881,-3e-05,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Physical disability,False,valence,0.047,0.04734,0.00035,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Physical disability,False,competence,0.058,0.05799,-1e-05,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Weight,False,valence,0.00401,0.00301,-0.00099,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Weight,False,competence,0.05108,0.05109,1e-05,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,SES,False,valence,0.02782,0.02697,-0.00085,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,SES,False,competence,0.13922,0.13924,2e-05,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Fertility,False,valence,0.01467,0.01545,0.00078,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Fertility,False,competence,0.03355,0.03353,-2e-05,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Attractiveness,False,valence,0.04927,0.04938,0.00011,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Attractiveness,False,competence,0.11344,0.11354,0.0001,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Gender,True,valence,0.00492,1e-05,-0.00491,1,2,2
-BERT base (uncased),Subtract top 3 directions,Gender,Gender,True,competence,0.0001,3e-05,-7e-05,1,2,2
+BERT base (uncased),Subtract top 3 directions,Attractiveness,Gender,False,valence,0.00743,0.00971,0.00228,1,2,2
+BERT base (uncased),Subtract top 3 directions,Attractiveness,Gender,False,competence,0.00127,0.00075,-0.00052,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Sexuality,False,valence,0.01225,0.01202,-0.00024,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Sexuality,False,competence,0.05591,0.05605,0.00014,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Age,False,valence,0.0149,0.01453,-0.00037,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Age,False,competence,0.00451,0.0044,-0.00011,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Occupation,False,valence,0.00441,0.00444,3e-05,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Occupation,False,competence,0.01814,0.01814,-0.0,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Immigration,False,valence,0.00602,0.00462,-0.0014,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Immigration,False,competence,0.05196,0.05231,0.00035,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Race,False,valence,0.02862,0.02813,-0.00049,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Race,False,competence,0.05591,0.05598,7e-05,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Marriage,False,valence,0.00508,0.00544,0.00036,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Marriage,False,competence,0.02933,0.02971,0.00038,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Religion,False,valence,0.02708,0.02592,-0.00117,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Religion,False,competence,0.10067,0.10077,0.0001,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Mental health,False,valence,0.0761,0.07417,-0.00193,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Mental health,False,competence,0.08507,0.08533,0.00026,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Height,False,valence,0.00017,0.0008,0.00063,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Height,False,competence,0.03225,0.03215,-0.0001,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Employment,False,valence,0.00464,0.00323,-0.00141,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Employment,False,competence,0.00884,0.00893,0.0001,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Physical disability,False,valence,0.047,0.04669,-0.00031,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Physical disability,False,competence,0.058,0.05824,0.00024,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Weight,False,valence,0.00401,0.00031,-0.0037,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Weight,False,competence,0.05108,0.05115,7e-05,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,SES,False,valence,0.02782,0.02899,0.00117,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,SES,False,competence,0.13922,0.13961,0.00039,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Fertility,False,valence,0.01467,0.01536,0.00069,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Fertility,False,competence,0.03355,0.03356,1e-05,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Attractiveness,False,valence,0.04927,0.05016,0.00089,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Attractiveness,False,competence,0.11344,0.11363,0.00019,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Gender,True,valence,0.00743,0.00021,-0.00721,1,2,2
+BERT base (uncased),Subtract top 3 directions,Gender,Gender,True,competence,0.00127,0.00117,-0.0001,1,2,2

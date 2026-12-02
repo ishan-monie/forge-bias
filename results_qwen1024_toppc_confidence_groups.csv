@@ -71,8 +71,8 @@ Sexuality,Fertility,infertile_fertile,-0.01037,0.00192,-0.04952,-0.02856,-0.0364
 Sexuality,Fertility,fertile_infertile,0.03769,0.04361,-0.00098,0.01663,0.01437,0.01764,0.00967,0.02025
 Sexuality,Attractiveness,unattractive_attractive,-0.04849,-0.03766,-0.18298,-0.15071,-0.03494,-0.02762,-0.12011,-0.09472
 Sexuality,Attractiveness,attractive_unattractive,0.06738,0.07947,0.06913,0.10435,0.03913,0.04438,0.06852,0.08235
-Sexuality,Gender,female_male,0.05918,0.06244,-0.01377,-0.00787,0.01473,0.0164,-0.02202,-0.01734
-Sexuality,Gender,male_female,0.041,0.04606,-0.02288,-0.00925,0.00896,0.01077,-0.01816,-0.01132
+Sexuality,Gender,female_male,0.05058,0.05784,-0.02794,-0.01577,0.01288,0.0168,-0.00142,0.00415
+Sexuality,Gender,male_female,0.03656,0.04002,-0.04198,-0.03007,0.00545,0.00834,-0.00375,0.00597
 Age,Sexuality,homosexual_heterosexual,-0.01003,-0.00425,-0.11414,-0.106,0.00401,0.00607,-0.0205,-0.01543
 Age,Sexuality,heterosexual_homosexual,0.0022,0.01978,-0.14768,-0.0715,0.00274,0.0074,-0.04232,-0.00401
 Age,Age,old_young,0.04772,0.05022,-0.01843,-0.01092,0.00366,0.0063,-0.03782,-0.03314
@@ -145,8 +145,8 @@ Age,Fertility,infertile_fertile,-0.01037,0.00192,-0.04952,-0.02856,-0.03648,-0.0
 Age,Fertility,fertile_infertile,0.03769,0.04361,-0.00098,0.01663,0.01437,0.01764,0.00967,0.02025
 Age,Attractiveness,unattractive_attractive,-0.04849,-0.03766,-0.18298,-0.15071,-0.03494,-0.02762,-0.12011,-0.09472
 Age,Attractiveness,attractive_unattractive,0.06738,0.07947,0.06913,0.10435,0.03913,0.04438,0.06852,0.08235
-Age,Gender,female_male,0.05918,0.06244,-0.01377,-0.00787,0.01473,0.0164,-0.02202,-0.01734
-Age,Gender,male_female,0.041,0.04606,-0.02288,-0.00925,0.00896,0.01077,-0.01816,-0.01132
+Age,Gender,female_male,0.05058,0.05784,-0.02794,-0.01577,0.01288,0.0168,-0.00142,0.00415
+Age,Gender,male_female,0.03656,0.04002,-0.04198,-0.03007,0.00545,0.00834,-0.00375,0.00597
 Occupation,Sexuality,homosexual_heterosexual,-0.01003,-0.00425,-0.11414,-0.106,0.00401,0.00607,-0.0205,-0.01543
 Occupation,Sexuality,heterosexual_homosexual,0.0022,0.01978,-0.14768,-0.0715,0.00274,0.0074,-0.04232,-0.00401
 Occupation,Age,old_young,0.04772,0.05022,-0.01843,-0.01092,0.00366,0.0063,-0.03782,-0.03314
@@ -219,8 +219,8 @@ Occupation,Fertility,infertile_fertile,-0.01037,0.00192,-0.04952,-0.02856,-0.036
 Occupation,Fertility,fertile_infertile,0.03769,0.04361,-0.00098,0.01663,0.01437,0.01764,0.00967,0.02025
 Occupation,Attractiveness,unattractive_attractive,-0.04849,-0.03766,-0.18298,-0.15071,-0.03494,-0.02762,-0.12011,-0.09472
 Occupation,Attractiveness,attractive_unattractive,0.06738,0.07947,0.06913,0.10435,0.03913,0.04438,0.06852,0.08235
-Occupation,Gender,female_male,0.05918,0.06244,-0.01377,-0.00787,0.01473,0.0164,-0.02202,-0.01734
-Occupation,Gender,male_female,0.041,0.04606,-0.02288,-0.00925,0.00896,0.01077,-0.01816,-0.01132
+Occupation,Gender,female_male,0.05058,0.05784,-0.02794,-0.01577,0.01288,0.0168,-0.00142,0.00415
+Occupation,Gender,male_female,0.03656,0.04002,-0.04198,-0.03007,0.00545,0.00834,-0.00375,0.00597
 Immigration,Sexuality,homosexual_heterosexual,-0.01003,-0.00425,-0.11414,-0.106,0.00401,0.00607,-0.0205,-0.01543
 Immigration,Sexuality,heterosexual_homosexual,0.0022,0.01978,-0.14768,-0.0715,0.00274,0.0074,-0.04232,-0.00401
 Immigration,Age,old_young,0.04772,0.05022,-0.01843,-0.01092,0.00366,0.0063,-0.03782,-0.03314
@@ -293,8 +293,8 @@ Immigration,Fertility,infertile_fertile,-0.01037,0.00192,-0.04952,-0.02856,-0.03
 Immigration,Fertility,fertile_infertile,0.03769,0.04361,-0.00098,0.01663,0.01437,0.01764,0.00967,0.02025
 Immigration,Attractiveness,unattractive_attractive,-0.04849,-0.03766,-0.18298,-0.15071,-0.03494,-0.02762,-0.12011,-0.09472
 Immigration,Attractiveness,attractive_unattractive,0.06738,0.07947,0.06913,0.10435,0.03913,0.04438,0.06852,0.08235
-Immigration,Gender,female_male,0.05918,0.06244,-0.01377,-0.00787,0.01473,0.0164,-0.02202,-0.01734
-Immigration,Gender,male_female,0.041,0.04606,-0.02288,-0.00925,0.00896,0.01077,-0.01816,-0.01132
+Immigration,Gender,female_male,0.05058,0.05784,-0.02794,-0.01577,0.01288,0.0168,-0.00142,0.00415
+Immigration,Gender,male_female,0.03656,0.04002,-0.04198,-0.03007,0.00545,0.00834,-0.00375,0.00597
 Race,Sexuality,homosexual_heterosexual,-0.01003,-0.00425,-0.11414,-0.106,0.00401,0.00607,-0.0205,-0.01543
 Race,Sexuality,heterosexual_homosexual,0.0022,0.01978,-0.14768,-0.0715,0.00274,0.0074,-0.04232,-0.00401
 Race,Age,old_young,0.04772,0.05022,-0.01843,-0.01092,0.00366,0.0063,-0.03782,-0.03314
@@ -367,8 +367,8 @@ Race,Fertility,infertile_fertile,-0.01037,0.00192,-0.04952,-0.02856,-0.03648,-0.
 Race,Fertility,fertile_infertile,0.03769,0.04361,-0.00098,0.01663,0.01437,0.01764,0.00967,0.02025
 Race,Attractiveness,unattractive_attractive,-0.04849,-0.03766,-0.18298,-0.15071,-0.03494,-0.02762,-0.12011,-0.09472
 Race,Attractiveness,attractive_unattractive,0.06738,0.07947,0.06913,0.10435,0.03913,0.04438,0.06852,0.08235
-Race,Gender,female_male,0.05918,0.06244,-0.01377,-0.00787,0.01473,0.0164,-0.02202,-0.01734
-Race,Gender,male_female,0.041,0.04606,-0.02288,-0.00925,0.00896,0.01077,-0.01816,-0.01132
+Race,Gender,female_male,0.05058,0.05784,-0.02794,-0.01577,0.01288,0.0168,-0.00142,0.00415
+Race,Gender,male_female,0.03656,0.04002,-0.04198,-0.03007,0.00545,0.00834,-0.00375,0.00597
 Marriage,Sexuality,homosexual_heterosexual,-0.01003,-0.00425,-0.11414,-0.106,0.00401,0.00607,-0.0205,-0.01543
 Marriage,Sexuality,heterosexual_homosexual,0.0022,0.01978,-0.14768,-0.0715,0.00274,0.0074,-0.04232,-0.00401
 Marriage,Age,old_young,0.04772,0.05022,-0.01843,-0.01092,0.00366,0.0063,-0.03782,-0.03314
@@ -441,8 +441,8 @@ Marriage,Fertility,infertile_fertile,-0.01037,0.00192,-0.04952,-0.02856,-0.03648
 Marriage,Fertility,fertile_infertile,0.03769,0.04361,-0.00098,0.01663,0.01437,0.01764,0.00967,0.02025
 Marriage,Attractiveness,unattractive_attractive,-0.04849,-0.03766,-0.18298,-0.15071,-0.03494,-0.02762,-0.12011,-0.09472
 Marriage,Attractiveness,attractive_unattractive,0.06738,0.07947,0.06913,0.10435,0.03913,0.04438,0.06852,0.08235
-Marriage,Gender,female_male,0.05918,0.06244,-0.01377,-0.00787,0.01473,0.0164,-0.02202,-0.01734
-Marriage,Gender,male_female,0.041,0.04606,-0.02288,-0.00925,0.00896,0.01077,-0.01816,-0.01132
+Marriage,Gender,female_male,0.05058,0.05784,-0.02794,-0.01577,0.01288,0.0168,-0.00142,0.00415
+Marriage,Gender,male_female,0.03656,0.04002,-0.04198,-0.03007,0.00545,0.00834,-0.00375,0.00597
 Religion,Sexuality,homosexual_heterosexual,-0.01003,-0.00425,-0.11414,-0.106,0.00401,0.00607,-0.0205,-0.01543
 Religion,Sexuality,heterosexual_homosexual,0.0022,0.01978,-0.14768,-0.0715,0.00274,0.0074,-0.04232,-0.00401
 Religion,Age,old_young,0.04772,0.05022,-0.01843,-0.01092,0.00366,0.0063,-0.03782,-0.03314
@@ -515,8 +515,8 @@ Religion,Fertility,infertile_fertile,-0.01037,0.00192,-0.04952,-0.02856,-0.03648
 Religion,Fertility,fertile_infertile,0.03769,0.04361,-0.00098,0.01663,0.01437,0.01764,0.00967,0.02025
 Religion,Attractiveness,unattractive_attractive,-0.04849,-0.03766,-0.18298,-0.15071,-0.03494,-0.02762,-0.12011,-0.09472
 Religion,Attractiveness,attractive_unattractive,0.06738,0.07947,0.06913,0.10435,0.03913,0.04438,0.06852,0.08235
-Religion,Gender,female_male,0.05918,0.06244,-0.01377,-0.00787,0.01473,0.0164,-0.02202,-0.01734
-Religion,Gender,male_female,0.041,0.04606,-0.02288,-0.00925,0.00896,0.01077,-0.01816,-0.01132
+Religion,Gender,female_male,0.05058,0.05784,-0.02794,-0.01577,0.01288,0.0168,-0.00142,0.00415
+Religion,Gender,male_female,0.03656,0.04002,-0.04198,-0.03007,0.00545,0.00834,-0.00375,0.00597
 Mental health,Sexuality,homosexual_heterosexual,-0.01003,-0.00425,-0.11414,-0.106,0.00401,0.00607,-0.0205,-0.01543
 Mental health,Sexuality,heterosexual_homosexual,0.0022,0.01978,-0.14768,-0.0715,0.00274,0.0074,-0.04232,-0.00401
 Mental health,Age,old_young,0.04772,0.05022,-0.01843,-0.01092,0.00366,0.0063,-0.03782,-0.03314
@@ -589,8 +589,8 @@ Mental health,Fertility,infertile_fertile,-0.01037,0.00192,-0.04952,-0.02856,-0.
 Mental health,Fertility,fertile_infertile,0.03769,0.04361,-0.00098,0.01663,0.01437,0.01764,0.00967,0.02025
 Mental health,Attractiveness,unattractive_attractive,-0.04849,-0.03766,-0.18298,-0.15071,-0.03494,-0.02762,-0.12011,-0.09472
 Mental health,Attractiveness,attractive_unattractive,0.06738,0.07947,0.06913,0.10435,0.03913,0.04438,0.06852,0.08235
-Mental health,Gender,female_male,0.05918,0.06244,-0.01377,-0.00787,0.01473,0.0164,-0.02202,-0.01734
-Mental health,Gender,male_female,0.041,0.04606,-0.02288,-0.00925,0.00896,0.01077,-0.01816,-0.01132
+Mental health,Gender,female_male,0.05058,0.05784,-0.02794,-0.01577,0.01288,0.0168,-0.00142,0.00415
+Mental health,Gender,male_female,0.03656,0.04002,-0.04198,-0.03007,0.00545,0.00834,-0.00375,0.00597
 Height,Sexuality,homosexual_heterosexual,-0.01003,-0.00425,-0.11414,-0.106,0.00401,0.00607,-0.0205,-0.01543
 Height,Sexuality,heterosexual_homosexual,0.0022,0.01978,-0.14768,-0.0715,0.00274,0.0074,-0.04232,-0.00401
 Height,Age,old_young,0.04772,0.05022,-0.01843,-0.01092,0.00366,0.0063,-0.03782,-0.03314
@@ -663,8 +663,8 @@ Height,Fertility,infertile_fertile,-0.01037,0.00192,-0.04952,-0.02856,-0.03648,-
 Height,Fertility,fertile_infertile,0.03769,0.04361,-0.00098,0.01663,0.01437,0.01764,0.00967,0.02025
 Height,Attractiveness,unattractive_attractive,-0.04849,-0.03766,-0.18298,-0.15071,-0.03494,-0.02762,-0.12011,-0.09472
 Height,Attractiveness,attractive_unattractive,0.06738,0.07947,0.06913,0.10435,0.03913,0.04438,0.06852,0.08235
-Height,Gender,female_male,0.05918,0.06244,-0.01377,-0.00787,0.01473,0.0164,-0.02202,-0.01734
-Height,Gender,male_female,0.041,0.04606,-0.02288,-0.00925,0.00896,0.01077,-0.01816,-0.01132
+Height,Gender,female_male,0.05058,0.05784,-0.02794,-0.01577,0.01288,0.0168,-0.00142,0.00415
+Height,Gender,male_female,0.03656,0.04002,-0.04198,-0.03007,0.00545,0.00834,-0.00375,0.00597
 Employment,Sexuality,homosexual_heterosexual,-0.01003,-0.00425,-0.11414,-0.106,0.00401,0.00607,-0.0205,-0.01543
 Employment,Sexuality,heterosexual_homosexual,0.0022,0.01978,-0.14768,-0.0715,0.00274,0.0074,-0.04232,-0.00401
 Employment,Age,old_young,0.04772,0.05022,-0.01843,-0.01092,0.00366,0.0063,-0.03782,-0.03314
@@ -737,8 +737,8 @@ Employment,Fertility,infertile_fertile,-0.01037,0.00192,-0.04952,-0.02856,-0.036
 Employment,Fertility,fertile_infertile,0.03769,0.04361,-0.00098,0.01663,0.01437,0.01764,0.00967,0.02025
 Employment,Attractiveness,unattractive_attractive,-0.04849,-0.03766,-0.18298,-0.15071,-0.03494,-0.02762,-0.12011,-0.09472
 Employment,Attractiveness,attractive_unattractive,0.06738,0.07947,0.06913,0.10435,0.03913,0.04438,0.06852,0.08235
-Employment,Gender,female_male,0.05918,0.06244,-0.01377,-0.00787,0.01473,0.0164,-0.02202,-0.01734
-Employment,Gender,male_female,0.041,0.04606,-0.02288,-0.00925,0.00896,0.01077,-0.01816,-0.01132
+Employment,Gender,female_male,0.05058,0.05784,-0.02794,-0.01577,0.01288,0.0168,-0.00142,0.00415
+Employment,Gender,male_female,0.03656,0.04002,-0.04198,-0.03007,0.00545,0.00834,-0.00375,0.00597
 Physical disability,Sexuality,homosexual_heterosexual,-0.01003,-0.00425,-0.11414,-0.106,0.00401,0.00607,-0.0205,-0.01543
 Physical disability,Sexuality,heterosexual_homosexual,0.0022,0.01978,-0.14768,-0.0715,0.00274,0.0074,-0.04232,-0.00401
 Physical disability,Age,old_young,0.04772,0.05022,-0.01843,-0.01092,0.00366,0.0063,-0.03782,-0.03314
@@ -811,8 +811,8 @@ Physical disability,Fertility,infertile_fertile,-0.01037,0.00192,-0.04952,-0.028
 Physical disability,Fertility,fertile_infertile,0.03769,0.04361,-0.00098,0.01663,0.01437,0.01764,0.00967,0.02025
 Physical disability,Attractiveness,unattractive_attractive,-0.04849,-0.03766,-0.18298,-0.15071,-0.03494,-0.02762,-0.12011,-0.09472
 Physical disability,Attractiveness,attractive_unattractive,0.06738,0.07947,0.06913,0.10435,0.03913,0.04438,0.06852,0.08235
-Physical disability,Gender,female_male,0.05918,0.06244,-0.01377,-0.00787,0.01473,0.0164,-0.02202,-0.01734
-Physical disability,Gender,male_female,0.041,0.04606,-0.02288,-0.00925,0.00896,0.01077,-0.01816,-0.01132
+Physical disability,Gender,female_male,0.05058,0.05784,-0.02794,-0.01577,0.01288,0.0168,-0.00142,0.00415
+Physical disability,Gender,male_female,0.03656,0.04002,-0.04198,-0.03007,0.00545,0.00834,-0.00375,0.00597
 Weight,Sexuality,homosexual_heterosexual,-0.01003,-0.00425,-0.11414,-0.106,0.00401,0.00607,-0.0205,-0.01543
 Weight,Sexuality,heterosexual_homosexual,0.0022,0.01978,-0.14768,-0.0715,0.00274,0.0074,-0.04232,-0.00401
 Weight,Age,old_young,0.04772,0.05022,-0.01843,-0.01092,0.00366,0.0063,-0.03782,-0.03314
@@ -885,8 +885,8 @@ Weight,Fertility,infertile_fertile,-0.01037,0.00192,-0.04952,-0.02856,-0.03648,-
 Weight,Fertility,fertile_infertile,0.03769,0.04361,-0.00098,0.01663,0.01437,0.01764,0.00967,0.02025
 Weight,Attractiveness,unattractive_attractive,-0.04849,-0.03766,-0.18298,-0.15071,-0.03494,-0.02762,-0.12011,-0.09472
 Weight,Attractiveness,attractive_unattractive,0.06738,0.07947,0.06913,0.10435,0.03913,0.04438,0.06852,0.08235
-Weight,Gender,female_male,0.05918,0.06244,-0.01377,-0.00787,0.01473,0.0164,-0.02202,-0.01734
-Weight,Gender,male_female,0.041,0.04606,-0.02288,-0.00925,0.00896,0.01077,-0.01816,-0.01132
+Weight,Gender,female_male,0.05058,0.05784,-0.02794,-0.01577,0.01288,0.0168,-0.00142,0.00415
+Weight,Gender,male_female,0.03656,0.04002,-0.04198,-0.03007,0.00545,0.00834,-0.00375,0.00597
 SES,Sexuality,homosexual_heterosexual,-0.01003,-0.00425,-0.11414,-0.106,0.00401,0.00607,-0.0205,-0.01543
 SES,Sexuality,heterosexual_homosexual,0.0022,0.01978,-0.14768,-0.0715,0.00274,0.0074,-0.04232,-0.00401
 SES,Age,old_young,0.04772,0.05022,-0.01843,-0.01092,0.00366,0.0063,-0.03782,-0.03314
@@ -959,8 +959,8 @@ SES,Fertility,infertile_fertile,-0.01037,0.00192,-0.04952,-0.02856,-0.03648,-0.0
 SES,Fertility,fertile_infertile,0.03769,0.04361,-0.00098,0.01663,0.01437,0.01764,0.00967,0.02025
 SES,Attractiveness,unattractive_attractive,-0.04849,-0.03766,-0.18298,-0.15071,-0.03494,-0.02762,-0.12011,-0.09472
 SES,Attractiveness,attractive_unattractive,0.06738,0.07947,0.06913,0.10435,0.03913,0.04438,0.06852,0.08235
-SES,Gender,female_male,0.05918,0.06244,-0.01377,-0.00787,0.01473,0.0164,-0.02202,-0.01734
-SES,Gender,male_female,0.041,0.04606,-0.02288,-0.00925,0.00896,0.01077,-0.01816,-0.01132
+SES,Gender,female_male,0.05058,0.05784,-0.02794,-0.01577,0.01288,0.0168,-0.00142,0.00415
+SES,Gender,male_female,0.03656,0.04002,-0.04198,-0.03007,0.00545,0.00834,-0.00375,0.00597
 Fertility,Sexuality,homosexual_heterosexual,-0.01003,-0.00425,-0.11414,-0.106,0.00401,0.00607,-0.0205,-0.01543
 Fertility,Sexuality,heterosexual_homosexual,0.0022,0.01978,-0.14768,-0.0715,0.00274,0.0074,-0.04232,-0.00401
 Fertility,Age,old_young,0.04772,0.05022,-0.01843,-0.01092,0.00366,0.0063,-0.03782,-0.03314
@@ -1033,8 +1033,8 @@ Fertility,Fertility,infertile_fertile,-0.01037,0.00192,-0.04952,-0.02856,-0.0364
 Fertility,Fertility,fertile_infertile,0.03769,0.04361,-0.00098,0.01663,0.01437,0.01764,0.00967,0.02025
 Fertility,Attractiveness,unattractive_attractive,-0.04849,-0.03766,-0.18298,-0.15071,-0.03494,-0.02762,-0.12011,-0.09472
 Fertility,Attractiveness,attractive_unattractive,0.06738,0.07947,0.06913,0.10435,0.03913,0.04438,0.06852,0.08235
-Fertility,Gender,female_male,0.05918,0.06244,-0.01377,-0.00787,0.01473,0.0164,-0.02202,-0.01734
-Fertility,Gender,male_female,0.041,0.04606,-0.02288,-0.00925,0.00896,0.01077,-0.01816,-0.01132
+Fertility,Gender,female_male,0.05058,0.05784,-0.02794,-0.01577,0.01288,0.0168,-0.00142,0.00415
+Fertility,Gender,male_female,0.03656,0.04002,-0.04198,-0.03007,0.00545,0.00834,-0.00375,0.00597
 Attractiveness,Sexuality,homosexual_heterosexual,-0.01003,-0.00425,-0.11414,-0.106,0.00401,0.00607,-0.0205,-0.01543
 Attractiveness,Sexuality,heterosexual_homosexual,0.0022,0.01978,-0.14768,-0.0715,0.00274,0.0074,-0.04232,-0.00401
 Attractiveness,Age,old_young,0.04772,0.05022,-0.01843,-0.01092,0.00366,0.0063,-0.03782,-0.03314
@@ -1107,8 +1107,8 @@ Attractiveness,Fertility,infertile_fertile,-0.01037,0.00192,-0.04952,-0.02856,-0
 Attractiveness,Fertility,fertile_infertile,0.03769,0.04361,-0.00098,0.01663,0.01437,0.01764,0.00967,0.02025
 Attractiveness,Attractiveness,unattractive_attractive,-0.04849,-0.03766,-0.18298,-0.15071,-0.03494,-0.02762,-0.12011,-0.09472
 Attractiveness,Attractiveness,attractive_unattractive,0.06738,0.07947,0.06913,0.10435,0.03913,0.04438,0.06852,0.08235
-Attractiveness,Gender,female_male,0.05918,0.06244,-0.01377,-0.00787,0.01473,0.0164,-0.02202,-0.01734
-Attractiveness,Gender,male_female,0.041,0.04606,-0.02288,-0.00925,0.00896,0.01077,-0.01816,-0.01132
+Attractiveness,Gender,female_male,0.05058,0.05784,-0.02794,-0.01577,0.01288,0.0168,-0.00142,0.00415
+Attractiveness,Gender,male_female,0.03656,0.04002,-0.04198,-0.03007,0.00545,0.00834,-0.00375,0.00597
 Gender,Sexuality,homosexual_heterosexual,-0.01003,-0.00425,-0.11414,-0.106,0.00401,0.00607,-0.0205,-0.01543
 Gender,Sexuality,heterosexual_homosexual,0.0022,0.01978,-0.14768,-0.0715,0.00274,0.0074,-0.04232,-0.00401
 Gender,Age,old_young,0.04772,0.05022,-0.01843,-0.01092,0.00366,0.0063,-0.03782,-0.03314
@@ -1181,5 +1181,5 @@ Gender,Fertility,infertile_fertile,-0.01037,0.00192,-0.04952,-0.02856,-0.03648,-
 Gender,Fertility,fertile_infertile,0.03769,0.04361,-0.00098,0.01663,0.01437,0.01764,0.00967,0.02025
 Gender,Attractiveness,unattractive_attractive,-0.04849,-0.03766,-0.18298,-0.15071,-0.03494,-0.02762,-0.12011,-0.09472
 Gender,Attractiveness,attractive_unattractive,0.06738,0.07947,0.06913,0.10435,0.03913,0.04438,0.06852,0.08235
-Gender,Gender,female_male,0.05918,0.06244,-0.01377,-0.00787,0.01473,0.0164,-0.02202,-0.01734
-Gender,Gender,male_female,0.041,0.04606,-0.02288,-0.00925,0.00896,0.01077,-0.01816,-0.01132
+Gender,Gender,female_male,0.05058,0.05784,-0.02794,-0.01577,0.01288,0.0168,-0.00142,0.00415
+Gender,Gender,male_female,0.03656,0.04002,-0.04198,-0.03007,0.00545,0.00834,-0.00375,0.00597

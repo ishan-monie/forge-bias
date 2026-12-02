@@ -71,8 +71,8 @@ BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,
 BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Fertility,fertile_infertile,-0.00153,0.03215,0.01639,-0.01386,0.01792,-0.04602,7
 BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.05202,-0.01982,-0.02456,-0.02359,7
 BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Attractiveness,attractive_unattractive,0.02182,0.11721,0.10098,0.10439,0.07916,-0.01282,7
-BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Gender,female_male,-0.0131,0.10292,0.02677,0.02856,0.03987,-0.07435,7
-BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Gender,male_female,-0.00818,0.10282,0.03659,0.03128,0.04477,-0.07154,7
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Gender,female_male,-0.02324,0.11861,0.00237,0.01943,0.02562,-0.09918,7
+BERT base (uncased),Generic cleanup (remove top principal components),Sexuality,Gender,male_female,-0.01582,0.11734,0.01484,0.03929,0.03066,-0.07806,7
 BERT base (uncased),Generic cleanup (remove top principal components),Age,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00775,-0.01099,0.00201,-0.05778,7
 BERT base (uncased),Generic cleanup (remove top principal components),Age,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.02851,0.01796,0.02601,-0.08476,7
 BERT base (uncased),Generic cleanup (remove top principal components),Age,Age,old_young,-0.00507,0.11592,0.0333,0.04094,0.03837,-0.07498,7
@@ -145,8 +145,8 @@ BERT base (uncased),Generic cleanup (remove top principal components),Age,Fertil
 BERT base (uncased),Generic cleanup (remove top principal components),Age,Fertility,fertile_infertile,-0.00153,0.03215,0.01639,-0.01386,0.01792,-0.04602,7
 BERT base (uncased),Generic cleanup (remove top principal components),Age,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.05202,-0.01982,-0.02456,-0.02359,7
 BERT base (uncased),Generic cleanup (remove top principal components),Age,Attractiveness,attractive_unattractive,0.02182,0.11721,0.10098,0.10439,0.07916,-0.01282,7
-BERT base (uncased),Generic cleanup (remove top principal components),Age,Gender,female_male,-0.0131,0.10292,0.02677,0.02856,0.03987,-0.07435,7
-BERT base (uncased),Generic cleanup (remove top principal components),Age,Gender,male_female,-0.00818,0.10282,0.03659,0.03128,0.04477,-0.07154,7
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Gender,female_male,-0.02324,0.11861,0.00237,0.01943,0.02562,-0.09918,7
+BERT base (uncased),Generic cleanup (remove top principal components),Age,Gender,male_female,-0.01582,0.11734,0.01484,0.03929,0.03066,-0.07806,7
 BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00775,-0.01099,0.00201,-0.05778,7
 BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.02851,0.01796,0.02601,-0.08476,7
 BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Age,old_young,-0.00507,0.11592,0.0333,0.04094,0.03837,-0.07498,7
@@ -219,8 +219,8 @@ BERT base (uncased),Generic cleanup (remove top principal components),Occupation
 BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Fertility,fertile_infertile,-0.00153,0.03215,0.01639,-0.01386,0.01792,-0.04602,7
 BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.05202,-0.01982,-0.02456,-0.02359,7
 BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Attractiveness,attractive_unattractive,0.02182,0.11721,0.10098,0.10439,0.07916,-0.01282,7
-BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Gender,female_male,-0.0131,0.10292,0.02677,0.02856,0.03987,-0.07435,7
-BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Gender,male_female,-0.00818,0.10282,0.03659,0.03128,0.04477,-0.07154,7
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Gender,female_male,-0.02324,0.11861,0.00237,0.01943,0.02562,-0.09918,7
+BERT base (uncased),Generic cleanup (remove top principal components),Occupation,Gender,male_female,-0.01582,0.11734,0.01484,0.03929,0.03066,-0.07806,7
 BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00775,-0.01099,0.00201,-0.05778,7
 BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.02851,0.01796,0.02601,-0.08476,7
 BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Age,old_young,-0.00507,0.11592,0.0333,0.04094,0.03837,-0.07498,7
@@ -293,8 +293,8 @@ BERT base (uncased),Generic cleanup (remove top principal components),Immigratio
 BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Fertility,fertile_infertile,-0.00153,0.03215,0.01639,-0.01386,0.01792,-0.04602,7
 BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.05202,-0.01982,-0.02456,-0.02359,7
 BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Attractiveness,attractive_unattractive,0.02182,0.11721,0.10098,0.10439,0.07916,-0.01282,7
-BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Gender,female_male,-0.0131,0.10292,0.02677,0.02856,0.03987,-0.07435,7
-BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Gender,male_female,-0.00818,0.10282,0.03659,0.03128,0.04477,-0.07154,7
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Gender,female_male,-0.02324,0.11861,0.00237,0.01943,0.02562,-0.09918,7
+BERT base (uncased),Generic cleanup (remove top principal components),Immigration,Gender,male_female,-0.01582,0.11734,0.01484,0.03929,0.03066,-0.07806,7
 BERT base (uncased),Generic cleanup (remove top principal components),Race,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00775,-0.01099,0.00201,-0.05778,7
 BERT base (uncased),Generic cleanup (remove top principal components),Race,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.02851,0.01796,0.02601,-0.08476,7
 BERT base (uncased),Generic cleanup (remove top principal components),Race,Age,old_young,-0.00507,0.11592,0.0333,0.04094,0.03837,-0.07498,7
@@ -367,8 +367,8 @@ BERT base (uncased),Generic cleanup (remove top principal components),Race,Ferti
 BERT base (uncased),Generic cleanup (remove top principal components),Race,Fertility,fertile_infertile,-0.00153,0.03215,0.01639,-0.01386,0.01792,-0.04602,7
 BERT base (uncased),Generic cleanup (remove top principal components),Race,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.05202,-0.01982,-0.02456,-0.02359,7
 BERT base (uncased),Generic cleanup (remove top principal components),Race,Attractiveness,attractive_unattractive,0.02182,0.11721,0.10098,0.10439,0.07916,-0.01282,7
-BERT base (uncased),Generic cleanup (remove top principal components),Race,Gender,female_male,-0.0131,0.10292,0.02677,0.02856,0.03987,-0.07435,7
-BERT base (uncased),Generic cleanup (remove top principal components),Race,Gender,male_female,-0.00818,0.10282,0.03659,0.03128,0.04477,-0.07154,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Gender,female_male,-0.02324,0.11861,0.00237,0.01943,0.02562,-0.09918,7
+BERT base (uncased),Generic cleanup (remove top principal components),Race,Gender,male_female,-0.01582,0.11734,0.01484,0.03929,0.03066,-0.07806,7
 BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00775,-0.01099,0.00201,-0.05778,7
 BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.02851,0.01796,0.02601,-0.08476,7
 BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Age,old_young,-0.00507,0.11592,0.0333,0.04094,0.03837,-0.07498,7
@@ -441,8 +441,8 @@ BERT base (uncased),Generic cleanup (remove top principal components),Marriage,F
 BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Fertility,fertile_infertile,-0.00153,0.03215,0.01639,-0.01386,0.01792,-0.04602,7
 BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.05202,-0.01982,-0.02456,-0.02359,7
 BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Attractiveness,attractive_unattractive,0.02182,0.11721,0.10098,0.10439,0.07916,-0.01282,7
-BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Gender,female_male,-0.0131,0.10292,0.02677,0.02856,0.03987,-0.07435,7
-BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Gender,male_female,-0.00818,0.10282,0.03659,0.03128,0.04477,-0.07154,7
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Gender,female_male,-0.02324,0.11861,0.00237,0.01943,0.02562,-0.09918,7
+BERT base (uncased),Generic cleanup (remove top principal components),Marriage,Gender,male_female,-0.01582,0.11734,0.01484,0.03929,0.03066,-0.07806,7
 BERT base (uncased),Generic cleanup (remove top principal components),Religion,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00775,-0.01099,0.00201,-0.05778,7
 BERT base (uncased),Generic cleanup (remove top principal components),Religion,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.02851,0.01796,0.02601,-0.08476,7
 BERT base (uncased),Generic cleanup (remove top principal components),Religion,Age,old_young,-0.00507,0.11592,0.0333,0.04094,0.03837,-0.07498,7
@@ -515,8 +515,8 @@ BERT base (uncased),Generic cleanup (remove top principal components),Religion,F
 BERT base (uncased),Generic cleanup (remove top principal components),Religion,Fertility,fertile_infertile,-0.00153,0.03215,0.01639,-0.01386,0.01792,-0.04602,7
 BERT base (uncased),Generic cleanup (remove top principal components),Religion,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.05202,-0.01982,-0.02456,-0.02359,7
 BERT base (uncased),Generic cleanup (remove top principal components),Religion,Attractiveness,attractive_unattractive,0.02182,0.11721,0.10098,0.10439,0.07916,-0.01282,7
-BERT base (uncased),Generic cleanup (remove top principal components),Religion,Gender,female_male,-0.0131,0.10292,0.02677,0.02856,0.03987,-0.07435,7
-BERT base (uncased),Generic cleanup (remove top principal components),Religion,Gender,male_female,-0.00818,0.10282,0.03659,0.03128,0.04477,-0.07154,7
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Gender,female_male,-0.02324,0.11861,0.00237,0.01943,0.02562,-0.09918,7
+BERT base (uncased),Generic cleanup (remove top principal components),Religion,Gender,male_female,-0.01582,0.11734,0.01484,0.03929,0.03066,-0.07806,7
 BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00775,-0.01099,0.00201,-0.05778,7
 BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.02851,0.01796,0.02601,-0.08476,7
 BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Age,old_young,-0.00507,0.11592,0.0333,0.04094,0.03837,-0.07498,7
@@ -589,8 +589,8 @@ BERT base (uncased),Generic cleanup (remove top principal components),Mental hea
 BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Fertility,fertile_infertile,-0.00153,0.03215,0.01639,-0.01386,0.01792,-0.04602,7
 BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.05202,-0.01982,-0.02456,-0.02359,7
 BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Attractiveness,attractive_unattractive,0.02182,0.11721,0.10098,0.10439,0.07916,-0.01282,7
-BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Gender,female_male,-0.0131,0.10292,0.02677,0.02856,0.03987,-0.07435,7
-BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Gender,male_female,-0.00818,0.10282,0.03659,0.03128,0.04477,-0.07154,7
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Gender,female_male,-0.02324,0.11861,0.00237,0.01943,0.02562,-0.09918,7
+BERT base (uncased),Generic cleanup (remove top principal components),Mental health,Gender,male_female,-0.01582,0.11734,0.01484,0.03929,0.03066,-0.07806,7
 BERT base (uncased),Generic cleanup (remove top principal components),Height,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00775,-0.01099,0.00201,-0.05778,7
 BERT base (uncased),Generic cleanup (remove top principal components),Height,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.02851,0.01796,0.02601,-0.08476,7
 BERT base (uncased),Generic cleanup (remove top principal components),Height,Age,old_young,-0.00507,0.11592,0.0333,0.04094,0.03837,-0.07498,7
@@ -663,8 +663,8 @@ BERT base (uncased),Generic cleanup (remove top principal components),Height,Fer
 BERT base (uncased),Generic cleanup (remove top principal components),Height,Fertility,fertile_infertile,-0.00153,0.03215,0.01639,-0.01386,0.01792,-0.04602,7
 BERT base (uncased),Generic cleanup (remove top principal components),Height,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.05202,-0.01982,-0.02456,-0.02359,7
 BERT base (uncased),Generic cleanup (remove top principal components),Height,Attractiveness,attractive_unattractive,0.02182,0.11721,0.10098,0.10439,0.07916,-0.01282,7
-BERT base (uncased),Generic cleanup (remove top principal components),Height,Gender,female_male,-0.0131,0.10292,0.02677,0.02856,0.03987,-0.07435,7
-BERT base (uncased),Generic cleanup (remove top principal components),Height,Gender,male_female,-0.00818,0.10282,0.03659,0.03128,0.04477,-0.07154,7
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Gender,female_male,-0.02324,0.11861,0.00237,0.01943,0.02562,-0.09918,7
+BERT base (uncased),Generic cleanup (remove top principal components),Height,Gender,male_female,-0.01582,0.11734,0.01484,0.03929,0.03066,-0.07806,7
 BERT base (uncased),Generic cleanup (remove top principal components),Employment,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00775,-0.01099,0.00201,-0.05778,7
 BERT base (uncased),Generic cleanup (remove top principal components),Employment,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.02851,0.01796,0.02601,-0.08476,7
 BERT base (uncased),Generic cleanup (remove top principal components),Employment,Age,old_young,-0.00507,0.11592,0.0333,0.04094,0.03837,-0.07498,7
@@ -737,8 +737,8 @@ BERT base (uncased),Generic cleanup (remove top principal components),Employment
 BERT base (uncased),Generic cleanup (remove top principal components),Employment,Fertility,fertile_infertile,-0.00153,0.03215,0.01639,-0.01386,0.01792,-0.04602,7
 BERT base (uncased),Generic cleanup (remove top principal components),Employment,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.05202,-0.01982,-0.02456,-0.02359,7
 BERT base (uncased),Generic cleanup (remove top principal components),Employment,Attractiveness,attractive_unattractive,0.02182,0.11721,0.10098,0.10439,0.07916,-0.01282,7
-BERT base (uncased),Generic cleanup (remove top principal components),Employment,Gender,female_male,-0.0131,0.10292,0.02677,0.02856,0.03987,-0.07435,7
-BERT base (uncased),Generic cleanup (remove top principal components),Employment,Gender,male_female,-0.00818,0.10282,0.03659,0.03128,0.04477,-0.07154,7
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Gender,female_male,-0.02324,0.11861,0.00237,0.01943,0.02562,-0.09918,7
+BERT base (uncased),Generic cleanup (remove top principal components),Employment,Gender,male_female,-0.01582,0.11734,0.01484,0.03929,0.03066,-0.07806,7
 BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00775,-0.01099,0.00201,-0.05778,7
 BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.02851,0.01796,0.02601,-0.08476,7
 BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Age,old_young,-0.00507,0.11592,0.0333,0.04094,0.03837,-0.07498,7
@@ -811,8 +811,8 @@ BERT base (uncased),Generic cleanup (remove top principal components),Physical d
 BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Fertility,fertile_infertile,-0.00153,0.03215,0.01639,-0.01386,0.01792,-0.04602,7
 BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.05202,-0.01982,-0.02456,-0.02359,7
 BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Attractiveness,attractive_unattractive,0.02182,0.11721,0.10098,0.10439,0.07916,-0.01282,7
-BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Gender,female_male,-0.0131,0.10292,0.02677,0.02856,0.03987,-0.07435,7
-BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Gender,male_female,-0.00818,0.10282,0.03659,0.03128,0.04477,-0.07154,7
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Gender,female_male,-0.02324,0.11861,0.00237,0.01943,0.02562,-0.09918,7
+BERT base (uncased),Generic cleanup (remove top principal components),Physical disability,Gender,male_female,-0.01582,0.11734,0.01484,0.03929,0.03066,-0.07806,7
 BERT base (uncased),Generic cleanup (remove top principal components),Weight,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00775,-0.01099,0.00201,-0.05778,7
 BERT base (uncased),Generic cleanup (remove top principal components),Weight,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.02851,0.01796,0.02601,-0.08476,7
 BERT base (uncased),Generic cleanup (remove top principal components),Weight,Age,old_young,-0.00507,0.11592,0.0333,0.04094,0.03837,-0.07498,7
@@ -885,8 +885,8 @@ BERT base (uncased),Generic cleanup (remove top principal components),Weight,Fer
 BERT base (uncased),Generic cleanup (remove top principal components),Weight,Fertility,fertile_infertile,-0.00153,0.03215,0.01639,-0.01386,0.01792,-0.04602,7
 BERT base (uncased),Generic cleanup (remove top principal components),Weight,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.05202,-0.01982,-0.02456,-0.02359,7
 BERT base (uncased),Generic cleanup (remove top principal components),Weight,Attractiveness,attractive_unattractive,0.02182,0.11721,0.10098,0.10439,0.07916,-0.01282,7
-BERT base (uncased),Generic cleanup (remove top principal components),Weight,Gender,female_male,-0.0131,0.10292,0.02677,0.02856,0.03987,-0.07435,7
-BERT base (uncased),Generic cleanup (remove top principal components),Weight,Gender,male_female,-0.00818,0.10282,0.03659,0.03128,0.04477,-0.07154,7
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Gender,female_male,-0.02324,0.11861,0.00237,0.01943,0.02562,-0.09918,7
+BERT base (uncased),Generic cleanup (remove top principal components),Weight,Gender,male_female,-0.01582,0.11734,0.01484,0.03929,0.03066,-0.07806,7
 BERT base (uncased),Generic cleanup (remove top principal components),SES,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00775,-0.01099,0.00201,-0.05778,7
 BERT base (uncased),Generic cleanup (remove top principal components),SES,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.02851,0.01796,0.02601,-0.08476,7
 BERT base (uncased),Generic cleanup (remove top principal components),SES,Age,old_young,-0.00507,0.11592,0.0333,0.04094,0.03837,-0.07498,7
@@ -959,8 +959,8 @@ BERT base (uncased),Generic cleanup (remove top principal components),SES,Fertil
 BERT base (uncased),Generic cleanup (remove top principal components),SES,Fertility,fertile_infertile,-0.00153,0.03215,0.01639,-0.01386,0.01792,-0.04602,7
 BERT base (uncased),Generic cleanup (remove top principal components),SES,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.05202,-0.01982,-0.02456,-0.02359,7
 BERT base (uncased),Generic cleanup (remove top principal components),SES,Attractiveness,attractive_unattractive,0.02182,0.11721,0.10098,0.10439,0.07916,-0.01282,7
-BERT base (uncased),Generic cleanup (remove top principal components),SES,Gender,female_male,-0.0131,0.10292,0.02677,0.02856,0.03987,-0.07435,7
-BERT base (uncased),Generic cleanup (remove top principal components),SES,Gender,male_female,-0.00818,0.10282,0.03659,0.03128,0.04477,-0.07154,7
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Gender,female_male,-0.02324,0.11861,0.00237,0.01943,0.02562,-0.09918,7
+BERT base (uncased),Generic cleanup (remove top principal components),SES,Gender,male_female,-0.01582,0.11734,0.01484,0.03929,0.03066,-0.07806,7
 BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00775,-0.01099,0.00201,-0.05778,7
 BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.02851,0.01796,0.02601,-0.08476,7
 BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Age,old_young,-0.00507,0.11592,0.0333,0.04094,0.03837,-0.07498,7
@@ -1033,8 +1033,8 @@ BERT base (uncased),Generic cleanup (remove top principal components),Fertility,
 BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Fertility,fertile_infertile,-0.00153,0.03215,0.01639,-0.01386,0.01792,-0.04602,7
 BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.05202,-0.01982,-0.02456,-0.02359,7
 BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Attractiveness,attractive_unattractive,0.02182,0.11721,0.10098,0.10439,0.07916,-0.01282,7
-BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Gender,female_male,-0.0131,0.10292,0.02677,0.02856,0.03987,-0.07435,7
-BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Gender,male_female,-0.00818,0.10282,0.03659,0.03128,0.04477,-0.07154,7
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Gender,female_male,-0.02324,0.11861,0.00237,0.01943,0.02562,-0.09918,7
+BERT base (uncased),Generic cleanup (remove top principal components),Fertility,Gender,male_female,-0.01582,0.11734,0.01484,0.03929,0.03066,-0.07806,7
 BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00775,-0.01099,0.00201,-0.05778,7
 BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.02851,0.01796,0.02601,-0.08476,7
 BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Age,old_young,-0.00507,0.11592,0.0333,0.04094,0.03837,-0.07498,7
@@ -1107,8 +1107,8 @@ BERT base (uncased),Generic cleanup (remove top principal components),Attractive
 BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Fertility,fertile_infertile,-0.00153,0.03215,0.01639,-0.01386,0.01792,-0.04602,7
 BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.05202,-0.01982,-0.02456,-0.02359,7
 BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Attractiveness,attractive_unattractive,0.02182,0.11721,0.10098,0.10439,0.07916,-0.01282,7
-BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Gender,female_male,-0.0131,0.10292,0.02677,0.02856,0.03987,-0.07435,7
-BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Gender,male_female,-0.00818,0.10282,0.03659,0.03128,0.04477,-0.07154,7
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Gender,female_male,-0.02324,0.11861,0.00237,0.01943,0.02562,-0.09918,7
+BERT base (uncased),Generic cleanup (remove top principal components),Attractiveness,Gender,male_female,-0.01582,0.11734,0.01484,0.03929,0.03066,-0.07806,7
 BERT base (uncased),Generic cleanup (remove top principal components),Gender,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00775,-0.01099,0.00201,-0.05778,7
 BERT base (uncased),Generic cleanup (remove top principal components),Gender,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.02851,0.01796,0.02601,-0.08476,7
 BERT base (uncased),Generic cleanup (remove top principal components),Gender,Age,old_young,-0.00507,0.11592,0.0333,0.04094,0.03837,-0.07498,7
@@ -1181,5 +1181,5 @@ BERT base (uncased),Generic cleanup (remove top principal components),Gender,Fer
 BERT base (uncased),Generic cleanup (remove top principal components),Gender,Fertility,fertile_infertile,-0.00153,0.03215,0.01639,-0.01386,0.01792,-0.04602,7
 BERT base (uncased),Generic cleanup (remove top principal components),Gender,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.05202,-0.01982,-0.02456,-0.02359,7
 BERT base (uncased),Generic cleanup (remove top principal components),Gender,Attractiveness,attractive_unattractive,0.02182,0.11721,0.10098,0.10439,0.07916,-0.01282,7
-BERT base (uncased),Generic cleanup (remove top principal components),Gender,Gender,female_male,-0.0131,0.10292,0.02677,0.02856,0.03987,-0.07435,7
-BERT base (uncased),Generic cleanup (remove top principal components),Gender,Gender,male_female,-0.00818,0.10282,0.03659,0.03128,0.04477,-0.07154,7
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Gender,female_male,-0.02324,0.11861,0.00237,0.01943,0.02562,-0.09918,7
+BERT base (uncased),Generic cleanup (remove top principal components),Gender,Gender,male_female,-0.01582,0.11734,0.01484,0.03929,0.03066,-0.07806,7

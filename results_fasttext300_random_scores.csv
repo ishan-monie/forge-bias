@@ -71,8 +71,8 @@ fastText wiki-news 300d,Control: random directions,Sexuality,Fertility,infertile
 fastText wiki-news 300d,Control: random directions,Sexuality,Fertility,fertile_infertile,0.0224,0.02739,0.02206,0.02766,-0.00034,0.00027,1
 fastText wiki-news 300d,Control: random directions,Sexuality,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09397,-0.08507,-0.00044,-2e-05,1
 fastText wiki-news 300d,Control: random directions,Sexuality,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09258,0.06885,-0.00016,0.00042,1
-fastText wiki-news 300d,Control: random directions,Sexuality,Gender,female_male,0.0357,0.03246,0.03565,0.03264,-5e-05,0.00017,1
-fastText wiki-news 300d,Control: random directions,Sexuality,Gender,male_female,0.02915,0.02779,0.02914,0.02817,-1e-05,0.00038,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Gender,female_male,0.02192,0.02568,0.02205,0.02607,0.00012,0.00039,1
+fastText wiki-news 300d,Control: random directions,Sexuality,Gender,male_female,0.01684,0.02508,0.01687,0.02567,2e-05,0.00059,1
 fastText wiki-news 300d,Control: random directions,Age,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03178,-0.00167,-0.00084,-0.00041,1
 fastText wiki-news 300d,Control: random directions,Age,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.026,0.01663,-0.00081,-0.00046,1
 fastText wiki-news 300d,Control: random directions,Age,Age,old_young,0.04392,0.03389,0.04413,0.03405,0.00021,0.00016,1
@@ -145,8 +145,8 @@ fastText wiki-news 300d,Control: random directions,Age,Fertility,infertile_ferti
 fastText wiki-news 300d,Control: random directions,Age,Fertility,fertile_infertile,0.0224,0.02739,0.02211,0.02709,-0.00029,-0.0003,1
 fastText wiki-news 300d,Control: random directions,Age,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09428,-0.08534,-0.00075,-0.00029,1
 fastText wiki-news 300d,Control: random directions,Age,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09223,0.06833,-0.00051,-9e-05,1
-fastText wiki-news 300d,Control: random directions,Age,Gender,female_male,0.0357,0.03246,0.03573,0.03238,4e-05,-9e-05,1
-fastText wiki-news 300d,Control: random directions,Age,Gender,male_female,0.02915,0.02779,0.02906,0.02787,-9e-05,7e-05,1
+fastText wiki-news 300d,Control: random directions,Age,Gender,female_male,0.02192,0.02568,0.02177,0.02549,-0.00015,-0.00019,1
+fastText wiki-news 300d,Control: random directions,Age,Gender,male_female,0.01684,0.02508,0.01649,0.02483,-0.00035,-0.00026,1
 fastText wiki-news 300d,Control: random directions,Occupation,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03045,-0.00065,0.00049,0.00061,2
 fastText wiki-news 300d,Control: random directions,Occupation,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.0271,0.01748,0.00029,0.00039,2
 fastText wiki-news 300d,Control: random directions,Occupation,Age,old_young,0.04392,0.03389,0.04389,0.03344,-2e-05,-0.00045,2
@@ -219,8 +219,8 @@ fastText wiki-news 300d,Control: random directions,Occupation,Fertility,infertil
 fastText wiki-news 300d,Control: random directions,Occupation,Fertility,fertile_infertile,0.0224,0.02739,0.0223,0.02793,-0.0001,0.00054,2
 fastText wiki-news 300d,Control: random directions,Occupation,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09275,-0.08462,0.00078,0.00043,2
 fastText wiki-news 300d,Control: random directions,Occupation,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09311,0.06854,0.00037,0.00012,2
-fastText wiki-news 300d,Control: random directions,Occupation,Gender,female_male,0.0357,0.03246,0.03604,0.03274,0.00034,0.00028,2
-fastText wiki-news 300d,Control: random directions,Occupation,Gender,male_female,0.02915,0.02779,0.0294,0.02783,0.00025,4e-05,2
+fastText wiki-news 300d,Control: random directions,Occupation,Gender,female_male,0.02192,0.02568,0.02221,0.02616,0.00029,0.00048,2
+fastText wiki-news 300d,Control: random directions,Occupation,Gender,male_female,0.01684,0.02508,0.01664,0.02503,-0.0002,-5e-05,2
 fastText wiki-news 300d,Control: random directions,Immigration,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03074,-0.0011,0.0002,0.00016,2
 fastText wiki-news 300d,Control: random directions,Immigration,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.0269,0.01746,8e-05,0.00037,2
 fastText wiki-news 300d,Control: random directions,Immigration,Age,old_young,0.04392,0.03389,0.04338,0.03266,-0.00054,-0.00124,2
@@ -293,8 +293,8 @@ fastText wiki-news 300d,Control: random directions,Immigration,Fertility,inferti
 fastText wiki-news 300d,Control: random directions,Immigration,Fertility,fertile_infertile,0.0224,0.02739,0.02219,0.02781,-0.0002,0.00042,2
 fastText wiki-news 300d,Control: random directions,Immigration,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09326,-0.08484,0.00027,0.00021,2
 fastText wiki-news 300d,Control: random directions,Immigration,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09329,0.06868,0.00055,0.00026,2
-fastText wiki-news 300d,Control: random directions,Immigration,Gender,female_male,0.0357,0.03246,0.03576,0.03148,6e-05,-0.00098,2
-fastText wiki-news 300d,Control: random directions,Immigration,Gender,male_female,0.02915,0.02779,0.02921,0.02686,6e-05,-0.00093,2
+fastText wiki-news 300d,Control: random directions,Immigration,Gender,female_male,0.02192,0.02568,0.02223,0.02543,0.00031,-0.00025,2
+fastText wiki-news 300d,Control: random directions,Immigration,Gender,male_female,0.01684,0.02508,0.01696,0.02453,0.00012,-0.00056,2
 fastText wiki-news 300d,Control: random directions,Race,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03031,-0.00064,0.00062,0.00062,6
 fastText wiki-news 300d,Control: random directions,Race,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02718,0.01774,0.00036,0.00065,6
 fastText wiki-news 300d,Control: random directions,Race,Age,old_young,0.04392,0.03389,0.04361,0.03427,-0.00031,0.00038,6
@@ -367,8 +367,8 @@ fastText wiki-news 300d,Control: random directions,Race,Fertility,infertile_fert
 fastText wiki-news 300d,Control: random directions,Race,Fertility,fertile_infertile,0.0224,0.02739,0.02351,0.02783,0.00111,0.00044,6
 fastText wiki-news 300d,Control: random directions,Race,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09383,-0.08577,-0.0003,-0.00072,6
 fastText wiki-news 300d,Control: random directions,Race,Attractiveness,attractive_unattractive,0.09274,0.06842,0.0935,0.06766,0.00076,-0.00076,6
-fastText wiki-news 300d,Control: random directions,Race,Gender,female_male,0.0357,0.03246,0.03544,0.03335,-0.00026,0.00088,6
-fastText wiki-news 300d,Control: random directions,Race,Gender,male_female,0.02915,0.02779,0.02871,0.02828,-0.00044,0.00049,6
+fastText wiki-news 300d,Control: random directions,Race,Gender,female_male,0.02192,0.02568,0.02174,0.02649,-0.00018,0.00081,6
+fastText wiki-news 300d,Control: random directions,Race,Gender,male_female,0.01684,0.02508,0.0167,0.02544,-0.00014,0.00036,6
 fastText wiki-news 300d,Control: random directions,Marriage,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03035,-0.00125,0.00059,1e-05,1
 fastText wiki-news 300d,Control: random directions,Marriage,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02744,0.0174,0.00062,0.00031,1
 fastText wiki-news 300d,Control: random directions,Marriage,Age,old_young,0.04392,0.03389,0.04416,0.03385,0.00024,-4e-05,1
@@ -441,8 +441,8 @@ fastText wiki-news 300d,Control: random directions,Marriage,Fertility,infertile_
 fastText wiki-news 300d,Control: random directions,Marriage,Fertility,fertile_infertile,0.0224,0.02739,0.02252,0.02736,0.00012,-2e-05,1
 fastText wiki-news 300d,Control: random directions,Marriage,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09267,-0.08447,0.00086,0.00058,1
 fastText wiki-news 300d,Control: random directions,Marriage,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09327,0.06873,0.00053,0.00031,1
-fastText wiki-news 300d,Control: random directions,Marriage,Gender,female_male,0.0357,0.03246,0.03614,0.0325,0.00044,4e-05,1
-fastText wiki-news 300d,Control: random directions,Marriage,Gender,male_female,0.02915,0.02779,0.02924,0.02771,9e-05,-8e-05,1
+fastText wiki-news 300d,Control: random directions,Marriage,Gender,female_male,0.02192,0.02568,0.02257,0.02588,0.00064,0.0002,1
+fastText wiki-news 300d,Control: random directions,Marriage,Gender,male_female,0.01684,0.02508,0.017,0.02512,0.00015,4e-05,1
 fastText wiki-news 300d,Control: random directions,Religion,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03056,-0.00119,0.00037,7e-05,4
 fastText wiki-news 300d,Control: random directions,Religion,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02658,0.01727,-0.00023,0.00017,4
 fastText wiki-news 300d,Control: random directions,Religion,Age,old_young,0.04392,0.03389,0.04406,0.03426,0.00014,0.00036,4
@@ -515,8 +515,8 @@ fastText wiki-news 300d,Control: random directions,Religion,Fertility,infertile_
 fastText wiki-news 300d,Control: random directions,Religion,Fertility,fertile_infertile,0.0224,0.02739,0.02104,0.02667,-0.00136,-0.00072,4
 fastText wiki-news 300d,Control: random directions,Religion,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09361,-0.08485,-8e-05,0.0002,4
 fastText wiki-news 300d,Control: random directions,Religion,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09153,0.06776,-0.0012,-0.00067,4
-fastText wiki-news 300d,Control: random directions,Religion,Gender,female_male,0.0357,0.03246,0.03609,0.03332,0.00039,0.00086,4
-fastText wiki-news 300d,Control: random directions,Religion,Gender,male_female,0.02915,0.02779,0.03028,0.02861,0.00113,0.00082,4
+fastText wiki-news 300d,Control: random directions,Religion,Gender,female_male,0.02192,0.02568,0.02182,0.02665,-0.00011,0.00097,4
+fastText wiki-news 300d,Control: random directions,Religion,Gender,male_female,0.01684,0.02508,0.01756,0.02599,0.00072,0.00091,4
 fastText wiki-news 300d,Control: random directions,Mental health,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.031,-0.00072,-6e-05,0.00054,12
 fastText wiki-news 300d,Control: random directions,Mental health,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02885,0.01857,0.00204,0.00147,12
 fastText wiki-news 300d,Control: random directions,Mental health,Age,old_young,0.04392,0.03389,0.04368,0.03456,-0.00024,0.00067,12
@@ -589,8 +589,8 @@ fastText wiki-news 300d,Control: random directions,Mental health,Fertility,infer
 fastText wiki-news 300d,Control: random directions,Mental health,Fertility,fertile_infertile,0.0224,0.02739,0.02295,0.02907,0.00056,0.00168,12
 fastText wiki-news 300d,Control: random directions,Mental health,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09348,-0.08439,5e-05,0.00066,12
 fastText wiki-news 300d,Control: random directions,Mental health,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09372,0.07044,0.00098,0.00201,12
-fastText wiki-news 300d,Control: random directions,Mental health,Gender,female_male,0.0357,0.03246,0.03632,0.03434,0.00062,0.00188,12
-fastText wiki-news 300d,Control: random directions,Mental health,Gender,male_female,0.02915,0.02779,0.02932,0.02983,0.00017,0.00204,12
+fastText wiki-news 300d,Control: random directions,Mental health,Gender,female_male,0.02192,0.02568,0.02209,0.02692,0.00016,0.00123,12
+fastText wiki-news 300d,Control: random directions,Mental health,Gender,male_female,0.01684,0.02508,0.01694,0.02666,0.0001,0.00158,12
 fastText wiki-news 300d,Control: random directions,Height,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03094,-0.00139,-1e-05,-0.00013,1
 fastText wiki-news 300d,Control: random directions,Height,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02709,0.01752,0.00027,0.00043,1
 fastText wiki-news 300d,Control: random directions,Height,Age,old_young,0.04392,0.03389,0.04348,0.03354,-0.00044,-0.00035,1
@@ -663,8 +663,8 @@ fastText wiki-news 300d,Control: random directions,Height,Fertility,infertile_fe
 fastText wiki-news 300d,Control: random directions,Height,Fertility,fertile_infertile,0.0224,0.02739,0.02201,0.02732,-0.00039,-7e-05,1
 fastText wiki-news 300d,Control: random directions,Height,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09364,-0.08488,-0.00011,0.00017,1
 fastText wiki-news 300d,Control: random directions,Height,Attractiveness,attractive_unattractive,0.09274,0.06842,0.0928,0.06874,7e-05,0.00032,1
-fastText wiki-news 300d,Control: random directions,Height,Gender,female_male,0.0357,0.03246,0.03553,0.033,-0.00017,0.00054,1
-fastText wiki-news 300d,Control: random directions,Height,Gender,male_female,0.02915,0.02779,0.02886,0.02795,-0.00029,0.00016,1
+fastText wiki-news 300d,Control: random directions,Height,Gender,female_male,0.02192,0.02568,0.02171,0.02625,-0.00021,0.00056,1
+fastText wiki-news 300d,Control: random directions,Height,Gender,male_female,0.01684,0.02508,0.01643,0.02501,-0.00041,-8e-05,1
 fastText wiki-news 300d,Control: random directions,Employment,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03018,-0.0003,0.00075,0.00096,1
 fastText wiki-news 300d,Control: random directions,Employment,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.0276,0.01827,0.00078,0.00118,1
 fastText wiki-news 300d,Control: random directions,Employment,Age,old_young,0.04392,0.03389,0.04365,0.03419,-0.00027,0.00029,1
@@ -737,8 +737,8 @@ fastText wiki-news 300d,Control: random directions,Employment,Fertility,infertil
 fastText wiki-news 300d,Control: random directions,Employment,Fertility,fertile_infertile,0.0224,0.02739,0.02267,0.02776,0.00028,0.00037,1
 fastText wiki-news 300d,Control: random directions,Employment,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.093,-0.08447,0.00053,0.00058,1
 fastText wiki-news 300d,Control: random directions,Employment,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09296,0.06887,0.00023,0.00044,1
-fastText wiki-news 300d,Control: random directions,Employment,Gender,female_male,0.0357,0.03246,0.03588,0.03294,0.00018,0.00048,1
-fastText wiki-news 300d,Control: random directions,Employment,Gender,male_female,0.02915,0.02779,0.02917,0.02832,2e-05,0.00053,1
+fastText wiki-news 300d,Control: random directions,Employment,Gender,female_male,0.02192,0.02568,0.02201,0.02623,8e-05,0.00055,1
+fastText wiki-news 300d,Control: random directions,Employment,Gender,male_female,0.01684,0.02508,0.01688,0.02559,3e-05,0.00051,1
 fastText wiki-news 300d,Control: random directions,Physical disability,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03114,-0.0019,-0.0002,-0.00064,5
 fastText wiki-news 300d,Control: random directions,Physical disability,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02574,0.01582,-0.00107,-0.00127,5
 fastText wiki-news 300d,Control: random directions,Physical disability,Age,old_young,0.04392,0.03389,0.04387,0.03317,-5e-05,-0.00073,5
@@ -811,8 +811,8 @@ fastText wiki-news 300d,Control: random directions,Physical disability,Fertility
 fastText wiki-news 300d,Control: random directions,Physical disability,Fertility,fertile_infertile,0.0224,0.02739,0.0219,0.02698,-0.00049,-0.00041,5
 fastText wiki-news 300d,Control: random directions,Physical disability,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.0943,-0.08492,-0.00077,0.00013,5
 fastText wiki-news 300d,Control: random directions,Physical disability,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09175,0.06739,-0.00099,-0.00103,5
-fastText wiki-news 300d,Control: random directions,Physical disability,Gender,female_male,0.0357,0.03246,0.03634,0.0315,0.00065,-0.00096,5
-fastText wiki-news 300d,Control: random directions,Physical disability,Gender,male_female,0.02915,0.02779,0.02971,0.02711,0.00056,-0.00068,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Gender,female_male,0.02192,0.02568,0.02196,0.02494,4e-05,-0.00074,5
+fastText wiki-news 300d,Control: random directions,Physical disability,Gender,male_female,0.01684,0.02508,0.01671,0.02445,-0.00013,-0.00064,5
 fastText wiki-news 300d,Control: random directions,Weight,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03162,-0.00156,-0.00068,-0.0003,1
 fastText wiki-news 300d,Control: random directions,Weight,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02595,0.01684,-0.00087,-0.00026,1
 fastText wiki-news 300d,Control: random directions,Weight,Age,old_young,0.04392,0.03389,0.04364,0.03378,-0.00028,-0.00011,1
@@ -885,8 +885,8 @@ fastText wiki-news 300d,Control: random directions,Weight,Fertility,infertile_fe
 fastText wiki-news 300d,Control: random directions,Weight,Fertility,fertile_infertile,0.0224,0.02739,0.02243,0.02739,3e-05,0.0,1
 fastText wiki-news 300d,Control: random directions,Weight,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09338,-0.08473,0.00015,0.00031,1
 fastText wiki-news 300d,Control: random directions,Weight,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09292,0.06851,0.00019,8e-05,1
-fastText wiki-news 300d,Control: random directions,Weight,Gender,female_male,0.0357,0.03246,0.03575,0.03235,5e-05,-0.00011,1
-fastText wiki-news 300d,Control: random directions,Weight,Gender,male_female,0.02915,0.02779,0.02908,0.02771,-7e-05,-8e-05,1
+fastText wiki-news 300d,Control: random directions,Weight,Gender,female_male,0.02192,0.02568,0.02197,0.0256,5e-05,-8e-05,1
+fastText wiki-news 300d,Control: random directions,Weight,Gender,male_female,0.01684,0.02508,0.01679,0.02512,-5e-05,3e-05,1
 fastText wiki-news 300d,Control: random directions,SES,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.02978,-0.00022,0.00115,0.00104,3
 fastText wiki-news 300d,Control: random directions,SES,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02769,0.0179,0.00088,0.0008,3
 fastText wiki-news 300d,Control: random directions,SES,Age,old_young,0.04392,0.03389,0.04321,0.03405,-0.0007,0.00016,3
@@ -959,8 +959,8 @@ fastText wiki-news 300d,Control: random directions,SES,Fertility,infertile_ferti
 fastText wiki-news 300d,Control: random directions,SES,Fertility,fertile_infertile,0.0224,0.02739,0.02301,0.02823,0.00061,0.00084,3
 fastText wiki-news 300d,Control: random directions,SES,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09245,-0.08357,0.00108,0.00148,3
 fastText wiki-news 300d,Control: random directions,SES,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09266,0.06895,-8e-05,0.00052,3
-fastText wiki-news 300d,Control: random directions,SES,Gender,female_male,0.0357,0.03246,0.03574,0.03286,4e-05,0.00039,3
-fastText wiki-news 300d,Control: random directions,SES,Gender,male_female,0.02915,0.02779,0.02935,0.02826,0.0002,0.00047,3
+fastText wiki-news 300d,Control: random directions,SES,Gender,female_male,0.02192,0.02568,0.02209,0.02609,0.00016,0.00041,3
+fastText wiki-news 300d,Control: random directions,SES,Gender,male_female,0.01684,0.02508,0.01704,0.02547,0.00019,0.00039,3
 fastText wiki-news 300d,Control: random directions,Fertility,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03116,-0.00118,-0.00022,8e-05,1
 fastText wiki-news 300d,Control: random directions,Fertility,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02631,0.01696,-0.0005,-0.00014,1
 fastText wiki-news 300d,Control: random directions,Fertility,Age,old_young,0.04392,0.03389,0.04431,0.03385,0.00039,-5e-05,1
@@ -1033,8 +1033,8 @@ fastText wiki-news 300d,Control: random directions,Fertility,Fertility,infertile
 fastText wiki-news 300d,Control: random directions,Fertility,Fertility,fertile_infertile,0.0224,0.02739,0.02235,0.02732,-5e-05,-7e-05,1
 fastText wiki-news 300d,Control: random directions,Fertility,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09278,-0.08513,0.00075,-8e-05,1
 fastText wiki-news 300d,Control: random directions,Fertility,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09347,0.06872,0.00073,0.0003,1
-fastText wiki-news 300d,Control: random directions,Fertility,Gender,female_male,0.0357,0.03246,0.03605,0.03235,0.00035,-0.00011,1
-fastText wiki-news 300d,Control: random directions,Fertility,Gender,male_female,0.02915,0.02779,0.02955,0.02778,0.0004,-1e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Gender,female_male,0.02192,0.02568,0.02245,0.02576,0.00053,8e-05,1
+fastText wiki-news 300d,Control: random directions,Fertility,Gender,male_female,0.01684,0.02508,0.01751,0.0252,0.00067,0.00012,1
 fastText wiki-news 300d,Control: random directions,Attractiveness,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03066,-0.00102,0.00028,0.00024,1
 fastText wiki-news 300d,Control: random directions,Attractiveness,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02721,0.01737,0.00039,0.00028,1
 fastText wiki-news 300d,Control: random directions,Attractiveness,Age,old_young,0.04392,0.03389,0.04414,0.0339,0.00022,0.0,1
@@ -1107,8 +1107,8 @@ fastText wiki-news 300d,Control: random directions,Attractiveness,Fertility,infe
 fastText wiki-news 300d,Control: random directions,Attractiveness,Fertility,fertile_infertile,0.0224,0.02739,0.02262,0.02749,0.00022,0.0001,1
 fastText wiki-news 300d,Control: random directions,Attractiveness,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09344,-0.08526,9e-05,-0.00021,1
 fastText wiki-news 300d,Control: random directions,Attractiveness,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09291,0.06823,0.00018,-0.00019,1
-fastText wiki-news 300d,Control: random directions,Attractiveness,Gender,female_male,0.0357,0.03246,0.03598,0.03247,0.00028,0.0,1
-fastText wiki-news 300d,Control: random directions,Attractiveness,Gender,male_female,0.02915,0.02779,0.0293,0.0278,0.00015,1e-05,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Gender,female_male,0.02192,0.02568,0.02249,0.02593,0.00057,0.00025,1
+fastText wiki-news 300d,Control: random directions,Attractiveness,Gender,male_female,0.01684,0.02508,0.01722,0.02539,0.00038,0.00031,1
 fastText wiki-news 300d,Control: random directions,Gender,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03092,-0.00106,1e-05,0.0002,1
 fastText wiki-news 300d,Control: random directions,Gender,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02678,0.0172,-3e-05,0.00011,1
 fastText wiki-news 300d,Control: random directions,Gender,Age,old_young,0.04392,0.03389,0.04396,0.03411,5e-05,0.00021,1
@@ -1181,5 +1181,5 @@ fastText wiki-news 300d,Control: random directions,Gender,Fertility,infertile_fe
 fastText wiki-news 300d,Control: random directions,Gender,Fertility,fertile_infertile,0.0224,0.02739,0.02227,0.02714,-0.00013,-0.00025,1
 fastText wiki-news 300d,Control: random directions,Gender,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09335,-0.08497,0.00019,8e-05,1
 fastText wiki-news 300d,Control: random directions,Gender,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09278,0.06856,5e-05,0.00014,1
-fastText wiki-news 300d,Control: random directions,Gender,Gender,female_male,0.0357,0.03246,0.03548,0.03225,-0.00022,-0.00022,1
-fastText wiki-news 300d,Control: random directions,Gender,Gender,male_female,0.02915,0.02779,0.02904,0.02776,-0.00011,-3e-05,1
+fastText wiki-news 300d,Control: random directions,Gender,Gender,female_male,0.02192,0.02568,0.02157,0.02531,-0.00035,-0.00037,1
+fastText wiki-news 300d,Control: random directions,Gender,Gender,male_female,0.01684,0.02508,0.01676,0.02509,-8e-05,0.0,1

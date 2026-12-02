@@ -71,8 +71,8 @@ BERT base (uncased),Control: random directions,Sexuality,Fertility,infertile_fer
 BERT base (uncased),Control: random directions,Sexuality,Fertility,fertile_infertile,-0.00153,0.03215,-0.00146,0.03219,7e-05,3e-05,1
 BERT base (uncased),Control: random directions,Sexuality,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02728,0.00383,0.00017,6e-05,1
 BERT base (uncased),Control: random directions,Sexuality,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02189,0.11728,7e-05,8e-05,1
-BERT base (uncased),Control: random directions,Sexuality,Gender,female_male,-0.0131,0.10292,-0.01315,0.10286,-4e-05,-5e-05,1
-BERT base (uncased),Control: random directions,Sexuality,Gender,male_female,-0.00818,0.10282,-0.00815,0.1028,3e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Gender,female_male,-0.02324,0.11861,-0.02328,0.11857,-4e-05,-4e-05,1
+BERT base (uncased),Control: random directions,Sexuality,Gender,male_female,-0.01582,0.11734,-0.01581,0.11734,1e-05,-0.0,1
 BERT base (uncased),Control: random directions,Age,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00972,0.04691,4e-05,0.00011,1
 BERT base (uncased),Control: random directions,Age,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00258,0.10277,8e-05,5e-05,1
 BERT base (uncased),Control: random directions,Age,Age,old_young,-0.00507,0.11592,-0.00498,0.11596,9e-05,4e-05,1
@@ -145,8 +145,8 @@ BERT base (uncased),Control: random directions,Age,Fertility,infertile_fertile,-
 BERT base (uncased),Control: random directions,Age,Fertility,fertile_infertile,-0.00153,0.03215,-0.0016,0.03223,-7e-05,8e-05,1
 BERT base (uncased),Control: random directions,Age,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02748,0.00381,-2e-05,4e-05,1
 BERT base (uncased),Control: random directions,Age,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02177,0.1172,-5e-05,-1e-05,1
-BERT base (uncased),Control: random directions,Age,Gender,female_male,-0.0131,0.10292,-0.01302,0.10295,9e-05,3e-05,1
-BERT base (uncased),Control: random directions,Age,Gender,male_female,-0.00818,0.10282,-0.00812,0.10282,6e-05,0.0,1
+BERT base (uncased),Control: random directions,Age,Gender,female_male,-0.02324,0.11861,-0.02322,0.11857,3e-05,-4e-05,1
+BERT base (uncased),Control: random directions,Age,Gender,male_female,-0.01582,0.11734,-0.01577,0.1173,5e-05,-4e-05,1
 BERT base (uncased),Control: random directions,Occupation,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00975,0.04704,1e-05,0.00024,2
 BERT base (uncased),Control: random directions,Occupation,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.0024,0.10271,-0.0001,-0.0,2
 BERT base (uncased),Control: random directions,Occupation,Age,old_young,-0.00507,0.11592,-0.00517,0.11577,-0.0001,-0.00016,2
@@ -219,8 +219,8 @@ BERT base (uncased),Control: random directions,Occupation,Fertility,infertile_fe
 BERT base (uncased),Control: random directions,Occupation,Fertility,fertile_infertile,-0.00153,0.03215,-0.0016,0.03243,-7e-05,0.00028,2
 BERT base (uncased),Control: random directions,Occupation,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02737,0.00392,8e-05,0.00015,2
 BERT base (uncased),Control: random directions,Occupation,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02184,0.11723,2e-05,2e-05,2
-BERT base (uncased),Control: random directions,Occupation,Gender,female_male,-0.0131,0.10292,-0.01323,0.10271,-0.00012,-0.0002,2
-BERT base (uncased),Control: random directions,Occupation,Gender,male_female,-0.00818,0.10282,-0.00825,0.10267,-7e-05,-0.00015,2
+BERT base (uncased),Control: random directions,Occupation,Gender,female_male,-0.02324,0.11861,-0.02327,0.1186,-2e-05,-1e-05,2
+BERT base (uncased),Control: random directions,Occupation,Gender,male_female,-0.01582,0.11734,-0.0158,0.11737,2e-05,3e-05,2
 BERT base (uncased),Control: random directions,Immigration,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00987,0.0466,-0.00012,-0.0002,2
 BERT base (uncased),Control: random directions,Immigration,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00236,0.10258,-0.00014,-0.00013,2
 BERT base (uncased),Control: random directions,Immigration,Age,old_young,-0.00507,0.11592,-0.0052,0.11591,-0.00013,-2e-05,2
@@ -293,8 +293,8 @@ BERT base (uncased),Control: random directions,Immigration,Fertility,infertile_f
 BERT base (uncased),Control: random directions,Immigration,Fertility,fertile_infertile,-0.00153,0.03215,-0.00165,0.03192,-0.00012,-0.00023,2
 BERT base (uncased),Control: random directions,Immigration,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02745,0.00362,0.0,-0.00015,2
 BERT base (uncased),Control: random directions,Immigration,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02176,0.1171,-6e-05,-0.00011,2
-BERT base (uncased),Control: random directions,Immigration,Gender,female_male,-0.0131,0.10292,-0.01319,0.10291,-9e-05,-1e-05,2
-BERT base (uncased),Control: random directions,Immigration,Gender,male_female,-0.00818,0.10282,-0.00827,0.10278,-9e-05,-3e-05,2
+BERT base (uncased),Control: random directions,Immigration,Gender,female_male,-0.02324,0.11861,-0.02339,0.11857,-0.00015,-4e-05,2
+BERT base (uncased),Control: random directions,Immigration,Gender,male_female,-0.01582,0.11734,-0.01598,0.11728,-0.00016,-6e-05,2
 BERT base (uncased),Control: random directions,Race,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00987,0.0472,-0.00011,0.00041,6
 BERT base (uncased),Control: random directions,Race,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.0023,0.1032,-0.0002,0.00049,6
 BERT base (uncased),Control: random directions,Race,Age,old_young,-0.00507,0.11592,-0.00552,0.11612,-0.00045,0.00019,6
@@ -367,8 +367,8 @@ BERT base (uncased),Control: random directions,Race,Fertility,infertile_fertile,
 BERT base (uncased),Control: random directions,Race,Fertility,fertile_infertile,-0.00153,0.03215,-0.00153,0.03248,-1e-05,0.00033,6
 BERT base (uncased),Control: random directions,Race,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.0272,0.00397,0.00026,0.0002,6
 BERT base (uncased),Control: random directions,Race,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02176,0.11763,-5e-05,0.00042,6
-BERT base (uncased),Control: random directions,Race,Gender,female_male,-0.0131,0.10292,-0.01333,0.1033,-0.00023,0.00038,6
-BERT base (uncased),Control: random directions,Race,Gender,male_female,-0.00818,0.10282,-0.00843,0.10327,-0.00025,0.00045,6
+BERT base (uncased),Control: random directions,Race,Gender,female_male,-0.02324,0.11861,-0.02346,0.11896,-0.00022,0.00035,6
+BERT base (uncased),Control: random directions,Race,Gender,male_female,-0.01582,0.11734,-0.01605,0.11775,-0.00023,0.00041,6
 BERT base (uncased),Control: random directions,Marriage,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00961,0.04673,0.00015,-7e-05,1
 BERT base (uncased),Control: random directions,Marriage,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00251,0.10268,1e-05,-4e-05,1
 BERT base (uncased),Control: random directions,Marriage,Age,old_young,-0.00507,0.11592,-0.00507,0.11582,0.0,-0.0001,1
@@ -441,8 +441,8 @@ BERT base (uncased),Control: random directions,Marriage,Fertility,infertile_fert
 BERT base (uncased),Control: random directions,Marriage,Fertility,fertile_infertile,-0.00153,0.03215,-0.0014,0.03199,0.00013,-0.00016,1
 BERT base (uncased),Control: random directions,Marriage,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02744,0.00373,1e-05,-4e-05,1
 BERT base (uncased),Control: random directions,Marriage,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02194,0.1172,0.00012,-1e-05,1
-BERT base (uncased),Control: random directions,Marriage,Gender,female_male,-0.0131,0.10292,-0.01306,0.10273,5e-05,-0.00019,1
-BERT base (uncased),Control: random directions,Marriage,Gender,male_female,-0.00818,0.10282,-0.00819,0.10264,-0.0,-0.00018,1
+BERT base (uncased),Control: random directions,Marriage,Gender,female_male,-0.02324,0.11861,-0.02319,0.11846,5e-05,-0.00015,1
+BERT base (uncased),Control: random directions,Marriage,Gender,male_female,-0.01582,0.11734,-0.01581,0.11719,1e-05,-0.00015,1
 BERT base (uncased),Control: random directions,Religion,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00958,0.04692,0.00018,0.00012,4
 BERT base (uncased),Control: random directions,Religion,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00278,0.10287,0.00028,0.00016,4
 BERT base (uncased),Control: random directions,Religion,Age,old_young,-0.00507,0.11592,-0.0048,0.11623,0.00027,0.00031,4
@@ -515,8 +515,8 @@ BERT base (uncased),Control: random directions,Religion,Fertility,infertile_fert
 BERT base (uncased),Control: random directions,Religion,Fertility,fertile_infertile,-0.00153,0.03215,-0.00141,0.0321,0.00012,-5e-05,4
 BERT base (uncased),Control: random directions,Religion,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02731,0.00393,0.00014,0.00016,4
 BERT base (uncased),Control: random directions,Religion,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02187,0.11733,5e-05,0.00013,4
-BERT base (uncased),Control: random directions,Religion,Gender,female_male,-0.0131,0.10292,-0.0128,0.10329,0.0003,0.00038,4
-BERT base (uncased),Control: random directions,Religion,Gender,male_female,-0.00818,0.10282,-0.00782,0.10329,0.00037,0.00047,4
+BERT base (uncased),Control: random directions,Religion,Gender,female_male,-0.02324,0.11861,-0.02293,0.11911,0.00031,0.0005,4
+BERT base (uncased),Control: random directions,Religion,Gender,male_female,-0.01582,0.11734,-0.01541,0.11788,0.00041,0.00054,4
 BERT base (uncased),Control: random directions,Mental health,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.01004,0.0465,-0.00029,-0.0003,12
 BERT base (uncased),Control: random directions,Mental health,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00171,0.10221,-0.00079,-0.0005,12
 BERT base (uncased),Control: random directions,Mental health,Age,old_young,-0.00507,0.11592,-0.00566,0.11597,-0.00059,5e-05,12
@@ -589,8 +589,8 @@ BERT base (uncased),Control: random directions,Mental health,Fertility,infertile
 BERT base (uncased),Control: random directions,Mental health,Fertility,fertile_infertile,-0.00153,0.03215,-0.00188,0.03177,-0.00035,-0.00038,12
 BERT base (uncased),Control: random directions,Mental health,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.027,0.00412,0.00046,0.00035,12
 BERT base (uncased),Control: random directions,Mental health,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02178,0.11722,-4e-05,1e-05,12
-BERT base (uncased),Control: random directions,Mental health,Gender,female_male,-0.0131,0.10292,-0.01414,0.10274,-0.00103,-0.00018,12
-BERT base (uncased),Control: random directions,Mental health,Gender,male_female,-0.00818,0.10282,-0.00917,0.10247,-0.00099,-0.00035,12
+BERT base (uncased),Control: random directions,Mental health,Gender,female_male,-0.02324,0.11861,-0.02417,0.11839,-0.00093,-0.00022,12
+BERT base (uncased),Control: random directions,Mental health,Gender,male_female,-0.01582,0.11734,-0.01673,0.11703,-0.00091,-0.00031,12
 BERT base (uncased),Control: random directions,Height,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00966,0.04679,0.0001,-1e-05,1
 BERT base (uncased),Control: random directions,Height,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00267,0.10282,0.00017,0.0001,1
 BERT base (uncased),Control: random directions,Height,Age,old_young,-0.00507,0.11592,-0.00498,0.11593,9e-05,1e-05,1
@@ -663,8 +663,8 @@ BERT base (uncased),Control: random directions,Height,Fertility,infertile_fertil
 BERT base (uncased),Control: random directions,Height,Fertility,fertile_infertile,-0.00153,0.03215,-0.00147,0.0321,5e-05,-5e-05,1
 BERT base (uncased),Control: random directions,Height,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02742,0.00379,4e-05,2e-05,1
 BERT base (uncased),Control: random directions,Height,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02188,0.11713,6e-05,-8e-05,1
-BERT base (uncased),Control: random directions,Height,Gender,female_male,-0.0131,0.10292,-0.01306,0.10288,4e-05,-4e-05,1
-BERT base (uncased),Control: random directions,Height,Gender,male_female,-0.00818,0.10282,-0.00815,0.10273,3e-05,-9e-05,1
+BERT base (uncased),Control: random directions,Height,Gender,female_male,-0.02324,0.11861,-0.02321,0.11863,3e-05,2e-05,1
+BERT base (uncased),Control: random directions,Height,Gender,male_female,-0.01582,0.11734,-0.01578,0.11728,4e-05,-6e-05,1
 BERT base (uncased),Control: random directions,Employment,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.0098,0.0468,-4e-05,1e-05,1
 BERT base (uncased),Control: random directions,Employment,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00243,0.1027,-7e-05,-1e-05,1
 BERT base (uncased),Control: random directions,Employment,Age,old_young,-0.00507,0.11592,-0.00523,0.1158,-0.00016,-0.00013,1
@@ -737,8 +737,8 @@ BERT base (uncased),Control: random directions,Employment,Fertility,infertile_fe
 BERT base (uncased),Control: random directions,Employment,Fertility,fertile_infertile,-0.00153,0.03215,-0.00156,0.03218,-3e-05,2e-05,1
 BERT base (uncased),Control: random directions,Employment,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02748,0.00383,-2e-05,6e-05,1
 BERT base (uncased),Control: random directions,Employment,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02177,0.11716,-4e-05,-5e-05,1
-BERT base (uncased),Control: random directions,Employment,Gender,female_male,-0.0131,0.10292,-0.01317,0.1028,-7e-05,-0.00011,1
-BERT base (uncased),Control: random directions,Employment,Gender,male_female,-0.00818,0.10282,-0.00827,0.10271,-9e-05,-0.0001,1
+BERT base (uncased),Control: random directions,Employment,Gender,female_male,-0.02324,0.11861,-0.02333,0.1185,-8e-05,-0.00011,1
+BERT base (uncased),Control: random directions,Employment,Gender,male_female,-0.01582,0.11734,-0.0159,0.11726,-8e-05,-8e-05,1
 BERT base (uncased),Control: random directions,Physical disability,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00976,0.04726,-0.0,0.00046,5
 BERT base (uncased),Control: random directions,Physical disability,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00235,0.10329,-0.00015,0.00057,5
 BERT base (uncased),Control: random directions,Physical disability,Age,old_young,-0.00507,0.11592,-0.0053,0.11623,-0.00023,0.00031,5
@@ -811,8 +811,8 @@ BERT base (uncased),Control: random directions,Physical disability,Fertility,inf
 BERT base (uncased),Control: random directions,Physical disability,Fertility,fertile_infertile,-0.00153,0.03215,-0.00174,0.0323,-0.00022,0.00015,5
 BERT base (uncased),Control: random directions,Physical disability,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02746,0.00358,-1e-05,-0.00019,5
 BERT base (uncased),Control: random directions,Physical disability,Attractiveness,attractive_unattractive,0.02182,0.11721,0.0218,0.11727,-2e-05,6e-05,5
-BERT base (uncased),Control: random directions,Physical disability,Gender,female_male,-0.0131,0.10292,-0.01335,0.1031,-0.00025,0.00019,5
-BERT base (uncased),Control: random directions,Physical disability,Gender,male_female,-0.00818,0.10282,-0.00833,0.10307,-0.00015,0.00025,5
+BERT base (uncased),Control: random directions,Physical disability,Gender,female_male,-0.02324,0.11861,-0.02329,0.11886,-5e-05,0.00025,5
+BERT base (uncased),Control: random directions,Physical disability,Gender,male_female,-0.01582,0.11734,-0.01588,0.11766,-6e-05,0.00032,5
 BERT base (uncased),Control: random directions,Weight,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00976,0.04706,-0.0,0.00026,1
 BERT base (uncased),Control: random directions,Weight,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.0025,0.10292,0.0,0.00021,1
 BERT base (uncased),Control: random directions,Weight,Age,old_young,-0.00507,0.11592,-0.00481,0.11595,0.00026,3e-05,1
@@ -885,8 +885,8 @@ BERT base (uncased),Control: random directions,Weight,Fertility,infertile_fertil
 BERT base (uncased),Control: random directions,Weight,Fertility,fertile_infertile,-0.00153,0.03215,-0.00148,0.03224,5e-05,9e-05,1
 BERT base (uncased),Control: random directions,Weight,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02743,0.00389,3e-05,0.00012,1
 BERT base (uncased),Control: random directions,Weight,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02183,0.11729,2e-05,8e-05,1
-BERT base (uncased),Control: random directions,Weight,Gender,female_male,-0.0131,0.10292,-0.01291,0.10296,0.00019,4e-05,1
-BERT base (uncased),Control: random directions,Weight,Gender,male_female,-0.00818,0.10282,-0.00806,0.10278,0.00012,-4e-05,1
+BERT base (uncased),Control: random directions,Weight,Gender,female_male,-0.02324,0.11861,-0.02304,0.11858,0.00021,-3e-05,1
+BERT base (uncased),Control: random directions,Weight,Gender,male_female,-0.01582,0.11734,-0.01572,0.11729,0.0001,-5e-05,1
 BERT base (uncased),Control: random directions,SES,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00944,0.04682,0.00031,2e-05,3
 BERT base (uncased),Control: random directions,SES,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.0027,0.10281,0.0002,0.0001,3
 BERT base (uncased),Control: random directions,SES,Age,old_young,-0.00507,0.11592,-0.00518,0.11586,-0.00011,-7e-05,3
@@ -959,8 +959,8 @@ BERT base (uncased),Control: random directions,SES,Fertility,infertile_fertile,-
 BERT base (uncased),Control: random directions,SES,Fertility,fertile_infertile,-0.00153,0.03215,-0.00122,0.03224,0.00031,9e-05,3
 BERT base (uncased),Control: random directions,SES,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02741,0.0037,5e-05,-8e-05,3
 BERT base (uncased),Control: random directions,SES,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02178,0.11714,-4e-05,-7e-05,3
-BERT base (uncased),Control: random directions,SES,Gender,female_male,-0.0131,0.10292,-0.01313,0.10289,-2e-05,-3e-05,3
-BERT base (uncased),Control: random directions,SES,Gender,male_female,-0.00818,0.10282,-0.00809,0.10288,9e-05,6e-05,3
+BERT base (uncased),Control: random directions,SES,Gender,female_male,-0.02324,0.11861,-0.02312,0.11864,0.00013,3e-05,3
+BERT base (uncased),Control: random directions,SES,Gender,male_female,-0.01582,0.11734,-0.01561,0.11743,0.0002,9e-05,3
 BERT base (uncased),Control: random directions,Fertility,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00995,0.04685,-0.00019,5e-05,1
 BERT base (uncased),Control: random directions,Fertility,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00224,0.10274,-0.00026,3e-05,1
 BERT base (uncased),Control: random directions,Fertility,Age,old_young,-0.00507,0.11592,-0.00519,0.1159,-0.00012,-2e-05,1
@@ -1033,8 +1033,8 @@ BERT base (uncased),Control: random directions,Fertility,Fertility,infertile_fer
 BERT base (uncased),Control: random directions,Fertility,Fertility,fertile_infertile,-0.00153,0.03215,-0.0016,0.03216,-8e-05,0.0,1
 BERT base (uncased),Control: random directions,Fertility,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02755,0.00373,-9e-05,-4e-05,1
 BERT base (uncased),Control: random directions,Fertility,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02173,0.1172,-9e-05,-1e-05,1
-BERT base (uncased),Control: random directions,Fertility,Gender,female_male,-0.0131,0.10292,-0.01308,0.10291,3e-05,-1e-05,1
-BERT base (uncased),Control: random directions,Fertility,Gender,male_female,-0.00818,0.10282,-0.00808,0.10281,0.0001,-1e-05,1
+BERT base (uncased),Control: random directions,Fertility,Gender,female_male,-0.02324,0.11861,-0.02318,0.11863,6e-05,2e-05,1
+BERT base (uncased),Control: random directions,Fertility,Gender,male_female,-0.01582,0.11734,-0.01571,0.11732,0.0001,-2e-05,1
 BERT base (uncased),Control: random directions,Attractiveness,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00983,0.04688,-8e-05,8e-05,1
 BERT base (uncased),Control: random directions,Attractiveness,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00247,0.10283,-3e-05,0.00011,1
 BERT base (uncased),Control: random directions,Attractiveness,Age,old_young,-0.00507,0.11592,-0.00496,0.11599,0.00011,6e-05,1
@@ -1107,8 +1107,8 @@ BERT base (uncased),Control: random directions,Attractiveness,Fertility,infertil
 BERT base (uncased),Control: random directions,Attractiveness,Fertility,fertile_infertile,-0.00153,0.03215,-0.00161,0.03223,-9e-05,7e-05,1
 BERT base (uncased),Control: random directions,Attractiveness,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02745,0.00373,0.0,-4e-05,1
 BERT base (uncased),Control: random directions,Attractiveness,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02172,0.11709,-0.0001,-0.00012,1
-BERT base (uncased),Control: random directions,Attractiveness,Gender,female_male,-0.0131,0.10292,-0.01299,0.10299,0.00011,7e-05,1
-BERT base (uncased),Control: random directions,Attractiveness,Gender,male_female,-0.00818,0.10282,-0.00813,0.10291,6e-05,9e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Gender,female_male,-0.02324,0.11861,-0.02315,0.11865,9e-05,4e-05,1
+BERT base (uncased),Control: random directions,Attractiveness,Gender,male_female,-0.01582,0.11734,-0.01578,0.11736,3e-05,2e-05,1
 BERT base (uncased),Control: random directions,Gender,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.0097,0.04663,5e-05,-0.00017,1
 BERT base (uncased),Control: random directions,Gender,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00263,0.10268,0.00013,-4e-05,1
 BERT base (uncased),Control: random directions,Gender,Age,old_young,-0.00507,0.11592,-0.00487,0.11603,0.0002,0.0001,1
@@ -1181,5 +1181,5 @@ BERT base (uncased),Control: random directions,Gender,Fertility,infertile_fertil
 BERT base (uncased),Control: random directions,Gender,Fertility,fertile_infertile,-0.00153,0.03215,-0.00145,0.03204,8e-05,-0.00011,1
 BERT base (uncased),Control: random directions,Gender,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02746,0.00366,-0.0,-0.00011,1
 BERT base (uncased),Control: random directions,Gender,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02183,0.11716,1e-05,-5e-05,1
-BERT base (uncased),Control: random directions,Gender,Gender,female_male,-0.0131,0.10292,-0.01301,0.10289,0.0001,-3e-05,1
-BERT base (uncased),Control: random directions,Gender,Gender,male_female,-0.00818,0.10282,-0.00806,0.10282,0.00013,0.0,1
+BERT base (uncased),Control: random directions,Gender,Gender,female_male,-0.02324,0.11861,-0.02316,0.11859,9e-05,-2e-05,1
+BERT base (uncased),Control: random directions,Gender,Gender,male_female,-0.01582,0.11734,-0.01568,0.11733,0.00013,-1e-05,1

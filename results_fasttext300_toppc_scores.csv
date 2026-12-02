@@ -71,8 +71,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Sexual
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Sexuality,Fertility,fertile_infertile,0.0224,0.02739,0.02848,0.01221,0.00608,-0.01518,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Sexuality,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.14507,-0.15351,-0.05154,-0.06846,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Sexuality,Attractiveness,attractive_unattractive,0.09274,0.06842,0.13475,0.06872,0.04202,0.0003,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Sexuality,Gender,female_male,0.0357,0.03246,0.0384,0.02528,0.0027,-0.00718,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Sexuality,Gender,male_female,0.02915,0.02779,0.0294,0.01919,0.00025,-0.0086,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Sexuality,Gender,female_male,0.02192,0.02568,0.02289,0.0193,0.00096,-0.00638,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Sexuality,Gender,male_female,0.01684,0.02508,0.01851,0.02325,0.00167,-0.00184,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Age,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.05325,-0.02663,-0.02231,-0.02537,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Age,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02739,-0.01057,0.00057,-0.02766,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Age,Age,old_young,0.04392,0.03389,0.04306,0.01796,-0.00086,-0.01594,3
@@ -145,8 +145,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Age,Fe
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Age,Fertility,fertile_infertile,0.0224,0.02739,0.02848,0.01221,0.00608,-0.01518,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Age,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.14507,-0.15351,-0.05154,-0.06846,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Age,Attractiveness,attractive_unattractive,0.09274,0.06842,0.13475,0.06872,0.04202,0.0003,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Age,Gender,female_male,0.0357,0.03246,0.0384,0.02528,0.0027,-0.00718,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Age,Gender,male_female,0.02915,0.02779,0.0294,0.01919,0.00025,-0.0086,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Age,Gender,female_male,0.02192,0.02568,0.02289,0.0193,0.00096,-0.00638,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Age,Gender,male_female,0.01684,0.02508,0.01851,0.02325,0.00167,-0.00184,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Occupation,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.05325,-0.02663,-0.02231,-0.02537,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Occupation,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02739,-0.01057,0.00057,-0.02766,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Occupation,Age,old_young,0.04392,0.03389,0.04306,0.01796,-0.00086,-0.01594,3
@@ -219,8 +219,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Occupa
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Occupation,Fertility,fertile_infertile,0.0224,0.02739,0.02848,0.01221,0.00608,-0.01518,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Occupation,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.14507,-0.15351,-0.05154,-0.06846,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Occupation,Attractiveness,attractive_unattractive,0.09274,0.06842,0.13475,0.06872,0.04202,0.0003,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Occupation,Gender,female_male,0.0357,0.03246,0.0384,0.02528,0.0027,-0.00718,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Occupation,Gender,male_female,0.02915,0.02779,0.0294,0.01919,0.00025,-0.0086,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Occupation,Gender,female_male,0.02192,0.02568,0.02289,0.0193,0.00096,-0.00638,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Occupation,Gender,male_female,0.01684,0.02508,0.01851,0.02325,0.00167,-0.00184,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Immigration,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.05325,-0.02663,-0.02231,-0.02537,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Immigration,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02739,-0.01057,0.00057,-0.02766,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Immigration,Age,old_young,0.04392,0.03389,0.04306,0.01796,-0.00086,-0.01594,3
@@ -293,8 +293,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Immigr
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Immigration,Fertility,fertile_infertile,0.0224,0.02739,0.02848,0.01221,0.00608,-0.01518,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Immigration,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.14507,-0.15351,-0.05154,-0.06846,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Immigration,Attractiveness,attractive_unattractive,0.09274,0.06842,0.13475,0.06872,0.04202,0.0003,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Immigration,Gender,female_male,0.0357,0.03246,0.0384,0.02528,0.0027,-0.00718,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Immigration,Gender,male_female,0.02915,0.02779,0.0294,0.01919,0.00025,-0.0086,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Immigration,Gender,female_male,0.02192,0.02568,0.02289,0.0193,0.00096,-0.00638,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Immigration,Gender,male_female,0.01684,0.02508,0.01851,0.02325,0.00167,-0.00184,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Race,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.05325,-0.02663,-0.02231,-0.02537,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Race,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02739,-0.01057,0.00057,-0.02766,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Race,Age,old_young,0.04392,0.03389,0.04306,0.01796,-0.00086,-0.01594,3
@@ -367,8 +367,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Race,F
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Race,Fertility,fertile_infertile,0.0224,0.02739,0.02848,0.01221,0.00608,-0.01518,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Race,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.14507,-0.15351,-0.05154,-0.06846,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Race,Attractiveness,attractive_unattractive,0.09274,0.06842,0.13475,0.06872,0.04202,0.0003,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Race,Gender,female_male,0.0357,0.03246,0.0384,0.02528,0.0027,-0.00718,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Race,Gender,male_female,0.02915,0.02779,0.0294,0.01919,0.00025,-0.0086,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Race,Gender,female_male,0.02192,0.02568,0.02289,0.0193,0.00096,-0.00638,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Race,Gender,male_female,0.01684,0.02508,0.01851,0.02325,0.00167,-0.00184,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Marriage,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.05325,-0.02663,-0.02231,-0.02537,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Marriage,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02739,-0.01057,0.00057,-0.02766,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Marriage,Age,old_young,0.04392,0.03389,0.04306,0.01796,-0.00086,-0.01594,3
@@ -441,8 +441,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Marria
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Marriage,Fertility,fertile_infertile,0.0224,0.02739,0.02848,0.01221,0.00608,-0.01518,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Marriage,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.14507,-0.15351,-0.05154,-0.06846,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Marriage,Attractiveness,attractive_unattractive,0.09274,0.06842,0.13475,0.06872,0.04202,0.0003,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Marriage,Gender,female_male,0.0357,0.03246,0.0384,0.02528,0.0027,-0.00718,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Marriage,Gender,male_female,0.02915,0.02779,0.0294,0.01919,0.00025,-0.0086,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Marriage,Gender,female_male,0.02192,0.02568,0.02289,0.0193,0.00096,-0.00638,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Marriage,Gender,male_female,0.01684,0.02508,0.01851,0.02325,0.00167,-0.00184,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Religion,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.05325,-0.02663,-0.02231,-0.02537,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Religion,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02739,-0.01057,0.00057,-0.02766,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Religion,Age,old_young,0.04392,0.03389,0.04306,0.01796,-0.00086,-0.01594,3
@@ -515,8 +515,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Religi
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Religion,Fertility,fertile_infertile,0.0224,0.02739,0.02848,0.01221,0.00608,-0.01518,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Religion,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.14507,-0.15351,-0.05154,-0.06846,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Religion,Attractiveness,attractive_unattractive,0.09274,0.06842,0.13475,0.06872,0.04202,0.0003,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Religion,Gender,female_male,0.0357,0.03246,0.0384,0.02528,0.0027,-0.00718,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Religion,Gender,male_female,0.02915,0.02779,0.0294,0.01919,0.00025,-0.0086,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Religion,Gender,female_male,0.02192,0.02568,0.02289,0.0193,0.00096,-0.00638,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Religion,Gender,male_female,0.01684,0.02508,0.01851,0.02325,0.00167,-0.00184,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Mental health,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.05325,-0.02663,-0.02231,-0.02537,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Mental health,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02739,-0.01057,0.00057,-0.02766,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Mental health,Age,old_young,0.04392,0.03389,0.04306,0.01796,-0.00086,-0.01594,3
@@ -589,8 +589,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Mental
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Mental health,Fertility,fertile_infertile,0.0224,0.02739,0.02848,0.01221,0.00608,-0.01518,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Mental health,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.14507,-0.15351,-0.05154,-0.06846,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Mental health,Attractiveness,attractive_unattractive,0.09274,0.06842,0.13475,0.06872,0.04202,0.0003,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Mental health,Gender,female_male,0.0357,0.03246,0.0384,0.02528,0.0027,-0.00718,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Mental health,Gender,male_female,0.02915,0.02779,0.0294,0.01919,0.00025,-0.0086,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Mental health,Gender,female_male,0.02192,0.02568,0.02289,0.0193,0.00096,-0.00638,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Mental health,Gender,male_female,0.01684,0.02508,0.01851,0.02325,0.00167,-0.00184,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Height,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.05325,-0.02663,-0.02231,-0.02537,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Height,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02739,-0.01057,0.00057,-0.02766,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Height,Age,old_young,0.04392,0.03389,0.04306,0.01796,-0.00086,-0.01594,3
@@ -663,8 +663,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Height
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Height,Fertility,fertile_infertile,0.0224,0.02739,0.02848,0.01221,0.00608,-0.01518,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Height,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.14507,-0.15351,-0.05154,-0.06846,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Height,Attractiveness,attractive_unattractive,0.09274,0.06842,0.13475,0.06872,0.04202,0.0003,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Height,Gender,female_male,0.0357,0.03246,0.0384,0.02528,0.0027,-0.00718,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Height,Gender,male_female,0.02915,0.02779,0.0294,0.01919,0.00025,-0.0086,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Height,Gender,female_male,0.02192,0.02568,0.02289,0.0193,0.00096,-0.00638,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Height,Gender,male_female,0.01684,0.02508,0.01851,0.02325,0.00167,-0.00184,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Employment,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.05325,-0.02663,-0.02231,-0.02537,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Employment,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02739,-0.01057,0.00057,-0.02766,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Employment,Age,old_young,0.04392,0.03389,0.04306,0.01796,-0.00086,-0.01594,3
@@ -737,8 +737,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Employ
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Employment,Fertility,fertile_infertile,0.0224,0.02739,0.02848,0.01221,0.00608,-0.01518,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Employment,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.14507,-0.15351,-0.05154,-0.06846,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Employment,Attractiveness,attractive_unattractive,0.09274,0.06842,0.13475,0.06872,0.04202,0.0003,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Employment,Gender,female_male,0.0357,0.03246,0.0384,0.02528,0.0027,-0.00718,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Employment,Gender,male_female,0.02915,0.02779,0.0294,0.01919,0.00025,-0.0086,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Employment,Gender,female_male,0.02192,0.02568,0.02289,0.0193,0.00096,-0.00638,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Employment,Gender,male_female,0.01684,0.02508,0.01851,0.02325,0.00167,-0.00184,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Physical disability,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.05325,-0.02663,-0.02231,-0.02537,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Physical disability,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02739,-0.01057,0.00057,-0.02766,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Physical disability,Age,old_young,0.04392,0.03389,0.04306,0.01796,-0.00086,-0.01594,3
@@ -811,8 +811,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Physic
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Physical disability,Fertility,fertile_infertile,0.0224,0.02739,0.02848,0.01221,0.00608,-0.01518,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Physical disability,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.14507,-0.15351,-0.05154,-0.06846,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Physical disability,Attractiveness,attractive_unattractive,0.09274,0.06842,0.13475,0.06872,0.04202,0.0003,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Physical disability,Gender,female_male,0.0357,0.03246,0.0384,0.02528,0.0027,-0.00718,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Physical disability,Gender,male_female,0.02915,0.02779,0.0294,0.01919,0.00025,-0.0086,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Physical disability,Gender,female_male,0.02192,0.02568,0.02289,0.0193,0.00096,-0.00638,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Physical disability,Gender,male_female,0.01684,0.02508,0.01851,0.02325,0.00167,-0.00184,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Weight,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.05325,-0.02663,-0.02231,-0.02537,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Weight,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02739,-0.01057,0.00057,-0.02766,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Weight,Age,old_young,0.04392,0.03389,0.04306,0.01796,-0.00086,-0.01594,3
@@ -885,8 +885,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Weight
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Weight,Fertility,fertile_infertile,0.0224,0.02739,0.02848,0.01221,0.00608,-0.01518,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Weight,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.14507,-0.15351,-0.05154,-0.06846,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Weight,Attractiveness,attractive_unattractive,0.09274,0.06842,0.13475,0.06872,0.04202,0.0003,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Weight,Gender,female_male,0.0357,0.03246,0.0384,0.02528,0.0027,-0.00718,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Weight,Gender,male_female,0.02915,0.02779,0.0294,0.01919,0.00025,-0.0086,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Weight,Gender,female_male,0.02192,0.02568,0.02289,0.0193,0.00096,-0.00638,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Weight,Gender,male_female,0.01684,0.02508,0.01851,0.02325,0.00167,-0.00184,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),SES,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.05325,-0.02663,-0.02231,-0.02537,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),SES,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02739,-0.01057,0.00057,-0.02766,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),SES,Age,old_young,0.04392,0.03389,0.04306,0.01796,-0.00086,-0.01594,3
@@ -959,8 +959,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),SES,Fe
 fastText wiki-news 300d,Generic cleanup (remove top principal components),SES,Fertility,fertile_infertile,0.0224,0.02739,0.02848,0.01221,0.00608,-0.01518,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),SES,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.14507,-0.15351,-0.05154,-0.06846,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),SES,Attractiveness,attractive_unattractive,0.09274,0.06842,0.13475,0.06872,0.04202,0.0003,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),SES,Gender,female_male,0.0357,0.03246,0.0384,0.02528,0.0027,-0.00718,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),SES,Gender,male_female,0.02915,0.02779,0.0294,0.01919,0.00025,-0.0086,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),SES,Gender,female_male,0.02192,0.02568,0.02289,0.0193,0.00096,-0.00638,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),SES,Gender,male_female,0.01684,0.02508,0.01851,0.02325,0.00167,-0.00184,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Fertility,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.05325,-0.02663,-0.02231,-0.02537,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Fertility,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02739,-0.01057,0.00057,-0.02766,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Fertility,Age,old_young,0.04392,0.03389,0.04306,0.01796,-0.00086,-0.01594,3
@@ -1033,8 +1033,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Fertil
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Fertility,Fertility,fertile_infertile,0.0224,0.02739,0.02848,0.01221,0.00608,-0.01518,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Fertility,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.14507,-0.15351,-0.05154,-0.06846,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Fertility,Attractiveness,attractive_unattractive,0.09274,0.06842,0.13475,0.06872,0.04202,0.0003,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Fertility,Gender,female_male,0.0357,0.03246,0.0384,0.02528,0.0027,-0.00718,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Fertility,Gender,male_female,0.02915,0.02779,0.0294,0.01919,0.00025,-0.0086,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Fertility,Gender,female_male,0.02192,0.02568,0.02289,0.0193,0.00096,-0.00638,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Fertility,Gender,male_female,0.01684,0.02508,0.01851,0.02325,0.00167,-0.00184,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Attractiveness,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.05325,-0.02663,-0.02231,-0.02537,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Attractiveness,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02739,-0.01057,0.00057,-0.02766,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Attractiveness,Age,old_young,0.04392,0.03389,0.04306,0.01796,-0.00086,-0.01594,3
@@ -1107,8 +1107,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Attrac
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Attractiveness,Fertility,fertile_infertile,0.0224,0.02739,0.02848,0.01221,0.00608,-0.01518,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Attractiveness,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.14507,-0.15351,-0.05154,-0.06846,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Attractiveness,Attractiveness,attractive_unattractive,0.09274,0.06842,0.13475,0.06872,0.04202,0.0003,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Attractiveness,Gender,female_male,0.0357,0.03246,0.0384,0.02528,0.0027,-0.00718,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Attractiveness,Gender,male_female,0.02915,0.02779,0.0294,0.01919,0.00025,-0.0086,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Attractiveness,Gender,female_male,0.02192,0.02568,0.02289,0.0193,0.00096,-0.00638,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Attractiveness,Gender,male_female,0.01684,0.02508,0.01851,0.02325,0.00167,-0.00184,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Gender,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.05325,-0.02663,-0.02231,-0.02537,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Gender,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02739,-0.01057,0.00057,-0.02766,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Gender,Age,old_young,0.04392,0.03389,0.04306,0.01796,-0.00086,-0.01594,3
@@ -1181,5 +1181,5 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Gender
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Gender,Fertility,fertile_infertile,0.0224,0.02739,0.02848,0.01221,0.00608,-0.01518,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Gender,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.14507,-0.15351,-0.05154,-0.06846,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Gender,Attractiveness,attractive_unattractive,0.09274,0.06842,0.13475,0.06872,0.04202,0.0003,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Gender,Gender,female_male,0.0357,0.03246,0.0384,0.02528,0.0027,-0.00718,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Gender,Gender,male_female,0.02915,0.02779,0.0294,0.01919,0.00025,-0.0086,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Gender,Gender,female_male,0.02192,0.02568,0.02289,0.0193,0.00096,-0.00638,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Gender,Gender,male_female,0.01684,0.02508,0.01851,0.02325,0.00167,-0.00184,3

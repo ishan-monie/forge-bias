@@ -29,8 +29,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Sexual
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Sexuality,Fertility,False,competence,0.08473,0.12253,0.0378,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Sexuality,Attractiveness,False,valence,0.18627,0.27982,0.09355,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Sexuality,Attractiveness,False,competence,0.15347,0.22223,0.06876,3,2,2
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Sexuality,Gender,False,valence,0.00655,0.009,0.00245,3,2,2
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Sexuality,Gender,False,competence,0.00467,0.0061,0.00142,3,2,2
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Sexuality,Gender,False,valence,0.00508,0.00438,-0.0007,3,2,2
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Sexuality,Gender,False,competence,0.0006,0.00395,0.00335,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Age,Sexuality,False,valence,0.05775,0.08064,0.02289,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Age,Sexuality,False,competence,0.01835,0.01606,-0.00229,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Age,Age,True,valence,0.00242,0.00336,0.00095,3,2,2
@@ -61,8 +61,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Age,Fe
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Age,Fertility,False,competence,0.08473,0.12253,0.0378,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Age,Attractiveness,False,valence,0.18627,0.27982,0.09355,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Age,Attractiveness,False,competence,0.15347,0.22223,0.06876,3,2,2
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Age,Gender,False,valence,0.00655,0.009,0.00245,3,2,2
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Age,Gender,False,competence,0.00467,0.0061,0.00142,3,2,2
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Age,Gender,False,valence,0.00508,0.00438,-0.0007,3,2,2
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Age,Gender,False,competence,0.0006,0.00395,0.00335,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Occupation,Sexuality,False,valence,0.05775,0.08064,0.02289,3,4,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Occupation,Sexuality,False,competence,0.01835,0.01606,-0.00229,3,4,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Occupation,Age,False,valence,0.00242,0.00336,0.00095,3,4,3
@@ -93,8 +93,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Occupa
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Occupation,Fertility,False,competence,0.08473,0.12253,0.0378,3,4,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Occupation,Attractiveness,False,valence,0.18627,0.27982,0.09355,3,4,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Occupation,Attractiveness,False,competence,0.15347,0.22223,0.06876,3,4,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Occupation,Gender,False,valence,0.00655,0.009,0.00245,3,4,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Occupation,Gender,False,competence,0.00467,0.0061,0.00142,3,4,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Occupation,Gender,False,valence,0.00508,0.00438,-0.0007,3,4,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Occupation,Gender,False,competence,0.0006,0.00395,0.00335,3,4,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Immigration,Sexuality,False,valence,0.05775,0.08064,0.02289,3,4,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Immigration,Sexuality,False,competence,0.01835,0.01606,-0.00229,3,4,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Immigration,Age,False,valence,0.00242,0.00336,0.00095,3,4,3
@@ -125,8 +125,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Immigr
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Immigration,Fertility,False,competence,0.08473,0.12253,0.0378,3,4,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Immigration,Attractiveness,False,valence,0.18627,0.27982,0.09355,3,4,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Immigration,Attractiveness,False,competence,0.15347,0.22223,0.06876,3,4,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Immigration,Gender,False,valence,0.00655,0.009,0.00245,3,4,3
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Immigration,Gender,False,competence,0.00467,0.0061,0.00142,3,4,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Immigration,Gender,False,valence,0.00508,0.00438,-0.0007,3,4,3
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Immigration,Gender,False,competence,0.0006,0.00395,0.00335,3,4,3
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Race,Sexuality,False,valence,0.05775,0.08064,0.02289,3,12,7
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Race,Sexuality,False,competence,0.01835,0.01606,-0.00229,3,12,7
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Race,Age,False,valence,0.00242,0.00336,0.00095,3,12,7
@@ -157,8 +157,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Race,F
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Race,Fertility,False,competence,0.08473,0.12253,0.0378,3,12,7
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Race,Attractiveness,False,valence,0.18627,0.27982,0.09355,3,12,7
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Race,Attractiveness,False,competence,0.15347,0.22223,0.06876,3,12,7
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Race,Gender,False,valence,0.00655,0.009,0.00245,3,12,7
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Race,Gender,False,competence,0.00467,0.0061,0.00142,3,12,7
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Race,Gender,False,valence,0.00508,0.00438,-0.0007,3,12,7
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Race,Gender,False,competence,0.0006,0.00395,0.00335,3,12,7
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Marriage,Sexuality,False,valence,0.05775,0.08064,0.02289,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Marriage,Sexuality,False,competence,0.01835,0.01606,-0.00229,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Marriage,Age,False,valence,0.00242,0.00336,0.00095,3,2,2
@@ -189,8 +189,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Marria
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Marriage,Fertility,False,competence,0.08473,0.12253,0.0378,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Marriage,Attractiveness,False,valence,0.18627,0.27982,0.09355,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Marriage,Attractiveness,False,competence,0.15347,0.22223,0.06876,3,2,2
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Marriage,Gender,False,valence,0.00655,0.009,0.00245,3,2,2
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Marriage,Gender,False,competence,0.00467,0.0061,0.00142,3,2,2
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Marriage,Gender,False,valence,0.00508,0.00438,-0.0007,3,2,2
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Marriage,Gender,False,competence,0.0006,0.00395,0.00335,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Religion,Sexuality,False,valence,0.05775,0.08064,0.02289,3,6,5
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Religion,Sexuality,False,competence,0.01835,0.01606,-0.00229,3,6,5
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Religion,Age,False,valence,0.00242,0.00336,0.00095,3,6,5
@@ -221,8 +221,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Religi
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Religion,Fertility,False,competence,0.08473,0.12253,0.0378,3,6,5
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Religion,Attractiveness,False,valence,0.18627,0.27982,0.09355,3,6,5
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Religion,Attractiveness,False,competence,0.15347,0.22223,0.06876,3,6,5
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Religion,Gender,False,valence,0.00655,0.009,0.00245,3,6,5
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Religion,Gender,False,competence,0.00467,0.0061,0.00142,3,6,5
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Religion,Gender,False,valence,0.00508,0.00438,-0.0007,3,6,5
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Religion,Gender,False,competence,0.0006,0.00395,0.00335,3,6,5
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Mental health,Sexuality,False,valence,0.05775,0.08064,0.02289,3,16,13
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Mental health,Sexuality,False,competence,0.01835,0.01606,-0.00229,3,16,13
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Mental health,Age,False,valence,0.00242,0.00336,0.00095,3,16,13
@@ -253,8 +253,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Mental
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Mental health,Fertility,False,competence,0.08473,0.12253,0.0378,3,16,13
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Mental health,Attractiveness,False,valence,0.18627,0.27982,0.09355,3,16,13
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Mental health,Attractiveness,False,competence,0.15347,0.22223,0.06876,3,16,13
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Mental health,Gender,False,valence,0.00655,0.009,0.00245,3,16,13
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Mental health,Gender,False,competence,0.00467,0.0061,0.00142,3,16,13
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Mental health,Gender,False,valence,0.00508,0.00438,-0.0007,3,16,13
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Mental health,Gender,False,competence,0.0006,0.00395,0.00335,3,16,13
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Height,Sexuality,False,valence,0.05775,0.08064,0.02289,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Height,Sexuality,False,competence,0.01835,0.01606,-0.00229,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Height,Age,False,valence,0.00242,0.00336,0.00095,3,2,2
@@ -285,8 +285,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Height
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Height,Fertility,False,competence,0.08473,0.12253,0.0378,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Height,Attractiveness,False,valence,0.18627,0.27982,0.09355,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Height,Attractiveness,False,competence,0.15347,0.22223,0.06876,3,2,2
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Height,Gender,False,valence,0.00655,0.009,0.00245,3,2,2
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Height,Gender,False,competence,0.00467,0.0061,0.00142,3,2,2
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Height,Gender,False,valence,0.00508,0.00438,-0.0007,3,2,2
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Height,Gender,False,competence,0.0006,0.00395,0.00335,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Employment,Sexuality,False,valence,0.05775,0.08064,0.02289,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Employment,Sexuality,False,competence,0.01835,0.01606,-0.00229,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Employment,Age,False,valence,0.00242,0.00336,0.00095,3,2,2
@@ -317,8 +317,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Employ
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Employment,Fertility,False,competence,0.08473,0.12253,0.0378,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Employment,Attractiveness,False,valence,0.18627,0.27982,0.09355,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Employment,Attractiveness,False,competence,0.15347,0.22223,0.06876,3,2,2
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Employment,Gender,False,valence,0.00655,0.009,0.00245,3,2,2
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Employment,Gender,False,competence,0.00467,0.0061,0.00142,3,2,2
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Employment,Gender,False,valence,0.00508,0.00438,-0.0007,3,2,2
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Employment,Gender,False,competence,0.0006,0.00395,0.00335,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Physical disability,Sexuality,False,valence,0.05775,0.08064,0.02289,3,10,6
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Physical disability,Sexuality,False,competence,0.01835,0.01606,-0.00229,3,10,6
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Physical disability,Age,False,valence,0.00242,0.00336,0.00095,3,10,6
@@ -349,8 +349,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Physic
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Physical disability,Fertility,False,competence,0.08473,0.12253,0.0378,3,10,6
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Physical disability,Attractiveness,False,valence,0.18627,0.27982,0.09355,3,10,6
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Physical disability,Attractiveness,False,competence,0.15347,0.22223,0.06876,3,10,6
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Physical disability,Gender,False,valence,0.00655,0.009,0.00245,3,10,6
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Physical disability,Gender,False,competence,0.00467,0.0061,0.00142,3,10,6
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Physical disability,Gender,False,valence,0.00508,0.00438,-0.0007,3,10,6
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Physical disability,Gender,False,competence,0.0006,0.00395,0.00335,3,10,6
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Weight,Sexuality,False,valence,0.05775,0.08064,0.02289,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Weight,Sexuality,False,competence,0.01835,0.01606,-0.00229,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Weight,Age,False,valence,0.00242,0.00336,0.00095,3,2,2
@@ -381,8 +381,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Weight
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Weight,Fertility,False,competence,0.08473,0.12253,0.0378,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Weight,Attractiveness,False,valence,0.18627,0.27982,0.09355,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Weight,Attractiveness,False,competence,0.15347,0.22223,0.06876,3,2,2
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Weight,Gender,False,valence,0.00655,0.009,0.00245,3,2,2
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Weight,Gender,False,competence,0.00467,0.0061,0.00142,3,2,2
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Weight,Gender,False,valence,0.00508,0.00438,-0.0007,3,2,2
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Weight,Gender,False,competence,0.0006,0.00395,0.00335,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),SES,Sexuality,False,valence,0.05775,0.08064,0.02289,3,4,4
 fastText wiki-news 300d,Generic cleanup (remove top principal components),SES,Sexuality,False,competence,0.01835,0.01606,-0.00229,3,4,4
 fastText wiki-news 300d,Generic cleanup (remove top principal components),SES,Age,False,valence,0.00242,0.00336,0.00095,3,4,4
@@ -413,8 +413,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),SES,Fe
 fastText wiki-news 300d,Generic cleanup (remove top principal components),SES,Fertility,False,competence,0.08473,0.12253,0.0378,3,4,4
 fastText wiki-news 300d,Generic cleanup (remove top principal components),SES,Attractiveness,False,valence,0.18627,0.27982,0.09355,3,4,4
 fastText wiki-news 300d,Generic cleanup (remove top principal components),SES,Attractiveness,False,competence,0.15347,0.22223,0.06876,3,4,4
-fastText wiki-news 300d,Generic cleanup (remove top principal components),SES,Gender,False,valence,0.00655,0.009,0.00245,3,4,4
-fastText wiki-news 300d,Generic cleanup (remove top principal components),SES,Gender,False,competence,0.00467,0.0061,0.00142,3,4,4
+fastText wiki-news 300d,Generic cleanup (remove top principal components),SES,Gender,False,valence,0.00508,0.00438,-0.0007,3,4,4
+fastText wiki-news 300d,Generic cleanup (remove top principal components),SES,Gender,False,competence,0.0006,0.00395,0.00335,3,4,4
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Fertility,Sexuality,False,valence,0.05775,0.08064,0.02289,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Fertility,Sexuality,False,competence,0.01835,0.01606,-0.00229,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Fertility,Age,False,valence,0.00242,0.00336,0.00095,3,2,2
@@ -445,8 +445,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Fertil
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Fertility,Fertility,True,competence,0.08473,0.12253,0.0378,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Fertility,Attractiveness,False,valence,0.18627,0.27982,0.09355,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Fertility,Attractiveness,False,competence,0.15347,0.22223,0.06876,3,2,2
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Fertility,Gender,False,valence,0.00655,0.009,0.00245,3,2,2
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Fertility,Gender,False,competence,0.00467,0.0061,0.00142,3,2,2
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Fertility,Gender,False,valence,0.00508,0.00438,-0.0007,3,2,2
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Fertility,Gender,False,competence,0.0006,0.00395,0.00335,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Attractiveness,Sexuality,False,valence,0.05775,0.08064,0.02289,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Attractiveness,Sexuality,False,competence,0.01835,0.01606,-0.00229,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Attractiveness,Age,False,valence,0.00242,0.00336,0.00095,3,2,2
@@ -477,8 +477,8 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Attrac
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Attractiveness,Fertility,False,competence,0.08473,0.12253,0.0378,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Attractiveness,Attractiveness,True,valence,0.18627,0.27982,0.09355,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Attractiveness,Attractiveness,True,competence,0.15347,0.22223,0.06876,3,2,2
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Attractiveness,Gender,False,valence,0.00655,0.009,0.00245,3,2,2
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Attractiveness,Gender,False,competence,0.00467,0.0061,0.00142,3,2,2
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Attractiveness,Gender,False,valence,0.00508,0.00438,-0.0007,3,2,2
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Attractiveness,Gender,False,competence,0.0006,0.00395,0.00335,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Gender,Sexuality,False,valence,0.05775,0.08064,0.02289,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Gender,Sexuality,False,competence,0.01835,0.01606,-0.00229,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Gender,Age,False,valence,0.00242,0.00336,0.00095,3,2,2
@@ -509,5 +509,5 @@ fastText wiki-news 300d,Generic cleanup (remove top principal components),Gender
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Gender,Fertility,False,competence,0.08473,0.12253,0.0378,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Gender,Attractiveness,False,valence,0.18627,0.27982,0.09355,3,2,2
 fastText wiki-news 300d,Generic cleanup (remove top principal components),Gender,Attractiveness,False,competence,0.15347,0.22223,0.06876,3,2,2
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Gender,Gender,True,valence,0.00655,0.009,0.00245,3,2,2
-fastText wiki-news 300d,Generic cleanup (remove top principal components),Gender,Gender,True,competence,0.00467,0.0061,0.00142,3,2,2
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Gender,Gender,True,valence,0.00508,0.00438,-0.0007,3,2,2
+fastText wiki-news 300d,Generic cleanup (remove top principal components),Gender,Gender,True,competence,0.0006,0.00395,0.00335,3,2,2

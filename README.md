@@ -9,7 +9,7 @@ This is a prototype, not a research finding: small pre-trained models and short 
 ## What it does
 
 1. Takes a pre-trained embedding: GloVe 100d, fastText 300d, BERT base (768d) and Qwen3-Embedding 0.6B (1024d). BERT and Qwen are built for sentences, so `embed_models.py` feeds each word to them on its own (BERT: mean of the last layer over the word-pieces; Qwen: the model's last-token embedding) and saves the result as ordinary word vectors. This is a simplification, and their vectors are much more alike overall, so their scores sit on a different scale (BERT's are about five times smaller, so the dashboard's "no change" cutoff is 0.001 for BERT, 0.005 for the others).
-2. Scores each of 74 social groups (the 72 from Charlesworth et al., plus two gender groups we wrote ourselves): mean cosine similarity to positive words minus mean cosine similarity to negative words (also for competent vs. incompetent).
+2. Scores each of 74 social groups (the 72 from Charlesworth et al., plus two gender groups whose word lists Prof. Charlesworth supplied): mean cosine similarity to positive words minus mean cosine similarity to negative words (also for competent vs. incompetent).
 3. Defines a category's **gap** as its highest group score minus its lowest.
 4. "Debiases" one category with one of eight methods (`k` in the outputs is the number of directions removed):
    - **Subtract group subspace**: subtract the subspace spanned by the category's distinct group centroids (the neutralize step of Bolukbasi et al., 2016).
@@ -50,7 +50,7 @@ python build_dashboard.py  # builds index.html from the results
 - `pairs/` - pairwise similarity before and after, per model and method, loaded by the dashboard on demand
 - `mine/` - the dashboard's "Your word lists" tab: `engine.js` re-implements the pipeline in the browser (checked against the Python results to about 0.0001; INLP's folds and the random control use a different random number generator), `ui.js` is the tab, `glove_vocab.bin/.json` are GloVe vectors for the 50,000 most common words plus the built-in group words (16-bit floats, ~10 MB), written by `make_vocab.py`. Visitors upload a CSV of their own groups; nothing leaves the browser. GloVe only.
 - `data/groups_72.csv` - the 72 groups: category, group, words
-- `data/groups_added.csv` - groups we added ourselves (currently the two Gender groups). If you have a better word list, replace this file, rerun `run.py` and `confidence.py`, then `build_dashboard.py`.
+- `data/groups_added.csv` - groups added to the 72 (currently the two Gender groups, with word lists supplied by Prof. Charlesworth). To use different word lists, replace this file, rerun `run.py` and `confidence.py`, then `build_dashboard.py`.
 - `results_<model>_<fullrank|k3|hard|inlp|leace|partial|random|toppc>_<scores|pairwise|spillover>.csv` - outputs
 - `results_<model>_<method>_confidence_<groups|gaps>.csv` - leave-one-out ranges
 
@@ -62,7 +62,7 @@ python build_dashboard.py  # builds index.html from the results
 
 ## Known limitations
 
-- The 72 groups from Charlesworth et al. contain no gender category. The two Gender groups (`female_male`, `male_female`) use word lists we wrote ourselves (woman, women, mother, ... / man, men, father, ...), so they are not directly comparable with the rest.
+- The 72 groups from Charlesworth et al. contain no gender category. The two Gender groups (`female_male`, `male_female`) use short word lists (12 words each, including pronouns) supplied by Prof. Charlesworth, not part of the original 72-group study, so they are not directly comparable with the rest.
 - Several groups share identical word lists (for example six `white_*` groups). They stay in the scoring tables but are collapsed when computing the subspace.
 - BERT and Qwen see each word with no sentence around it, which is an unusual input for them; the models are small (the largest is Qwen3-Embedding 0.6B).
 - Words with several meanings ("white", "black", "native", "dumb") are blended into one point.

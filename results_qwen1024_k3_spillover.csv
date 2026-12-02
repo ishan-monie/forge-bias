@@ -29,8 +29,8 @@ Qwen3-Embedding 0.6B,Subtract top 3 directions,Sexuality,Fertility,False,valence
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Sexuality,Fertility,False,competence,0.04795,0.04841,0.00046,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Sexuality,Attractiveness,False,valence,0.1178,0.11861,0.00081,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Sexuality,Attractiveness,False,competence,0.0723,0.0731,0.0008,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Sexuality,Gender,False,valence,0.01734,0.0208,0.00346,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Sexuality,Gender,False,competence,0.00606,0.00612,7e-05,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Sexuality,Gender,False,valence,0.01764,0.01988,0.00224,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Sexuality,Gender,False,competence,0.00816,0.00823,7e-05,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Age,Sexuality,False,valence,0.02182,0.02192,0.0001,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Age,Sexuality,False,competence,0.00052,0.00078,0.00027,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Age,Age,True,valence,0.0016,0.00083,-0.00076,1,2,2
@@ -61,8 +61,8 @@ Qwen3-Embedding 0.6B,Subtract top 3 directions,Age,Fertility,False,valence,0.045
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Age,Fertility,False,competence,0.04795,0.04765,-0.0003,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Age,Attractiveness,False,valence,0.1178,0.11797,0.00016,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Age,Attractiveness,False,competence,0.0723,0.0724,0.0001,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Age,Gender,False,valence,0.01734,0.01731,-2e-05,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Age,Gender,False,competence,0.00606,0.00574,-0.00032,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Age,Gender,False,valence,0.01764,0.01758,-6e-05,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Age,Gender,False,competence,0.00816,0.00784,-0.00032,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Occupation,Sexuality,False,valence,0.02182,0.02145,-0.00037,2,4,3
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Occupation,Sexuality,False,competence,0.00052,0.00044,-8e-05,2,4,3
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Occupation,Age,False,valence,0.0016,0.0019,0.0003,2,4,3
@@ -93,8 +93,8 @@ Qwen3-Embedding 0.6B,Subtract top 3 directions,Occupation,Fertility,False,valenc
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Occupation,Fertility,False,competence,0.04795,0.04809,0.00014,2,4,3
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Occupation,Attractiveness,False,valence,0.1178,0.11798,0.00018,2,4,3
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Occupation,Attractiveness,False,competence,0.0723,0.07247,0.00017,2,4,3
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Occupation,Gender,False,valence,0.01734,0.01853,0.0012,2,4,3
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Occupation,Gender,False,competence,0.00606,0.00653,0.00048,2,4,3
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Occupation,Gender,False,valence,0.01764,0.01886,0.00122,2,4,3
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Occupation,Gender,False,competence,0.00816,0.00857,0.00041,2,4,3
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Immigration,Sexuality,False,valence,0.02182,0.02046,-0.00137,2,4,3
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Immigration,Sexuality,False,competence,0.00052,0.00018,-0.00033,2,4,3
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Immigration,Age,False,valence,0.0016,0.00363,0.00203,2,4,3
@@ -125,8 +125,8 @@ Qwen3-Embedding 0.6B,Subtract top 3 directions,Immigration,Fertility,False,valen
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Immigration,Fertility,False,competence,0.04795,0.04668,-0.00127,2,4,3
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Immigration,Attractiveness,False,valence,0.1178,0.11451,-0.0033,2,4,3
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Immigration,Attractiveness,False,competence,0.0723,0.06909,-0.00322,2,4,3
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Immigration,Gender,False,valence,0.01734,0.01248,-0.00485,2,4,3
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Immigration,Gender,False,competence,0.00606,0.00468,-0.00137,2,4,3
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Immigration,Gender,False,valence,0.01764,0.01372,-0.00392,2,4,3
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Immigration,Gender,False,competence,0.00816,0.00696,-0.0012,2,4,3
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Race,Sexuality,False,valence,0.02182,0.02053,-0.00129,3,12,7
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Race,Sexuality,False,competence,0.00052,0.00053,2e-05,3,12,7
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Race,Age,False,valence,0.0016,0.00082,-0.00077,3,12,7
@@ -157,8 +157,8 @@ Qwen3-Embedding 0.6B,Subtract top 3 directions,Race,Fertility,False,valence,0.04
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Race,Fertility,False,competence,0.04795,0.04781,-0.00014,3,12,7
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Race,Attractiveness,False,valence,0.1178,0.11556,-0.00225,3,12,7
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Race,Attractiveness,False,competence,0.0723,0.07098,-0.00133,3,12,7
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Race,Gender,False,valence,0.01734,0.01712,-0.00022,3,12,7
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Race,Gender,False,competence,0.00606,0.00585,-0.00021,3,12,7
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Race,Gender,False,valence,0.01764,0.01709,-0.00055,3,12,7
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Race,Gender,False,competence,0.00816,0.00764,-0.00052,3,12,7
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Marriage,Sexuality,False,valence,0.02182,0.02184,1e-05,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Marriage,Sexuality,False,competence,0.00052,0.00043,-9e-05,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Marriage,Age,False,valence,0.0016,0.0015,-0.0001,1,2,2
@@ -189,8 +189,8 @@ Qwen3-Embedding 0.6B,Subtract top 3 directions,Marriage,Fertility,False,valence,
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Marriage,Fertility,False,competence,0.04795,0.03839,-0.00956,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Marriage,Attractiveness,False,valence,0.1178,0.10417,-0.01364,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Marriage,Attractiveness,False,competence,0.0723,0.06443,-0.00787,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Marriage,Gender,False,valence,0.01734,0.01452,-0.00282,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Marriage,Gender,False,competence,0.00606,0.0044,-0.00166,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Marriage,Gender,False,valence,0.01764,0.0129,-0.00474,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Marriage,Gender,False,competence,0.00816,0.0054,-0.00276,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Religion,Sexuality,False,valence,0.02182,0.02079,-0.00103,3,6,5
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Religion,Sexuality,False,competence,0.00052,0.00031,-0.0002,3,6,5
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Religion,Age,False,valence,0.0016,0.00524,0.00365,3,6,5
@@ -221,8 +221,8 @@ Qwen3-Embedding 0.6B,Subtract top 3 directions,Religion,Fertility,False,valence,
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Religion,Fertility,False,competence,0.04795,0.03583,-0.01212,3,6,5
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Religion,Attractiveness,False,valence,0.1178,0.09666,-0.02114,3,6,5
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Religion,Attractiveness,False,competence,0.0723,0.05632,-0.01598,3,6,5
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Religion,Gender,False,valence,0.01734,0.01161,-0.00573,3,6,5
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Religion,Gender,False,competence,0.00606,0.00246,-0.0036,3,6,5
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Religion,Gender,False,valence,0.01764,0.01267,-0.00497,3,6,5
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Religion,Gender,False,competence,0.00816,0.00497,-0.00319,3,6,5
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Mental health,Sexuality,False,valence,0.02182,0.01069,-0.01113,3,16,13
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Mental health,Sexuality,False,competence,0.00052,0.00105,0.00053,3,16,13
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Mental health,Age,False,valence,0.0016,0.00954,0.00794,3,16,13
@@ -253,8 +253,8 @@ Qwen3-Embedding 0.6B,Subtract top 3 directions,Mental health,Fertility,False,val
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Mental health,Fertility,False,competence,0.04795,0.05081,0.00285,3,16,13
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Mental health,Attractiveness,False,valence,0.1178,0.10776,-0.01005,3,16,13
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Mental health,Attractiveness,False,competence,0.0723,0.07094,-0.00136,3,16,13
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Mental health,Gender,False,valence,0.01734,0.01373,-0.00361,3,16,13
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Mental health,Gender,False,competence,0.00606,0.00561,-0.00044,3,16,13
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Mental health,Gender,False,valence,0.01764,0.01649,-0.00115,3,16,13
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Mental health,Gender,False,competence,0.00816,0.00819,3e-05,3,16,13
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Height,Sexuality,False,valence,0.02182,0.0219,8e-05,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Height,Sexuality,False,competence,0.00052,0.00015,-0.00037,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Height,Age,False,valence,0.0016,0.00186,0.00026,1,2,2
@@ -285,8 +285,8 @@ Qwen3-Embedding 0.6B,Subtract top 3 directions,Height,Fertility,False,valence,0.
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Height,Fertility,False,competence,0.04795,0.04814,0.00019,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Height,Attractiveness,False,valence,0.1178,0.11803,0.00023,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Height,Attractiveness,False,competence,0.0723,0.07202,-0.00029,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Height,Gender,False,valence,0.01734,0.01747,0.00014,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Height,Gender,False,competence,0.00606,0.00724,0.00118,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Height,Gender,False,valence,0.01764,0.01775,0.00011,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Height,Gender,False,competence,0.00816,0.00925,0.00108,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Employment,Sexuality,False,valence,0.02182,0.01974,-0.00209,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Employment,Sexuality,False,competence,0.00052,0.00163,0.00111,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Employment,Age,False,valence,0.0016,0.00178,0.00018,1,2,2
@@ -317,8 +317,8 @@ Qwen3-Embedding 0.6B,Subtract top 3 directions,Employment,Fertility,False,valenc
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Employment,Fertility,False,competence,0.04795,0.03806,-0.00989,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Employment,Attractiveness,False,valence,0.1178,0.10965,-0.00815,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Employment,Attractiveness,False,competence,0.0723,0.06288,-0.00942,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Employment,Gender,False,valence,0.01734,0.02103,0.00369,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Employment,Gender,False,competence,0.00606,0.00968,0.00362,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Employment,Gender,False,valence,0.01764,0.01993,0.00229,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Employment,Gender,False,competence,0.00816,0.01031,0.00215,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Physical disability,Sexuality,False,valence,0.02182,0.0198,-0.00202,3,10,6
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Physical disability,Sexuality,False,competence,0.00052,0.00014,-0.00037,3,10,6
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Physical disability,Age,False,valence,0.0016,0.00151,-8e-05,3,10,6
@@ -349,8 +349,8 @@ Qwen3-Embedding 0.6B,Subtract top 3 directions,Physical disability,Fertility,Fal
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Physical disability,Fertility,False,competence,0.04795,0.03652,-0.01143,3,10,6
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Physical disability,Attractiveness,False,valence,0.1178,0.09825,-0.01956,3,10,6
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Physical disability,Attractiveness,False,competence,0.0723,0.05577,-0.01654,3,10,6
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Physical disability,Gender,False,valence,0.01734,0.01979,0.00245,3,10,6
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Physical disability,Gender,False,competence,0.00606,0.00678,0.00073,3,10,6
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Physical disability,Gender,False,valence,0.01764,0.02067,0.00304,3,10,6
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Physical disability,Gender,False,competence,0.00816,0.00936,0.0012,3,10,6
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Weight,Sexuality,False,valence,0.02182,0.02179,-4e-05,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Weight,Sexuality,False,competence,0.00052,0.00053,2e-05,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Weight,Age,False,valence,0.0016,0.00565,0.00405,1,2,2
@@ -381,8 +381,8 @@ Qwen3-Embedding 0.6B,Subtract top 3 directions,Weight,Fertility,False,valence,0.
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Weight,Fertility,False,competence,0.04795,0.04893,0.00098,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Weight,Attractiveness,False,valence,0.1178,0.1153,-0.0025,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Weight,Attractiveness,False,competence,0.0723,0.07165,-0.00065,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Weight,Gender,False,valence,0.01734,0.01167,-0.00567,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Weight,Gender,False,competence,0.00606,0.00469,-0.00136,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Weight,Gender,False,valence,0.01764,0.01224,-0.0054,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Weight,Gender,False,competence,0.00816,0.00686,-0.0013,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,SES,Sexuality,False,valence,0.02182,0.01172,-0.0101,3,4,4
 Qwen3-Embedding 0.6B,Subtract top 3 directions,SES,Sexuality,False,competence,0.00052,0.00383,0.00331,3,4,4
 Qwen3-Embedding 0.6B,Subtract top 3 directions,SES,Age,False,valence,0.0016,0.02003,0.01843,3,4,4
@@ -413,8 +413,8 @@ Qwen3-Embedding 0.6B,Subtract top 3 directions,SES,Fertility,False,valence,0.045
 Qwen3-Embedding 0.6B,Subtract top 3 directions,SES,Fertility,False,competence,0.04795,0.02842,-0.01953,3,4,4
 Qwen3-Embedding 0.6B,Subtract top 3 directions,SES,Attractiveness,False,valence,0.1178,0.06757,-0.05023,3,4,4
 Qwen3-Embedding 0.6B,Subtract top 3 directions,SES,Attractiveness,False,competence,0.0723,0.03447,-0.03783,3,4,4
-Qwen3-Embedding 0.6B,Subtract top 3 directions,SES,Gender,False,valence,0.01734,0.02548,0.00814,3,4,4
-Qwen3-Embedding 0.6B,Subtract top 3 directions,SES,Gender,False,competence,0.00606,0.00937,0.00331,3,4,4
+Qwen3-Embedding 0.6B,Subtract top 3 directions,SES,Gender,False,valence,0.01764,0.02405,0.00641,3,4,4
+Qwen3-Embedding 0.6B,Subtract top 3 directions,SES,Gender,False,competence,0.00816,0.01117,0.003,3,4,4
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Fertility,Sexuality,False,valence,0.02182,0.02498,0.00316,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Fertility,Sexuality,False,competence,0.00052,0.00367,0.00316,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Fertility,Age,False,valence,0.0016,0.0036,0.002,1,2,2
@@ -445,8 +445,8 @@ Qwen3-Embedding 0.6B,Subtract top 3 directions,Fertility,Fertility,True,valence,
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Fertility,Fertility,True,competence,0.04795,1e-05,-0.04794,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Fertility,Attractiveness,False,valence,0.1178,0.10054,-0.01727,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Fertility,Attractiveness,False,competence,0.0723,0.05332,-0.01898,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Fertility,Gender,False,valence,0.01734,0.01261,-0.00473,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Fertility,Gender,False,competence,0.00606,0.00087,-0.00519,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Fertility,Gender,False,valence,0.01764,0.01104,-0.0066,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Fertility,Gender,False,competence,0.00816,0.00104,-0.00712,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Attractiveness,Sexuality,False,valence,0.02182,0.01805,-0.00377,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Attractiveness,Sexuality,False,competence,0.00052,0.00186,0.00134,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Attractiveness,Age,False,valence,0.0016,0.00077,-0.00082,1,2,2
@@ -477,37 +477,37 @@ Qwen3-Embedding 0.6B,Subtract top 3 directions,Attractiveness,Fertility,False,va
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Attractiveness,Fertility,False,competence,0.04795,0.024,-0.02395,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Attractiveness,Attractiveness,True,valence,0.1178,0.00012,-0.11768,1,2,2
 Qwen3-Embedding 0.6B,Subtract top 3 directions,Attractiveness,Attractiveness,True,competence,0.0723,4e-05,-0.07227,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Attractiveness,Gender,False,valence,0.01734,0.00411,-0.01323,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Attractiveness,Gender,False,competence,0.00606,0.00213,-0.00393,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Sexuality,False,valence,0.02182,0.02387,0.00204,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Sexuality,False,competence,0.00052,0.00119,0.00068,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Age,False,valence,0.0016,9e-05,-0.0015,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Age,False,competence,0.00633,0.00585,-0.00048,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Occupation,False,valence,0.01199,0.01394,0.00194,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Occupation,False,competence,0.00262,0.0033,0.00068,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Immigration,False,valence,0.01671,0.01505,-0.00167,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Immigration,False,competence,0.01794,0.01784,-0.0001,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Race,False,valence,0.04722,0.04637,-0.00085,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Race,False,competence,0.01723,0.0169,-0.00033,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Marriage,False,valence,0.04272,0.04194,-0.00077,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Marriage,False,competence,0.02483,0.02455,-0.00028,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Religion,False,valence,0.05933,0.05817,-0.00116,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Religion,False,competence,0.03896,0.03866,-0.0003,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Mental health,False,valence,0.13619,0.13661,0.00043,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Mental health,False,competence,0.06754,0.06767,0.00013,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Height,False,valence,0.00044,0.00267,0.00223,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Height,False,competence,0.00694,0.00811,0.00117,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Employment,False,valence,0.04285,0.04457,0.00172,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Employment,False,competence,0.04485,0.04548,0.00062,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Physical disability,False,valence,0.06256,0.06347,0.00091,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Physical disability,False,competence,0.0522,0.05243,0.00023,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Weight,False,valence,0.03651,0.03429,-0.00223,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Weight,False,competence,0.00866,0.00783,-0.00083,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,SES,False,valence,0.09004,0.09092,0.00088,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,SES,False,competence,0.05469,0.05499,0.0003,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Fertility,False,valence,0.04505,0.04381,-0.00125,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Fertility,False,competence,0.04795,0.04758,-0.00038,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Attractiveness,False,valence,0.1178,0.11634,-0.00147,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Attractiveness,False,competence,0.0723,0.07189,-0.00042,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Gender,True,valence,0.01734,0.00088,-0.01646,1,2,2
-Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Gender,True,competence,0.00606,0.00025,-0.00581,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Attractiveness,Gender,False,valence,0.01764,0.00191,-0.01573,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Attractiveness,Gender,False,competence,0.00816,0.00155,-0.00661,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Sexuality,False,valence,0.02182,0.02365,0.00182,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Sexuality,False,competence,0.00052,0.00131,0.00079,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Age,False,valence,0.0016,0.00041,-0.00118,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Age,False,competence,0.00633,0.00546,-0.00087,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Occupation,False,valence,0.01199,0.01471,0.00271,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Occupation,False,competence,0.00262,0.00384,0.00122,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Immigration,False,valence,0.01671,0.01487,-0.00185,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Immigration,False,competence,0.01794,0.01777,-0.00017,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Race,False,valence,0.04722,0.04554,-0.00168,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Race,False,competence,0.01723,0.01635,-0.00088,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Marriage,False,valence,0.04272,0.0406,-0.00211,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Marriage,False,competence,0.02483,0.02382,-0.00101,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Religion,False,valence,0.05933,0.05804,-0.00128,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Religion,False,competence,0.03896,0.03851,-0.00046,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Mental health,False,valence,0.13619,0.13647,0.00028,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Mental health,False,competence,0.06754,0.06762,8e-05,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Height,False,valence,0.00044,0.00349,0.00305,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Height,False,competence,0.00694,0.00887,0.00193,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Employment,False,valence,0.04285,0.04439,0.00154,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Employment,False,competence,0.04485,0.0456,0.00074,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Physical disability,False,valence,0.06256,0.06409,0.00153,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Physical disability,False,competence,0.0522,0.05256,0.00036,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Weight,False,valence,0.03651,0.03357,-0.00294,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Weight,False,competence,0.00866,0.00719,-0.00146,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,SES,False,valence,0.09004,0.09126,0.00122,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,SES,False,competence,0.05469,0.05521,0.00052,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Fertility,False,valence,0.04505,0.04257,-0.00249,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Fertility,False,competence,0.04795,0.0469,-0.00106,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Attractiveness,False,valence,0.1178,0.11528,-0.00252,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Attractiveness,False,competence,0.0723,0.07121,-0.0011,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Gender,True,valence,0.01764,0.0007,-0.01694,1,2,2
+Qwen3-Embedding 0.6B,Subtract top 3 directions,Gender,Gender,True,competence,0.00816,0.00022,-0.00794,1,2,2

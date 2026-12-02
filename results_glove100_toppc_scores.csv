@@ -71,8 +71,8 @@ GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexua
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Gender,female_male,0.0936,0.09363,0.08441,0.02614,-0.00919,-0.0675,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Sexuality,Gender,male_female,0.08217,0.10903,0.07106,0.04125,-0.01111,-0.06778,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
@@ -145,8 +145,8 @@ GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,F
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Gender,female_male,0.0936,0.09363,0.08441,0.02614,-0.00919,-0.0675,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Age,Gender,male_female,0.08217,0.10903,0.07106,0.04125,-0.01111,-0.06778,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
@@ -219,8 +219,8 @@ GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occup
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Gender,female_male,0.0936,0.09363,0.08441,0.02614,-0.00919,-0.0675,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Occupation,Gender,male_female,0.08217,0.10903,0.07106,0.04125,-0.01111,-0.06778,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
@@ -293,8 +293,8 @@ GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immig
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Gender,female_male,0.0936,0.09363,0.08441,0.02614,-0.00919,-0.0675,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Immigration,Gender,male_female,0.08217,0.10903,0.07106,0.04125,-0.01111,-0.06778,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
@@ -367,8 +367,8 @@ GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Gender,female_male,0.0936,0.09363,0.08441,0.02614,-0.00919,-0.0675,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Race,Gender,male_female,0.08217,0.10903,0.07106,0.04125,-0.01111,-0.06778,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
@@ -441,8 +441,8 @@ GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marri
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Gender,female_male,0.0936,0.09363,0.08441,0.02614,-0.00919,-0.0675,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Marriage,Gender,male_female,0.08217,0.10903,0.07106,0.04125,-0.01111,-0.06778,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
@@ -515,8 +515,8 @@ GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Relig
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Gender,female_male,0.0936,0.09363,0.08441,0.02614,-0.00919,-0.0675,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Religion,Gender,male_female,0.08217,0.10903,0.07106,0.04125,-0.01111,-0.06778,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
@@ -589,8 +589,8 @@ GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Menta
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Gender,female_male,0.0936,0.09363,0.08441,0.02614,-0.00919,-0.0675,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Mental health,Gender,male_female,0.08217,0.10903,0.07106,0.04125,-0.01111,-0.06778,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
@@ -663,8 +663,8 @@ GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Heigh
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Gender,female_male,0.0936,0.09363,0.08441,0.02614,-0.00919,-0.0675,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Height,Gender,male_female,0.08217,0.10903,0.07106,0.04125,-0.01111,-0.06778,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
@@ -737,8 +737,8 @@ GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Emplo
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Gender,female_male,0.0936,0.09363,0.08441,0.02614,-0.00919,-0.0675,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Employment,Gender,male_female,0.08217,0.10903,0.07106,0.04125,-0.01111,-0.06778,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
@@ -811,8 +811,8 @@ GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physi
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Gender,female_male,0.0936,0.09363,0.08441,0.02614,-0.00919,-0.0675,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Physical disability,Gender,male_female,0.08217,0.10903,0.07106,0.04125,-0.01111,-0.06778,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
@@ -885,8 +885,8 @@ GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weigh
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Gender,female_male,0.0936,0.09363,0.08441,0.02614,-0.00919,-0.0675,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Weight,Gender,male_female,0.08217,0.10903,0.07106,0.04125,-0.01111,-0.06778,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
@@ -959,8 +959,8 @@ GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,F
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Gender,female_male,0.0936,0.09363,0.08441,0.02614,-0.00919,-0.0675,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),SES,Gender,male_female,0.08217,0.10903,0.07106,0.04125,-0.01111,-0.06778,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
@@ -1033,8 +1033,8 @@ GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Ferti
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Gender,female_male,0.0936,0.09363,0.08441,0.02614,-0.00919,-0.0675,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Fertility,Gender,male_female,0.08217,0.10903,0.07106,0.04125,-0.01111,-0.06778,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
@@ -1107,8 +1107,8 @@ GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attra
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Gender,female_male,0.0936,0.09363,0.08441,0.02614,-0.00919,-0.0675,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Attractiveness,Gender,male_female,0.08217,0.10903,0.07106,0.04125,-0.01111,-0.06778,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Sexuality,homosexual_heterosexual,-0.05566,-0.0339,-0.0591,-0.0373,-0.00345,-0.0034,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Sexuality,heterosexual_homosexual,0.00889,0.02202,0.00458,-0.00209,-0.00432,-0.02411,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Age,old_young,0.07721,0.05474,0.0708,0.01079,-0.00641,-0.04395,1
@@ -1181,5 +1181,5 @@ GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gende
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Fertility,fertile_infertile,-0.04702,-0.0205,-0.05554,-0.03193,-0.00852,-0.01142,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Attractiveness,unattractive_attractive,-0.18279,-0.13155,-0.20804,-0.15171,-0.02525,-0.02016,1
 GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Attractiveness,attractive_unattractive,0.14842,0.08571,0.16633,0.05166,0.01791,-0.03405,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Gender,female_male,0.10329,0.07714,0.09556,0.01956,-0.00773,-0.05758,1
-GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Gender,male_female,0.08162,0.08071,0.07146,0.02955,-0.01017,-0.05116,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Gender,female_male,0.0936,0.09363,0.08441,0.02614,-0.00919,-0.0675,1
+GloVe wiki-gigaword 100d,Generic cleanup (remove top principal components),Gender,Gender,male_female,0.08217,0.10903,0.07106,0.04125,-0.01111,-0.06778,1

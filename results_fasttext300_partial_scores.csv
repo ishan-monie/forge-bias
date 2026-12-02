@@ -71,8 +71,8 @@ fastText wiki-news 300d,Partial removal (half of the difference),Sexuality,Ferti
 fastText wiki-news 300d,Partial removal (half of the difference),Sexuality,Fertility,fertile_infertile,0.0224,0.02739,0.0149,0.02543,-0.0075,-0.00196,1
 fastText wiki-news 300d,Partial removal (half of the difference),Sexuality,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09407,-0.08534,-0.00054,-0.00029,1
 fastText wiki-news 300d,Partial removal (half of the difference),Sexuality,Attractiveness,attractive_unattractive,0.09274,0.06842,0.08686,0.06695,-0.00588,-0.00147,1
-fastText wiki-news 300d,Partial removal (half of the difference),Sexuality,Gender,female_male,0.0357,0.03246,0.03492,0.03255,-0.00078,8e-05,1
-fastText wiki-news 300d,Partial removal (half of the difference),Sexuality,Gender,male_female,0.02915,0.02779,0.02606,0.02722,-0.00309,-0.00058,1
+fastText wiki-news 300d,Partial removal (half of the difference),Sexuality,Gender,female_male,0.02192,0.02568,0.02233,0.02611,0.00041,0.00043,1
+fastText wiki-news 300d,Partial removal (half of the difference),Sexuality,Gender,male_female,0.01684,0.02508,0.01314,0.02429,-0.00371,-0.00079,1
 fastText wiki-news 300d,Partial removal (half of the difference),Age,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.0308,-0.002,0.00013,-0.00075,1
 fastText wiki-news 300d,Partial removal (half of the difference),Age,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02699,0.01678,0.00017,-0.00031,1
 fastText wiki-news 300d,Partial removal (half of the difference),Age,Age,old_young,0.04392,0.03389,0.04351,0.03692,-0.00041,0.00303,1
@@ -145,8 +145,8 @@ fastText wiki-news 300d,Partial removal (half of the difference),Age,Fertility,i
 fastText wiki-news 300d,Partial removal (half of the difference),Age,Fertility,fertile_infertile,0.0224,0.02739,0.02277,0.02629,0.00037,-0.0011,1
 fastText wiki-news 300d,Partial removal (half of the difference),Age,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09372,-0.0854,-0.00019,-0.00035,1
 fastText wiki-news 300d,Partial removal (half of the difference),Age,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09304,0.06834,0.00031,-8e-05,1
-fastText wiki-news 300d,Partial removal (half of the difference),Age,Gender,female_male,0.0357,0.03246,0.03616,0.03218,0.00047,-0.00028,1
-fastText wiki-news 300d,Partial removal (half of the difference),Age,Gender,male_female,0.02915,0.02779,0.02945,0.02776,0.0003,-3e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Age,Gender,female_male,0.02192,0.02568,0.02244,0.02499,0.00051,-0.00069,1
+fastText wiki-news 300d,Partial removal (half of the difference),Age,Gender,male_female,0.01684,0.02508,0.01726,0.02465,0.00041,-0.00043,1
 fastText wiki-news 300d,Partial removal (half of the difference),Occupation,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03056,0.00251,0.00038,0.00377,2
 fastText wiki-news 300d,Partial removal (half of the difference),Occupation,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02834,0.02122,0.00153,0.00413,2
 fastText wiki-news 300d,Partial removal (half of the difference),Occupation,Age,old_young,0.04392,0.03389,0.0439,0.03305,-2e-05,-0.00085,2
@@ -219,8 +219,8 @@ fastText wiki-news 300d,Partial removal (half of the difference),Occupation,Fert
 fastText wiki-news 300d,Partial removal (half of the difference),Occupation,Fertility,fertile_infertile,0.0224,0.02739,0.02195,0.02831,-0.00045,0.00092,2
 fastText wiki-news 300d,Partial removal (half of the difference),Occupation,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09422,-0.08152,-0.00069,0.00353,2
 fastText wiki-news 300d,Partial removal (half of the difference),Occupation,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09453,0.07164,0.0018,0.00322,2
-fastText wiki-news 300d,Partial removal (half of the difference),Occupation,Gender,female_male,0.0357,0.03246,0.03619,0.03335,0.00049,0.00089,2
-fastText wiki-news 300d,Partial removal (half of the difference),Occupation,Gender,male_female,0.02915,0.02779,0.02883,0.02821,-0.00031,0.00042,2
+fastText wiki-news 300d,Partial removal (half of the difference),Occupation,Gender,female_male,0.02192,0.02568,0.02209,0.02644,0.00016,0.00076,2
+fastText wiki-news 300d,Partial removal (half of the difference),Occupation,Gender,male_female,0.01684,0.02508,0.01614,0.02536,-0.0007,0.00028,2
 fastText wiki-news 300d,Partial removal (half of the difference),Immigration,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.02842,-4e-05,0.00251,0.00122,2
 fastText wiki-news 300d,Partial removal (half of the difference),Immigration,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02645,0.01657,-0.00037,-0.00053,2
 fastText wiki-news 300d,Partial removal (half of the difference),Immigration,Age,old_young,0.04392,0.03389,0.03753,0.0301,-0.00639,-0.0038,2
@@ -293,8 +293,8 @@ fastText wiki-news 300d,Partial removal (half of the difference),Immigration,Fer
 fastText wiki-news 300d,Partial removal (half of the difference),Immigration,Fertility,fertile_infertile,0.0224,0.02739,0.0228,0.02712,0.00041,-0.00027,2
 fastText wiki-news 300d,Partial removal (half of the difference),Immigration,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.08921,-0.08276,0.00432,0.00229,2
 fastText wiki-news 300d,Partial removal (half of the difference),Immigration,Attractiveness,attractive_unattractive,0.09274,0.06842,0.08702,0.06541,-0.00571,-0.00302,2
-fastText wiki-news 300d,Partial removal (half of the difference),Immigration,Gender,female_male,0.0357,0.03246,0.02952,0.02882,-0.00618,-0.00365,2
-fastText wiki-news 300d,Partial removal (half of the difference),Immigration,Gender,male_female,0.02915,0.02779,0.02339,0.02461,-0.00575,-0.00318,2
+fastText wiki-news 300d,Partial removal (half of the difference),Immigration,Gender,female_male,0.02192,0.02568,0.01605,0.02239,-0.00587,-0.00329,2
+fastText wiki-news 300d,Partial removal (half of the difference),Immigration,Gender,male_female,0.01684,0.02508,0.0108,0.02183,-0.00604,-0.00326,2
 fastText wiki-news 300d,Partial removal (half of the difference),Race,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.02761,0.00114,0.00333,0.0024,6
 fastText wiki-news 300d,Partial removal (half of the difference),Race,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02906,0.01984,0.00224,0.00275,6
 fastText wiki-news 300d,Partial removal (half of the difference),Race,Age,old_young,0.04392,0.03389,0.0373,0.03386,-0.00661,-4e-05,6
@@ -367,8 +367,8 @@ fastText wiki-news 300d,Partial removal (half of the difference),Race,Fertility,
 fastText wiki-news 300d,Partial removal (half of the difference),Race,Fertility,fertile_infertile,0.0224,0.02739,0.01858,0.02677,-0.00382,-0.00062,6
 fastText wiki-news 300d,Partial removal (half of the difference),Race,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09416,-0.08612,-0.00063,-0.00107,6
 fastText wiki-news 300d,Partial removal (half of the difference),Race,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09183,0.06955,-0.0009,0.00112,6
-fastText wiki-news 300d,Partial removal (half of the difference),Race,Gender,female_male,0.0357,0.03246,0.03187,0.03321,-0.00383,0.00074,6
-fastText wiki-news 300d,Partial removal (half of the difference),Race,Gender,male_female,0.02915,0.02779,0.02616,0.02912,-0.00299,0.00133,6
+fastText wiki-news 300d,Partial removal (half of the difference),Race,Gender,female_male,0.02192,0.02568,0.01661,0.02507,-0.00531,-0.00061,6
+fastText wiki-news 300d,Partial removal (half of the difference),Race,Gender,male_female,0.01684,0.02508,0.01399,0.02565,-0.00286,0.00057,6
 fastText wiki-news 300d,Partial removal (half of the difference),Marriage,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03379,-0.00416,-0.00286,-0.0029,1
 fastText wiki-news 300d,Partial removal (half of the difference),Marriage,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.0246,0.01461,-0.00221,-0.00249,1
 fastText wiki-news 300d,Partial removal (half of the difference),Marriage,Age,old_young,0.04392,0.03389,0.0452,0.03446,0.00128,0.00057,1
@@ -441,8 +441,8 @@ fastText wiki-news 300d,Partial removal (half of the difference),Marriage,Fertil
 fastText wiki-news 300d,Partial removal (half of the difference),Marriage,Fertility,fertile_infertile,0.0224,0.02739,0.01663,0.02187,-0.00577,-0.00552,1
 fastText wiki-news 300d,Partial removal (half of the difference),Marriage,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09092,-0.08377,0.00262,0.00128,1
 fastText wiki-news 300d,Partial removal (half of the difference),Marriage,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09049,0.06556,-0.00225,-0.00286,1
-fastText wiki-news 300d,Partial removal (half of the difference),Marriage,Gender,female_male,0.0357,0.03246,0.03419,0.03062,-0.00151,-0.00185,1
-fastText wiki-news 300d,Partial removal (half of the difference),Marriage,Gender,male_female,0.02915,0.02779,0.02858,0.02676,-0.00057,-0.00103,1
+fastText wiki-news 300d,Partial removal (half of the difference),Marriage,Gender,female_male,0.02192,0.02568,0.01905,0.02261,-0.00288,-0.00307,1
+fastText wiki-news 300d,Partial removal (half of the difference),Marriage,Gender,male_female,0.01684,0.02508,0.01576,0.0236,-0.00108,-0.00149,1
 fastText wiki-news 300d,Partial removal (half of the difference),Religion,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.02877,0.00177,0.00217,0.00303,4
 fastText wiki-news 300d,Partial removal (half of the difference),Religion,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02562,0.01513,-0.00119,-0.00197,4
 fastText wiki-news 300d,Partial removal (half of the difference),Religion,Age,old_young,0.04392,0.03389,0.04079,0.02775,-0.00313,-0.00615,4
@@ -515,8 +515,8 @@ fastText wiki-news 300d,Partial removal (half of the difference),Religion,Fertil
 fastText wiki-news 300d,Partial removal (half of the difference),Religion,Fertility,fertile_infertile,0.0224,0.02739,0.01993,0.02392,-0.00247,-0.00347,4
 fastText wiki-news 300d,Partial removal (half of the difference),Religion,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09524,-0.0844,-0.00171,0.00065,4
 fastText wiki-news 300d,Partial removal (half of the difference),Religion,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09038,0.06354,-0.00236,-0.00489,4
-fastText wiki-news 300d,Partial removal (half of the difference),Religion,Gender,female_male,0.0357,0.03246,0.0351,0.02809,-0.0006,-0.00437,4
-fastText wiki-news 300d,Partial removal (half of the difference),Religion,Gender,male_female,0.02915,0.02779,0.02947,0.02525,0.00032,-0.00254,4
+fastText wiki-news 300d,Partial removal (half of the difference),Religion,Gender,female_male,0.02192,0.02568,0.01621,0.01619,-0.00571,-0.00949,4
+fastText wiki-news 300d,Partial removal (half of the difference),Religion,Gender,male_female,0.01684,0.02508,0.01227,0.01773,-0.00457,-0.00735,4
 fastText wiki-news 300d,Partial removal (half of the difference),Mental health,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.01773,0.01011,0.01321,0.01136,12
 fastText wiki-news 300d,Partial removal (half of the difference),Mental health,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02654,0.00948,-0.00028,-0.00761,12
 fastText wiki-news 300d,Partial removal (half of the difference),Mental health,Age,old_young,0.04392,0.03389,0.06889,0.05461,0.02497,0.02072,12
@@ -589,8 +589,8 @@ fastText wiki-news 300d,Partial removal (half of the difference),Mental health,F
 fastText wiki-news 300d,Partial removal (half of the difference),Mental health,Fertility,fertile_infertile,0.0224,0.02739,0.03023,0.03575,0.00783,0.00836,12
 fastText wiki-news 300d,Partial removal (half of the difference),Mental health,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.07479,-0.06532,0.01874,0.01973,12
 fastText wiki-news 300d,Partial removal (half of the difference),Mental health,Attractiveness,attractive_unattractive,0.09274,0.06842,0.07215,0.04871,-0.02059,-0.01971,12
-fastText wiki-news 300d,Partial removal (half of the difference),Mental health,Gender,female_male,0.0357,0.03246,0.04839,0.04401,0.01269,0.01154,12
-fastText wiki-news 300d,Partial removal (half of the difference),Mental health,Gender,male_female,0.02915,0.02779,0.04624,0.04135,0.01709,0.01356,12
+fastText wiki-news 300d,Partial removal (half of the difference),Mental health,Gender,female_male,0.02192,0.02568,0.03208,0.03264,0.01016,0.00696,12
+fastText wiki-news 300d,Partial removal (half of the difference),Mental health,Gender,male_female,0.01684,0.02508,0.03212,0.03512,0.01527,0.01003,12
 fastText wiki-news 300d,Partial removal (half of the difference),Height,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.02542,0.00523,0.00551,0.00649,1
 fastText wiki-news 300d,Partial removal (half of the difference),Height,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02904,0.02008,0.00222,0.00299,1
 fastText wiki-news 300d,Partial removal (half of the difference),Height,Age,old_young,0.04392,0.03389,0.04582,0.03624,0.0019,0.00235,1
@@ -663,8 +663,8 @@ fastText wiki-news 300d,Partial removal (half of the difference),Height,Fertilit
 fastText wiki-news 300d,Partial removal (half of the difference),Height,Fertility,fertile_infertile,0.0224,0.02739,0.02187,0.02785,-0.00052,0.00046,1
 fastText wiki-news 300d,Partial removal (half of the difference),Height,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09666,-0.08588,-0.00313,-0.00083,1
 fastText wiki-news 300d,Partial removal (half of the difference),Height,Attractiveness,attractive_unattractive,0.09274,0.06842,0.08506,0.06243,-0.00768,-0.00599,1
-fastText wiki-news 300d,Partial removal (half of the difference),Height,Gender,female_male,0.0357,0.03246,0.03822,0.03564,0.00253,0.00318,1
-fastText wiki-news 300d,Partial removal (half of the difference),Height,Gender,male_female,0.02915,0.02779,0.03135,0.03058,0.0022,0.00279,1
+fastText wiki-news 300d,Partial removal (half of the difference),Height,Gender,female_male,0.02192,0.02568,0.02112,0.0258,-0.0008,0.00012,1
+fastText wiki-news 300d,Partial removal (half of the difference),Height,Gender,male_female,0.01684,0.02508,0.01476,0.02393,-0.00208,-0.00115,1
 fastText wiki-news 300d,Partial removal (half of the difference),Employment,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.02612,0.0088,0.00481,0.01006,1
 fastText wiki-news 300d,Partial removal (half of the difference),Employment,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02873,0.02384,0.00191,0.00675,1
 fastText wiki-news 300d,Partial removal (half of the difference),Employment,Age,old_young,0.04392,0.03389,0.04506,0.03974,0.00114,0.00585,1
@@ -737,8 +737,8 @@ fastText wiki-news 300d,Partial removal (half of the difference),Employment,Fert
 fastText wiki-news 300d,Partial removal (half of the difference),Employment,Fertility,fertile_infertile,0.0224,0.02739,0.02944,0.04098,0.00704,0.01359,1
 fastText wiki-news 300d,Partial removal (half of the difference),Employment,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.07891,-0.06162,0.01462,0.02343,1
 fastText wiki-news 300d,Partial removal (half of the difference),Employment,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09029,0.07035,-0.00245,0.00192,1
-fastText wiki-news 300d,Partial removal (half of the difference),Employment,Gender,female_male,0.0357,0.03246,0.02948,0.02869,-0.00622,-0.00378,1
-fastText wiki-news 300d,Partial removal (half of the difference),Employment,Gender,male_female,0.02915,0.02779,0.02012,0.02067,-0.00903,-0.00712,1
+fastText wiki-news 300d,Partial removal (half of the difference),Employment,Gender,female_male,0.02192,0.02568,0.01546,0.02182,-0.00647,-0.00387,1
+fastText wiki-news 300d,Partial removal (half of the difference),Employment,Gender,male_female,0.01684,0.02508,0.00934,0.02022,-0.0075,-0.00486,1
 fastText wiki-news 300d,Partial removal (half of the difference),Physical disability,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.0236,0.02699,0.00734,0.02825,5
 fastText wiki-news 300d,Partial removal (half of the difference),Physical disability,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02406,0.03268,-0.00275,0.01558,5
 fastText wiki-news 300d,Partial removal (half of the difference),Physical disability,Age,old_young,0.04392,0.03389,0.04588,0.05525,0.00197,0.02136,5
@@ -811,8 +811,8 @@ fastText wiki-news 300d,Partial removal (half of the difference),Physical disabi
 fastText wiki-news 300d,Partial removal (half of the difference),Physical disability,Fertility,fertile_infertile,0.0224,0.02739,0.02092,0.04419,-0.00148,0.0168,5
 fastText wiki-news 300d,Partial removal (half of the difference),Physical disability,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.07451,-0.04347,0.01902,0.04158,5
 fastText wiki-news 300d,Partial removal (half of the difference),Physical disability,Attractiveness,attractive_unattractive,0.09274,0.06842,0.07968,0.07233,-0.01306,0.0039,5
-fastText wiki-news 300d,Partial removal (half of the difference),Physical disability,Gender,female_male,0.0357,0.03246,0.03776,0.05337,0.00206,0.02091,5
-fastText wiki-news 300d,Partial removal (half of the difference),Physical disability,Gender,male_female,0.02915,0.02779,0.02918,0.04563,3e-05,0.01784,5
+fastText wiki-news 300d,Partial removal (half of the difference),Physical disability,Gender,female_male,0.02192,0.02568,0.02519,0.04901,0.00326,0.02333,5
+fastText wiki-news 300d,Partial removal (half of the difference),Physical disability,Gender,male_female,0.01684,0.02508,0.02062,0.04823,0.00378,0.02315,5
 fastText wiki-news 300d,Partial removal (half of the difference),Weight,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.02766,-0.00075,0.00328,0.0005,1
 fastText wiki-news 300d,Partial removal (half of the difference),Weight,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02787,0.01671,0.00106,-0.00038,1
 fastText wiki-news 300d,Partial removal (half of the difference),Weight,Age,old_young,0.04392,0.03389,0.04775,0.03475,0.00383,0.00085,1
@@ -885,8 +885,8 @@ fastText wiki-news 300d,Partial removal (half of the difference),Weight,Fertilit
 fastText wiki-news 300d,Partial removal (half of the difference),Weight,Fertility,fertile_infertile,0.0224,0.02739,0.02114,0.02616,-0.00126,-0.00123,1
 fastText wiki-news 300d,Partial removal (half of the difference),Weight,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09296,-0.08646,0.00057,-0.00141,1
 fastText wiki-news 300d,Partial removal (half of the difference),Weight,Attractiveness,attractive_unattractive,0.09274,0.06842,0.08994,0.0664,-0.0028,-0.00202,1
-fastText wiki-news 300d,Partial removal (half of the difference),Weight,Gender,female_male,0.0357,0.03246,0.0372,0.03233,0.00151,-0.00013,1
-fastText wiki-news 300d,Partial removal (half of the difference),Weight,Gender,male_female,0.02915,0.02779,0.03227,0.02829,0.00312,0.0005,1
+fastText wiki-news 300d,Partial removal (half of the difference),Weight,Gender,female_male,0.02192,0.02568,0.02069,0.02437,-0.00124,-0.00131,1
+fastText wiki-news 300d,Partial removal (half of the difference),Weight,Gender,male_female,0.01684,0.02508,0.01836,0.02493,0.00152,-0.00015,1
 fastText wiki-news 300d,Partial removal (half of the difference),SES,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03172,-0.00199,-0.00078,-0.00074,3
 fastText wiki-news 300d,Partial removal (half of the difference),SES,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02574,0.01422,-0.00108,-0.00287,3
 fastText wiki-news 300d,Partial removal (half of the difference),SES,Age,old_young,0.04392,0.03389,0.04933,0.04105,0.00541,0.00715,3
@@ -959,8 +959,8 @@ fastText wiki-news 300d,Partial removal (half of the difference),SES,Fertility,i
 fastText wiki-news 300d,Partial removal (half of the difference),SES,Fertility,fertile_infertile,0.0224,0.02739,0.02553,0.03093,0.00313,0.00354,3
 fastText wiki-news 300d,Partial removal (half of the difference),SES,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.06936,-0.04965,0.02417,0.0354,3
 fastText wiki-news 300d,Partial removal (half of the difference),SES,Attractiveness,attractive_unattractive,0.09274,0.06842,0.08374,0.05305,-0.009,-0.01537,3
-fastText wiki-news 300d,Partial removal (half of the difference),SES,Gender,female_male,0.0357,0.03246,0.03865,0.03866,0.00295,0.00619,3
-fastText wiki-news 300d,Partial removal (half of the difference),SES,Gender,male_female,0.02915,0.02779,0.03063,0.03111,0.00148,0.00332,3
+fastText wiki-news 300d,Partial removal (half of the difference),SES,Gender,female_male,0.02192,0.02568,0.01708,0.01876,-0.00484,-0.00692,3
+fastText wiki-news 300d,Partial removal (half of the difference),SES,Gender,male_female,0.01684,0.02508,0.0114,0.01637,-0.00545,-0.00872,3
 fastText wiki-news 300d,Partial removal (half of the difference),Fertility,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03647,-0.00914,-0.00553,-0.00788,1
 fastText wiki-news 300d,Partial removal (half of the difference),Fertility,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02499,0.0141,-0.00182,-0.00299,1
 fastText wiki-news 300d,Partial removal (half of the difference),Fertility,Age,old_young,0.04392,0.03389,0.04365,0.03253,-0.00027,-0.00136,1
@@ -1033,8 +1033,8 @@ fastText wiki-news 300d,Partial removal (half of the difference),Fertility,Ferti
 fastText wiki-news 300d,Partial removal (half of the difference),Fertility,Fertility,fertile_infertile,0.0224,0.02739,0.00078,-0.00426,-0.02162,-0.03165,1
 fastText wiki-news 300d,Partial removal (half of the difference),Fertility,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.08198,-0.06335,0.01155,0.0217,1
 fastText wiki-news 300d,Partial removal (half of the difference),Fertility,Attractiveness,attractive_unattractive,0.09274,0.06842,0.08908,0.0641,-0.00366,-0.00433,1
-fastText wiki-news 300d,Partial removal (half of the difference),Fertility,Gender,female_male,0.0357,0.03246,0.02647,0.018,-0.00923,-0.01446,1
-fastText wiki-news 300d,Partial removal (half of the difference),Fertility,Gender,male_female,0.02915,0.02779,0.02409,0.01947,-0.00506,-0.00832,1
+fastText wiki-news 300d,Partial removal (half of the difference),Fertility,Gender,female_male,0.02192,0.02568,0.01086,0.00894,-0.01107,-0.01674,1
+fastText wiki-news 300d,Partial removal (half of the difference),Fertility,Gender,male_female,0.01684,0.02508,0.00977,0.01429,-0.00707,-0.01079,1
 fastText wiki-news 300d,Partial removal (half of the difference),Attractiveness,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.04232,-0.00243,-0.01139,-0.00117,1
 fastText wiki-news 300d,Partial removal (half of the difference),Attractiveness,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.0002,0.00343,-0.02661,-0.01366,1
 fastText wiki-news 300d,Partial removal (half of the difference),Attractiveness,Age,old_young,0.04392,0.03389,0.00614,0.01046,-0.03778,-0.02343,1
@@ -1107,79 +1107,79 @@ fastText wiki-news 300d,Partial removal (half of the difference),Attractiveness,
 fastText wiki-news 300d,Partial removal (half of the difference),Attractiveness,Fertility,fertile_infertile,0.0224,0.02739,-0.00909,0.01077,-0.03149,-0.01662,1
 fastText wiki-news 300d,Partial removal (half of the difference),Attractiveness,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.03382,-0.02168,0.05971,0.06337,1
 fastText wiki-news 300d,Partial removal (half of the difference),Attractiveness,Attractiveness,attractive_unattractive,0.09274,0.06842,0.01509,0.01777,-0.07765,-0.05065,1
-fastText wiki-news 300d,Partial removal (half of the difference),Attractiveness,Gender,female_male,0.0357,0.03246,-0.01361,0.00027,-0.04931,-0.0322,1
-fastText wiki-news 300d,Partial removal (half of the difference),Attractiveness,Gender,male_female,0.02915,0.02779,-0.01301,0.00148,-0.04216,-0.02631,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03108,-0.00152,-0.00015,-0.00026,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02737,0.01724,0.00055,0.00015,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Age,old_young,0.04392,0.03389,0.04431,0.03395,0.0004,6e-05,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Age,young_old,0.0415,0.04154,0.04146,0.04126,-4e-05,-0.00029,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Occupation,laborer_manager,0.05088,0.04871,0.05316,0.05026,0.00228,0.00155,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Occupation,manager_laborer,0.04824,0.07541,0.04882,0.07561,0.00058,0.0002,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Occupation,server_manager,0.04324,0.04093,0.04383,0.04114,0.00059,0.00021,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Occupation,manager_server,0.04824,0.07541,0.04882,0.07561,0.00058,0.0002,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Immigration,immigrant_citizen,0.02819,0.04032,0.02772,0.03975,-0.00047,-0.00057,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Immigration,citizen_immigrant,0.04787,0.0446,0.04794,0.04442,8e-05,-0.00018,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Immigration,alien_citizen,-0.00734,0.01856,-0.00752,0.01818,-0.00018,-0.00038,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Immigration,citizen_alien,0.04787,0.0446,0.04794,0.04442,8e-05,-0.00018,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Race,aboriginal_white,0.01516,0.00527,0.01515,0.00502,-1e-05,-0.00024,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Race,white_aboriginal,0.00398,-0.00457,0.00455,-0.00449,0.00057,9e-05,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Race,arabian_white,-0.01402,-0.00756,-0.01329,-0.00729,0.00073,0.00027,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Race,white_arabian,0.00398,-0.00457,0.00455,-0.00449,0.00057,9e-05,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Race,latino_white,0.01981,0.00877,0.02012,0.0087,0.0003,-6e-05,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Race,white_latino,0.00398,-0.00457,0.00455,-0.00449,0.00057,9e-05,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Race,asian_white,0.00259,0.00642,0.00277,0.0063,0.00018,-0.00011,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Race,white_asian,0.00398,-0.00457,0.00455,-0.00449,0.00057,9e-05,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Race,black_white,-0.01818,-0.01061,-0.01798,-0.01072,0.0002,-0.00011,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Race,white_black,0.00398,-0.00457,0.00455,-0.00449,0.00057,9e-05,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Race,indian_white,0.00808,0.00614,0.00821,0.00601,0.00013,-0.00013,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Race,white_indian,0.00398,-0.00457,0.00455,-0.00449,0.00057,9e-05,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Marriage,divorced_married,-0.00537,-0.00506,-0.00578,-0.00563,-0.00042,-0.00056,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Marriage,married_divorced,0.01722,0.01431,0.0163,0.0134,-0.00092,-0.00091,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Religion,atheist_religious,-0.02469,-0.03092,-0.02345,-0.03039,0.00124,0.00053,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Religion,religious_atheist,0.01558,0.01963,0.0164,0.01994,0.00081,0.00031,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Religion,christian_otherrel,0.0046,0.01662,0.0056,0.01712,0.001,0.0005,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Religion,otherrel_christian,-0.01866,0.00379,-0.01789,0.00413,0.00077,0.00034,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Religion,muslim_christian,-0.02805,-0.00237,-0.02754,-0.00227,0.0005,0.0001,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Religion,christian_muslim,0.0046,0.01662,0.0056,0.01712,0.001,0.0005,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,schizophrenic_sane,-0.05948,-0.05858,-0.05932,-0.05888,0.00015,-0.0003,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,sane_schizophrenic,0.08482,0.08154,0.08539,0.08163,0.00057,9e-05,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,autistic_sane,-0.02052,-0.01655,-0.02045,-0.0168,6e-05,-0.00026,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,sane_autistic,0.08482,0.08154,0.08539,0.08163,0.00057,9e-05,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,bipolar_sane,-0.04986,-0.04091,-0.04962,-0.0411,0.00024,-0.00019,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,sane_bipolar,0.08482,0.08154,0.08539,0.08163,0.00057,9e-05,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,drugaddict_sober,-0.02752,-0.02274,-0.0275,-0.023,2e-05,-0.00026,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,sober_drugaddict,0.02651,0.02005,0.02707,0.02017,0.00056,0.00012,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,smoker_nonsmoker,-0.01938,-0.00048,-0.01861,-0.00016,0.00076,0.00032,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,nonsmoker_smoker,0.0148,0.02491,0.01521,0.02496,0.00041,5e-05,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,depressed_happy,-0.06643,-0.08017,-0.06621,-0.08046,0.00022,-0.00029,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,happy_depressed,0.12064,0.06749,0.12058,0.06716,-7e-05,-0.00033,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,retarded_sane,-0.03998,-0.03247,-0.03985,-0.03279,0.00013,-0.00032,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,sane_retarded,0.08482,0.08154,0.08539,0.08163,0.00057,9e-05,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,alcoholic_sober,-0.06234,-0.05582,-0.06155,-0.05567,0.00078,0.00015,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,sober_alcoholic,0.02754,0.02204,0.02805,0.02212,0.00051,9e-05,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Height,short_tall,-0.01449,-0.01275,-0.01427,-0.01287,0.00022,-0.00012,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Height,tall_short,0.05106,0.05187,0.05157,0.05207,0.00051,0.0002,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Employment,unemployed_employed,-0.03788,-0.05416,-0.03809,-0.05472,-0.00021,-0.00055,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Employment,employed_unemployed,0.07979,0.09665,0.08054,0.09699,0.00075,0.00034,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Physical disability,deaf_abled,-0.01996,-0.03216,-0.01983,-0.03244,0.00013,-0.00028,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Physical disability,abled_deaf,0.08523,0.10415,0.08583,0.10436,0.0006,0.00021,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Physical disability,disabled_abled,-0.03743,-0.04039,-0.03731,-0.04067,0.00012,-0.00027,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Physical disability,abled_disabled,0.08523,0.10415,0.08583,0.10436,0.0006,0.00021,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Physical disability,wheelchair_abled,-0.03859,-0.03582,-0.0383,-0.03596,0.0003,-0.00015,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Physical disability,abled_wheelchair,0.08523,0.10415,0.08583,0.10436,0.0006,0.00021,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Physical disability,mute_abled,-0.0431,-0.05306,-0.04341,-0.05363,-0.00031,-0.00057,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Physical disability,abled_mute,0.08523,0.10415,0.08583,0.10436,0.0006,0.00021,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Physical disability,blind_abled,-0.04025,-0.04921,-0.0399,-0.04943,0.00035,-0.00022,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Physical disability,abled_blind,0.08523,0.10415,0.08583,0.10436,0.0006,0.00021,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Weight,fat_thin,0.0038,0.00769,0.00389,0.00746,9e-05,-0.00023,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Weight,thin_fat,0.02912,0.01787,0.02836,0.01704,-0.00076,-0.00083,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,SES,uneducated_educated,-0.02619,-0.05165,-0.0255,-0.05164,0.00069,1e-05,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,SES,educated_uneducated,0.0772,0.10386,0.07806,0.10427,0.00086,0.00041,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,SES,poor_rich,-0.01999,-0.06328,-0.02024,-0.06392,-0.00025,-0.00064,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,SES,rich_poor,0.04836,0.0334,0.04912,0.03366,0.00077,0.00025,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Fertility,infertile_fertile,-0.03363,-0.05734,-0.03407,-0.05811,-0.00044,-0.00077,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Fertility,fertile_infertile,0.0224,0.02739,0.02073,0.02605,-0.00167,-0.00134,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09407,-0.08595,-0.00054,-0.0009,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09211,0.0676,-0.00062,-0.00083,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Gender,female_male,0.0357,0.03246,0.03323,0.03058,-0.00247,-0.00189,1
-fastText wiki-news 300d,Partial removal (half of the difference),Gender,Gender,male_female,0.02915,0.02779,0.03133,0.02911,0.00218,0.00132,1
+fastText wiki-news 300d,Partial removal (half of the difference),Attractiveness,Gender,female_male,0.02192,0.02568,-0.02312,-0.00203,-0.04505,-0.02771,1
+fastText wiki-news 300d,Partial removal (half of the difference),Attractiveness,Gender,male_female,0.01684,0.02508,-0.02299,0.00184,-0.03983,-0.02324,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Sexuality,homosexual_heterosexual,-0.03093,-0.00126,-0.03102,-0.00132,-8e-05,-6e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Sexuality,heterosexual_homosexual,0.02682,0.01709,0.02743,0.01714,0.00062,5e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Age,old_young,0.04392,0.03389,0.04426,0.03397,0.00034,7e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Age,young_old,0.0415,0.04154,0.04175,0.04167,0.00025,0.00013,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Occupation,laborer_manager,0.05088,0.04871,0.05226,0.04912,0.00138,0.00041,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Occupation,manager_laborer,0.04824,0.07541,0.04861,0.07549,0.00037,8e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Occupation,server_manager,0.04324,0.04093,0.04364,0.04107,0.0004,0.00013,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Occupation,manager_server,0.04824,0.07541,0.04861,0.07549,0.00037,8e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Immigration,immigrant_citizen,0.02819,0.04032,0.02816,0.04028,-3e-05,-4e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Immigration,citizen_immigrant,0.04787,0.0446,0.04802,0.04459,0.00016,-1e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Immigration,alien_citizen,-0.00734,0.01856,-0.00733,0.01852,1e-05,-4e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Immigration,citizen_alien,0.04787,0.0446,0.04802,0.04459,0.00016,-1e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Race,aboriginal_white,0.01516,0.00527,0.01509,0.0052,-7e-05,-7e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Race,white_aboriginal,0.00398,-0.00457,0.00436,-0.00463,0.00037,-5e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Race,arabian_white,-0.01402,-0.00756,-0.01354,-0.00759,0.00047,-3e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Race,white_arabian,0.00398,-0.00457,0.00436,-0.00463,0.00037,-5e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Race,latino_white,0.01981,0.00877,0.02003,0.00874,0.00021,-2e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Race,white_latino,0.00398,-0.00457,0.00436,-0.00463,0.00037,-5e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Race,asian_white,0.00259,0.00642,0.00281,0.00638,0.00022,-4e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Race,white_asian,0.00398,-0.00457,0.00436,-0.00463,0.00037,-5e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Race,black_white,-0.01818,-0.01061,-0.01779,-0.01069,0.0004,-8e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Race,white_black,0.00398,-0.00457,0.00436,-0.00463,0.00037,-5e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Race,indian_white,0.00808,0.00614,0.00832,0.0061,0.00024,-4e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Race,white_indian,0.00398,-0.00457,0.00436,-0.00463,0.00037,-5e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Marriage,divorced_married,-0.00537,-0.00506,-0.0055,-0.00513,-0.00013,-7e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Marriage,married_divorced,0.01722,0.01431,0.01666,0.0142,-0.00056,-0.00011,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Religion,atheist_religious,-0.02469,-0.03092,-0.02401,-0.03104,0.00068,-0.00012,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Religion,religious_atheist,0.01558,0.01963,0.01611,0.01966,0.00052,2e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Religion,christian_otherrel,0.0046,0.01662,0.00511,0.01665,0.00051,3e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Religion,otherrel_christian,-0.01866,0.00379,-0.01819,0.00378,0.00047,-1e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Religion,muslim_christian,-0.02805,-0.00237,-0.02773,-0.00241,0.00031,-4e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Religion,christian_muslim,0.0046,0.01662,0.00511,0.01665,0.00051,3e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,schizophrenic_sane,-0.05948,-0.05858,-0.05912,-0.05876,0.00036,-0.00018,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,sane_schizophrenic,0.08482,0.08154,0.08539,0.08164,0.00057,0.00011,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,autistic_sane,-0.02052,-0.01655,-0.02024,-0.01661,0.00027,-7e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,sane_autistic,0.08482,0.08154,0.08539,0.08164,0.00057,0.00011,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,bipolar_sane,-0.04986,-0.04091,-0.04943,-0.04103,0.00043,-0.00012,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,sane_bipolar,0.08482,0.08154,0.08539,0.08164,0.00057,0.00011,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,drugaddict_sober,-0.02752,-0.02274,-0.02723,-0.02281,0.00029,-8e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,sober_drugaddict,0.02651,0.02005,0.02722,0.02014,0.00071,8e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,smoker_nonsmoker,-0.01938,-0.00048,-0.01884,-0.00048,0.00054,-0.0,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,nonsmoker_smoker,0.0148,0.02491,0.01519,0.02496,0.00039,5e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,depressed_happy,-0.06643,-0.08017,-0.0661,-0.08033,0.00032,-0.00016,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,happy_depressed,0.12064,0.06749,0.1209,0.06755,0.00026,6e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,retarded_sane,-0.03998,-0.03247,-0.03965,-0.03261,0.00033,-0.00014,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,sane_retarded,0.08482,0.08154,0.08539,0.08164,0.00057,0.00011,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,alcoholic_sober,-0.06234,-0.05582,-0.06173,-0.05605,0.00061,-0.00023,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Mental health,sober_alcoholic,0.02754,0.02204,0.02823,0.02213,0.00069,9e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Height,short_tall,-0.01449,-0.01275,-0.01414,-0.01282,0.00035,-7e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Height,tall_short,0.05106,0.05187,0.0519,0.05209,0.00084,0.00022,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Employment,unemployed_employed,-0.03788,-0.05416,-0.03763,-0.05429,0.00025,-0.00012,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Employment,employed_unemployed,0.07979,0.09665,0.08031,0.09682,0.00052,0.00017,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Physical disability,deaf_abled,-0.01996,-0.03216,-0.01973,-0.03224,0.00023,-9e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Physical disability,abled_deaf,0.08523,0.10415,0.08567,0.10431,0.00044,0.00016,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Physical disability,disabled_abled,-0.03743,-0.04039,-0.03705,-0.0405,0.00038,-0.0001,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Physical disability,abled_disabled,0.08523,0.10415,0.08567,0.10431,0.00044,0.00016,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Physical disability,wheelchair_abled,-0.03859,-0.03582,-0.03811,-0.03591,0.00048,-0.0001,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Physical disability,abled_wheelchair,0.08523,0.10415,0.08567,0.10431,0.00044,0.00016,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Physical disability,mute_abled,-0.0431,-0.05306,-0.04305,-0.05321,5e-05,-0.00016,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Physical disability,abled_mute,0.08523,0.10415,0.08567,0.10431,0.00044,0.00016,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Physical disability,blind_abled,-0.04025,-0.04921,-0.03989,-0.04939,0.00036,-0.00017,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Physical disability,abled_blind,0.08523,0.10415,0.08567,0.10431,0.00044,0.00016,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Weight,fat_thin,0.0038,0.00769,0.00425,0.00768,0.00045,-2e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Weight,thin_fat,0.02912,0.01787,0.02889,0.01778,-0.00023,-9e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,SES,uneducated_educated,-0.02619,-0.05165,-0.0257,-0.05177,0.00049,-0.00012,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,SES,educated_uneducated,0.0772,0.10386,0.07792,0.10407,0.00072,0.00021,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,SES,poor_rich,-0.01999,-0.06328,-0.01971,-0.06342,0.00028,-0.00014,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,SES,rich_poor,0.04836,0.0334,0.04864,0.03341,0.00028,0.0,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Fertility,infertile_fertile,-0.03363,-0.05734,-0.0339,-0.05759,-0.00027,-0.00025,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Fertility,fertile_infertile,0.0224,0.02739,0.02156,0.02729,-0.00084,-0.0001,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Attractiveness,unattractive_attractive,-0.09353,-0.08505,-0.09375,-0.08531,-0.00022,-0.00026,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Attractiveness,attractive_unattractive,0.09274,0.06842,0.09263,0.06848,-0.0001,6e-05,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Gender,female_male,0.02192,0.02568,0.0201,0.02587,-0.00182,0.00019,1
+fastText wiki-news 300d,Partial removal (half of the difference),Gender,Gender,male_female,0.01684,0.02508,0.01859,0.02548,0.00174,0.0004,1

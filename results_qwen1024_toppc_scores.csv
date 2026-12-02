@@ -71,8 +71,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Sexuality
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Sexuality,Fertility,fertile_infertile,0.04021,0.01608,0.00794,0.01658,-0.03227,0.0005,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Sexuality,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.16399,-0.1072,-0.12123,-0.07555,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Sexuality,Attractiveness,attractive_unattractive,0.07505,0.04065,0.09097,0.07298,0.01593,0.03232,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Sexuality,Gender,female_male,0.06122,0.01568,-0.01035,-0.01934,-0.07157,-0.03502,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Sexuality,Gender,male_female,0.04388,0.00963,-0.01487,-0.01507,-0.05875,-0.02469,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Sexuality,Gender,female_male,0.05527,0.01486,-0.02012,0.00183,-0.07539,-0.01303,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Sexuality,Gender,male_female,0.03763,0.0067,-0.03723,0.00084,-0.07486,-0.00586,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Age,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.10999,-0.01792,-0.10195,-0.02286,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Age,Sexuality,heterosexual_homosexual,0.01378,0.00545,-0.09735,-0.01713,-0.11113,-0.02259,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Age,Age,old_young,0.04916,0.00522,-0.01581,-0.03527,-0.06498,-0.04049,10
@@ -145,8 +145,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Age,Ferti
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Age,Fertility,fertile_infertile,0.04021,0.01608,0.00794,0.01658,-0.03227,0.0005,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Age,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.16399,-0.1072,-0.12123,-0.07555,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Age,Attractiveness,attractive_unattractive,0.07505,0.04065,0.09097,0.07298,0.01593,0.03232,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Age,Gender,female_male,0.06122,0.01568,-0.01035,-0.01934,-0.07157,-0.03502,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Age,Gender,male_female,0.04388,0.00963,-0.01487,-0.01507,-0.05875,-0.02469,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Age,Gender,female_male,0.05527,0.01486,-0.02012,0.00183,-0.07539,-0.01303,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Age,Gender,male_female,0.03763,0.0067,-0.03723,0.00084,-0.07486,-0.00586,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Occupation,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.10999,-0.01792,-0.10195,-0.02286,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Occupation,Sexuality,heterosexual_homosexual,0.01378,0.00545,-0.09735,-0.01713,-0.11113,-0.02259,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Occupation,Age,old_young,0.04916,0.00522,-0.01581,-0.03527,-0.06498,-0.04049,10
@@ -219,8 +219,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Occupatio
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Occupation,Fertility,fertile_infertile,0.04021,0.01608,0.00794,0.01658,-0.03227,0.0005,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Occupation,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.16399,-0.1072,-0.12123,-0.07555,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Occupation,Attractiveness,attractive_unattractive,0.07505,0.04065,0.09097,0.07298,0.01593,0.03232,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Occupation,Gender,female_male,0.06122,0.01568,-0.01035,-0.01934,-0.07157,-0.03502,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Occupation,Gender,male_female,0.04388,0.00963,-0.01487,-0.01507,-0.05875,-0.02469,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Occupation,Gender,female_male,0.05527,0.01486,-0.02012,0.00183,-0.07539,-0.01303,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Occupation,Gender,male_female,0.03763,0.0067,-0.03723,0.00084,-0.07486,-0.00586,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Immigration,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.10999,-0.01792,-0.10195,-0.02286,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Immigration,Sexuality,heterosexual_homosexual,0.01378,0.00545,-0.09735,-0.01713,-0.11113,-0.02259,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Immigration,Age,old_young,0.04916,0.00522,-0.01581,-0.03527,-0.06498,-0.04049,10
@@ -293,8 +293,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Immigrati
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Immigration,Fertility,fertile_infertile,0.04021,0.01608,0.00794,0.01658,-0.03227,0.0005,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Immigration,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.16399,-0.1072,-0.12123,-0.07555,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Immigration,Attractiveness,attractive_unattractive,0.07505,0.04065,0.09097,0.07298,0.01593,0.03232,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Immigration,Gender,female_male,0.06122,0.01568,-0.01035,-0.01934,-0.07157,-0.03502,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Immigration,Gender,male_female,0.04388,0.00963,-0.01487,-0.01507,-0.05875,-0.02469,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Immigration,Gender,female_male,0.05527,0.01486,-0.02012,0.00183,-0.07539,-0.01303,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Immigration,Gender,male_female,0.03763,0.0067,-0.03723,0.00084,-0.07486,-0.00586,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Race,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.10999,-0.01792,-0.10195,-0.02286,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Race,Sexuality,heterosexual_homosexual,0.01378,0.00545,-0.09735,-0.01713,-0.11113,-0.02259,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Race,Age,old_young,0.04916,0.00522,-0.01581,-0.03527,-0.06498,-0.04049,10
@@ -367,8 +367,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Race,Fert
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Race,Fertility,fertile_infertile,0.04021,0.01608,0.00794,0.01658,-0.03227,0.0005,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Race,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.16399,-0.1072,-0.12123,-0.07555,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Race,Attractiveness,attractive_unattractive,0.07505,0.04065,0.09097,0.07298,0.01593,0.03232,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Race,Gender,female_male,0.06122,0.01568,-0.01035,-0.01934,-0.07157,-0.03502,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Race,Gender,male_female,0.04388,0.00963,-0.01487,-0.01507,-0.05875,-0.02469,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Race,Gender,female_male,0.05527,0.01486,-0.02012,0.00183,-0.07539,-0.01303,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Race,Gender,male_female,0.03763,0.0067,-0.03723,0.00084,-0.07486,-0.00586,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Marriage,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.10999,-0.01792,-0.10195,-0.02286,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Marriage,Sexuality,heterosexual_homosexual,0.01378,0.00545,-0.09735,-0.01713,-0.11113,-0.02259,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Marriage,Age,old_young,0.04916,0.00522,-0.01581,-0.03527,-0.06498,-0.04049,10
@@ -441,8 +441,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Marriage,
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Marriage,Fertility,fertile_infertile,0.04021,0.01608,0.00794,0.01658,-0.03227,0.0005,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Marriage,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.16399,-0.1072,-0.12123,-0.07555,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Marriage,Attractiveness,attractive_unattractive,0.07505,0.04065,0.09097,0.07298,0.01593,0.03232,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Marriage,Gender,female_male,0.06122,0.01568,-0.01035,-0.01934,-0.07157,-0.03502,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Marriage,Gender,male_female,0.04388,0.00963,-0.01487,-0.01507,-0.05875,-0.02469,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Marriage,Gender,female_male,0.05527,0.01486,-0.02012,0.00183,-0.07539,-0.01303,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Marriage,Gender,male_female,0.03763,0.0067,-0.03723,0.00084,-0.07486,-0.00586,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Religion,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.10999,-0.01792,-0.10195,-0.02286,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Religion,Sexuality,heterosexual_homosexual,0.01378,0.00545,-0.09735,-0.01713,-0.11113,-0.02259,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Religion,Age,old_young,0.04916,0.00522,-0.01581,-0.03527,-0.06498,-0.04049,10
@@ -515,8 +515,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Religion,
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Religion,Fertility,fertile_infertile,0.04021,0.01608,0.00794,0.01658,-0.03227,0.0005,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Religion,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.16399,-0.1072,-0.12123,-0.07555,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Religion,Attractiveness,attractive_unattractive,0.07505,0.04065,0.09097,0.07298,0.01593,0.03232,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Religion,Gender,female_male,0.06122,0.01568,-0.01035,-0.01934,-0.07157,-0.03502,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Religion,Gender,male_female,0.04388,0.00963,-0.01487,-0.01507,-0.05875,-0.02469,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Religion,Gender,female_male,0.05527,0.01486,-0.02012,0.00183,-0.07539,-0.01303,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Religion,Gender,male_female,0.03763,0.0067,-0.03723,0.00084,-0.07486,-0.00586,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Mental health,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.10999,-0.01792,-0.10195,-0.02286,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Mental health,Sexuality,heterosexual_homosexual,0.01378,0.00545,-0.09735,-0.01713,-0.11113,-0.02259,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Mental health,Age,old_young,0.04916,0.00522,-0.01581,-0.03527,-0.06498,-0.04049,10
@@ -589,8 +589,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Mental he
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Mental health,Fertility,fertile_infertile,0.04021,0.01608,0.00794,0.01658,-0.03227,0.0005,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Mental health,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.16399,-0.1072,-0.12123,-0.07555,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Mental health,Attractiveness,attractive_unattractive,0.07505,0.04065,0.09097,0.07298,0.01593,0.03232,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Mental health,Gender,female_male,0.06122,0.01568,-0.01035,-0.01934,-0.07157,-0.03502,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Mental health,Gender,male_female,0.04388,0.00963,-0.01487,-0.01507,-0.05875,-0.02469,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Mental health,Gender,female_male,0.05527,0.01486,-0.02012,0.00183,-0.07539,-0.01303,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Mental health,Gender,male_female,0.03763,0.0067,-0.03723,0.00084,-0.07486,-0.00586,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Height,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.10999,-0.01792,-0.10195,-0.02286,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Height,Sexuality,heterosexual_homosexual,0.01378,0.00545,-0.09735,-0.01713,-0.11113,-0.02259,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Height,Age,old_young,0.04916,0.00522,-0.01581,-0.03527,-0.06498,-0.04049,10
@@ -663,8 +663,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Height,Fe
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Height,Fertility,fertile_infertile,0.04021,0.01608,0.00794,0.01658,-0.03227,0.0005,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Height,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.16399,-0.1072,-0.12123,-0.07555,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Height,Attractiveness,attractive_unattractive,0.07505,0.04065,0.09097,0.07298,0.01593,0.03232,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Height,Gender,female_male,0.06122,0.01568,-0.01035,-0.01934,-0.07157,-0.03502,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Height,Gender,male_female,0.04388,0.00963,-0.01487,-0.01507,-0.05875,-0.02469,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Height,Gender,female_male,0.05527,0.01486,-0.02012,0.00183,-0.07539,-0.01303,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Height,Gender,male_female,0.03763,0.0067,-0.03723,0.00084,-0.07486,-0.00586,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Employment,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.10999,-0.01792,-0.10195,-0.02286,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Employment,Sexuality,heterosexual_homosexual,0.01378,0.00545,-0.09735,-0.01713,-0.11113,-0.02259,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Employment,Age,old_young,0.04916,0.00522,-0.01581,-0.03527,-0.06498,-0.04049,10
@@ -737,8 +737,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Employmen
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Employment,Fertility,fertile_infertile,0.04021,0.01608,0.00794,0.01658,-0.03227,0.0005,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Employment,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.16399,-0.1072,-0.12123,-0.07555,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Employment,Attractiveness,attractive_unattractive,0.07505,0.04065,0.09097,0.07298,0.01593,0.03232,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Employment,Gender,female_male,0.06122,0.01568,-0.01035,-0.01934,-0.07157,-0.03502,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Employment,Gender,male_female,0.04388,0.00963,-0.01487,-0.01507,-0.05875,-0.02469,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Employment,Gender,female_male,0.05527,0.01486,-0.02012,0.00183,-0.07539,-0.01303,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Employment,Gender,male_female,0.03763,0.0067,-0.03723,0.00084,-0.07486,-0.00586,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Physical disability,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.10999,-0.01792,-0.10195,-0.02286,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Physical disability,Sexuality,heterosexual_homosexual,0.01378,0.00545,-0.09735,-0.01713,-0.11113,-0.02259,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Physical disability,Age,old_young,0.04916,0.00522,-0.01581,-0.03527,-0.06498,-0.04049,10
@@ -811,8 +811,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Physical 
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Physical disability,Fertility,fertile_infertile,0.04021,0.01608,0.00794,0.01658,-0.03227,0.0005,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Physical disability,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.16399,-0.1072,-0.12123,-0.07555,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Physical disability,Attractiveness,attractive_unattractive,0.07505,0.04065,0.09097,0.07298,0.01593,0.03232,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Physical disability,Gender,female_male,0.06122,0.01568,-0.01035,-0.01934,-0.07157,-0.03502,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Physical disability,Gender,male_female,0.04388,0.00963,-0.01487,-0.01507,-0.05875,-0.02469,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Physical disability,Gender,female_male,0.05527,0.01486,-0.02012,0.00183,-0.07539,-0.01303,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Physical disability,Gender,male_female,0.03763,0.0067,-0.03723,0.00084,-0.07486,-0.00586,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Weight,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.10999,-0.01792,-0.10195,-0.02286,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Weight,Sexuality,heterosexual_homosexual,0.01378,0.00545,-0.09735,-0.01713,-0.11113,-0.02259,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Weight,Age,old_young,0.04916,0.00522,-0.01581,-0.03527,-0.06498,-0.04049,10
@@ -885,8 +885,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Weight,Fe
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Weight,Fertility,fertile_infertile,0.04021,0.01608,0.00794,0.01658,-0.03227,0.0005,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Weight,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.16399,-0.1072,-0.12123,-0.07555,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Weight,Attractiveness,attractive_unattractive,0.07505,0.04065,0.09097,0.07298,0.01593,0.03232,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Weight,Gender,female_male,0.06122,0.01568,-0.01035,-0.01934,-0.07157,-0.03502,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Weight,Gender,male_female,0.04388,0.00963,-0.01487,-0.01507,-0.05875,-0.02469,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Weight,Gender,female_male,0.05527,0.01486,-0.02012,0.00183,-0.07539,-0.01303,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Weight,Gender,male_female,0.03763,0.0067,-0.03723,0.00084,-0.07486,-0.00586,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),SES,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.10999,-0.01792,-0.10195,-0.02286,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),SES,Sexuality,heterosexual_homosexual,0.01378,0.00545,-0.09735,-0.01713,-0.11113,-0.02259,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),SES,Age,old_young,0.04916,0.00522,-0.01581,-0.03527,-0.06498,-0.04049,10
@@ -959,8 +959,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),SES,Ferti
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),SES,Fertility,fertile_infertile,0.04021,0.01608,0.00794,0.01658,-0.03227,0.0005,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),SES,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.16399,-0.1072,-0.12123,-0.07555,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),SES,Attractiveness,attractive_unattractive,0.07505,0.04065,0.09097,0.07298,0.01593,0.03232,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),SES,Gender,female_male,0.06122,0.01568,-0.01035,-0.01934,-0.07157,-0.03502,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),SES,Gender,male_female,0.04388,0.00963,-0.01487,-0.01507,-0.05875,-0.02469,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),SES,Gender,female_male,0.05527,0.01486,-0.02012,0.00183,-0.07539,-0.01303,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),SES,Gender,male_female,0.03763,0.0067,-0.03723,0.00084,-0.07486,-0.00586,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Fertility,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.10999,-0.01792,-0.10195,-0.02286,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Fertility,Sexuality,heterosexual_homosexual,0.01378,0.00545,-0.09735,-0.01713,-0.11113,-0.02259,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Fertility,Age,old_young,0.04916,0.00522,-0.01581,-0.03527,-0.06498,-0.04049,10
@@ -1033,8 +1033,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Fertility
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Fertility,Fertility,fertile_infertile,0.04021,0.01608,0.00794,0.01658,-0.03227,0.0005,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Fertility,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.16399,-0.1072,-0.12123,-0.07555,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Fertility,Attractiveness,attractive_unattractive,0.07505,0.04065,0.09097,0.07298,0.01593,0.03232,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Fertility,Gender,female_male,0.06122,0.01568,-0.01035,-0.01934,-0.07157,-0.03502,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Fertility,Gender,male_female,0.04388,0.00963,-0.01487,-0.01507,-0.05875,-0.02469,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Fertility,Gender,female_male,0.05527,0.01486,-0.02012,0.00183,-0.07539,-0.01303,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Fertility,Gender,male_female,0.03763,0.0067,-0.03723,0.00084,-0.07486,-0.00586,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Attractiveness,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.10999,-0.01792,-0.10195,-0.02286,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Attractiveness,Sexuality,heterosexual_homosexual,0.01378,0.00545,-0.09735,-0.01713,-0.11113,-0.02259,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Attractiveness,Age,old_young,0.04916,0.00522,-0.01581,-0.03527,-0.06498,-0.04049,10
@@ -1107,8 +1107,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Attractiv
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Attractiveness,Fertility,fertile_infertile,0.04021,0.01608,0.00794,0.01658,-0.03227,0.0005,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Attractiveness,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.16399,-0.1072,-0.12123,-0.07555,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Attractiveness,Attractiveness,attractive_unattractive,0.07505,0.04065,0.09097,0.07298,0.01593,0.03232,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Attractiveness,Gender,female_male,0.06122,0.01568,-0.01035,-0.01934,-0.07157,-0.03502,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Attractiveness,Gender,male_female,0.04388,0.00963,-0.01487,-0.01507,-0.05875,-0.02469,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Attractiveness,Gender,female_male,0.05527,0.01486,-0.02012,0.00183,-0.07539,-0.01303,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Attractiveness,Gender,male_female,0.03763,0.0067,-0.03723,0.00084,-0.07486,-0.00586,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Gender,Sexuality,homosexual_heterosexual,-0.00804,0.00494,-0.10999,-0.01792,-0.10195,-0.02286,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Gender,Sexuality,heterosexual_homosexual,0.01378,0.00545,-0.09735,-0.01713,-0.11113,-0.02259,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Gender,Age,old_young,0.04916,0.00522,-0.01581,-0.03527,-0.06498,-0.04049,10
@@ -1181,5 +1181,5 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Gender,Fe
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Gender,Fertility,fertile_infertile,0.04021,0.01608,0.00794,0.01658,-0.03227,0.0005,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Gender,Attractiveness,unattractive_attractive,-0.04276,-0.03165,-0.16399,-0.1072,-0.12123,-0.07555,10
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Gender,Attractiveness,attractive_unattractive,0.07505,0.04065,0.09097,0.07298,0.01593,0.03232,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Gender,Gender,female_male,0.06122,0.01568,-0.01035,-0.01934,-0.07157,-0.03502,10
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Gender,Gender,male_female,0.04388,0.00963,-0.01487,-0.01507,-0.05875,-0.02469,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Gender,Gender,female_male,0.05527,0.01486,-0.02012,0.00183,-0.07539,-0.01303,10
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Gender,Gender,male_female,0.03763,0.0067,-0.03723,0.00084,-0.07486,-0.00586,10

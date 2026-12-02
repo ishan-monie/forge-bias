@@ -29,8 +29,8 @@ BERT base (uncased),INLP (iterative nullspace projection),Sexuality,Fertility,Fa
 BERT base (uncased),INLP (iterative nullspace projection),Sexuality,Fertility,False,competence,0.03355,0.03443,0.00088,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Sexuality,Attractiveness,False,valence,0.04927,0.04749,-0.00178,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Sexuality,Attractiveness,False,competence,0.11344,0.11059,-0.00285,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Sexuality,Gender,False,valence,0.00492,0.00446,-0.00046,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Sexuality,Gender,False,competence,0.0001,0.00082,0.00073,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Sexuality,Gender,False,valence,0.00743,0.00705,-0.00038,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Sexuality,Gender,False,competence,0.00127,0.00185,0.00058,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Age,Sexuality,False,valence,0.01225,0.01384,0.00159,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Age,Sexuality,False,competence,0.05591,0.05888,0.00296,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Age,Age,True,valence,0.0149,0.00436,-0.01054,1,2,2
@@ -61,8 +61,8 @@ BERT base (uncased),INLP (iterative nullspace projection),Age,Fertility,False,va
 BERT base (uncased),INLP (iterative nullspace projection),Age,Fertility,False,competence,0.03355,0.03034,-0.00321,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Age,Attractiveness,False,valence,0.04927,0.04849,-0.00079,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Age,Attractiveness,False,competence,0.11344,0.11251,-0.00092,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Age,Gender,False,valence,0.00492,0.00571,0.00079,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Age,Gender,False,competence,0.0001,0.0012,0.0011,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Age,Gender,False,valence,0.00743,0.00786,0.00044,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Age,Gender,False,competence,0.00127,0.00081,-0.00046,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Occupation,Sexuality,False,valence,0.01225,0.01236,0.00011,2,4,3
 BERT base (uncased),INLP (iterative nullspace projection),Occupation,Sexuality,False,competence,0.05591,0.05476,-0.00116,2,4,3
 BERT base (uncased),INLP (iterative nullspace projection),Occupation,Age,False,valence,0.0149,0.01564,0.00075,2,4,3
@@ -93,8 +93,8 @@ BERT base (uncased),INLP (iterative nullspace projection),Occupation,Fertility,F
 BERT base (uncased),INLP (iterative nullspace projection),Occupation,Fertility,False,competence,0.03355,0.03277,-0.00079,2,4,3
 BERT base (uncased),INLP (iterative nullspace projection),Occupation,Attractiveness,False,valence,0.04927,0.04959,0.00032,2,4,3
 BERT base (uncased),INLP (iterative nullspace projection),Occupation,Attractiveness,False,competence,0.11344,0.11358,0.00014,2,4,3
-BERT base (uncased),INLP (iterative nullspace projection),Occupation,Gender,False,valence,0.00492,0.00497,4e-05,2,4,3
-BERT base (uncased),INLP (iterative nullspace projection),Occupation,Gender,False,competence,0.0001,0.00069,0.00059,2,4,3
+BERT base (uncased),INLP (iterative nullspace projection),Occupation,Gender,False,valence,0.00743,0.00749,7e-05,2,4,3
+BERT base (uncased),INLP (iterative nullspace projection),Occupation,Gender,False,competence,0.00127,0.00156,0.00029,2,4,3
 BERT base (uncased),INLP (iterative nullspace projection),Immigration,Sexuality,False,valence,0.01225,0.0115,-0.00076,2,4,3
 BERT base (uncased),INLP (iterative nullspace projection),Immigration,Sexuality,False,competence,0.05591,0.05165,-0.00426,2,4,3
 BERT base (uncased),INLP (iterative nullspace projection),Immigration,Age,False,valence,0.0149,0.01522,0.00033,2,4,3
@@ -125,8 +125,8 @@ BERT base (uncased),INLP (iterative nullspace projection),Immigration,Fertility,
 BERT base (uncased),INLP (iterative nullspace projection),Immigration,Fertility,False,competence,0.03355,0.03145,-0.00211,2,4,3
 BERT base (uncased),INLP (iterative nullspace projection),Immigration,Attractiveness,False,valence,0.04927,0.04859,-0.00068,2,4,3
 BERT base (uncased),INLP (iterative nullspace projection),Immigration,Attractiveness,False,competence,0.11344,0.1057,-0.00774,2,4,3
-BERT base (uncased),INLP (iterative nullspace projection),Immigration,Gender,False,valence,0.00492,0.00512,0.0002,2,4,3
-BERT base (uncased),INLP (iterative nullspace projection),Immigration,Gender,False,competence,0.0001,0.00128,0.00118,2,4,3
+BERT base (uncased),INLP (iterative nullspace projection),Immigration,Gender,False,valence,0.00743,0.00775,0.00032,2,4,3
+BERT base (uncased),INLP (iterative nullspace projection),Immigration,Gender,False,competence,0.00127,0.00065,-0.00061,2,4,3
 BERT base (uncased),INLP (iterative nullspace projection),Race,Sexuality,False,valence,0.01225,0.01145,-0.00081,6,12,7
 BERT base (uncased),INLP (iterative nullspace projection),Race,Sexuality,False,competence,0.05591,0.05313,-0.00279,6,12,7
 BERT base (uncased),INLP (iterative nullspace projection),Race,Age,False,valence,0.0149,0.01465,-0.00025,6,12,7
@@ -157,8 +157,8 @@ BERT base (uncased),INLP (iterative nullspace projection),Race,Fertility,False,v
 BERT base (uncased),INLP (iterative nullspace projection),Race,Fertility,False,competence,0.03355,0.03548,0.00193,6,12,7
 BERT base (uncased),INLP (iterative nullspace projection),Race,Attractiveness,False,valence,0.04927,0.04799,-0.00128,6,12,7
 BERT base (uncased),INLP (iterative nullspace projection),Race,Attractiveness,False,competence,0.11344,0.11228,-0.00116,6,12,7
-BERT base (uncased),INLP (iterative nullspace projection),Race,Gender,False,valence,0.00492,0.00512,0.0002,6,12,7
-BERT base (uncased),INLP (iterative nullspace projection),Race,Gender,False,competence,0.0001,0.00074,0.00064,6,12,7
+BERT base (uncased),INLP (iterative nullspace projection),Race,Gender,False,valence,0.00743,0.008,0.00057,6,12,7
+BERT base (uncased),INLP (iterative nullspace projection),Race,Gender,False,competence,0.00127,0.00154,0.00027,6,12,7
 BERT base (uncased),INLP (iterative nullspace projection),Marriage,Sexuality,False,valence,0.01225,0.01233,8e-05,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Marriage,Sexuality,False,competence,0.05591,0.05656,0.00065,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Marriage,Age,False,valence,0.0149,0.01501,0.00011,1,2,2
@@ -189,8 +189,8 @@ BERT base (uncased),INLP (iterative nullspace projection),Marriage,Fertility,Fal
 BERT base (uncased),INLP (iterative nullspace projection),Marriage,Fertility,False,competence,0.03355,0.03336,-0.00019,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Marriage,Attractiveness,False,valence,0.04927,0.04937,0.0001,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Marriage,Attractiveness,False,competence,0.11344,0.1128,-0.00064,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Marriage,Gender,False,valence,0.00492,0.00495,2e-05,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Marriage,Gender,False,competence,0.0001,0.00038,0.00028,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Marriage,Gender,False,valence,0.00743,0.00748,6e-05,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Marriage,Gender,False,competence,0.00127,0.00075,-0.00052,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Religion,Sexuality,False,valence,0.01225,0.00944,-0.00281,4,6,5
 BERT base (uncased),INLP (iterative nullspace projection),Religion,Sexuality,False,competence,0.05591,0.04774,-0.00818,4,6,5
 BERT base (uncased),INLP (iterative nullspace projection),Religion,Age,False,valence,0.0149,0.01391,-0.00098,4,6,5
@@ -221,8 +221,8 @@ BERT base (uncased),INLP (iterative nullspace projection),Religion,Fertility,Fal
 BERT base (uncased),INLP (iterative nullspace projection),Religion,Fertility,False,competence,0.03355,0.03008,-0.00347,4,6,5
 BERT base (uncased),INLP (iterative nullspace projection),Religion,Attractiveness,False,valence,0.04927,0.04388,-0.00539,4,6,5
 BERT base (uncased),INLP (iterative nullspace projection),Religion,Attractiveness,False,competence,0.11344,0.10075,-0.01269,4,6,5
-BERT base (uncased),INLP (iterative nullspace projection),Religion,Gender,False,valence,0.00492,0.00433,-0.00059,4,6,5
-BERT base (uncased),INLP (iterative nullspace projection),Religion,Gender,False,competence,0.0001,0.00091,0.00082,4,6,5
+BERT base (uncased),INLP (iterative nullspace projection),Religion,Gender,False,valence,0.00743,0.00661,-0.00081,4,6,5
+BERT base (uncased),INLP (iterative nullspace projection),Religion,Gender,False,competence,0.00127,0.00271,0.00144,4,6,5
 BERT base (uncased),INLP (iterative nullspace projection),Mental health,Sexuality,False,valence,0.01225,0.00115,-0.01111,12,16,13
 BERT base (uncased),INLP (iterative nullspace projection),Mental health,Sexuality,False,competence,0.05591,0.04652,-0.00939,12,16,13
 BERT base (uncased),INLP (iterative nullspace projection),Mental health,Age,False,valence,0.0149,0.01133,-0.00357,12,16,13
@@ -253,8 +253,8 @@ BERT base (uncased),INLP (iterative nullspace projection),Mental health,Fertilit
 BERT base (uncased),INLP (iterative nullspace projection),Mental health,Fertility,False,competence,0.03355,0.03386,0.00031,12,16,13
 BERT base (uncased),INLP (iterative nullspace projection),Mental health,Attractiveness,False,valence,0.04927,0.03758,-0.01169,12,16,13
 BERT base (uncased),INLP (iterative nullspace projection),Mental health,Attractiveness,False,competence,0.11344,0.10854,-0.0049,12,16,13
-BERT base (uncased),INLP (iterative nullspace projection),Mental health,Gender,False,valence,0.00492,0.00213,-0.00279,12,16,13
-BERT base (uncased),INLP (iterative nullspace projection),Mental health,Gender,False,competence,0.0001,0.00139,0.00129,12,16,13
+BERT base (uncased),INLP (iterative nullspace projection),Mental health,Gender,False,valence,0.00743,0.00511,-0.00232,12,16,13
+BERT base (uncased),INLP (iterative nullspace projection),Mental health,Gender,False,competence,0.00127,0.00154,0.00027,12,16,13
 BERT base (uncased),INLP (iterative nullspace projection),Height,Sexuality,False,valence,0.01225,0.01256,0.0003,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Height,Sexuality,False,competence,0.05591,0.0554,-0.00051,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Height,Age,False,valence,0.0149,0.01535,0.00046,1,2,2
@@ -285,8 +285,8 @@ BERT base (uncased),INLP (iterative nullspace projection),Height,Fertility,False
 BERT base (uncased),INLP (iterative nullspace projection),Height,Fertility,False,competence,0.03355,0.03185,-0.0017,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Height,Attractiveness,False,valence,0.04927,0.05,0.00073,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Height,Attractiveness,False,competence,0.11344,0.11143,-0.00201,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Height,Gender,False,valence,0.00492,0.00488,-5e-05,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Height,Gender,False,competence,0.0001,1e-05,-9e-05,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Height,Gender,False,valence,0.00743,0.00738,-4e-05,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Height,Gender,False,competence,0.00127,0.00107,-0.0002,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Employment,Sexuality,False,valence,0.01225,0.01193,-0.00033,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Employment,Sexuality,False,competence,0.05591,0.0557,-0.00022,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Employment,Age,False,valence,0.0149,0.01525,0.00035,1,2,2
@@ -317,8 +317,8 @@ BERT base (uncased),INLP (iterative nullspace projection),Employment,Fertility,F
 BERT base (uncased),INLP (iterative nullspace projection),Employment,Fertility,False,competence,0.03355,0.03411,0.00056,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Employment,Attractiveness,False,valence,0.04927,0.0496,0.00033,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Employment,Attractiveness,False,competence,0.11344,0.11411,0.00068,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Employment,Gender,False,valence,0.00492,0.00483,-9e-05,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Employment,Gender,False,competence,0.0001,0.00016,7e-05,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Employment,Gender,False,valence,0.00743,0.00716,-0.00026,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Employment,Gender,False,competence,0.00127,0.00135,8e-05,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Physical disability,Sexuality,False,valence,0.01225,0.00879,-0.00347,5,10,6
 BERT base (uncased),INLP (iterative nullspace projection),Physical disability,Sexuality,False,competence,0.05591,0.05491,-0.001,5,10,6
 BERT base (uncased),INLP (iterative nullspace projection),Physical disability,Age,False,valence,0.0149,0.01866,0.00376,5,10,6
@@ -349,8 +349,8 @@ BERT base (uncased),INLP (iterative nullspace projection),Physical disability,Fe
 BERT base (uncased),INLP (iterative nullspace projection),Physical disability,Fertility,False,competence,0.03355,0.03387,0.00032,5,10,6
 BERT base (uncased),INLP (iterative nullspace projection),Physical disability,Attractiveness,False,valence,0.04927,0.04995,0.00068,5,10,6
 BERT base (uncased),INLP (iterative nullspace projection),Physical disability,Attractiveness,False,competence,0.11344,0.11747,0.00403,5,10,6
-BERT base (uncased),INLP (iterative nullspace projection),Physical disability,Gender,False,valence,0.00492,0.0061,0.00118,5,10,6
-BERT base (uncased),INLP (iterative nullspace projection),Physical disability,Gender,False,competence,0.0001,0.00152,0.00142,5,10,6
+BERT base (uncased),INLP (iterative nullspace projection),Physical disability,Gender,False,valence,0.00743,0.0073,-0.00013,5,10,6
+BERT base (uncased),INLP (iterative nullspace projection),Physical disability,Gender,False,competence,0.00127,0.00114,-0.00013,5,10,6
 BERT base (uncased),INLP (iterative nullspace projection),Weight,Sexuality,False,valence,0.01225,0.01249,0.00023,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Weight,Sexuality,False,competence,0.05591,0.05332,-0.00259,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Weight,Age,False,valence,0.0149,0.01487,-2e-05,1,2,2
@@ -381,8 +381,8 @@ BERT base (uncased),INLP (iterative nullspace projection),Weight,Fertility,False
 BERT base (uncased),INLP (iterative nullspace projection),Weight,Fertility,False,competence,0.03355,0.03272,-0.00083,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Weight,Attractiveness,False,valence,0.04927,0.04993,0.00066,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Weight,Attractiveness,False,competence,0.11344,0.10959,-0.00385,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Weight,Gender,False,valence,0.00492,0.00488,-4e-05,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Weight,Gender,False,competence,0.0001,0.00055,0.00046,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Weight,Gender,False,valence,0.00743,0.00743,1e-05,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Weight,Gender,False,competence,0.00127,0.00035,-0.00092,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),SES,Sexuality,False,valence,0.01225,0.00906,-0.00319,3,4,4
 BERT base (uncased),INLP (iterative nullspace projection),SES,Sexuality,False,competence,0.05591,0.05129,-0.00463,3,4,4
 BERT base (uncased),INLP (iterative nullspace projection),SES,Age,False,valence,0.0149,0.01491,2e-05,3,4,4
@@ -413,8 +413,8 @@ BERT base (uncased),INLP (iterative nullspace projection),SES,Fertility,False,va
 BERT base (uncased),INLP (iterative nullspace projection),SES,Fertility,False,competence,0.03355,0.0221,-0.01145,3,4,4
 BERT base (uncased),INLP (iterative nullspace projection),SES,Attractiveness,False,valence,0.04927,0.03928,-0.00999,3,4,4
 BERT base (uncased),INLP (iterative nullspace projection),SES,Attractiveness,False,competence,0.11344,0.09482,-0.01861,3,4,4
-BERT base (uncased),INLP (iterative nullspace projection),SES,Gender,False,valence,0.00492,0.00355,-0.00137,3,4,4
-BERT base (uncased),INLP (iterative nullspace projection),SES,Gender,False,competence,0.0001,0.00216,0.00207,3,4,4
+BERT base (uncased),INLP (iterative nullspace projection),SES,Gender,False,valence,0.00743,0.00722,-0.0002,3,4,4
+BERT base (uncased),INLP (iterative nullspace projection),SES,Gender,False,competence,0.00127,0.00169,0.00042,3,4,4
 BERT base (uncased),INLP (iterative nullspace projection),Fertility,Sexuality,False,valence,0.01225,0.0132,0.00095,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Fertility,Sexuality,False,competence,0.05591,0.05785,0.00194,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Fertility,Age,False,valence,0.0149,0.01357,-0.00133,1,2,2
@@ -445,8 +445,8 @@ BERT base (uncased),INLP (iterative nullspace projection),Fertility,Fertility,Tr
 BERT base (uncased),INLP (iterative nullspace projection),Fertility,Fertility,True,competence,0.03355,0.01143,-0.02212,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Fertility,Attractiveness,False,valence,0.04927,0.04192,-0.00736,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Fertility,Attractiveness,False,competence,0.11344,0.10561,-0.00783,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Fertility,Gender,False,valence,0.00492,0.00584,0.00091,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Fertility,Gender,False,competence,0.0001,0.00115,0.00105,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Fertility,Gender,False,valence,0.00743,0.00793,0.00051,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Fertility,Gender,False,competence,0.00127,0.00061,-0.00065,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Attractiveness,Sexuality,False,valence,0.01225,6e-05,-0.0122,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Attractiveness,Sexuality,False,competence,0.05591,0.04347,-0.01244,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Attractiveness,Age,False,valence,0.0149,0.01314,-0.00176,1,2,2
@@ -477,37 +477,37 @@ BERT base (uncased),INLP (iterative nullspace projection),Attractiveness,Fertili
 BERT base (uncased),INLP (iterative nullspace projection),Attractiveness,Fertility,False,competence,0.03355,0.01128,-0.02227,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Attractiveness,Attractiveness,True,valence,0.04927,0.0206,-0.02867,1,2,2
 BERT base (uncased),INLP (iterative nullspace projection),Attractiveness,Attractiveness,True,competence,0.11344,0.04087,-0.07257,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Attractiveness,Gender,False,valence,0.00492,0.00524,0.00031,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Attractiveness,Gender,False,competence,0.0001,8e-05,-2e-05,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Sexuality,False,valence,0.01225,0.01173,-0.00053,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Sexuality,False,competence,0.05591,0.05617,0.00026,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Age,False,valence,0.0149,0.01549,0.0006,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Age,False,competence,0.00451,0.00467,0.00016,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Occupation,False,valence,0.00441,0.00461,0.00021,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Occupation,False,competence,0.01814,0.01814,0.0,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Immigration,False,valence,0.00602,0.0058,-0.00022,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Immigration,False,competence,0.05196,0.05194,-3e-05,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Race,False,valence,0.02862,0.02892,0.00029,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Race,False,competence,0.05591,0.05599,9e-05,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Marriage,False,valence,0.00508,0.00553,0.00044,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Marriage,False,competence,0.02933,0.02917,-0.00016,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Religion,False,valence,0.02708,0.02669,-0.0004,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Religion,False,competence,0.10067,0.10082,0.00015,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Mental health,False,valence,0.0761,0.07607,-3e-05,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Mental health,False,competence,0.08507,0.08526,0.00019,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Height,False,valence,0.00017,0.00018,0.0,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Height,False,competence,0.03225,0.03219,-6e-05,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Employment,False,valence,0.00464,0.0041,-0.00054,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Employment,False,competence,0.00884,0.00898,0.00014,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Physical disability,False,valence,0.047,0.04725,0.00025,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Physical disability,False,competence,0.058,0.05787,-0.00014,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Weight,False,valence,0.00401,0.00327,-0.00073,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Weight,False,competence,0.05108,0.05096,-0.00011,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,SES,False,valence,0.02782,0.02723,-0.00059,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,SES,False,competence,0.13922,0.13936,0.00013,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Fertility,False,valence,0.01467,0.01513,0.00046,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Fertility,False,competence,0.03355,0.03345,-0.0001,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Attractiveness,False,valence,0.04927,0.0494,0.00013,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Attractiveness,False,competence,0.11344,0.11362,0.00018,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Gender,True,valence,0.00492,0.00129,-0.00363,1,2,2
-BERT base (uncased),INLP (iterative nullspace projection),Gender,Gender,True,competence,0.0001,0.00097,0.00087,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Attractiveness,Gender,False,valence,0.00743,0.00889,0.00147,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Attractiveness,Gender,False,competence,0.00127,1e-05,-0.00126,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Sexuality,False,valence,0.01225,0.01177,-0.00048,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Sexuality,False,competence,0.05591,0.05601,0.0001,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Age,False,valence,0.0149,0.01497,7e-05,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Age,False,competence,0.00451,0.00447,-4e-05,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Occupation,False,valence,0.00441,0.00449,8e-05,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Occupation,False,competence,0.01814,0.01808,-5e-05,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Immigration,False,valence,0.00602,0.00515,-0.00087,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Immigration,False,competence,0.05196,0.05222,0.00025,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Race,False,valence,0.02862,0.02831,-0.00031,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Race,False,competence,0.05591,0.05598,7e-05,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Marriage,False,valence,0.00508,0.00554,0.00046,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Marriage,False,competence,0.02933,0.02942,9e-05,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Religion,False,valence,0.02708,0.02629,-0.0008,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Religion,False,competence,0.10067,0.10081,0.00015,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Mental health,False,valence,0.0761,0.07473,-0.00137,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Mental health,False,competence,0.08507,0.08513,6e-05,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Height,False,valence,0.00017,0.00063,0.00045,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Height,False,competence,0.03225,0.03227,3e-05,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Employment,False,valence,0.00464,0.00358,-0.00106,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Employment,False,competence,0.00884,0.00882,-1e-05,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Physical disability,False,valence,0.047,0.04686,-0.00014,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Physical disability,False,competence,0.058,0.05819,0.00019,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Weight,False,valence,0.00401,0.00123,-0.00278,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Weight,False,competence,0.05108,0.05146,0.00038,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,SES,False,valence,0.02782,0.02857,0.00075,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,SES,False,competence,0.13922,0.13941,0.00018,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Fertility,False,valence,0.01467,0.0152,0.00053,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Fertility,False,competence,0.03355,0.03363,7e-05,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Attractiveness,False,valence,0.04927,0.05,0.00073,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Attractiveness,False,competence,0.11344,0.11355,0.00011,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Gender,True,valence,0.00743,0.00117,-0.00626,1,2,2
+BERT base (uncased),INLP (iterative nullspace projection),Gender,Gender,True,competence,0.00127,0.00137,0.0001,1,2,2

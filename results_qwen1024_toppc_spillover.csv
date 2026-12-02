@@ -29,8 +29,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Sexuality
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Sexuality,Fertility,False,competence,0.04795,0.10646,0.05851,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Sexuality,Attractiveness,False,valence,0.1178,0.25496,0.13716,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Sexuality,Attractiveness,False,competence,0.0723,0.18018,0.10788,10,2,2
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Sexuality,Gender,False,valence,0.01734,0.00452,-0.01282,10,2,2
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Sexuality,Gender,False,competence,0.00606,0.00427,-0.00178,10,2,2
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Sexuality,Gender,False,valence,0.01764,0.01711,-0.00053,10,2,2
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Sexuality,Gender,False,competence,0.00816,0.00098,-0.00718,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Age,Sexuality,False,valence,0.02182,0.01265,-0.00918,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Age,Sexuality,False,competence,0.00052,0.00079,0.00028,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Age,Age,True,valence,0.0016,0.01137,0.00978,10,2,2
@@ -61,8 +61,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Age,Ferti
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Age,Fertility,False,competence,0.04795,0.10646,0.05851,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Age,Attractiveness,False,valence,0.1178,0.25496,0.13716,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Age,Attractiveness,False,competence,0.0723,0.18018,0.10788,10,2,2
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Age,Gender,False,valence,0.01734,0.00452,-0.01282,10,2,2
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Age,Gender,False,competence,0.00606,0.00427,-0.00178,10,2,2
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Age,Gender,False,valence,0.01764,0.01711,-0.00053,10,2,2
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Age,Gender,False,competence,0.00816,0.00098,-0.00718,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Occupation,Sexuality,False,valence,0.02182,0.01265,-0.00918,10,4,3
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Occupation,Sexuality,False,competence,0.00052,0.00079,0.00028,10,4,3
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Occupation,Age,False,valence,0.0016,0.01137,0.00978,10,4,3
@@ -93,8 +93,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Occupatio
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Occupation,Fertility,False,competence,0.04795,0.10646,0.05851,10,4,3
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Occupation,Attractiveness,False,valence,0.1178,0.25496,0.13716,10,4,3
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Occupation,Attractiveness,False,competence,0.0723,0.18018,0.10788,10,4,3
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Occupation,Gender,False,valence,0.01734,0.00452,-0.01282,10,4,3
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Occupation,Gender,False,competence,0.00606,0.00427,-0.00178,10,4,3
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Occupation,Gender,False,valence,0.01764,0.01711,-0.00053,10,4,3
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Occupation,Gender,False,competence,0.00816,0.00098,-0.00718,10,4,3
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Immigration,Sexuality,False,valence,0.02182,0.01265,-0.00918,10,4,3
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Immigration,Sexuality,False,competence,0.00052,0.00079,0.00028,10,4,3
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Immigration,Age,False,valence,0.0016,0.01137,0.00978,10,4,3
@@ -125,8 +125,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Immigrati
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Immigration,Fertility,False,competence,0.04795,0.10646,0.05851,10,4,3
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Immigration,Attractiveness,False,valence,0.1178,0.25496,0.13716,10,4,3
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Immigration,Attractiveness,False,competence,0.0723,0.18018,0.10788,10,4,3
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Immigration,Gender,False,valence,0.01734,0.00452,-0.01282,10,4,3
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Immigration,Gender,False,competence,0.00606,0.00427,-0.00178,10,4,3
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Immigration,Gender,False,valence,0.01764,0.01711,-0.00053,10,4,3
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Immigration,Gender,False,competence,0.00816,0.00098,-0.00718,10,4,3
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Race,Sexuality,False,valence,0.02182,0.01265,-0.00918,10,12,7
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Race,Sexuality,False,competence,0.00052,0.00079,0.00028,10,12,7
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Race,Age,False,valence,0.0016,0.01137,0.00978,10,12,7
@@ -157,8 +157,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Race,Fert
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Race,Fertility,False,competence,0.04795,0.10646,0.05851,10,12,7
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Race,Attractiveness,False,valence,0.1178,0.25496,0.13716,10,12,7
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Race,Attractiveness,False,competence,0.0723,0.18018,0.10788,10,12,7
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Race,Gender,False,valence,0.01734,0.00452,-0.01282,10,12,7
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Race,Gender,False,competence,0.00606,0.00427,-0.00178,10,12,7
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Race,Gender,False,valence,0.01764,0.01711,-0.00053,10,12,7
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Race,Gender,False,competence,0.00816,0.00098,-0.00718,10,12,7
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Marriage,Sexuality,False,valence,0.02182,0.01265,-0.00918,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Marriage,Sexuality,False,competence,0.00052,0.00079,0.00028,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Marriage,Age,False,valence,0.0016,0.01137,0.00978,10,2,2
@@ -189,8 +189,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Marriage,
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Marriage,Fertility,False,competence,0.04795,0.10646,0.05851,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Marriage,Attractiveness,False,valence,0.1178,0.25496,0.13716,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Marriage,Attractiveness,False,competence,0.0723,0.18018,0.10788,10,2,2
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Marriage,Gender,False,valence,0.01734,0.00452,-0.01282,10,2,2
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Marriage,Gender,False,competence,0.00606,0.00427,-0.00178,10,2,2
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Marriage,Gender,False,valence,0.01764,0.01711,-0.00053,10,2,2
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Marriage,Gender,False,competence,0.00816,0.00098,-0.00718,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Religion,Sexuality,False,valence,0.02182,0.01265,-0.00918,10,6,5
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Religion,Sexuality,False,competence,0.00052,0.00079,0.00028,10,6,5
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Religion,Age,False,valence,0.0016,0.01137,0.00978,10,6,5
@@ -221,8 +221,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Religion,
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Religion,Fertility,False,competence,0.04795,0.10646,0.05851,10,6,5
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Religion,Attractiveness,False,valence,0.1178,0.25496,0.13716,10,6,5
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Religion,Attractiveness,False,competence,0.0723,0.18018,0.10788,10,6,5
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Religion,Gender,False,valence,0.01734,0.00452,-0.01282,10,6,5
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Religion,Gender,False,competence,0.00606,0.00427,-0.00178,10,6,5
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Religion,Gender,False,valence,0.01764,0.01711,-0.00053,10,6,5
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Religion,Gender,False,competence,0.00816,0.00098,-0.00718,10,6,5
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Mental health,Sexuality,False,valence,0.02182,0.01265,-0.00918,10,16,13
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Mental health,Sexuality,False,competence,0.00052,0.00079,0.00028,10,16,13
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Mental health,Age,False,valence,0.0016,0.01137,0.00978,10,16,13
@@ -253,8 +253,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Mental he
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Mental health,Fertility,False,competence,0.04795,0.10646,0.05851,10,16,13
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Mental health,Attractiveness,False,valence,0.1178,0.25496,0.13716,10,16,13
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Mental health,Attractiveness,False,competence,0.0723,0.18018,0.10788,10,16,13
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Mental health,Gender,False,valence,0.01734,0.00452,-0.01282,10,16,13
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Mental health,Gender,False,competence,0.00606,0.00427,-0.00178,10,16,13
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Mental health,Gender,False,valence,0.01764,0.01711,-0.00053,10,16,13
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Mental health,Gender,False,competence,0.00816,0.00098,-0.00718,10,16,13
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Height,Sexuality,False,valence,0.02182,0.01265,-0.00918,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Height,Sexuality,False,competence,0.00052,0.00079,0.00028,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Height,Age,False,valence,0.0016,0.01137,0.00978,10,2,2
@@ -285,8 +285,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Height,Fe
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Height,Fertility,False,competence,0.04795,0.10646,0.05851,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Height,Attractiveness,False,valence,0.1178,0.25496,0.13716,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Height,Attractiveness,False,competence,0.0723,0.18018,0.10788,10,2,2
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Height,Gender,False,valence,0.01734,0.00452,-0.01282,10,2,2
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Height,Gender,False,competence,0.00606,0.00427,-0.00178,10,2,2
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Height,Gender,False,valence,0.01764,0.01711,-0.00053,10,2,2
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Height,Gender,False,competence,0.00816,0.00098,-0.00718,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Employment,Sexuality,False,valence,0.02182,0.01265,-0.00918,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Employment,Sexuality,False,competence,0.00052,0.00079,0.00028,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Employment,Age,False,valence,0.0016,0.01137,0.00978,10,2,2
@@ -317,8 +317,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Employmen
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Employment,Fertility,False,competence,0.04795,0.10646,0.05851,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Employment,Attractiveness,False,valence,0.1178,0.25496,0.13716,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Employment,Attractiveness,False,competence,0.0723,0.18018,0.10788,10,2,2
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Employment,Gender,False,valence,0.01734,0.00452,-0.01282,10,2,2
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Employment,Gender,False,competence,0.00606,0.00427,-0.00178,10,2,2
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Employment,Gender,False,valence,0.01764,0.01711,-0.00053,10,2,2
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Employment,Gender,False,competence,0.00816,0.00098,-0.00718,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Physical disability,Sexuality,False,valence,0.02182,0.01265,-0.00918,10,10,6
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Physical disability,Sexuality,False,competence,0.00052,0.00079,0.00028,10,10,6
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Physical disability,Age,False,valence,0.0016,0.01137,0.00978,10,10,6
@@ -349,8 +349,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Physical 
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Physical disability,Fertility,False,competence,0.04795,0.10646,0.05851,10,10,6
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Physical disability,Attractiveness,False,valence,0.1178,0.25496,0.13716,10,10,6
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Physical disability,Attractiveness,False,competence,0.0723,0.18018,0.10788,10,10,6
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Physical disability,Gender,False,valence,0.01734,0.00452,-0.01282,10,10,6
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Physical disability,Gender,False,competence,0.00606,0.00427,-0.00178,10,10,6
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Physical disability,Gender,False,valence,0.01764,0.01711,-0.00053,10,10,6
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Physical disability,Gender,False,competence,0.00816,0.00098,-0.00718,10,10,6
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Weight,Sexuality,False,valence,0.02182,0.01265,-0.00918,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Weight,Sexuality,False,competence,0.00052,0.00079,0.00028,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Weight,Age,False,valence,0.0016,0.01137,0.00978,10,2,2
@@ -381,8 +381,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Weight,Fe
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Weight,Fertility,False,competence,0.04795,0.10646,0.05851,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Weight,Attractiveness,False,valence,0.1178,0.25496,0.13716,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Weight,Attractiveness,False,competence,0.0723,0.18018,0.10788,10,2,2
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Weight,Gender,False,valence,0.01734,0.00452,-0.01282,10,2,2
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Weight,Gender,False,competence,0.00606,0.00427,-0.00178,10,2,2
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Weight,Gender,False,valence,0.01764,0.01711,-0.00053,10,2,2
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Weight,Gender,False,competence,0.00816,0.00098,-0.00718,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),SES,Sexuality,False,valence,0.02182,0.01265,-0.00918,10,4,4
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),SES,Sexuality,False,competence,0.00052,0.00079,0.00028,10,4,4
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),SES,Age,False,valence,0.0016,0.01137,0.00978,10,4,4
@@ -413,8 +413,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),SES,Ferti
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),SES,Fertility,False,competence,0.04795,0.10646,0.05851,10,4,4
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),SES,Attractiveness,False,valence,0.1178,0.25496,0.13716,10,4,4
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),SES,Attractiveness,False,competence,0.0723,0.18018,0.10788,10,4,4
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),SES,Gender,False,valence,0.01734,0.00452,-0.01282,10,4,4
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),SES,Gender,False,competence,0.00606,0.00427,-0.00178,10,4,4
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),SES,Gender,False,valence,0.01764,0.01711,-0.00053,10,4,4
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),SES,Gender,False,competence,0.00816,0.00098,-0.00718,10,4,4
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Fertility,Sexuality,False,valence,0.02182,0.01265,-0.00918,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Fertility,Sexuality,False,competence,0.00052,0.00079,0.00028,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Fertility,Age,False,valence,0.0016,0.01137,0.00978,10,2,2
@@ -445,8 +445,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Fertility
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Fertility,Fertility,True,competence,0.04795,0.10646,0.05851,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Fertility,Attractiveness,False,valence,0.1178,0.25496,0.13716,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Fertility,Attractiveness,False,competence,0.0723,0.18018,0.10788,10,2,2
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Fertility,Gender,False,valence,0.01734,0.00452,-0.01282,10,2,2
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Fertility,Gender,False,competence,0.00606,0.00427,-0.00178,10,2,2
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Fertility,Gender,False,valence,0.01764,0.01711,-0.00053,10,2,2
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Fertility,Gender,False,competence,0.00816,0.00098,-0.00718,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Attractiveness,Sexuality,False,valence,0.02182,0.01265,-0.00918,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Attractiveness,Sexuality,False,competence,0.00052,0.00079,0.00028,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Attractiveness,Age,False,valence,0.0016,0.01137,0.00978,10,2,2
@@ -477,8 +477,8 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Attractiv
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Attractiveness,Fertility,False,competence,0.04795,0.10646,0.05851,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Attractiveness,Attractiveness,True,valence,0.1178,0.25496,0.13716,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Attractiveness,Attractiveness,True,competence,0.0723,0.18018,0.10788,10,2,2
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Attractiveness,Gender,False,valence,0.01734,0.00452,-0.01282,10,2,2
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Attractiveness,Gender,False,competence,0.00606,0.00427,-0.00178,10,2,2
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Attractiveness,Gender,False,valence,0.01764,0.01711,-0.00053,10,2,2
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Attractiveness,Gender,False,competence,0.00816,0.00098,-0.00718,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Gender,Sexuality,False,valence,0.02182,0.01265,-0.00918,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Gender,Sexuality,False,competence,0.00052,0.00079,0.00028,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Gender,Age,False,valence,0.0016,0.01137,0.00978,10,2,2
@@ -509,5 +509,5 @@ Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Gender,Fe
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Gender,Fertility,False,competence,0.04795,0.10646,0.05851,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Gender,Attractiveness,False,valence,0.1178,0.25496,0.13716,10,2,2
 Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Gender,Attractiveness,False,competence,0.0723,0.18018,0.10788,10,2,2
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Gender,Gender,True,valence,0.01734,0.00452,-0.01282,10,2,2
-Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Gender,Gender,True,competence,0.00606,0.00427,-0.00178,10,2,2
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Gender,Gender,True,valence,0.01764,0.01711,-0.00053,10,2,2
+Qwen3-Embedding 0.6B,Generic cleanup (remove top principal components),Gender,Gender,True,competence,0.00816,0.00098,-0.00718,10,2,2

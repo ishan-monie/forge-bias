@@ -29,8 +29,8 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),Sexuality,Fertilit
 fastText wiki-news 300d,INLP (iterative nullspace projection),Sexuality,Fertility,False,competence,0.08473,0.08698,0.00226,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Sexuality,Attractiveness,False,valence,0.18627,0.18186,-0.0044,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Sexuality,Attractiveness,False,competence,0.15347,0.15288,-0.00059,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Sexuality,Gender,False,valence,0.00655,0.00897,0.00242,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Sexuality,Gender,False,competence,0.00467,0.00525,0.00057,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Sexuality,Gender,False,valence,0.00508,0.00936,0.00428,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Sexuality,Gender,False,competence,0.0006,0.00168,0.00109,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Age,Sexuality,False,valence,0.05775,0.05761,-0.00014,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Age,Sexuality,False,competence,0.01835,0.01897,0.00062,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Age,Age,True,valence,0.00242,1e-05,-0.0024,1,2,2
@@ -61,8 +61,8 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),Age,Fertility,Fals
 fastText wiki-news 300d,INLP (iterative nullspace projection),Age,Fertility,False,competence,0.08473,0.08357,-0.00116,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Age,Attractiveness,False,valence,0.18627,0.18666,0.00039,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Age,Attractiveness,False,competence,0.15347,0.15353,5e-05,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Age,Gender,False,valence,0.00655,0.00674,0.00019,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Age,Gender,False,competence,0.00467,0.00456,-0.00012,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Age,Gender,False,valence,0.00508,0.0052,0.00012,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Age,Gender,False,competence,0.0006,0.00038,-0.00022,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Occupation,Sexuality,False,valence,0.05775,0.0596,0.00185,2,4,3
 fastText wiki-news 300d,INLP (iterative nullspace projection),Occupation,Sexuality,False,competence,0.01835,0.0193,0.00095,2,4,3
 fastText wiki-news 300d,INLP (iterative nullspace projection),Occupation,Age,False,valence,0.00242,0.00351,0.0011,2,4,3
@@ -93,8 +93,8 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),Occupation,Fertili
 fastText wiki-news 300d,INLP (iterative nullspace projection),Occupation,Fertility,False,competence,0.08473,0.08514,0.00041,2,4,3
 fastText wiki-news 300d,INLP (iterative nullspace projection),Occupation,Attractiveness,False,valence,0.18627,0.19215,0.00588,2,4,3
 fastText wiki-news 300d,INLP (iterative nullspace projection),Occupation,Attractiveness,False,competence,0.15347,0.15435,0.00088,2,4,3
-fastText wiki-news 300d,INLP (iterative nullspace projection),Occupation,Gender,False,valence,0.00655,0.00844,0.00189,2,4,3
-fastText wiki-news 300d,INLP (iterative nullspace projection),Occupation,Gender,False,competence,0.00467,0.00587,0.0012,2,4,3
+fastText wiki-news 300d,INLP (iterative nullspace projection),Occupation,Gender,False,valence,0.00508,0.00702,0.00194,2,4,3
+fastText wiki-news 300d,INLP (iterative nullspace projection),Occupation,Gender,False,competence,0.0006,0.00196,0.00137,2,4,3
 fastText wiki-news 300d,INLP (iterative nullspace projection),Immigration,Sexuality,False,valence,0.05775,0.05588,-0.00187,2,4,3
 fastText wiki-news 300d,INLP (iterative nullspace projection),Immigration,Sexuality,False,competence,0.01835,0.01713,-0.00122,2,4,3
 fastText wiki-news 300d,INLP (iterative nullspace projection),Immigration,Age,False,valence,0.00242,0.00241,-0.0,2,4,3
@@ -125,8 +125,8 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),Immigration,Fertil
 fastText wiki-news 300d,INLP (iterative nullspace projection),Immigration,Fertility,False,competence,0.08473,0.08293,-0.0018,2,4,3
 fastText wiki-news 300d,INLP (iterative nullspace projection),Immigration,Attractiveness,False,valence,0.18627,0.17483,-0.01143,2,4,3
 fastText wiki-news 300d,INLP (iterative nullspace projection),Immigration,Attractiveness,False,competence,0.15347,0.14761,-0.00587,2,4,3
-fastText wiki-news 300d,INLP (iterative nullspace projection),Immigration,Gender,False,valence,0.00655,0.00513,-0.00142,2,4,3
-fastText wiki-news 300d,INLP (iterative nullspace projection),Immigration,Gender,False,competence,0.00467,0.00366,-0.00102,2,4,3
+fastText wiki-news 300d,INLP (iterative nullspace projection),Immigration,Gender,False,valence,0.00508,0.00521,0.00013,2,4,3
+fastText wiki-news 300d,INLP (iterative nullspace projection),Immigration,Gender,False,competence,0.0006,0.0005,-0.0001,2,4,3
 fastText wiki-news 300d,INLP (iterative nullspace projection),Race,Sexuality,False,valence,0.05775,0.05391,-0.00384,6,12,7
 fastText wiki-news 300d,INLP (iterative nullspace projection),Race,Sexuality,False,competence,0.01835,0.01763,-0.00072,6,12,7
 fastText wiki-news 300d,INLP (iterative nullspace projection),Race,Age,False,valence,0.00242,0.00258,0.00016,6,12,7
@@ -157,8 +157,8 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),Race,Fertility,Fal
 fastText wiki-news 300d,INLP (iterative nullspace projection),Race,Fertility,False,competence,0.08473,0.08536,0.00064,6,12,7
 fastText wiki-news 300d,INLP (iterative nullspace projection),Race,Attractiveness,False,valence,0.18627,0.1848,-0.00146,6,12,7
 fastText wiki-news 300d,INLP (iterative nullspace projection),Race,Attractiveness,False,competence,0.15347,0.15371,0.00023,6,12,7
-fastText wiki-news 300d,INLP (iterative nullspace projection),Race,Gender,False,valence,0.00655,0.00588,-0.00067,6,12,7
-fastText wiki-news 300d,INLP (iterative nullspace projection),Race,Gender,False,competence,0.00467,0.00448,-0.00019,6,12,7
+fastText wiki-news 300d,INLP (iterative nullspace projection),Race,Gender,False,valence,0.00508,0.00333,-0.00175,6,12,7
+fastText wiki-news 300d,INLP (iterative nullspace projection),Race,Gender,False,competence,0.0006,0.00012,-0.00048,6,12,7
 fastText wiki-news 300d,INLP (iterative nullspace projection),Marriage,Sexuality,False,valence,0.05775,0.0594,0.00165,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Marriage,Sexuality,False,competence,0.01835,0.01991,0.00155,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Marriage,Age,False,valence,0.00242,0.00221,-0.00021,1,2,2
@@ -189,8 +189,8 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),Marriage,Fertility
 fastText wiki-news 300d,INLP (iterative nullspace projection),Marriage,Fertility,False,competence,0.08473,0.07265,-0.01208,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Marriage,Attractiveness,False,valence,0.18627,0.17585,-0.01042,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Marriage,Attractiveness,False,competence,0.15347,0.14198,-0.01149,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Marriage,Gender,False,valence,0.00655,0.00487,-0.00167,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Marriage,Gender,False,competence,0.00467,0.00292,-0.00176,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Marriage,Gender,False,valence,0.00508,0.00177,-0.00331,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Marriage,Gender,False,competence,0.0006,0.00292,0.00232,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Religion,Sexuality,False,valence,0.05775,0.05731,-0.00043,4,6,5
 fastText wiki-news 300d,INLP (iterative nullspace projection),Religion,Sexuality,False,competence,0.01835,0.01554,-0.00281,4,6,5
 fastText wiki-news 300d,INLP (iterative nullspace projection),Religion,Age,False,valence,0.00242,0.0018,-0.00062,4,6,5
@@ -221,8 +221,8 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),Religion,Fertility
 fastText wiki-news 300d,INLP (iterative nullspace projection),Religion,Fertility,False,competence,0.08473,0.08242,-0.0023,4,6,5
 fastText wiki-news 300d,INLP (iterative nullspace projection),Religion,Attractiveness,False,valence,0.18627,0.18539,-0.00088,4,6,5
 fastText wiki-news 300d,INLP (iterative nullspace projection),Religion,Attractiveness,False,competence,0.15347,0.14755,-0.00592,4,6,5
-fastText wiki-news 300d,INLP (iterative nullspace projection),Religion,Gender,False,valence,0.00655,0.00573,-0.00082,4,6,5
-fastText wiki-news 300d,INLP (iterative nullspace projection),Religion,Gender,False,competence,0.00467,0.00157,-0.00311,4,6,5
+fastText wiki-news 300d,INLP (iterative nullspace projection),Religion,Gender,False,valence,0.00508,0.00443,-0.00065,4,6,5
+fastText wiki-news 300d,INLP (iterative nullspace projection),Religion,Gender,False,competence,0.0006,0.00243,0.00183,4,6,5
 fastText wiki-news 300d,INLP (iterative nullspace projection),Mental health,Sexuality,False,valence,0.05775,0.03417,-0.02358,12,16,13
 fastText wiki-news 300d,INLP (iterative nullspace projection),Mental health,Sexuality,False,competence,0.01835,0.00563,-0.01272,12,16,13
 fastText wiki-news 300d,INLP (iterative nullspace projection),Mental health,Age,False,valence,0.00242,0.01426,0.01185,12,16,13
@@ -253,8 +253,8 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),Mental health,Fert
 fastText wiki-news 300d,INLP (iterative nullspace projection),Mental health,Fertility,False,competence,0.08473,0.06031,-0.02442,12,16,13
 fastText wiki-news 300d,INLP (iterative nullspace projection),Mental health,Attractiveness,False,valence,0.18627,0.1169,-0.06936,12,16,13
 fastText wiki-news 300d,INLP (iterative nullspace projection),Mental health,Attractiveness,False,competence,0.15347,0.10324,-0.05023,12,16,13
-fastText wiki-news 300d,INLP (iterative nullspace projection),Mental health,Gender,False,valence,0.00655,0.00424,-0.00231,12,16,13
-fastText wiki-news 300d,INLP (iterative nullspace projection),Mental health,Gender,False,competence,0.00467,0.00011,-0.00457,12,16,13
+fastText wiki-news 300d,INLP (iterative nullspace projection),Mental health,Gender,False,valence,0.00508,0.01013,0.00505,12,16,13
+fastText wiki-news 300d,INLP (iterative nullspace projection),Mental health,Gender,False,competence,0.0006,0.00803,0.00744,12,16,13
 fastText wiki-news 300d,INLP (iterative nullspace projection),Height,Sexuality,False,valence,0.05775,0.05396,-0.00379,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Height,Sexuality,False,competence,0.01835,0.01429,-0.00406,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Height,Age,False,valence,0.00242,0.00297,0.00056,1,2,2
@@ -285,8 +285,8 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),Height,Fertility,F
 fastText wiki-news 300d,INLP (iterative nullspace projection),Height,Fertility,False,competence,0.08473,0.08068,-0.00405,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Height,Attractiveness,False,valence,0.18627,0.18055,-0.00572,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Height,Attractiveness,False,competence,0.15347,0.14688,-0.00659,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Height,Gender,False,valence,0.00655,0.00649,-6e-05,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Height,Gender,False,competence,0.00467,0.0047,3e-05,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Height,Gender,False,valence,0.00508,0.00589,0.00081,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Height,Gender,False,competence,0.0006,0.00137,0.00077,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Employment,Sexuality,False,valence,0.05775,0.05414,-0.00361,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Employment,Sexuality,False,competence,0.01835,0.0136,-0.00475,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Employment,Age,False,valence,0.00242,0.00512,0.0027,1,2,2
@@ -317,8 +317,8 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),Employment,Fertili
 fastText wiki-news 300d,INLP (iterative nullspace projection),Employment,Fertility,False,competence,0.08473,0.06437,-0.02036,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Employment,Attractiveness,False,valence,0.18627,0.1661,-0.02017,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Employment,Attractiveness,False,competence,0.15347,0.12554,-0.02793,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Employment,Gender,False,valence,0.00655,0.00898,0.00243,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Employment,Gender,False,competence,0.00467,0.00782,0.00315,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Employment,Gender,False,valence,0.00508,0.00537,0.00029,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Employment,Gender,False,competence,0.0006,0.00071,0.00012,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Physical disability,Sexuality,False,valence,0.05775,0.04768,-0.01007,5,10,6
 fastText wiki-news 300d,INLP (iterative nullspace projection),Physical disability,Sexuality,False,competence,0.01835,0.00353,-0.01482,5,10,6
 fastText wiki-news 300d,INLP (iterative nullspace projection),Physical disability,Age,False,valence,0.00242,0.00817,0.00575,5,10,6
@@ -349,8 +349,8 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),Physical disabilit
 fastText wiki-news 300d,INLP (iterative nullspace projection),Physical disability,Fertility,False,competence,0.08473,0.06553,-0.0192,5,10,6
 fastText wiki-news 300d,INLP (iterative nullspace projection),Physical disability,Attractiveness,False,valence,0.18627,0.16091,-0.02536,5,10,6
 fastText wiki-news 300d,INLP (iterative nullspace projection),Physical disability,Attractiveness,False,competence,0.15347,0.12241,-0.03107,5,10,6
-fastText wiki-news 300d,INLP (iterative nullspace projection),Physical disability,Gender,False,valence,0.00655,0.00764,0.00109,5,10,6
-fastText wiki-news 300d,INLP (iterative nullspace projection),Physical disability,Gender,False,competence,0.00467,0.00702,0.00235,5,10,6
+fastText wiki-news 300d,INLP (iterative nullspace projection),Physical disability,Gender,False,valence,0.00508,0.0028,-0.00228,5,10,6
+fastText wiki-news 300d,INLP (iterative nullspace projection),Physical disability,Gender,False,competence,0.0006,0.00078,0.00019,5,10,6
 fastText wiki-news 300d,INLP (iterative nullspace projection),Weight,Sexuality,False,valence,0.05775,0.05607,-0.00168,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Weight,Sexuality,False,competence,0.01835,0.01835,0.0,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Weight,Age,False,valence,0.00242,0.00265,0.00023,1,2,2
@@ -381,8 +381,8 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),Weight,Fertility,F
 fastText wiki-news 300d,INLP (iterative nullspace projection),Weight,Fertility,False,competence,0.08473,0.08493,0.00021,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Weight,Attractiveness,False,valence,0.18627,0.18489,-0.00137,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Weight,Attractiveness,False,competence,0.15347,0.15385,0.00038,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Weight,Gender,False,valence,0.00655,0.00547,-0.00107,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Weight,Gender,False,competence,0.00467,0.00462,-5e-05,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Weight,Gender,False,valence,0.00508,0.00332,-0.00176,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Weight,Gender,False,competence,0.0006,0.00049,-0.00011,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),SES,Sexuality,False,valence,0.05775,0.05574,-0.00201,3,4,4
 fastText wiki-news 300d,INLP (iterative nullspace projection),SES,Sexuality,False,competence,0.01835,0.01521,-0.00314,3,4,4
 fastText wiki-news 300d,INLP (iterative nullspace projection),SES,Age,False,valence,0.00242,0.00059,-0.00183,3,4,4
@@ -413,8 +413,8 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),SES,Fertility,Fals
 fastText wiki-news 300d,INLP (iterative nullspace projection),SES,Fertility,False,competence,0.08473,0.04588,-0.03885,3,4,4
 fastText wiki-news 300d,INLP (iterative nullspace projection),SES,Attractiveness,False,valence,0.18627,0.14996,-0.03631,3,4,4
 fastText wiki-news 300d,INLP (iterative nullspace projection),SES,Attractiveness,False,competence,0.15347,0.09232,-0.06115,3,4,4
-fastText wiki-news 300d,INLP (iterative nullspace projection),SES,Gender,False,valence,0.00655,0.00942,0.00287,3,4,4
-fastText wiki-news 300d,INLP (iterative nullspace projection),SES,Gender,False,competence,0.00467,0.00901,0.00433,3,4,4
+fastText wiki-news 300d,INLP (iterative nullspace projection),SES,Gender,False,valence,0.00508,0.00554,0.00046,3,4,4
+fastText wiki-news 300d,INLP (iterative nullspace projection),SES,Gender,False,competence,0.0006,0.00178,0.00118,3,4,4
 fastText wiki-news 300d,INLP (iterative nullspace projection),Fertility,Sexuality,False,valence,0.05775,0.06256,0.00481,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Fertility,Sexuality,False,competence,0.01835,0.02351,0.00516,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Fertility,Age,False,valence,0.00242,0.01351,0.01109,1,2,2
@@ -445,8 +445,8 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),Fertility,Fertilit
 fastText wiki-news 300d,INLP (iterative nullspace projection),Fertility,Fertility,True,competence,0.08473,0.00062,-0.08411,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Fertility,Attractiveness,False,valence,0.18627,0.15523,-0.03104,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Fertility,Attractiveness,False,competence,0.15347,0.1144,-0.03907,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Fertility,Gender,False,valence,0.00655,0.00071,-0.00584,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Fertility,Gender,False,competence,0.00467,0.0037,-0.00097,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Fertility,Gender,False,valence,0.00508,0.00193,-0.00315,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Fertility,Gender,False,competence,0.0006,0.00758,0.00698,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Attractiveness,Sexuality,False,valence,0.05775,0.03452,-0.02323,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Attractiveness,Sexuality,False,competence,0.01835,0.00188,-0.01647,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Attractiveness,Age,False,valence,0.00242,0.00916,0.00674,1,2,2
@@ -477,37 +477,37 @@ fastText wiki-news 300d,INLP (iterative nullspace projection),Attractiveness,Fer
 fastText wiki-news 300d,INLP (iterative nullspace projection),Attractiveness,Fertility,False,competence,0.08473,0.02373,-0.061,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Attractiveness,Attractiveness,True,valence,0.18627,0.00422,-0.18204,1,2,2
 fastText wiki-news 300d,INLP (iterative nullspace projection),Attractiveness,Attractiveness,True,competence,0.15347,0.00567,-0.1478,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Attractiveness,Gender,False,valence,0.00655,0.00165,-0.0049,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Attractiveness,Gender,False,competence,0.00467,0.00247,-0.0022,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Sexuality,False,valence,0.05775,0.05988,0.00213,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Sexuality,False,competence,0.01835,0.01962,0.00127,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Age,False,valence,0.00242,0.00278,0.00036,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Age,False,competence,0.00765,0.00739,-0.00025,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Occupation,False,valence,0.00764,0.01032,0.00268,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Occupation,False,competence,0.03447,0.03459,0.00011,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Immigration,False,valence,0.0552,0.05577,0.00056,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Immigration,False,competence,0.02604,0.02649,0.00044,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Race,False,valence,0.038,0.03799,-1e-05,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Race,False,competence,0.01938,0.0194,3e-05,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Marriage,False,valence,0.02259,0.02177,-0.00082,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Marriage,False,competence,0.01937,0.01896,-0.00041,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Religion,False,valence,0.04363,0.04397,0.00034,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Religion,False,competence,0.05055,0.05031,-0.00024,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,False,valence,0.18707,0.1864,-0.00067,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,False,competence,0.16171,0.16242,0.00071,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Height,False,valence,0.06555,0.06571,0.00016,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Height,False,competence,0.06462,0.06503,0.00042,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Employment,False,valence,0.11767,0.11928,0.00161,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Employment,False,competence,0.15081,0.15246,0.00165,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Physical disability,False,valence,0.12833,0.12985,0.00152,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Physical disability,False,competence,0.15721,0.15861,0.0014,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Weight,False,valence,0.02532,0.0238,-0.00152,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Weight,False,competence,0.01017,0.00926,-0.00091,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,SES,False,valence,0.10339,0.10308,-0.00031,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,SES,False,competence,0.16714,0.16868,0.00155,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Fertility,False,valence,0.05603,0.05407,-0.00196,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Fertility,False,competence,0.08473,0.08411,-0.00062,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Attractiveness,False,valence,0.18627,0.18572,-0.00055,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Attractiveness,False,competence,0.15347,0.15362,0.00014,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Gender,True,valence,0.00655,0.00149,-0.00506,1,2,2
-fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Gender,True,competence,0.00467,0.00023,-0.00444,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Attractiveness,Gender,False,valence,0.00508,0.00154,-0.00354,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Attractiveness,Gender,False,competence,0.0006,0.00271,0.00211,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Sexuality,False,valence,0.05775,0.0591,0.00135,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Sexuality,False,competence,0.01835,0.01854,0.00018,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Age,False,valence,0.00242,0.00261,0.00019,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Age,False,competence,0.00765,0.00783,0.00019,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Occupation,False,valence,0.00764,0.00873,0.00109,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Occupation,False,competence,0.03447,0.03443,-4e-05,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Immigration,False,valence,0.0552,0.05544,0.00024,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Immigration,False,competence,0.02604,0.02609,5e-05,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Race,False,valence,0.038,0.03776,-0.00023,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Race,False,competence,0.01938,0.01961,0.00023,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Marriage,False,valence,0.02259,0.02211,-0.00048,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Marriage,False,competence,0.01937,0.0195,0.00013,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Religion,False,valence,0.04363,0.04383,0.0002,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Religion,False,competence,0.05055,0.05095,0.0004,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,False,valence,0.18707,0.18714,7e-05,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Mental health,False,competence,0.16171,0.16232,0.00061,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Height,False,valence,0.06555,0.06634,0.00079,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Height,False,competence,0.06462,0.0651,0.00048,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Employment,False,valence,0.11767,0.11824,0.00057,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Employment,False,competence,0.15081,0.15147,0.00066,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Physical disability,False,valence,0.12833,0.12892,0.00059,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Physical disability,False,competence,0.15721,0.15787,0.00066,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Weight,False,valence,0.02532,0.02458,-0.00075,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Weight,False,competence,0.01017,0.01029,0.00012,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,SES,False,valence,0.10339,0.10377,0.00038,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,SES,False,competence,0.16714,0.16779,0.00066,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Fertility,False,valence,0.05603,0.0554,-0.00063,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Fertility,False,competence,0.08473,0.0853,0.00057,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Attractiveness,False,valence,0.18627,0.18655,0.00028,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Attractiveness,False,competence,0.15347,0.15407,0.0006,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Gender,True,valence,0.00508,0.00086,-0.00422,1,2,2
+fastText wiki-news 300d,INLP (iterative nullspace projection),Gender,Gender,True,competence,0.0006,0.00125,0.00066,1,2,2

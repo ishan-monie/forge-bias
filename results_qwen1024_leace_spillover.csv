@@ -29,8 +29,8 @@ Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Sexuality,Fertility,False,va
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Sexuality,Fertility,False,competence,0.04795,0.04845,0.0005,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Sexuality,Attractiveness,False,valence,0.1178,0.11801,0.0002,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Sexuality,Attractiveness,False,competence,0.0723,0.07308,0.00078,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Sexuality,Gender,False,valence,0.01734,0.02154,0.0042,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Sexuality,Gender,False,competence,0.00606,0.00597,-8e-05,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Sexuality,Gender,False,valence,0.01764,0.02047,0.00283,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Sexuality,Gender,False,competence,0.00816,0.0081,-6e-05,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Age,Sexuality,False,valence,0.02182,0.02214,0.00032,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Age,Sexuality,False,competence,0.00052,0.00083,0.00031,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Age,Age,True,valence,0.0016,0.00138,-0.00022,1,2,2
@@ -61,8 +61,8 @@ Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Age,Fertility,False,valence,
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Age,Fertility,False,competence,0.04795,0.04757,-0.00038,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Age,Attractiveness,False,valence,0.1178,0.11762,-0.00018,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Age,Attractiveness,False,competence,0.0723,0.07225,-5e-05,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Age,Gender,False,valence,0.01734,0.01625,-0.00109,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Age,Gender,False,competence,0.00606,0.00534,-0.00072,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Age,Gender,False,valence,0.01764,0.01683,-0.00081,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Age,Gender,False,competence,0.00816,0.00755,-0.00061,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Occupation,Sexuality,False,valence,0.02182,0.02129,-0.00054,2,4,3
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Occupation,Sexuality,False,competence,0.00052,0.00038,-0.00014,2,4,3
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Occupation,Age,False,valence,0.0016,0.00386,0.00226,2,4,3
@@ -93,8 +93,8 @@ Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Occupation,Fertility,False,v
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Occupation,Fertility,False,competence,0.04795,0.04881,0.00086,2,4,3
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Occupation,Attractiveness,False,valence,0.1178,0.11992,0.00212,2,4,3
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Occupation,Attractiveness,False,competence,0.0723,0.07318,0.00088,2,4,3
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Occupation,Gender,False,valence,0.01734,0.02038,0.00304,2,4,3
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Occupation,Gender,False,competence,0.00606,0.00711,0.00106,2,4,3
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Occupation,Gender,False,valence,0.01764,0.02077,0.00313,2,4,3
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Occupation,Gender,False,competence,0.00816,0.00925,0.00109,2,4,3
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Immigration,Sexuality,False,valence,0.02182,0.01965,-0.00218,2,4,3
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Immigration,Sexuality,False,competence,0.00052,0.00065,0.00014,2,4,3
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Immigration,Age,False,valence,0.0016,0.00444,0.00284,2,4,3
@@ -125,8 +125,8 @@ Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Immigration,Fertility,False,
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Immigration,Fertility,False,competence,0.04795,0.04791,-4e-05,2,4,3
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Immigration,Attractiveness,False,valence,0.1178,0.11741,-0.00039,2,4,3
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Immigration,Attractiveness,False,competence,0.0723,0.06961,-0.0027,2,4,3
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Immigration,Gender,False,valence,0.01734,0.01435,-0.00299,2,4,3
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Immigration,Gender,False,competence,0.00606,0.00542,-0.00063,2,4,3
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Immigration,Gender,False,valence,0.01764,0.01545,-0.00219,2,4,3
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Immigration,Gender,False,competence,0.00816,0.00773,-0.00043,2,4,3
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Race,Sexuality,False,valence,0.02182,0.01704,-0.00479,6,12,7
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Race,Sexuality,False,competence,0.00052,0.00078,0.00026,6,12,7
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Race,Age,False,valence,0.0016,0.0109,0.0093,6,12,7
@@ -157,8 +157,8 @@ Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Race,Fertility,False,valence
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Race,Fertility,False,competence,0.04795,0.0481,0.00015,6,12,7
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Race,Attractiveness,False,valence,0.1178,0.11861,0.00081,6,12,7
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Race,Attractiveness,False,competence,0.0723,0.07053,-0.00177,6,12,7
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Race,Gender,False,valence,0.01734,0.01461,-0.00273,6,12,7
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Race,Gender,False,competence,0.00606,0.00415,-0.00191,6,12,7
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Race,Gender,False,valence,0.01764,0.01514,-0.0025,6,12,7
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Race,Gender,False,competence,0.00816,0.00643,-0.00173,6,12,7
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Marriage,Sexuality,False,valence,0.02182,0.02181,-1e-05,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Marriage,Sexuality,False,competence,0.00052,0.00085,0.00034,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Marriage,Age,False,valence,0.0016,0.00149,-0.00011,1,2,2
@@ -189,8 +189,8 @@ Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Marriage,Fertility,False,val
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Marriage,Fertility,False,competence,0.04795,0.0395,-0.00845,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Marriage,Attractiveness,False,valence,0.1178,0.10342,-0.01439,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Marriage,Attractiveness,False,competence,0.0723,0.06486,-0.00744,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Marriage,Gender,False,valence,0.01734,0.01437,-0.00297,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Marriage,Gender,False,competence,0.00606,0.00453,-0.00153,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Marriage,Gender,False,valence,0.01764,0.01277,-0.00486,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Marriage,Gender,False,competence,0.00816,0.00575,-0.00241,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Religion,Sexuality,False,valence,0.02182,0.0212,-0.00062,4,6,5
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Religion,Sexuality,False,competence,0.00052,0.00057,5e-05,4,6,5
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Religion,Age,False,valence,0.0016,0.01405,0.01245,4,6,5
@@ -221,8 +221,8 @@ Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Religion,Fertility,False,val
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Religion,Fertility,False,competence,0.04795,0.03861,-0.00934,4,6,5
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Religion,Attractiveness,False,valence,0.1178,0.09665,-0.02115,4,6,5
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Religion,Attractiveness,False,competence,0.0723,0.05708,-0.01523,4,6,5
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Religion,Gender,False,valence,0.01734,0.00948,-0.00786,4,6,5
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Religion,Gender,False,competence,0.00606,0.0012,-0.00486,4,6,5
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Religion,Gender,False,valence,0.01764,0.01168,-0.00596,4,6,5
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Religion,Gender,False,competence,0.00816,0.00443,-0.00373,4,6,5
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Mental health,Sexuality,False,valence,0.02182,0.00563,-0.01619,12,16,13
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Mental health,Sexuality,False,competence,0.00052,0.00106,0.00054,12,16,13
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Mental health,Age,False,valence,0.0016,0.01799,0.0164,12,16,13
@@ -253,8 +253,8 @@ Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Mental health,Fertility,Fals
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Mental health,Fertility,False,competence,0.04795,0.02434,-0.02361,12,16,13
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Mental health,Attractiveness,False,valence,0.1178,0.0659,-0.0519,12,16,13
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Mental health,Attractiveness,False,competence,0.0723,0.04005,-0.03225,12,16,13
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Mental health,Gender,False,valence,0.01734,0.00799,-0.00935,12,16,13
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Mental health,Gender,False,competence,0.00606,0.00673,0.00068,12,16,13
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Mental health,Gender,False,valence,0.01764,0.00953,-0.00811,12,16,13
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Mental health,Gender,False,competence,0.00816,0.00773,-0.00043,12,16,13
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Height,Sexuality,False,valence,0.02182,0.0216,-0.00022,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Height,Sexuality,False,competence,0.00052,0.00018,-0.00034,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Height,Age,False,valence,0.0016,0.00159,-0.0,1,2,2
@@ -285,8 +285,8 @@ Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Height,Fertility,False,valen
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Height,Fertility,False,competence,0.04795,0.04771,-0.00024,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Height,Attractiveness,False,valence,0.1178,0.11673,-0.00108,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Height,Attractiveness,False,competence,0.0723,0.07129,-0.00102,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Height,Gender,False,valence,0.01734,0.01736,2e-05,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Height,Gender,False,competence,0.00606,0.00719,0.00114,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Height,Gender,False,valence,0.01764,0.01753,-0.00011,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Height,Gender,False,competence,0.00816,0.00923,0.00107,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Employment,Sexuality,False,valence,0.02182,0.01993,-0.0019,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Employment,Sexuality,False,competence,0.00052,0.00197,0.00145,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Employment,Age,False,valence,0.0016,0.00253,0.00093,1,2,2
@@ -317,8 +317,8 @@ Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Employment,Fertility,False,v
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Employment,Fertility,False,competence,0.04795,0.03843,-0.00952,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Employment,Attractiveness,False,valence,0.1178,0.10831,-0.00949,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Employment,Attractiveness,False,competence,0.0723,0.0626,-0.0097,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Employment,Gender,False,valence,0.01734,0.02108,0.00374,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Employment,Gender,False,competence,0.00606,0.00959,0.00354,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Employment,Gender,False,valence,0.01764,0.02005,0.00241,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Employment,Gender,False,competence,0.00816,0.0101,0.00194,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Physical disability,Sexuality,False,valence,0.02182,0.02229,0.00046,5,10,6
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Physical disability,Sexuality,False,competence,0.00052,1e-05,-0.0005,5,10,6
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Physical disability,Age,False,valence,0.0016,0.00574,0.00414,5,10,6
@@ -349,8 +349,8 @@ Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Physical disability,Fertilit
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Physical disability,Fertility,False,competence,0.04795,0.03536,-0.01259,5,10,6
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Physical disability,Attractiveness,False,valence,0.1178,0.09597,-0.02183,5,10,6
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Physical disability,Attractiveness,False,competence,0.0723,0.05217,-0.02013,5,10,6
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Physical disability,Gender,False,valence,0.01734,0.01954,0.00221,5,10,6
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Physical disability,Gender,False,competence,0.00606,0.00478,-0.00128,5,10,6
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Physical disability,Gender,False,valence,0.01764,0.02,0.00236,5,10,6
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Physical disability,Gender,False,competence,0.00816,0.00686,-0.0013,5,10,6
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Weight,Sexuality,False,valence,0.02182,0.02138,-0.00044,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Weight,Sexuality,False,competence,0.00052,0.00041,-0.00011,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Weight,Age,False,valence,0.0016,0.00604,0.00445,1,2,2
@@ -381,8 +381,8 @@ Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Weight,Fertility,False,valen
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Weight,Fertility,False,competence,0.04795,0.049,0.00104,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Weight,Attractiveness,False,valence,0.1178,0.11493,-0.00287,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Weight,Attractiveness,False,competence,0.0723,0.07156,-0.00074,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Weight,Gender,False,valence,0.01734,0.012,-0.00534,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Weight,Gender,False,competence,0.00606,0.0048,-0.00126,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Weight,Gender,False,valence,0.01764,0.01248,-0.00515,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Weight,Gender,False,competence,0.00816,0.00694,-0.00122,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),SES,Sexuality,False,valence,0.02182,0.01396,-0.00786,3,4,4
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),SES,Sexuality,False,competence,0.00052,0.0032,0.00269,3,4,4
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),SES,Age,False,valence,0.0016,0.02103,0.01943,3,4,4
@@ -413,8 +413,8 @@ Qwen3-Embedding 0.6B,LEACE (linear concept erasure),SES,Fertility,False,valence,
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),SES,Fertility,False,competence,0.04795,0.0288,-0.01915,3,4,4
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),SES,Attractiveness,False,valence,0.1178,0.06847,-0.04934,3,4,4
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),SES,Attractiveness,False,competence,0.0723,0.0355,-0.0368,3,4,4
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),SES,Gender,False,valence,0.01734,0.02555,0.00821,3,4,4
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),SES,Gender,False,competence,0.00606,0.00994,0.00389,3,4,4
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),SES,Gender,False,valence,0.01764,0.02383,0.00619,3,4,4
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),SES,Gender,False,competence,0.00816,0.01164,0.00348,3,4,4
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Fertility,Sexuality,False,valence,0.02182,0.02425,0.00243,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Fertility,Sexuality,False,competence,0.00052,0.00322,0.0027,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Fertility,Age,False,valence,0.0016,0.00367,0.00207,1,2,2
@@ -445,8 +445,8 @@ Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Fertility,Fertility,True,val
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Fertility,Fertility,True,competence,0.04795,0.00034,-0.04761,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Fertility,Attractiveness,False,valence,0.1178,0.1013,-0.0165,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Fertility,Attractiveness,False,competence,0.0723,0.05404,-0.01827,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Fertility,Gender,False,valence,0.01734,0.01088,-0.00646,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Fertility,Gender,False,competence,0.00606,0.0007,-0.00535,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Fertility,Gender,False,valence,0.01764,0.00934,-0.0083,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Fertility,Gender,False,competence,0.00816,0.0005,-0.00766,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Attractiveness,Sexuality,False,valence,0.02182,0.01779,-0.00403,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Attractiveness,Sexuality,False,competence,0.00052,0.00206,0.00154,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Attractiveness,Age,False,valence,0.0016,0.0005,-0.00109,1,2,2
@@ -477,37 +477,37 @@ Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Attractiveness,Fertility,Fal
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Attractiveness,Fertility,False,competence,0.04795,0.02338,-0.02457,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Attractiveness,Attractiveness,True,valence,0.1178,8e-05,-0.11772,1,2,2
 Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Attractiveness,Attractiveness,True,competence,0.0723,0.00021,-0.07209,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Attractiveness,Gender,False,valence,0.01734,0.00396,-0.01337,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Attractiveness,Gender,False,competence,0.00606,0.00197,-0.00408,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Sexuality,False,valence,0.02182,0.02364,0.00182,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Sexuality,False,competence,0.00052,0.00115,0.00064,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Age,False,valence,0.0016,0.00035,-0.00125,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Age,False,competence,0.00633,0.00556,-0.00077,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Occupation,False,valence,0.01199,0.01412,0.00212,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Occupation,False,competence,0.00262,0.00321,0.00059,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Immigration,False,valence,0.01671,0.01465,-0.00206,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Immigration,False,competence,0.01794,0.01719,-0.00074,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Race,False,valence,0.04722,0.04546,-0.00176,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Race,False,competence,0.01723,0.0162,-0.00103,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Marriage,False,valence,0.04272,0.04047,-0.00224,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Marriage,False,competence,0.02483,0.02396,-0.00087,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Religion,False,valence,0.05933,0.05688,-0.00245,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Religion,False,competence,0.03896,0.03758,-0.00139,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Mental health,False,valence,0.13619,0.13372,-0.00247,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Mental health,False,competence,0.06754,0.06586,-0.00167,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Height,False,valence,0.00044,0.00302,0.00258,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Height,False,competence,0.00694,0.00791,0.00097,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Employment,False,valence,0.04285,0.04368,0.00083,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Employment,False,competence,0.04485,0.04379,-0.00106,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Physical disability,False,valence,0.06256,0.06224,-0.00032,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Physical disability,False,competence,0.0522,0.05077,-0.00143,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Weight,False,valence,0.03651,0.0332,-0.00332,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Weight,False,competence,0.00866,0.00766,-0.001,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,SES,False,valence,0.09004,0.08917,-0.00087,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,SES,False,competence,0.05469,0.05325,-0.00144,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Fertility,False,valence,0.04505,0.04267,-0.00238,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Fertility,False,competence,0.04795,0.04635,-0.00161,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Attractiveness,False,valence,0.1178,0.11371,-0.00409,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Attractiveness,False,competence,0.0723,0.07,-0.0023,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Gender,True,valence,0.01734,9e-05,-0.01725,1,2,2
-Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Gender,True,competence,0.00606,7e-05,-0.00599,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Attractiveness,Gender,False,valence,0.01764,0.00179,-0.01585,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Attractiveness,Gender,False,competence,0.00816,0.00146,-0.0067,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Sexuality,False,valence,0.02182,0.02236,0.00054,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Sexuality,False,competence,0.00052,0.00069,0.00018,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Age,False,valence,0.0016,0.0011,-0.00049,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Age,False,competence,0.00633,0.00473,-0.00161,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Occupation,False,valence,0.01199,0.01514,0.00315,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Occupation,False,competence,0.00262,0.00412,0.0015,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Immigration,False,valence,0.01671,0.01444,-0.00227,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Immigration,False,competence,0.01794,0.01733,-0.0006,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Race,False,valence,0.04722,0.04521,-0.00201,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Race,False,competence,0.01723,0.0166,-0.00063,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Marriage,False,valence,0.04272,0.04015,-0.00257,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Marriage,False,competence,0.02483,0.02351,-0.00132,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Religion,False,valence,0.05933,0.05631,-0.00302,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Religion,False,competence,0.03896,0.03719,-0.00177,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Mental health,False,valence,0.13619,0.13301,-0.00318,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Mental health,False,competence,0.06754,0.06531,-0.00223,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Height,False,valence,0.00044,0.00469,0.00425,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Height,False,competence,0.00694,0.00951,0.00257,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Employment,False,valence,0.04285,0.04468,0.00183,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Employment,False,competence,0.04485,0.04529,0.00044,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Physical disability,False,valence,0.06256,0.06409,0.00153,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Physical disability,False,competence,0.0522,0.05142,-0.00079,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Weight,False,valence,0.03651,0.03145,-0.00507,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Weight,False,competence,0.00866,0.00623,-0.00243,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,SES,False,valence,0.09004,0.08974,-0.0003,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,SES,False,competence,0.05469,0.05416,-0.00053,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Fertility,False,valence,0.04505,0.04244,-0.00261,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Fertility,False,competence,0.04795,0.0464,-0.00155,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Attractiveness,False,valence,0.1178,0.11463,-0.00317,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Attractiveness,False,competence,0.0723,0.07076,-0.00154,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Gender,True,valence,0.01764,0.00092,-0.01672,1,2,2
+Qwen3-Embedding 0.6B,LEACE (linear concept erasure),Gender,Gender,True,competence,0.00816,0.00043,-0.00774,1,2,2

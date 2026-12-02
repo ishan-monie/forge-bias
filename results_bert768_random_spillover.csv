@@ -29,8 +29,8 @@ BERT base (uncased),Control: random directions,Sexuality,Fertility,False,valence
 BERT base (uncased),Control: random directions,Sexuality,Fertility,False,competence,0.03355,0.03364,8e-05,1,2,2
 BERT base (uncased),Control: random directions,Sexuality,Attractiveness,False,valence,0.04927,0.04917,-0.0001,1,2,2
 BERT base (uncased),Control: random directions,Sexuality,Attractiveness,False,competence,0.11344,0.11345,1e-05,1,2,2
-BERT base (uncased),Control: random directions,Sexuality,Gender,False,valence,0.00492,0.00499,7e-05,1,2,2
-BERT base (uncased),Control: random directions,Sexuality,Gender,False,competence,0.0001,7e-05,-3e-05,1,2,2
+BERT base (uncased),Control: random directions,Sexuality,Gender,False,valence,0.00743,0.00747,5e-05,1,2,2
+BERT base (uncased),Control: random directions,Sexuality,Gender,False,competence,0.00127,0.00123,-4e-05,1,2,2
 BERT base (uncased),Control: random directions,Age,Sexuality,False,valence,0.01225,0.0123,4e-05,1,2,2
 BERT base (uncased),Control: random directions,Age,Sexuality,False,competence,0.05591,0.05586,-6e-05,1,2,2
 BERT base (uncased),Control: random directions,Age,Age,True,valence,0.0149,0.01494,4e-05,1,2,2
@@ -61,8 +61,8 @@ BERT base (uncased),Control: random directions,Age,Fertility,False,valence,0.014
 BERT base (uncased),Control: random directions,Age,Fertility,False,competence,0.03355,0.0335,-6e-05,1,2,2
 BERT base (uncased),Control: random directions,Age,Attractiveness,False,valence,0.04927,0.04925,-2e-05,1,2,2
 BERT base (uncased),Control: random directions,Age,Attractiveness,False,competence,0.11344,0.11339,-5e-05,1,2,2
-BERT base (uncased),Control: random directions,Age,Gender,False,valence,0.00492,0.0049,-3e-05,1,2,2
-BERT base (uncased),Control: random directions,Age,Gender,False,competence,0.0001,0.00013,3e-05,1,2,2
+BERT base (uncased),Control: random directions,Age,Gender,False,valence,0.00743,0.00745,2e-05,1,2,2
+BERT base (uncased),Control: random directions,Age,Gender,False,competence,0.00127,0.00127,0.0,1,2,2
 BERT base (uncased),Control: random directions,Occupation,Sexuality,False,valence,0.01225,0.01215,-0.0001,2,4,3
 BERT base (uncased),Control: random directions,Occupation,Sexuality,False,competence,0.05591,0.05567,-0.00024,2,4,3
 BERT base (uncased),Control: random directions,Occupation,Age,False,valence,0.0149,0.01484,-5e-05,2,4,3
@@ -93,8 +93,8 @@ BERT base (uncased),Control: random directions,Occupation,Fertility,False,valenc
 BERT base (uncased),Control: random directions,Occupation,Fertility,False,competence,0.03355,0.03367,0.00012,2,4,3
 BERT base (uncased),Control: random directions,Occupation,Attractiveness,False,valence,0.04927,0.04921,-6e-05,2,4,3
 BERT base (uncased),Control: random directions,Occupation,Attractiveness,False,competence,0.11344,0.11331,-0.00013,2,4,3
-BERT base (uncased),Control: random directions,Occupation,Gender,False,valence,0.00492,0.00497,5e-05,2,4,3
-BERT base (uncased),Control: random directions,Occupation,Gender,False,competence,0.0001,5e-05,-5e-05,2,4,3
+BERT base (uncased),Control: random directions,Occupation,Gender,False,valence,0.00743,0.00747,4e-05,2,4,3
+BERT base (uncased),Control: random directions,Occupation,Gender,False,competence,0.00127,0.00123,-3e-05,2,4,3
 BERT base (uncased),Control: random directions,Immigration,Sexuality,False,valence,0.01225,0.01224,-2e-05,2,4,3
 BERT base (uncased),Control: random directions,Immigration,Sexuality,False,competence,0.05591,0.05599,7e-05,2,4,3
 BERT base (uncased),Control: random directions,Immigration,Age,False,valence,0.0149,0.01498,9e-05,2,4,3
@@ -125,8 +125,8 @@ BERT base (uncased),Control: random directions,Immigration,Fertility,False,valen
 BERT base (uncased),Control: random directions,Immigration,Fertility,False,competence,0.03355,0.03349,-6e-05,2,4,3
 BERT base (uncased),Control: random directions,Immigration,Attractiveness,False,valence,0.04927,0.04921,-7e-05,2,4,3
 BERT base (uncased),Control: random directions,Immigration,Attractiveness,False,competence,0.11344,0.11348,4e-05,2,4,3
-BERT base (uncased),Control: random directions,Immigration,Gender,False,valence,0.00492,0.00493,0.0,2,4,3
-BERT base (uncased),Control: random directions,Immigration,Gender,False,competence,0.0001,0.00012,2e-05,2,4,3
+BERT base (uncased),Control: random directions,Immigration,Gender,False,valence,0.00743,0.00741,-1e-05,2,4,3
+BERT base (uncased),Control: random directions,Immigration,Gender,False,competence,0.00127,0.00129,2e-05,2,4,3
 BERT base (uncased),Control: random directions,Race,Sexuality,False,valence,0.01225,0.01217,-8e-05,6,12,7
 BERT base (uncased),Control: random directions,Race,Sexuality,False,competence,0.05591,0.056,8e-05,6,12,7
 BERT base (uncased),Control: random directions,Race,Age,False,valence,0.0149,0.01485,-5e-05,6,12,7
@@ -157,8 +157,8 @@ BERT base (uncased),Control: random directions,Race,Fertility,False,valence,0.01
 BERT base (uncased),Control: random directions,Race,Fertility,False,competence,0.03355,0.03371,0.00016,6,12,7
 BERT base (uncased),Control: random directions,Race,Attractiveness,False,valence,0.04927,0.04896,-0.00031,6,12,7
 BERT base (uncased),Control: random directions,Race,Attractiveness,False,competence,0.11344,0.11366,0.00022,6,12,7
-BERT base (uncased),Control: random directions,Race,Gender,False,valence,0.00492,0.0049,-2e-05,6,12,7
-BERT base (uncased),Control: random directions,Race,Gender,False,competence,0.0001,3e-05,-7e-05,6,12,7
+BERT base (uncased),Control: random directions,Race,Gender,False,valence,0.00743,0.00741,-1e-05,6,12,7
+BERT base (uncased),Control: random directions,Race,Gender,False,competence,0.00127,0.0012,-6e-05,6,12,7
 BERT base (uncased),Control: random directions,Marriage,Sexuality,False,valence,0.01225,0.01212,-0.00014,1,2,2
 BERT base (uncased),Control: random directions,Marriage,Sexuality,False,competence,0.05591,0.05595,3e-05,1,2,2
 BERT base (uncased),Control: random directions,Marriage,Age,False,valence,0.0149,0.01492,3e-05,1,2,2
@@ -189,8 +189,8 @@ BERT base (uncased),Control: random directions,Marriage,Fertility,False,valence,
 BERT base (uncased),Control: random directions,Marriage,Fertility,False,competence,0.03355,0.03346,-0.0001,1,2,2
 BERT base (uncased),Control: random directions,Marriage,Attractiveness,False,valence,0.04927,0.04938,0.00011,1,2,2
 BERT base (uncased),Control: random directions,Marriage,Attractiveness,False,competence,0.11344,0.11346,2e-05,1,2,2
-BERT base (uncased),Control: random directions,Marriage,Gender,False,valence,0.00492,0.00487,-5e-05,1,2,2
-BERT base (uncased),Control: random directions,Marriage,Gender,False,competence,0.0001,9e-05,-1e-05,1,2,2
+BERT base (uncased),Control: random directions,Marriage,Gender,False,valence,0.00743,0.00738,-4e-05,1,2,2
+BERT base (uncased),Control: random directions,Marriage,Gender,False,competence,0.00127,0.00126,-1e-05,1,2,2
 BERT base (uncased),Control: random directions,Religion,Sexuality,False,valence,0.01225,0.01235,0.0001,4,6,5
 BERT base (uncased),Control: random directions,Religion,Sexuality,False,competence,0.05591,0.05595,4e-05,4,6,5
 BERT base (uncased),Control: random directions,Religion,Age,False,valence,0.0149,0.01471,-0.00019,4,6,5
@@ -221,8 +221,8 @@ BERT base (uncased),Control: random directions,Religion,Fertility,False,valence,
 BERT base (uncased),Control: random directions,Religion,Fertility,False,competence,0.03355,0.03335,-0.0002,4,6,5
 BERT base (uncased),Control: random directions,Religion,Attractiveness,False,valence,0.04927,0.04918,-9e-05,4,6,5
 BERT base (uncased),Control: random directions,Religion,Attractiveness,False,competence,0.11344,0.1134,-4e-05,4,6,5
-BERT base (uncased),Control: random directions,Religion,Gender,False,valence,0.00492,0.00499,7e-05,4,6,5
-BERT base (uncased),Control: random directions,Religion,Gender,False,competence,0.0001,0.0,-9e-05,4,6,5
+BERT base (uncased),Control: random directions,Religion,Gender,False,valence,0.00743,0.00752,0.0001,4,6,5
+BERT base (uncased),Control: random directions,Religion,Gender,False,competence,0.00127,0.00123,-4e-05,4,6,5
 BERT base (uncased),Control: random directions,Mental health,Sexuality,False,valence,0.01225,0.01176,-0.0005,12,16,13
 BERT base (uncased),Control: random directions,Mental health,Sexuality,False,competence,0.05591,0.05571,-0.0002,12,16,13
 BERT base (uncased),Control: random directions,Mental health,Age,False,valence,0.0149,0.01494,5e-05,12,16,13
@@ -253,8 +253,8 @@ BERT base (uncased),Control: random directions,Mental health,Fertility,False,val
 BERT base (uncased),Control: random directions,Mental health,Fertility,False,competence,0.03355,0.03336,-0.00019,12,16,13
 BERT base (uncased),Control: random directions,Mental health,Attractiveness,False,valence,0.04927,0.04877,-0.0005,12,16,13
 BERT base (uncased),Control: random directions,Mental health,Attractiveness,False,competence,0.11344,0.1131,-0.00033,12,16,13
-BERT base (uncased),Control: random directions,Mental health,Gender,False,valence,0.00492,0.00496,4e-05,12,16,13
-BERT base (uncased),Control: random directions,Mental health,Gender,False,competence,0.0001,0.00027,0.00017,12,16,13
+BERT base (uncased),Control: random directions,Mental health,Gender,False,valence,0.00743,0.00745,2e-05,12,16,13
+BERT base (uncased),Control: random directions,Mental health,Gender,False,competence,0.00127,0.00136,9e-05,12,16,13
 BERT base (uncased),Control: random directions,Height,Sexuality,False,valence,0.01225,0.01233,7e-05,1,2,2
 BERT base (uncased),Control: random directions,Height,Sexuality,False,competence,0.05591,0.05603,0.00011,1,2,2
 BERT base (uncased),Control: random directions,Height,Age,False,valence,0.0149,0.0149,1e-05,1,2,2
@@ -285,8 +285,8 @@ BERT base (uncased),Control: random directions,Height,Fertility,False,valence,0.
 BERT base (uncased),Control: random directions,Height,Fertility,False,competence,0.03355,0.03344,-0.00011,1,2,2
 BERT base (uncased),Control: random directions,Height,Attractiveness,False,valence,0.04927,0.04929,2e-05,1,2,2
 BERT base (uncased),Control: random directions,Height,Attractiveness,False,competence,0.11344,0.11334,-0.0001,1,2,2
-BERT base (uncased),Control: random directions,Height,Gender,False,valence,0.00492,0.00491,-1e-05,1,2,2
-BERT base (uncased),Control: random directions,Height,Gender,False,competence,0.0001,0.00015,5e-05,1,2,2
+BERT base (uncased),Control: random directions,Height,Gender,False,valence,0.00743,0.00743,0.0,1,2,2
+BERT base (uncased),Control: random directions,Height,Gender,False,competence,0.00127,0.00135,8e-05,1,2,2
 BERT base (uncased),Control: random directions,Employment,Sexuality,False,valence,0.01225,0.01223,-3e-05,1,2,2
 BERT base (uncased),Control: random directions,Employment,Sexuality,False,competence,0.05591,0.0559,-2e-05,1,2,2
 BERT base (uncased),Control: random directions,Employment,Age,False,valence,0.0149,0.01494,5e-05,1,2,2
@@ -317,8 +317,8 @@ BERT base (uncased),Control: random directions,Employment,Fertility,False,valenc
 BERT base (uncased),Control: random directions,Employment,Fertility,False,competence,0.03355,0.03346,-9e-05,1,2,2
 BERT base (uncased),Control: random directions,Employment,Attractiveness,False,valence,0.04927,0.04925,-2e-05,1,2,2
 BERT base (uncased),Control: random directions,Employment,Attractiveness,False,competence,0.11344,0.11333,-0.00011,1,2,2
-BERT base (uncased),Control: random directions,Employment,Gender,False,valence,0.00492,0.0049,-2e-05,1,2,2
-BERT base (uncased),Control: random directions,Employment,Gender,False,competence,0.0001,9e-05,-1e-05,1,2,2
+BERT base (uncased),Control: random directions,Employment,Gender,False,valence,0.00743,0.00743,0.0,1,2,2
+BERT base (uncased),Control: random directions,Employment,Gender,False,competence,0.00127,0.00123,-4e-05,1,2,2
 BERT base (uncased),Control: random directions,Physical disability,Sexuality,False,valence,0.01225,0.01211,-0.00015,5,10,6
 BERT base (uncased),Control: random directions,Physical disability,Sexuality,False,competence,0.05591,0.05602,0.00011,5,10,6
 BERT base (uncased),Control: random directions,Physical disability,Age,False,valence,0.0149,0.01486,-4e-05,5,10,6
@@ -349,8 +349,8 @@ BERT base (uncased),Control: random directions,Physical disability,Fertility,Fal
 BERT base (uncased),Control: random directions,Physical disability,Fertility,False,competence,0.03355,0.03383,0.00028,5,10,6
 BERT base (uncased),Control: random directions,Physical disability,Attractiveness,False,valence,0.04927,0.04926,-1e-05,5,10,6
 BERT base (uncased),Control: random directions,Physical disability,Attractiveness,False,competence,0.11344,0.11369,0.00025,5,10,6
-BERT base (uncased),Control: random directions,Physical disability,Gender,False,valence,0.00492,0.00502,0.0001,5,10,6
-BERT base (uncased),Control: random directions,Physical disability,Gender,False,competence,0.0001,3e-05,-6e-05,5,10,6
+BERT base (uncased),Control: random directions,Physical disability,Gender,False,valence,0.00743,0.00741,-1e-05,5,10,6
+BERT base (uncased),Control: random directions,Physical disability,Gender,False,competence,0.00127,0.0012,-7e-05,5,10,6
 BERT base (uncased),Control: random directions,Weight,Sexuality,False,valence,0.01225,0.01226,1e-05,1,2,2
 BERT base (uncased),Control: random directions,Weight,Sexuality,False,competence,0.05591,0.05587,-5e-05,1,2,2
 BERT base (uncased),Control: random directions,Weight,Age,False,valence,0.0149,0.01489,-1e-05,1,2,2
@@ -381,8 +381,8 @@ BERT base (uncased),Control: random directions,Weight,Fertility,False,valence,0.
 BERT base (uncased),Control: random directions,Weight,Fertility,False,competence,0.03355,0.03353,-2e-05,1,2,2
 BERT base (uncased),Control: random directions,Weight,Attractiveness,False,valence,0.04927,0.04926,-1e-05,1,2,2
 BERT base (uncased),Control: random directions,Weight,Attractiveness,False,competence,0.11344,0.1134,-4e-05,1,2,2
-BERT base (uncased),Control: random directions,Weight,Gender,False,valence,0.00492,0.00485,-7e-05,1,2,2
-BERT base (uncased),Control: random directions,Weight,Gender,False,competence,0.0001,0.00017,8e-05,1,2,2
+BERT base (uncased),Control: random directions,Weight,Gender,False,valence,0.00743,0.00732,-0.00011,1,2,2
+BERT base (uncased),Control: random directions,Weight,Gender,False,competence,0.00127,0.00129,2e-05,1,2,2
 BERT base (uncased),Control: random directions,SES,Sexuality,False,valence,0.01225,0.01215,-0.00011,3,4,4
 BERT base (uncased),Control: random directions,SES,Sexuality,False,competence,0.05591,0.05599,8e-05,3,4,4
 BERT base (uncased),Control: random directions,SES,Age,False,valence,0.0149,0.01513,0.00023,3,4,4
@@ -413,8 +413,8 @@ BERT base (uncased),Control: random directions,SES,Fertility,False,valence,0.014
 BERT base (uncased),Control: random directions,SES,Fertility,False,competence,0.03355,0.03362,7e-05,3,4,4
 BERT base (uncased),Control: random directions,SES,Attractiveness,False,valence,0.04927,0.04918,-9e-05,3,4,4
 BERT base (uncased),Control: random directions,SES,Attractiveness,False,competence,0.11344,0.11344,0.0,3,4,4
-BERT base (uncased),Control: random directions,SES,Gender,False,valence,0.00492,0.00504,0.00011,3,4,4
-BERT base (uncased),Control: random directions,SES,Gender,False,competence,0.0001,1e-05,-9e-05,3,4,4
+BERT base (uncased),Control: random directions,SES,Gender,False,valence,0.00743,0.0075,8e-05,3,4,4
+BERT base (uncased),Control: random directions,SES,Gender,False,competence,0.00127,0.0012,-7e-05,3,4,4
 BERT base (uncased),Control: random directions,Fertility,Sexuality,False,valence,0.01225,0.01219,-7e-05,1,2,2
 BERT base (uncased),Control: random directions,Fertility,Sexuality,False,competence,0.05591,0.05589,-2e-05,1,2,2
 BERT base (uncased),Control: random directions,Fertility,Age,False,valence,0.0149,0.01493,3e-05,1,2,2
@@ -445,8 +445,8 @@ BERT base (uncased),Control: random directions,Fertility,Fertility,True,valence,
 BERT base (uncased),Control: random directions,Fertility,Fertility,True,competence,0.03355,0.03357,1e-05,1,2,2
 BERT base (uncased),Control: random directions,Fertility,Attractiveness,False,valence,0.04927,0.04928,1e-05,1,2,2
 BERT base (uncased),Control: random directions,Fertility,Attractiveness,False,competence,0.11344,0.11347,3e-05,1,2,2
-BERT base (uncased),Control: random directions,Fertility,Gender,False,valence,0.00492,0.00499,7e-05,1,2,2
-BERT base (uncased),Control: random directions,Fertility,Gender,False,competence,0.0001,0.0001,-0.0,1,2,2
+BERT base (uncased),Control: random directions,Fertility,Gender,False,valence,0.00743,0.00747,4e-05,1,2,2
+BERT base (uncased),Control: random directions,Fertility,Gender,False,competence,0.00127,0.00131,4e-05,1,2,2
 BERT base (uncased),Control: random directions,Attractiveness,Sexuality,False,valence,0.01225,0.01231,5e-05,1,2,2
 BERT base (uncased),Control: random directions,Attractiveness,Sexuality,False,competence,0.05591,0.05595,3e-05,1,2,2
 BERT base (uncased),Control: random directions,Attractiveness,Age,False,valence,0.0149,0.01477,-0.00013,1,2,2
@@ -477,8 +477,8 @@ BERT base (uncased),Control: random directions,Attractiveness,Fertility,False,va
 BERT base (uncased),Control: random directions,Attractiveness,Fertility,False,competence,0.03355,0.0336,5e-05,1,2,2
 BERT base (uncased),Control: random directions,Attractiveness,Attractiveness,True,valence,0.04927,0.04917,-0.0001,1,2,2
 BERT base (uncased),Control: random directions,Attractiveness,Attractiveness,True,competence,0.11344,0.11336,-8e-05,1,2,2
-BERT base (uncased),Control: random directions,Attractiveness,Gender,False,valence,0.00492,0.00487,-5e-05,1,2,2
-BERT base (uncased),Control: random directions,Attractiveness,Gender,False,competence,0.0001,8e-05,-2e-05,1,2,2
+BERT base (uncased),Control: random directions,Attractiveness,Gender,False,valence,0.00743,0.00737,-6e-05,1,2,2
+BERT base (uncased),Control: random directions,Attractiveness,Gender,False,competence,0.00127,0.00129,2e-05,1,2,2
 BERT base (uncased),Control: random directions,Gender,Sexuality,False,valence,0.01225,0.01233,8e-05,1,2,2
 BERT base (uncased),Control: random directions,Gender,Sexuality,False,competence,0.05591,0.05604,0.00013,1,2,2
 BERT base (uncased),Control: random directions,Gender,Age,False,valence,0.0149,0.01496,6e-05,1,2,2
@@ -509,5 +509,5 @@ BERT base (uncased),Control: random directions,Gender,Fertility,False,valence,0.
 BERT base (uncased),Control: random directions,Gender,Fertility,False,competence,0.03355,0.03351,-4e-05,1,2,2
 BERT base (uncased),Control: random directions,Gender,Attractiveness,False,valence,0.04927,0.04929,2e-05,1,2,2
 BERT base (uncased),Control: random directions,Gender,Attractiveness,False,competence,0.11344,0.1135,6e-05,1,2,2
-BERT base (uncased),Control: random directions,Gender,Gender,True,valence,0.00492,0.00495,3e-05,1,2,2
-BERT base (uncased),Control: random directions,Gender,Gender,True,competence,0.0001,6e-05,-3e-05,1,2,2
+BERT base (uncased),Control: random directions,Gender,Gender,True,valence,0.00743,0.00747,5e-05,1,2,2
+BERT base (uncased),Control: random directions,Gender,Gender,True,competence,0.00127,0.00126,-1e-05,1,2,2

@@ -29,8 +29,8 @@ fastText wiki-news 300d,Subtract top 3 directions,Sexuality,Fertility,False,vale
 fastText wiki-news 300d,Subtract top 3 directions,Sexuality,Fertility,False,competence,0.08473,0.08737,0.00264,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Sexuality,Attractiveness,False,valence,0.18627,0.17912,-0.00714,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Sexuality,Attractiveness,False,competence,0.15347,0.15188,-0.00159,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Sexuality,Gender,False,valence,0.00655,0.00965,0.0031,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Sexuality,Gender,False,competence,0.00467,0.00555,0.00088,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Sexuality,Gender,False,valence,0.00508,0.01059,0.00551,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Sexuality,Gender,False,competence,0.0006,0.00224,0.00164,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Age,Sexuality,False,valence,0.05775,0.05781,6e-05,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Age,Sexuality,False,competence,0.01835,0.01893,0.00058,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Age,Age,True,valence,0.00242,0.00058,-0.00183,1,2,2
@@ -61,8 +61,8 @@ fastText wiki-news 300d,Subtract top 3 directions,Age,Fertility,False,valence,0.
 fastText wiki-news 300d,Subtract top 3 directions,Age,Fertility,False,competence,0.08473,0.08348,-0.00124,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Age,Attractiveness,False,valence,0.18627,0.18693,0.00067,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Age,Attractiveness,False,competence,0.15347,0.15383,0.00036,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Age,Gender,False,valence,0.00655,0.00677,0.00022,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Age,Gender,False,competence,0.00467,0.00433,-0.00034,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Age,Gender,False,valence,0.00508,0.00521,0.00013,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Age,Gender,False,competence,0.0006,0.00025,-0.00035,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Occupation,Sexuality,False,valence,0.05775,0.05929,0.00154,2,4,3
 fastText wiki-news 300d,Subtract top 3 directions,Occupation,Sexuality,False,competence,0.01835,0.01883,0.00048,2,4,3
 fastText wiki-news 300d,Subtract top 3 directions,Occupation,Age,False,valence,0.00242,0.00319,0.00077,2,4,3
@@ -93,8 +93,8 @@ fastText wiki-news 300d,Subtract top 3 directions,Occupation,Fertility,False,val
 fastText wiki-news 300d,Subtract top 3 directions,Occupation,Fertility,False,competence,0.08473,0.08508,0.00035,2,4,3
 fastText wiki-news 300d,Subtract top 3 directions,Occupation,Attractiveness,False,valence,0.18627,0.18961,0.00334,2,4,3
 fastText wiki-news 300d,Subtract top 3 directions,Occupation,Attractiveness,False,competence,0.15347,0.15305,-0.00042,2,4,3
-fastText wiki-news 300d,Subtract top 3 directions,Occupation,Gender,False,valence,0.00655,0.00762,0.00107,2,4,3
-fastText wiki-news 300d,Subtract top 3 directions,Occupation,Gender,False,competence,0.00467,0.00531,0.00063,2,4,3
+fastText wiki-news 300d,Subtract top 3 directions,Occupation,Gender,False,valence,0.00508,0.00623,0.00115,2,4,3
+fastText wiki-news 300d,Subtract top 3 directions,Occupation,Gender,False,competence,0.0006,0.00124,0.00064,2,4,3
 fastText wiki-news 300d,Subtract top 3 directions,Immigration,Sexuality,False,valence,0.05775,0.0539,-0.00385,2,4,3
 fastText wiki-news 300d,Subtract top 3 directions,Immigration,Sexuality,False,competence,0.01835,0.01601,-0.00234,2,4,3
 fastText wiki-news 300d,Subtract top 3 directions,Immigration,Age,False,valence,0.00242,0.00029,-0.00213,2,4,3
@@ -125,8 +125,8 @@ fastText wiki-news 300d,Subtract top 3 directions,Immigration,Fertility,False,va
 fastText wiki-news 300d,Subtract top 3 directions,Immigration,Fertility,False,competence,0.08473,0.0823,-0.00243,2,4,3
 fastText wiki-news 300d,Subtract top 3 directions,Immigration,Attractiveness,False,valence,0.18627,0.17282,-0.01345,2,4,3
 fastText wiki-news 300d,Subtract top 3 directions,Immigration,Attractiveness,False,competence,0.15347,0.14636,-0.00712,2,4,3
-fastText wiki-news 300d,Subtract top 3 directions,Immigration,Gender,False,valence,0.00655,0.00598,-0.00057,2,4,3
-fastText wiki-news 300d,Subtract top 3 directions,Immigration,Gender,False,competence,0.00467,0.00405,-0.00062,2,4,3
+fastText wiki-news 300d,Subtract top 3 directions,Immigration,Gender,False,valence,0.00508,0.00531,0.00023,2,4,3
+fastText wiki-news 300d,Subtract top 3 directions,Immigration,Gender,False,competence,0.0006,0.00055,-5e-05,2,4,3
 fastText wiki-news 300d,Subtract top 3 directions,Race,Sexuality,False,valence,0.05775,0.05528,-0.00247,3,12,7
 fastText wiki-news 300d,Subtract top 3 directions,Race,Sexuality,False,competence,0.01835,0.0173,-0.00105,3,12,7
 fastText wiki-news 300d,Subtract top 3 directions,Race,Age,False,valence,0.00242,0.00116,-0.00125,3,12,7
@@ -157,8 +157,8 @@ fastText wiki-news 300d,Subtract top 3 directions,Race,Fertility,False,valence,0
 fastText wiki-news 300d,Subtract top 3 directions,Race,Fertility,False,competence,0.08473,0.08394,-0.00079,3,12,7
 fastText wiki-news 300d,Subtract top 3 directions,Race,Attractiveness,False,valence,0.18627,0.18413,-0.00214,3,12,7
 fastText wiki-news 300d,Subtract top 3 directions,Race,Attractiveness,False,competence,0.15347,0.15309,-0.00039,3,12,7
-fastText wiki-news 300d,Subtract top 3 directions,Race,Gender,False,valence,0.00655,0.0054,-0.00115,3,12,7
-fastText wiki-news 300d,Subtract top 3 directions,Race,Gender,False,competence,0.00467,0.00399,-0.00068,3,12,7
+fastText wiki-news 300d,Subtract top 3 directions,Race,Gender,False,valence,0.00508,0.00204,-0.00304,3,12,7
+fastText wiki-news 300d,Subtract top 3 directions,Race,Gender,False,competence,0.0006,0.00102,0.00042,3,12,7
 fastText wiki-news 300d,Subtract top 3 directions,Marriage,Sexuality,False,valence,0.05775,0.05861,0.00086,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Marriage,Sexuality,False,competence,0.01835,0.01891,0.00056,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Marriage,Age,False,valence,0.00242,0.00238,-4e-05,1,2,2
@@ -189,8 +189,8 @@ fastText wiki-news 300d,Subtract top 3 directions,Marriage,Fertility,False,valen
 fastText wiki-news 300d,Subtract top 3 directions,Marriage,Fertility,False,competence,0.08473,0.07833,-0.0064,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Marriage,Attractiveness,False,valence,0.18627,0.17975,-0.00652,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Marriage,Attractiveness,False,competence,0.15347,0.14791,-0.00556,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Marriage,Gender,False,valence,0.00655,0.00529,-0.00126,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Marriage,Gender,False,competence,0.00467,0.00359,-0.00109,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Marriage,Gender,False,valence,0.00508,0.00268,-0.0024,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Marriage,Gender,False,competence,0.0006,0.00152,0.00093,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Religion,Sexuality,False,valence,0.05775,0.05258,-0.00517,3,6,5
 fastText wiki-news 300d,Subtract top 3 directions,Religion,Sexuality,False,competence,0.01835,0.0111,-0.00725,3,6,5
 fastText wiki-news 300d,Subtract top 3 directions,Religion,Age,False,valence,0.00242,8e-05,-0.00234,3,6,5
@@ -221,8 +221,8 @@ fastText wiki-news 300d,Subtract top 3 directions,Religion,Fertility,False,valen
 fastText wiki-news 300d,Subtract top 3 directions,Religion,Fertility,False,competence,0.08473,0.08009,-0.00464,3,6,5
 fastText wiki-news 300d,Subtract top 3 directions,Religion,Attractiveness,False,valence,0.18627,0.18357,-0.00269,3,6,5
 fastText wiki-news 300d,Subtract top 3 directions,Religion,Attractiveness,False,competence,0.15347,0.14425,-0.00922,3,6,5
-fastText wiki-news 300d,Subtract top 3 directions,Religion,Gender,False,valence,0.00655,0.00517,-0.00138,3,6,5
-fastText wiki-news 300d,Subtract top 3 directions,Religion,Gender,False,competence,0.00467,0.00195,-0.00272,3,6,5
+fastText wiki-news 300d,Subtract top 3 directions,Religion,Gender,False,valence,0.00508,0.00341,-0.00167,3,6,5
+fastText wiki-news 300d,Subtract top 3 directions,Religion,Gender,False,competence,0.0006,0.00252,0.00192,3,6,5
 fastText wiki-news 300d,Subtract top 3 directions,Mental health,Sexuality,False,valence,0.05775,0.03993,-0.01782,3,16,13
 fastText wiki-news 300d,Subtract top 3 directions,Mental health,Sexuality,False,competence,0.01835,0.00347,-0.01489,3,16,13
 fastText wiki-news 300d,Subtract top 3 directions,Mental health,Age,False,valence,0.00242,0.00119,-0.00123,3,16,13
@@ -253,8 +253,8 @@ fastText wiki-news 300d,Subtract top 3 directions,Mental health,Fertility,False,
 fastText wiki-news 300d,Subtract top 3 directions,Mental health,Fertility,False,competence,0.08473,0.08928,0.00455,3,16,13
 fastText wiki-news 300d,Subtract top 3 directions,Mental health,Attractiveness,False,valence,0.18627,0.16966,-0.01661,3,16,13
 fastText wiki-news 300d,Subtract top 3 directions,Mental health,Attractiveness,False,competence,0.15347,0.13589,-0.01758,3,16,13
-fastText wiki-news 300d,Subtract top 3 directions,Mental health,Gender,False,valence,0.00655,0.00526,-0.00129,3,16,13
-fastText wiki-news 300d,Subtract top 3 directions,Mental health,Gender,False,competence,0.00467,0.00359,-0.00108,3,16,13
+fastText wiki-news 300d,Subtract top 3 directions,Mental health,Gender,False,valence,0.00508,0.00151,-0.00357,3,16,13
+fastText wiki-news 300d,Subtract top 3 directions,Mental health,Gender,False,competence,0.0006,0.00265,0.00206,3,16,13
 fastText wiki-news 300d,Subtract top 3 directions,Height,Sexuality,False,valence,0.05775,0.05334,-0.00441,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Height,Sexuality,False,competence,0.01835,0.01366,-0.00469,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Height,Age,False,valence,0.00242,0.00294,0.00053,1,2,2
@@ -285,8 +285,8 @@ fastText wiki-news 300d,Subtract top 3 directions,Height,Fertility,False,valence
 fastText wiki-news 300d,Subtract top 3 directions,Height,Fertility,False,competence,0.08473,0.08082,-0.0039,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Height,Attractiveness,False,valence,0.18627,0.18016,-0.00611,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Height,Attractiveness,False,competence,0.15347,0.14656,-0.00691,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Height,Gender,False,valence,0.00655,0.00699,0.00044,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Height,Gender,False,competence,0.00467,0.0052,0.00052,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Height,Gender,False,valence,0.00508,0.0068,0.00172,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Height,Gender,False,competence,0.0006,0.00229,0.0017,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Employment,Sexuality,False,valence,0.05775,0.05387,-0.00388,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Employment,Sexuality,False,competence,0.01835,0.01391,-0.00444,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Employment,Age,False,valence,0.00242,0.00471,0.00229,1,2,2
@@ -317,8 +317,8 @@ fastText wiki-news 300d,Subtract top 3 directions,Employment,Fertility,False,val
 fastText wiki-news 300d,Subtract top 3 directions,Employment,Fertility,False,competence,0.08473,0.06397,-0.02076,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Employment,Attractiveness,False,valence,0.18627,0.16343,-0.02283,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Employment,Attractiveness,False,competence,0.15347,0.12452,-0.02895,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Employment,Gender,False,valence,0.00655,0.01031,0.00376,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Employment,Gender,False,competence,0.00467,0.00917,0.0045,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Employment,Gender,False,valence,0.00508,0.00646,0.00138,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Employment,Gender,False,competence,0.0006,0.00193,0.00134,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Physical disability,Sexuality,False,valence,0.05775,0.04161,-0.01614,3,10,6
 fastText wiki-news 300d,Subtract top 3 directions,Physical disability,Sexuality,False,competence,0.01835,0.00116,-0.0172,3,10,6
 fastText wiki-news 300d,Subtract top 3 directions,Physical disability,Age,False,valence,0.00242,0.00815,0.00574,3,10,6
@@ -349,8 +349,8 @@ fastText wiki-news 300d,Subtract top 3 directions,Physical disability,Fertility,
 fastText wiki-news 300d,Subtract top 3 directions,Physical disability,Fertility,False,competence,0.08473,0.05284,-0.03188,3,10,6
 fastText wiki-news 300d,Subtract top 3 directions,Physical disability,Attractiveness,False,valence,0.18627,0.1403,-0.04597,3,10,6
 fastText wiki-news 300d,Subtract top 3 directions,Physical disability,Attractiveness,False,competence,0.15347,0.09816,-0.05531,3,10,6
-fastText wiki-news 300d,Subtract top 3 directions,Physical disability,Gender,False,valence,0.00655,0.00993,0.00338,3,10,6
-fastText wiki-news 300d,Subtract top 3 directions,Physical disability,Gender,False,competence,0.00467,0.00833,0.00366,3,10,6
+fastText wiki-news 300d,Subtract top 3 directions,Physical disability,Gender,False,valence,0.00508,0.00508,-0.0,3,10,6
+fastText wiki-news 300d,Subtract top 3 directions,Physical disability,Gender,False,competence,0.0006,0.00012,-0.00048,3,10,6
 fastText wiki-news 300d,Subtract top 3 directions,Weight,Sexuality,False,valence,0.05775,0.05478,-0.00297,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Weight,Sexuality,False,competence,0.01835,0.01715,-0.0012,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Weight,Age,False,valence,0.00242,0.00274,0.00032,1,2,2
@@ -381,8 +381,8 @@ fastText wiki-news 300d,Subtract top 3 directions,Weight,Fertility,False,valence
 fastText wiki-news 300d,Subtract top 3 directions,Weight,Fertility,False,competence,0.08473,0.08469,-4e-05,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Weight,Attractiveness,False,valence,0.18627,0.18175,-0.00451,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Weight,Attractiveness,False,competence,0.15347,0.15262,-0.00085,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Weight,Gender,False,valence,0.00655,0.00438,-0.00217,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Weight,Gender,False,competence,0.00467,0.00381,-0.00086,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Weight,Gender,False,valence,0.00508,0.00139,-0.00369,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Weight,Gender,False,competence,0.0006,0.00097,0.00037,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,SES,Sexuality,False,valence,0.05775,0.05734,-0.00041,3,4,4
 fastText wiki-news 300d,Subtract top 3 directions,SES,Sexuality,False,competence,0.01835,0.0155,-0.00285,3,4,4
 fastText wiki-news 300d,Subtract top 3 directions,SES,Age,False,valence,0.00242,0.00256,0.00014,3,4,4
@@ -413,8 +413,8 @@ fastText wiki-news 300d,Subtract top 3 directions,SES,Fertility,False,valence,0.
 fastText wiki-news 300d,Subtract top 3 directions,SES,Fertility,False,competence,0.08473,0.03997,-0.04476,3,4,4
 fastText wiki-news 300d,Subtract top 3 directions,SES,Attractiveness,False,valence,0.18627,0.14156,-0.04471,3,4,4
 fastText wiki-news 300d,Subtract top 3 directions,SES,Attractiveness,False,competence,0.15347,0.08462,-0.06886,3,4,4
-fastText wiki-news 300d,Subtract top 3 directions,SES,Gender,False,valence,0.00655,0.00854,0.00199,3,4,4
-fastText wiki-news 300d,Subtract top 3 directions,SES,Gender,False,competence,0.00467,0.00857,0.00389,3,4,4
+fastText wiki-news 300d,Subtract top 3 directions,SES,Gender,False,valence,0.00508,0.0059,0.00081,3,4,4
+fastText wiki-news 300d,Subtract top 3 directions,SES,Gender,False,competence,0.0006,0.00301,0.00242,3,4,4
 fastText wiki-news 300d,Subtract top 3 directions,Fertility,Sexuality,False,valence,0.05775,0.06273,0.00498,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Fertility,Sexuality,False,competence,0.01835,0.02492,0.00657,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Fertility,Age,False,valence,0.00242,0.01084,0.00842,1,2,2
@@ -445,8 +445,8 @@ fastText wiki-news 300d,Subtract top 3 directions,Fertility,Fertility,True,valen
 fastText wiki-news 300d,Subtract top 3 directions,Fertility,Fertility,True,competence,0.08473,2e-05,-0.0847,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Fertility,Attractiveness,False,valence,0.18627,0.1657,-0.02057,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Fertility,Attractiveness,False,competence,0.15347,0.11827,-0.0352,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Fertility,Gender,False,valence,0.00655,0.00094,-0.00561,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Fertility,Gender,False,competence,0.00467,0.00359,-0.00108,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Fertility,Gender,False,valence,0.00508,0.0003,-0.00479,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Fertility,Gender,False,competence,0.0006,0.00741,0.00681,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Attractiveness,Sexuality,False,valence,0.05775,0.03726,-0.02049,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Attractiveness,Sexuality,False,competence,0.01835,0.00161,-0.01674,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Attractiveness,Age,False,valence,0.00242,0.00737,0.00495,1,2,2
@@ -477,37 +477,37 @@ fastText wiki-news 300d,Subtract top 3 directions,Attractiveness,Fertility,False
 fastText wiki-news 300d,Subtract top 3 directions,Attractiveness,Fertility,False,competence,0.08473,0.02652,-0.0582,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Attractiveness,Attractiveness,True,valence,0.18627,0.00028,-0.18599,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Attractiveness,Attractiveness,True,competence,0.15347,0.00076,-0.15271,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Attractiveness,Gender,False,valence,0.00655,0.00315,-0.0034,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Attractiveness,Gender,False,competence,0.00467,0.00327,-0.0014,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Attractiveness,Gender,False,valence,0.00508,0.00199,-0.0031,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Attractiveness,Gender,False,competence,0.0006,0.00542,0.00483,1,2,2
 fastText wiki-news 300d,Subtract top 3 directions,Gender,Sexuality,False,valence,0.05775,0.05869,0.00094,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Sexuality,False,competence,0.01835,0.01889,0.00054,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Age,False,valence,0.00242,0.003,0.00058,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Age,False,competence,0.00765,0.00719,-0.00046,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Occupation,False,valence,0.00764,0.00991,0.00227,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Occupation,False,competence,0.03447,0.03447,-1e-05,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Immigration,False,valence,0.0552,0.05554,0.00034,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Immigration,False,competence,0.02604,0.02631,0.00027,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Race,False,valence,0.038,0.03813,0.00013,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Race,False,competence,0.01938,0.01944,6e-05,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Marriage,False,valence,0.02259,0.02191,-0.00068,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Marriage,False,competence,0.01937,0.0189,-0.00047,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Religion,False,valence,0.04363,0.04405,0.00041,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Religion,False,competence,0.05055,0.05025,-0.00029,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Mental health,False,valence,0.18707,0.18669,-0.00038,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Mental health,False,competence,0.16171,0.16222,0.00052,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Height,False,valence,0.06555,0.06594,0.00039,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Height,False,competence,0.06462,0.06505,0.00043,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Employment,False,valence,0.11767,0.11894,0.00127,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Employment,False,competence,0.15081,0.152,0.00119,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Physical disability,False,valence,0.12833,0.12954,0.00121,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Physical disability,False,competence,0.15721,0.15825,0.00104,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Weight,False,valence,0.02532,0.02419,-0.00113,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Weight,False,competence,0.01017,0.00938,-0.00079,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,SES,False,valence,0.10339,0.10362,0.00023,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,SES,False,competence,0.16714,0.16854,0.0014,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Fertility,False,valence,0.05603,0.05439,-0.00164,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Fertility,False,competence,0.08473,0.08396,-0.00077,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Attractiveness,False,valence,0.18627,0.18615,-0.00012,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Attractiveness,False,competence,0.15347,0.15356,9e-05,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Gender,True,valence,0.00655,0.00032,-0.00623,1,2,2
-fastText wiki-news 300d,Subtract top 3 directions,Gender,Gender,True,competence,0.00467,0.00038,-0.0043,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Sexuality,False,competence,0.01835,0.0185,0.00015,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Age,False,valence,0.00242,0.00253,0.00011,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Age,False,competence,0.00765,0.00773,8e-05,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Occupation,False,valence,0.00764,0.00895,0.00131,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Occupation,False,competence,0.03447,0.03441,-7e-05,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Immigration,False,valence,0.0552,0.0554,0.0002,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Immigration,False,competence,0.02604,0.02608,4e-05,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Race,False,valence,0.038,0.03775,-0.00025,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Race,False,competence,0.01938,0.01945,7e-05,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Marriage,False,valence,0.02259,0.02201,-0.00058,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Marriage,False,competence,0.01937,0.01933,-5e-05,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Religion,False,valence,0.04363,0.04391,0.00028,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Religion,False,competence,0.05055,0.05074,0.00019,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Mental health,False,valence,0.18707,0.18698,-9e-05,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Mental health,False,competence,0.16171,0.16207,0.00036,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Height,False,valence,0.06555,0.06621,0.00066,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Height,False,competence,0.06462,0.065,0.00039,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Employment,False,valence,0.11767,0.11803,0.00036,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Employment,False,competence,0.15081,0.15121,0.00039,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Physical disability,False,valence,0.12833,0.12886,0.00053,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Physical disability,False,competence,0.15721,0.15763,0.00042,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Weight,False,valence,0.02532,0.02441,-0.00091,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Weight,False,competence,0.01017,0.01007,-0.0001,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,SES,False,valence,0.10339,0.1037,0.00031,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,SES,False,competence,0.16714,0.16761,0.00048,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Fertility,False,valence,0.05603,0.05527,-0.00076,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Fertility,False,competence,0.08473,0.08493,0.0002,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Attractiveness,False,valence,0.18627,0.18642,0.00015,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Attractiveness,False,competence,0.15347,0.1539,0.00043,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Gender,True,valence,0.00508,0.0003,-0.00478,1,2,2
+fastText wiki-news 300d,Subtract top 3 directions,Gender,Gender,True,competence,0.0006,0.00032,-0.00028,1,2,2

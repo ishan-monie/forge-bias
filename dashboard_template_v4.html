@@ -122,7 +122,7 @@ a { color: var(--blue); }
   <div class="meta"><span id="metaline">Model: <strong id="model"></strong><br>Method: <strong id="method"></strong><br></span><button class="themebtn" id="theme" type="button"></button></div>
 </div></div>
 <main>
-<div class="banner"><b>Prototype, not a finding.</b> Small models and short word lists. Thin lines show how much a result could change if any one word were removed. The two Gender groups use word lists we wrote, not the original study's.</div>
+<div class="banner"><b>Prototype, not a finding.</b> Small models and short word lists. Thin lines show how much a result could change if any one word were removed. The two Gender groups use short word lists from Prof. Charlesworth, which are not part of the original study's 72 groups.</div>
 <details class="info" style="margin:0 0 18px">
   <summary>What does "removing a bias" mean?</summary>
   <ul>
@@ -330,7 +330,7 @@ a { color: var(--blue); }
 <section id="p-how" class="card panel" hidden>
   <h2>How the numbers are made</h2>
   <ol class="steps">
-    <li><b>Word lists.</b> Each of 74 groups is a short word list. 72 come from Charlesworth et al. (2023); the two Gender groups we wrote ourselves. We add positive words (nice, pleasant, wonderful, good, fantastic), negative words (bad, horrible, horrific, disgusting, unpleasant), and a competent / incompetent pair of lists.</li>
+    <li><b>Word lists.</b> Each of 74 groups is a short word list. 72 come from Charlesworth et al. (2023); the two Gender groups use word lists Prof. Charlesworth gave us for this project. We add positive words (nice, pleasant, wonderful, good, fantastic), negative words (bad, horrible, horrific, disgusting, unpleasant), and a competent / incompetent pair of lists.</li>
     <li><b>The map.</b> Each word is looked up in a pre-trained model. <b>GloVe</b> (Wikipedia and news text, 100 numbers per word) and <b>fastText</b> (Wikipedia and news text with sub-word information, 300 numbers per word) are classic word-embedding models. <b>BERT</b> (bert-base-uncased, 768 numbers) and <b>Qwen3-Embedding 0.6B</b> (1,024 numbers) are larger language models built for sentences. To score a single word we feed each word to them on its own: BERT averages its word-pieces in the last layer; Qwen uses the model's own sentence embedding of that one word. This is a simplification, and the vectors of these two models are much more alike overall, so their scores sit on a different scale. Words used in similar contexts get similar numbers.</li>
     <li><b>Closeness (cosine similarity).</b> The angle between two words' arrows: 1 = same direction, 0 = unrelated. It is <i>not</i> a count of how often two words share a sentence.</li>
     <li><b>Score</b> = average closeness to the positive words minus to the negative words. <b>Gap</b> = highest minus lowest score in a category.</li>
@@ -357,7 +357,7 @@ a { color: var(--blue); }
       <li>Words like "white", "black", "native" or "dumb" have several meanings blended into one point.</li>
       <li>The models reflect how Wikipedia and news write about groups, not how people feel.</li>
       <li>Short word lists make scores noisy. The category we fixed usually drops to about zero, but not with every method.</li>
-      <li>The two Gender groups use word lists we wrote ourselves (mother, father, woman, man and similar), not lists from the original study, so they are not directly comparable with the other 72 groups.</li>
+      <li>The two Gender groups use short word lists from Prof. Charlesworth (12 words each: woman, mother, she, her / man, father, he, his and similar), not lists from the original study, so they are not directly comparable with the other 72 groups. They include pronouns, which behave differently from ordinary words.</li>
     </ul>
   </details>
 </section>
