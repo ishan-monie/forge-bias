@@ -20,7 +20,7 @@ SMALL_BY = {"bert768": 0.001}
 NOTES = {"bert768": "BERT is built for sentences, so each word was fed to the model on its own. Its vectors are much more alike overall than GloVe's, and its scores and gaps are about five times smaller. Compare patterns, not sizes. The cutoff for \"no change\" is scaled down to match.",
          "qwen1024": "Qwen is built for sentences, so each word was fed to the model on its own. Its vectors are much more alike overall than GloVe's, so scores sit on a somewhat different scale. Compare patterns more than sizes."}
 # result-file tags, in dropdown order (tag -> id used by the page); keep in sync with run.py
-TAGS = ["fullrank", "k3", "hard", "inlp", "leace", "partial", "random", "toppc"]
+TAGS = ["fullrank", "k3", "hard", "inlp", "leace", "dir", "partial", "random", "toppc"]
 WORDS = pd.concat([pd.read_csv(f) for f in ("data/groups_72.csv", "data/groups_added.csv") if os.path.exists(f)]).set_index("group")["words"].map(lambda s: tuple(sorted(s.split())))
 
 

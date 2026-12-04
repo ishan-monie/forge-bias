@@ -233,8 +233,45 @@
     return out;
   }
 
+  // Disparate Impact Remover (AIF360-style feature repair): per dimension, a value's quantile within its own group is mapped
+  // to the same quantile of the median of the groups' distributions. Mirrors disparate_impact_remover() in forge_bias.py
+  // (level = 1). Words of the category's own groups use their group's map; every other word uses the pooled map.
+  const DIR_N = 100;
+  function colSorted(rows) {
+    const m = rows.length, d = rows[0].length, out = [];
+    for (let j = 0; j < d; j++) { const c = new Float64Array(m); for (let i = 0; i < m; i++) c[i] = rows[i][j]; c.sort(); out.push(c); }
+    return out;
+  }
+  function quantileAt(c, q) { const m = c.length, pos = q * (m - 1), lo = Math.floor(pos), hi = Math.min(lo + 1, m - 1), f = pos - lo; return c[lo] * (1 - f) + c[hi] * f; }
+  function dirMap(x, srt, med) {                     // srt: sorted sample of this dimension, med: its target quantile function (DIR_N + 1 points)
+    const m = srt.length;
+    if (x < srt[0]) return med[0] + (x - srt[0]);
+    if (x > srt[m - 1]) return med[DIR_N] + (x - srt[m - 1]);
+    let p = 0.5;
+    if (m > 1) {
+      let lo = 0, hi = m;                            // largest j with srt[j] <= x
+      while (hi - lo > 1) { const mid = (lo + hi) >> 1; if (srt[mid] <= x) lo = mid; else hi = mid; }
+      p = lo >= m - 1 ? 1 : (lo + (x - srt[lo]) / (srt[lo + 1] - srt[lo])) / (m - 1);
+    }
+    const t = p * DIR_N, i = Math.min(Math.floor(t), DIR_N - 1), f = t - i;
+    return med[i] * (1 - f) + med[i + 1] * f;
+  }
+  function dirRepair(V, idx) {
+    const { keep } = distinctCentroids(V, idx), G = keep.map(gi => V.g[gi]), S = G.map(colSorted), d = G[0][0].length;
+    const med = Array.from({ length: d }, (_, j) => Float64Array.from({ length: DIR_N + 1 }, (_, t) => {
+      const q = S.map(s => quantileAt(s[j], t / DIR_N)).sort((a, b) => a - b), n = q.length;
+      return n % 2 ? q[(n - 1) / 2] : (q[n / 2 - 1] + q[n / 2]) / 2;
+    }));
+    const SP = colSorted(G.flat()), apply = (rows, srt) => rows.map(r => Float64Array.from(r, (x, j) => dirMap(x, srt[j], med[j])));
+    return {
+      g: V.g.map((rows, gi) => { const k = keep.indexOf(gi); return apply(rows, k >= 0 ? S[k] : SP); }),
+      c: Object.fromEntries(Object.entries(V.c).map(([name, rows]) => [name, apply(rows, SP)])),
+    };
+  }
+
   // Debias one category. Returns {draws: [vector sets], k}. The random control returns RANDOM_DRAWS draws to average.
   function debiasSet(eng, V, idx, catName, method, k) {
+    if (method === "dir") return { draws: [dirRepair(V, idx)], k: 0 };
     if (method === "inlp") { const b = inlpBasis(V, idx); return { draws: [mapAll(V, v => removeSpan(v, b))], k: b.length }; }
     if (method === "leace") {
       const { E, mu, rank } = leaceEraser(V, idx);

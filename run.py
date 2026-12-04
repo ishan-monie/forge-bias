@@ -3,7 +3,7 @@
     python run.py              # all models in MODELS
     python run.py glove100     # just one (by slug)
 
-Writes results_<slug>_<fullrank|k3|hard|inlp|leace|partial|random|toppc>_<scores|pairwise|spillover>.csv. Every table has `model`, `method` and `k`
+Writes results_<slug>_<fullrank|k3|hard|inlp|leace|dir|partial|random|toppc>_<scores|pairwise|spillover>.csv. Every table has `model`, `method` and `k`
 (k = number of directions removed).
 """
 import logging; logging.disable(logging.CRITICAL)
@@ -28,12 +28,17 @@ METHODS = [
     ("hard", "Hard debias (Bolukbasi neutralize + equalize)", dict(method="hard", k=None)),
     ("inlp", "INLP (iterative nullspace projection)", dict(method="inlp", k=None)),
     ("leace", "LEACE (linear concept erasure)", dict(method="leace", k=None)),
+    ("dir", "Disparate Impact Remover (AIF360-style feature repair)", dict(method="dir", k=None)),
     ("partial", "Partial removal (half of the difference)", dict(method="partial", k=None)),
     ("random", "Control: random directions", dict(method="random", k=None)),
     ("toppc", "Generic cleanup (remove top principal components)", dict(method="toppc", k=None)),
 ]
 pd.set_option('display.width', 220); pd.set_option('display.max_columns', 30)
 want = set(sys.argv[1:])
+import os
+ONLY = set(os.environ.get("ONLY", "").split(",")) - {""}       # e.g. ONLY=dir python run.py  -> run just that method
+if ONLY:
+    METHODS = [m for m in METHODS if m[0] in ONLY]
 
 for slug, name, display in MODELS:
     if want and slug not in want:
@@ -51,6 +56,8 @@ for slug, name, display in MODELS:
         pairs.round(5).to_csv(f'results_{slug}_{tag}_pairwise.csv', index=False)
         summary.round(5).to_csv(f'results_{slug}_{tag}_spillover.csv', index=False)
         print(f"[{tag}] wrote {len(scores)} score rows, {len(pairs)} pair rows, {len(summary)} summary rows", flush=True)
+    if ONLY:
+        del kv; gc.collect(); continue
     miss = {g: w for g, w in dropped.items() if w}
     print(f"OOV: {sum(len(w) for w in miss.values())} words dropped across {len(miss)} lists")
 

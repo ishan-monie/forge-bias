@@ -11,12 +11,13 @@ This is a prototype, not a research finding: small pre-trained models and short 
 1. Takes a pre-trained embedding: GloVe 100d, fastText 300d, BERT base (768d) and Qwen3-Embedding 0.6B (1024d). BERT and Qwen are built for sentences, so `embed_models.py` feeds each word to them on its own (BERT: mean of the last layer over the word-pieces; Qwen: the model's last-token embedding) and saves the result as ordinary word vectors. This is a simplification, and their vectors are much more alike overall, so their scores sit on a different scale (BERT's are about five times smaller, so the dashboard's "no change" cutoff is 0.001 for BERT, 0.005 for the others).
 2. Scores each of 74 social groups (the 72 from Charlesworth et al., plus two gender groups whose word lists Prof. Charlesworth supplied): mean cosine similarity to positive words minus mean cosine similarity to negative words (also for competent vs. incompetent).
 3. Defines a category's **gap** as its highest group score minus its lowest.
-4. "Debiases" one category with one of eight methods (`k` in the outputs is the number of directions removed):
+4. "Debiases" one category with one of nine methods (`k` in the outputs is the number of directions removed; it is 0 for the Disparate Impact Remover, which removes no directions):
    - **Subtract group subspace**: subtract the subspace spanned by the category's distinct group centroids (the neutralize step of Bolukbasi et al., 2016).
    - **Top 3 directions**: the same, capped at the 3 strongest directions.
    - **Hard debias**: neutralize + equalize (Bolukbasi et al., 2016), with the category's groups as the equality set.
    - **INLP**: iterative nullspace projection (Ravfogel et al., 2020), run until a held-out linear classifier cannot beat guessing.
    - **LEACE**: linear concept erasure (Belrose et al., 2023). Covariance shrinkage 0.1, chosen so the vectors change about as much as under the other methods; the groups' means coincide afterwards whatever the shrinkage.
+   - **Disparate Impact Remover** (AIF360-style; Feldman et al., 2015): AIF360 is a fairness toolkit for classifiers, so most of its methods do not apply to word vectors. This one does: each vector dimension is a feature and the category's groups are the protected attribute. In every dimension, each group's values are mapped, quantile by quantile, onto the median of the groups' distributions (full repair, level 1). Other words (attribute words, other categories) use the same map fitted on all the category's words pooled. It removes no directions, so the category's gap usually shrinks only part of the way. Implemented in `forge_bias.py` (`disparate_impact_remover`) and mirrored in `mine/engine.js` (`dirRepair`); the browser version differs by up to about 0.001 because its vectors are stored at half precision.
    - **Partial removal**: removes half of each word's component in the group subspace (a simplified "soft" debias).
    - **Control: random directions**: removes the same number of random directions, averaged over 10 draws. Not a debiasing method; it shows how much spillover comes from changing the model at all.
    - **Generic cleanup**: removes the mean and the top `dim // 100` principal components of the 50,000 most frequent words (Mu & Viswanath, 2018, "all-but-the-top"). Not tied to any category, so every category gives the same result.
@@ -51,7 +52,7 @@ python build_dashboard.py  # builds index.html from the results
 - `mine/` - the dashboard's "Your word lists" tab: `engine.js` re-implements the pipeline in the browser (checked against the Python results to about 0.0001; INLP's folds and the random control use a different random number generator), `ui.js` is the tab, `glove_vocab.bin/.json` are GloVe vectors for the 50,000 most common words plus the built-in group words (16-bit floats, ~10 MB), written by `make_vocab.py`. Visitors upload a CSV of their own groups; nothing leaves the browser. GloVe only.
 - `data/groups_72.csv` - the 72 groups: category, group, words
 - `data/groups_added.csv` - groups added to the 72 (currently the two Gender groups, with word lists supplied by Prof. Charlesworth). To use different word lists, replace this file, rerun `run.py` and `confidence.py`, then `build_dashboard.py`.
-- `results_<model>_<fullrank|k3|hard|inlp|leace|partial|random|toppc>_<scores|pairwise|spillover>.csv` - outputs
+- `results_<model>_<fullrank|k3|hard|inlp|leace|dir|partial|random|toppc>_<scores|pairwise|spillover>.csv` - outputs
 - `results_<model>_<method>_confidence_<groups|gaps>.csv` - leave-one-out ranges
 
 ## Data and credits

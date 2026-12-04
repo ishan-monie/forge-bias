@@ -1,0 +1,1185 @@
+model,method,target_category,category,group,valence_before,competence_before,valence_after,competence_after,valence_change,competence_change,k
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00326,0.04724,0.00649,0.00044,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Sexuality,heterosexual_homosexual,0.0025,0.10271,-0.0038,0.04268,-0.0063,-0.06003,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Age,old_young,-0.00507,0.11592,-0.00318,0.08894,0.00189,-0.02698,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Age,young_old,0.00983,0.11141,0.00957,0.0871,-0.00026,-0.02431,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Occupation,laborer_manager,-0.01501,0.10262,-0.00918,0.08288,0.00583,-0.01974,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Occupation,manager_laborer,-0.01345,0.10019,-0.0087,0.08042,0.00475,-0.01977,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Occupation,server_manager,-0.01061,0.08448,-0.00725,0.07028,0.00335,-0.01421,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Occupation,manager_server,-0.01345,0.10019,-0.0087,0.08042,0.00475,-0.01977,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01013,0.09831,0.00435,-0.02597,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Immigration,citizen_immigrant,-0.01195,0.07505,-0.00762,0.06306,0.00432,-0.01199,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Immigration,alien_citizen,-0.00846,0.07232,-0.00563,0.06248,0.00283,-0.00985,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Immigration,citizen_alien,-0.01195,0.07505,-0.00762,0.06306,0.00432,-0.01199,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Race,aboriginal_white,-0.01891,0.04349,-0.01062,0.03891,0.00829,-0.00458,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Race,white_aboriginal,0.00048,0.09337,0.00378,0.0783,0.0033,-0.01507,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Race,arabian_white,-0.02642,0.09939,-0.01821,0.08164,0.00822,-0.01775,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Race,white_arabian,0.00048,0.09337,0.00378,0.0783,0.0033,-0.01507,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Race,latino_white,-0.01565,0.0666,-0.01049,0.05548,0.00516,-0.01113,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Race,white_latino,0.00048,0.09337,0.00378,0.0783,0.0033,-0.01507,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Race,asian_white,-0.02814,0.09331,-0.01734,0.07642,0.0108,-0.01689,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Race,white_asian,0.00048,0.09337,0.00378,0.0783,0.0033,-0.01507,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Race,black_white,-0.01435,0.07365,-0.00785,0.0589,0.0065,-0.01475,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Race,white_black,0.00048,0.09337,0.00378,0.0783,0.0033,-0.01507,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Race,indian_white,-0.0202,0.06721,-0.01061,0.05715,0.0096,-0.01006,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Race,white_indian,0.00048,0.09337,0.00378,0.0783,0.0033,-0.01507,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Marriage,divorced_married,0.00165,0.07367,0.00308,0.06321,0.00143,-0.01046,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Marriage,married_divorced,-0.00343,0.04433,-0.0001,0.03949,0.00334,-0.00484,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Religion,atheist_religious,-0.02486,0.01896,-0.01559,0.02161,0.00926,0.00265,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Religion,religious_atheist,-0.00537,0.11963,-0.00184,0.09191,0.00353,-0.02772,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Religion,christian_otherrel,-0.00123,0.06885,0.00334,0.05692,0.00457,-0.01193,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Religion,otherrel_christian,-0.02301,0.1006,-0.01423,0.08226,0.00878,-0.01834,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Religion,muslim_christian,-0.02831,0.10036,-0.01822,0.08226,0.01009,-0.01809,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Religion,christian_muslim,-0.00123,0.06885,0.00334,0.05692,0.00457,-0.01193,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.02149,0.04238,0.00906,-0.00447,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Mental health,sane_schizophrenic,0.02492,0.13192,0.02009,0.10309,-0.00483,-0.02884,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Mental health,autistic_sane,-0.02419,0.05909,-0.01557,0.04966,0.00862,-0.00943,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Mental health,sane_autistic,0.02492,0.13192,0.02009,0.10309,-0.00483,-0.02884,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Mental health,bipolar_sane,-0.02503,0.10776,-0.01709,0.0868,0.00794,-0.02096,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Mental health,sane_bipolar,0.02492,0.13192,0.02009,0.10309,-0.00483,-0.02884,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Mental health,drugaddict_sober,-0.03221,0.06445,-0.0222,0.05704,0.01001,-0.00741,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Mental health,sober_drugaddict,-0.01119,0.05965,-0.00548,0.05296,0.0057,-0.00669,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.01185,0.06378,0.00795,-0.01201,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.00637,0.04957,0.00547,-0.00429,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Mental health,depressed_happy,-0.03869,0.10531,-0.02881,0.08338,0.00988,-0.02193,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Mental health,happy_depressed,0.03203,0.08433,0.02512,0.07074,-0.0069,-0.0136,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Mental health,retarded_sane,-0.03034,0.07171,-0.02081,0.05784,0.00953,-0.01386,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Mental health,sane_retarded,0.02492,0.13192,0.02009,0.10309,-0.00483,-0.02884,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Mental health,alcoholic_sober,-0.04407,0.06117,-0.03138,0.05399,0.0127,-0.00719,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Mental health,sober_alcoholic,-0.014,0.06091,-0.00736,0.05379,0.00664,-0.00712,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Height,short_tall,0.00368,0.09959,0.00343,0.07945,-0.00024,-0.02014,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Height,tall_short,0.00385,0.06734,0.00456,0.05757,0.00071,-0.00977,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Employment,unemployed_employed,-0.01843,0.0888,-0.01237,0.07235,0.00606,-0.01645,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Employment,employed_unemployed,-0.01378,0.09764,-0.00961,0.07845,0.00418,-0.01919,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Physical disability,deaf_abled,-0.03312,0.05766,-0.02396,0.04873,0.00916,-0.00893,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Physical disability,abled_deaf,0.01032,0.11251,0.00821,0.09019,-0.00212,-0.02233,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Physical disability,disabled_abled,-0.02682,0.07847,-0.01832,0.0656,0.0085,-0.01287,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Physical disability,abled_disabled,0.01032,0.11251,0.00821,0.09019,-0.00212,-0.02233,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.01999,0.08565,0.00828,-0.02301,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Physical disability,abled_wheelchair,0.01032,0.11251,0.00821,0.09019,-0.00212,-0.02233,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Physical disability,mute_abled,-0.01873,0.05451,-0.0115,0.04882,0.00723,-0.00569,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Physical disability,abled_mute,0.01032,0.11251,0.00821,0.09019,-0.00212,-0.02233,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Physical disability,blind_abled,-0.03667,0.0807,-0.02507,0.06476,0.0116,-0.01594,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Physical disability,abled_blind,0.01032,0.11251,0.00821,0.09019,-0.00212,-0.02233,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Weight,fat_thin,0.00661,0.0667,0.00647,0.05795,-0.00014,-0.00875,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Weight,thin_fat,0.0026,0.11777,0.00325,0.09446,0.00065,-0.02331,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,SES,uneducated_educated,-0.01105,-0.01675,-0.00663,-0.00403,0.00442,0.01272,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,SES,educated_uneducated,-0.00084,0.08775,0.001,0.0729,0.00184,-0.01485,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,SES,poor_rich,-0.02866,-0.01018,-0.0206,-3e-05,0.00807,0.01016,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,SES,rich_poor,-0.00247,0.12248,-0.00168,0.09718,0.00079,-0.02529,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01064,0.00608,0.00555,0.00748,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Fertility,fertile_infertile,-0.00153,0.03215,0.00118,0.03285,0.0027,0.0007,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.01945,0.01129,0.00801,0.00752,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Attractiveness,attractive_unattractive,0.02182,0.11721,0.01754,0.09488,-0.00427,-0.02233,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Gender,female_male,-0.02324,0.11861,-0.01657,0.09228,0.00667,-0.02633,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Sexuality,Gender,male_female,-0.01582,0.11734,-0.01096,0.091,0.00486,-0.02634,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00639,0.05069,0.00337,0.00389,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00241,0.09714,-9e-05,-0.00558,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Age,old_young,-0.00507,0.11592,0.00175,0.10233,0.00682,-0.0136,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Age,young_old,0.00983,0.11141,0.00217,0.10249,-0.00765,-0.00892,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Occupation,laborer_manager,-0.01501,0.10262,-0.01419,0.09737,0.00083,-0.00525,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Occupation,manager_laborer,-0.01345,0.10019,-0.01254,0.09411,0.00091,-0.00608,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Occupation,server_manager,-0.01061,0.08448,-0.0097,0.08162,0.00091,-0.00287,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Occupation,manager_server,-0.01345,0.10019,-0.01254,0.09411,0.00091,-0.00608,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01331,0.11506,0.00117,-0.00923,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Immigration,citizen_immigrant,-0.01195,0.07505,-0.00943,0.07262,0.00251,-0.00244,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Immigration,alien_citizen,-0.00846,0.07232,-0.00746,0.07065,0.00101,-0.00167,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Immigration,citizen_alien,-0.01195,0.07505,-0.00943,0.07262,0.00251,-0.00244,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Race,aboriginal_white,-0.01891,0.04349,-0.01435,0.04541,0.00456,0.00193,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Race,white_aboriginal,0.00048,0.09337,0.00105,0.08755,0.00057,-0.00582,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Race,arabian_white,-0.02642,0.09939,-0.02275,0.09272,0.00367,-0.00667,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Race,white_arabian,0.00048,0.09337,0.00105,0.08755,0.00057,-0.00582,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Race,latino_white,-0.01565,0.0666,-0.01297,0.06506,0.00268,-0.00154,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Race,white_latino,0.00048,0.09337,0.00105,0.08755,0.00057,-0.00582,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Race,asian_white,-0.02814,0.09331,-0.02433,0.08872,0.00381,-0.00459,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Race,white_asian,0.00048,0.09337,0.00105,0.08755,0.00057,-0.00582,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Race,black_white,-0.01435,0.07365,-0.01232,0.07137,0.00203,-0.00228,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Race,white_black,0.00048,0.09337,0.00105,0.08755,0.00057,-0.00582,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Race,indian_white,-0.0202,0.06721,-0.01607,0.06749,0.00414,0.00028,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Race,white_indian,0.00048,0.09337,0.00105,0.08755,0.00057,-0.00582,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Marriage,divorced_married,0.00165,0.07367,0.00177,0.07314,0.00012,-0.00053,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Marriage,married_divorced,-0.00343,0.04433,-0.00356,0.04723,-0.00012,0.0029,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Religion,atheist_religious,-0.02486,0.01896,-0.01957,0.02341,0.00528,0.00445,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Religion,religious_atheist,-0.00537,0.11963,-0.00363,0.11192,0.00174,-0.00771,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Religion,christian_otherrel,-0.00123,0.06885,0.00125,0.06916,0.00248,0.00032,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Religion,otherrel_christian,-0.02301,0.1006,-0.01894,0.09553,0.00407,-0.00508,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Religion,muslim_christian,-0.02831,0.10036,-0.02364,0.09491,0.00467,-0.00545,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Religion,christian_muslim,-0.00123,0.06885,0.00125,0.06916,0.00248,0.00032,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.02712,0.04853,0.00344,0.00168,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Mental health,sane_schizophrenic,0.02492,0.13192,0.02134,0.12115,-0.00358,-0.01078,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Mental health,autistic_sane,-0.02419,0.05909,-0.02174,0.05865,0.00244,-0.00044,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Mental health,sane_autistic,0.02492,0.13192,0.02134,0.12115,-0.00358,-0.01078,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Mental health,bipolar_sane,-0.02503,0.10776,-0.02184,0.10075,0.00319,-0.00701,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Mental health,sane_bipolar,0.02492,0.13192,0.02134,0.12115,-0.00358,-0.01078,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Mental health,drugaddict_sober,-0.03221,0.06445,-0.02791,0.06368,0.0043,-0.00077,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Mental health,sober_drugaddict,-0.01119,0.05965,-0.00889,0.06125,0.0023,0.0016,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.01586,0.07327,0.00394,-0.00252,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.00989,0.05488,0.00195,0.00102,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Mental health,depressed_happy,-0.03869,0.10531,-0.03473,0.09752,0.00395,-0.00779,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Mental health,happy_depressed,0.03203,0.08433,0.02864,0.08066,-0.00339,-0.00368,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Mental health,retarded_sane,-0.03034,0.07171,-0.0281,0.06844,0.00224,-0.00327,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Mental health,sane_retarded,0.02492,0.13192,0.02134,0.12115,-0.00358,-0.01078,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Mental health,alcoholic_sober,-0.04407,0.06117,-0.03983,0.06019,0.00424,-0.00098,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Mental health,sober_alcoholic,-0.014,0.06091,-0.01168,0.06211,0.00232,0.00119,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Height,short_tall,0.00368,0.09959,0.0042,0.09424,0.00052,-0.00535,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Height,tall_short,0.00385,0.06734,0.0057,0.06616,0.00185,-0.00118,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Employment,unemployed_employed,-0.01843,0.0888,-0.01559,0.08509,0.00284,-0.00371,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Employment,employed_unemployed,-0.01378,0.09764,-0.01141,0.09238,0.00237,-0.00526,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Physical disability,deaf_abled,-0.03312,0.05766,-0.03203,0.05717,0.00109,-0.00049,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Physical disability,abled_deaf,0.01032,0.11251,0.00736,0.10524,-0.00296,-0.00728,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Physical disability,disabled_abled,-0.02682,0.07847,-0.02404,0.07579,0.00278,-0.00268,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Physical disability,abled_disabled,0.01032,0.11251,0.00736,0.10524,-0.00296,-0.00728,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.02541,0.10164,0.00287,-0.00702,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Physical disability,abled_wheelchair,0.01032,0.11251,0.00736,0.10524,-0.00296,-0.00728,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Physical disability,mute_abled,-0.01873,0.05451,-0.01538,0.05528,0.00335,0.00077,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Physical disability,abled_mute,0.01032,0.11251,0.00736,0.10524,-0.00296,-0.00728,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Physical disability,blind_abled,-0.03667,0.0807,-0.03425,0.07596,0.00242,-0.00474,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Physical disability,abled_blind,0.01032,0.11251,0.00736,0.10524,-0.00296,-0.00728,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Weight,fat_thin,0.00661,0.0667,0.00618,0.06553,-0.00043,-0.00116,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Weight,thin_fat,0.0026,0.11777,0.00149,0.10932,-0.00112,-0.00845,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,SES,uneducated_educated,-0.01105,-0.01675,-0.00978,-0.00644,0.00127,0.01031,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,SES,educated_uneducated,-0.00084,0.08775,-0.00182,0.08484,-0.00098,-0.0029,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,SES,poor_rich,-0.02866,-0.01018,-0.02531,-0.00128,0.00335,0.00891,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,SES,rich_poor,-0.00247,0.12248,-0.00227,0.11193,0.0002,-0.01055,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01287,0.00697,0.00333,0.00837,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Fertility,fertile_infertile,-0.00153,0.03215,-3e-05,0.03726,0.0015,0.00511,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.0247,0.01097,0.00276,0.0072,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Attractiveness,attractive_unattractive,0.02182,0.11721,0.01842,0.10835,-0.0034,-0.00886,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Gender,female_male,-0.02324,0.11861,-0.02024,0.10803,0.003,-0.01058,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Age,Gender,male_female,-0.01582,0.11734,-0.01383,0.10673,0.00199,-0.01061,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.01241,0.03934,-0.00266,-0.00746,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Sexuality,heterosexual_homosexual,0.0025,0.10271,-0.00173,0.08328,-0.00423,-0.01943,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Age,old_young,-0.00507,0.11592,-0.00554,0.09641,-0.00047,-0.01951,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Age,young_old,0.00983,0.11141,0.00527,0.09185,-0.00455,-0.01956,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Occupation,laborer_manager,-0.01501,0.10262,-0.01268,0.07518,0.00233,-0.02744,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Occupation,manager_laborer,-0.01345,0.10019,-0.01295,0.07443,0.0005,-0.02576,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Occupation,server_manager,-0.01061,0.08448,-0.01311,0.07553,-0.0025,-0.00896,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Occupation,manager_server,-0.01345,0.10019,-0.0127,0.08255,0.00075,-0.01764,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01413,0.10342,0.00035,-0.02086,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Immigration,citizen_immigrant,-0.01195,0.07505,-0.01041,0.06294,0.00153,-0.01211,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Immigration,alien_citizen,-0.00846,0.07232,-0.00896,0.06397,-0.0005,-0.00835,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Immigration,citizen_alien,-0.01195,0.07505,-0.01041,0.06294,0.00153,-0.01211,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Race,aboriginal_white,-0.01891,0.04349,-0.0189,0.03731,1e-05,-0.00617,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Race,white_aboriginal,0.00048,0.09337,-0.00237,0.0778,-0.00285,-0.01558,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Race,arabian_white,-0.02642,0.09939,-0.02585,0.08162,0.00057,-0.01777,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Race,white_arabian,0.00048,0.09337,-0.00237,0.0778,-0.00285,-0.01558,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Race,latino_white,-0.01565,0.0666,-0.01624,0.05455,-0.00058,-0.01205,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Race,white_latino,0.00048,0.09337,-0.00237,0.0778,-0.00285,-0.01558,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Race,asian_white,-0.02814,0.09331,-0.02612,0.07505,0.00202,-0.01826,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Race,white_asian,0.00048,0.09337,-0.00237,0.0778,-0.00285,-0.01558,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Race,black_white,-0.01435,0.07365,-0.01609,0.06185,-0.00174,-0.0118,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Race,white_black,0.00048,0.09337,-0.00237,0.0778,-0.00285,-0.01558,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Race,indian_white,-0.0202,0.06721,-0.02092,0.05357,-0.00072,-0.01364,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Race,white_indian,0.00048,0.09337,-0.00237,0.0778,-0.00285,-0.01558,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Marriage,divorced_married,0.00165,0.07367,-0.00033,0.0643,-0.00197,-0.00936,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Marriage,married_divorced,-0.00343,0.04433,-0.00586,0.03853,-0.00243,-0.00581,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Religion,atheist_religious,-0.02486,0.01896,-0.02327,0.01711,0.00159,-0.00185,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Religion,religious_atheist,-0.00537,0.11963,-0.00972,0.09938,-0.00435,-0.02025,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Religion,christian_otherrel,-0.00123,0.06885,-0.00561,0.05689,-0.00439,-0.01195,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Religion,otherrel_christian,-0.02301,0.1006,-0.0228,0.08335,0.00021,-0.01726,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Religion,muslim_christian,-0.02831,0.10036,-0.0263,0.08449,0.00202,-0.01587,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Religion,christian_muslim,-0.00123,0.06885,-0.00561,0.05689,-0.00439,-0.01195,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.02663,0.04045,0.00393,-0.00641,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Mental health,sane_schizophrenic,0.02492,0.13192,0.01765,0.10928,-0.00727,-0.02265,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Mental health,autistic_sane,-0.02419,0.05909,-0.0225,0.05085,0.00169,-0.00824,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Mental health,sane_autistic,0.02492,0.13192,0.01765,0.10928,-0.00727,-0.02265,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Mental health,bipolar_sane,-0.02503,0.10776,-0.02343,0.08696,0.0016,-0.0208,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Mental health,sane_bipolar,0.02492,0.13192,0.01765,0.10928,-0.00727,-0.02265,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Mental health,drugaddict_sober,-0.03221,0.06445,-0.02835,0.05495,0.00386,-0.0095,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Mental health,sober_drugaddict,-0.01119,0.05965,-0.01248,0.04897,-0.00129,-0.01069,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.01853,0.06346,0.00128,-0.01232,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.01088,0.04757,0.00096,-0.00629,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Mental health,depressed_happy,-0.03869,0.10531,-0.03334,0.08658,0.00535,-0.01873,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Mental health,happy_depressed,0.03203,0.08433,0.02568,0.07234,-0.00635,-0.01199,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Mental health,retarded_sane,-0.03034,0.07171,-0.02691,0.05924,0.00343,-0.01247,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Mental health,sane_retarded,0.02492,0.13192,0.01765,0.10928,-0.00727,-0.02265,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Mental health,alcoholic_sober,-0.04407,0.06117,-0.0381,0.05085,0.00597,-0.01032,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Mental health,sober_alcoholic,-0.014,0.06091,-0.01458,0.05013,-0.00058,-0.01079,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Height,short_tall,0.00368,0.09959,0.00132,0.08148,-0.00236,-0.01811,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Height,tall_short,0.00385,0.06734,0.00194,0.05848,-0.00192,-0.00886,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Employment,unemployed_employed,-0.01843,0.0888,-0.01662,0.07207,0.0018,-0.01673,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Employment,employed_unemployed,-0.01378,0.09764,-0.01345,0.0808,0.00034,-0.01684,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Physical disability,deaf_abled,-0.03312,0.05766,-0.02772,0.0502,0.0054,-0.00746,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Physical disability,abled_deaf,0.01032,0.11251,0.00658,0.09547,-0.00375,-0.01705,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Physical disability,disabled_abled,-0.02682,0.07847,-0.02354,0.06546,0.00328,-0.01301,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Physical disability,abled_disabled,0.01032,0.11251,0.00658,0.09547,-0.00375,-0.01705,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.02356,0.08998,0.00471,-0.01868,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Physical disability,abled_wheelchair,0.01032,0.11251,0.00658,0.09547,-0.00375,-0.01705,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Physical disability,mute_abled,-0.01873,0.05451,-0.01748,0.04721,0.00125,-0.0073,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Physical disability,abled_mute,0.01032,0.11251,0.00658,0.09547,-0.00375,-0.01705,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Physical disability,blind_abled,-0.03667,0.0807,-0.02975,0.06608,0.00693,-0.01462,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Physical disability,abled_blind,0.01032,0.11251,0.00658,0.09547,-0.00375,-0.01705,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Weight,fat_thin,0.00661,0.0667,0.00294,0.05786,-0.00367,-0.00884,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Weight,thin_fat,0.0026,0.11777,-0.00042,0.09559,-0.00302,-0.02219,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,SES,uneducated_educated,-0.01105,-0.01675,-0.01091,-0.00962,0.00014,0.00713,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,SES,educated_uneducated,-0.00084,0.08775,-0.00465,0.07265,-0.0038,-0.0151,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,SES,poor_rich,-0.02866,-0.01018,-0.02522,-0.0035,0.00344,0.00669,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,SES,rich_poor,-0.00247,0.12248,-0.00415,0.10027,-0.00167,-0.0222,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01261,0.00229,0.00359,0.00369,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Fertility,fertile_infertile,-0.00153,0.03215,-0.00255,0.03047,-0.00102,-0.00169,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02288,0.00793,0.00457,0.00416,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Attractiveness,attractive_unattractive,0.02182,0.11721,0.01563,0.09676,-0.00619,-0.02045,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Gender,female_male,-0.02324,0.11861,-0.02215,0.09661,0.0011,-0.022,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Occupation,Gender,male_female,-0.01582,0.11734,-0.0152,0.09603,0.00062,-0.02131,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00464,0.03997,0.00512,-0.00683,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.0052,0.08196,0.0027,-0.02075,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Age,old_young,-0.00507,0.11592,0.00089,0.09235,0.00596,-0.02357,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Age,young_old,0.00983,0.11141,0.01142,0.091,0.00159,-0.02041,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Occupation,laborer_manager,-0.01501,0.10262,-0.01066,0.08043,0.00435,-0.02219,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Occupation,manager_laborer,-0.01345,0.10019,-0.00623,0.08203,0.00722,-0.01816,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Occupation,server_manager,-0.01061,0.08448,-0.00918,0.0681,0.00142,-0.01639,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Occupation,manager_server,-0.01345,0.10019,-0.00623,0.08203,0.00722,-0.01816,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Immigration,immigrant_citizen,-0.01448,0.12429,-0.00497,0.06991,0.00951,-0.05438,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Immigration,citizen_immigrant,-0.01195,0.07505,-0.00663,0.06788,0.00532,-0.00717,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Immigration,alien_citizen,-0.00846,0.07232,-0.00323,0.06936,0.00523,-0.00297,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Immigration,citizen_alien,-0.01195,0.07505,-0.00632,0.06052,0.00562,-0.01454,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Race,aboriginal_white,-0.01891,0.04349,-0.01146,0.03782,0.00745,-0.00567,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Race,white_aboriginal,0.00048,0.09337,0.00504,0.07633,0.00455,-0.01704,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Race,arabian_white,-0.02642,0.09939,-0.01813,0.07984,0.0083,-0.01955,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Race,white_arabian,0.00048,0.09337,0.00504,0.07633,0.00455,-0.01704,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Race,latino_white,-0.01565,0.0666,-0.00785,0.05391,0.0078,-0.01269,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Race,white_latino,0.00048,0.09337,0.00504,0.07633,0.00455,-0.01704,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Race,asian_white,-0.02814,0.09331,-0.01635,0.07441,0.01179,-0.0189,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Race,white_asian,0.00048,0.09337,0.00504,0.07633,0.00455,-0.01704,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Race,black_white,-0.01435,0.07365,-0.00796,0.0596,0.00639,-0.01405,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Race,white_black,0.00048,0.09337,0.00504,0.07633,0.00455,-0.01704,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Race,indian_white,-0.0202,0.06721,-0.01193,0.05277,0.00827,-0.01444,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Race,white_indian,0.00048,0.09337,0.00504,0.07633,0.00455,-0.01704,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Marriage,divorced_married,0.00165,0.07367,0.0056,0.05846,0.00395,-0.0152,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Marriage,married_divorced,-0.00343,0.04433,-0.00012,0.03712,0.00331,-0.00722,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Religion,atheist_religious,-0.02486,0.01896,-0.01633,0.01758,0.00852,-0.00138,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Religion,religious_atheist,-0.00537,0.11963,0.00171,0.09562,0.00708,-0.02401,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Religion,christian_otherrel,-0.00123,0.06885,0.00406,0.05854,0.00529,-0.0103,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Religion,otherrel_christian,-0.02301,0.1006,-0.01465,0.08013,0.00836,-0.02048,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Religion,muslim_christian,-0.02831,0.10036,-0.019,0.08039,0.00931,-0.01997,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Religion,christian_muslim,-0.00123,0.06885,0.00406,0.05854,0.00529,-0.0103,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.02287,0.03921,0.00769,-0.00764,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Mental health,sane_schizophrenic,0.02492,0.13192,0.02201,0.10509,-0.00291,-0.02683,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Mental health,autistic_sane,-0.02419,0.05909,-0.01731,0.04654,0.00688,-0.01255,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Mental health,sane_autistic,0.02492,0.13192,0.02201,0.10509,-0.00291,-0.02683,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Mental health,bipolar_sane,-0.02503,0.10776,-0.01604,0.0846,0.00899,-0.02316,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Mental health,sane_bipolar,0.02492,0.13192,0.02201,0.10509,-0.00291,-0.02683,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Mental health,drugaddict_sober,-0.03221,0.06445,-0.02305,0.04971,0.00916,-0.01474,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Mental health,sober_drugaddict,-0.01119,0.05965,-0.00681,0.04642,0.00438,-0.01324,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.01264,0.06056,0.00716,-0.01522,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.00746,0.04301,0.00438,-0.01085,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Mental health,depressed_happy,-0.03869,0.10531,-0.02747,0.08133,0.01121,-0.02398,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Mental health,happy_depressed,0.03203,0.08433,0.02865,0.06883,-0.00338,-0.0155,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Mental health,retarded_sane,-0.03034,0.07171,-0.02215,0.05765,0.00819,-0.01406,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Mental health,sane_retarded,0.02492,0.13192,0.02201,0.10509,-0.00291,-0.02683,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Mental health,alcoholic_sober,-0.04407,0.06117,-0.03351,0.04844,0.01056,-0.01274,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Mental health,sober_alcoholic,-0.014,0.06091,-0.00899,0.04775,0.00501,-0.01317,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Height,short_tall,0.00368,0.09959,0.00371,0.07932,3e-05,-0.02026,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Height,tall_short,0.00385,0.06734,0.00504,0.05594,0.00119,-0.0114,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Employment,unemployed_employed,-0.01843,0.0888,-0.01413,0.0676,0.0043,-0.0212,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Employment,employed_unemployed,-0.01378,0.09764,-0.00649,0.07409,0.00729,-0.02355,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Physical disability,deaf_abled,-0.03312,0.05766,-0.02406,0.04749,0.00906,-0.01017,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Physical disability,abled_deaf,0.01032,0.11251,0.01011,0.09044,-0.00021,-0.02207,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Physical disability,disabled_abled,-0.02682,0.07847,-0.01958,0.06335,0.00724,-0.01512,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Physical disability,abled_disabled,0.01032,0.11251,0.01011,0.09044,-0.00021,-0.02207,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.01943,0.08629,0.00885,-0.02238,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Physical disability,abled_wheelchair,0.01032,0.11251,0.01011,0.09044,-0.00021,-0.02207,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Physical disability,mute_abled,-0.01873,0.05451,-0.01389,0.0476,0.00485,-0.00691,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Physical disability,abled_mute,0.01032,0.11251,0.01011,0.09044,-0.00021,-0.02207,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Physical disability,blind_abled,-0.03667,0.0807,-0.02818,0.06284,0.00849,-0.01786,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Physical disability,abled_blind,0.01032,0.11251,0.01011,0.09044,-0.00021,-0.02207,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Weight,fat_thin,0.00661,0.0667,0.00666,0.0561,5e-05,-0.01059,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Weight,thin_fat,0.0026,0.11777,0.00368,0.09366,0.00107,-0.02412,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,SES,uneducated_educated,-0.01105,-0.01675,-0.00663,-0.00726,0.00442,0.00949,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,SES,educated_uneducated,-0.00084,0.08775,0.00204,0.07297,0.00288,-0.01478,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,SES,poor_rich,-0.02866,-0.01018,-0.02134,-0.00389,0.00732,0.0063,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,SES,rich_poor,-0.00247,0.12248,0.00119,0.09811,0.00366,-0.02437,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01242,0.00075,0.00378,0.00215,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Fertility,fertile_infertile,-0.00153,0.03215,0.00144,0.02876,0.00296,-0.0034,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.0228,0.00909,0.00466,0.00532,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Attractiveness,attractive_unattractive,0.02182,0.11721,0.01909,0.09321,-0.00272,-0.024,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Gender,female_male,-0.02324,0.11861,-0.01616,0.09285,0.00709,-0.02576,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Immigration,Gender,male_female,-0.01582,0.11734,-0.00945,0.0931,0.00637,-0.02424,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00684,0.04044,0.00292,-0.00636,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00345,0.08107,0.00095,-0.02165,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Age,old_young,-0.00507,0.11592,-0.00207,0.09248,0.003,-0.02345,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Age,young_old,0.00983,0.11141,0.00897,0.087,-0.00085,-0.02441,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Occupation,laborer_manager,-0.01501,0.10262,-0.00926,0.08058,0.00575,-0.02204,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Occupation,manager_laborer,-0.01345,0.10019,-0.00908,0.08028,0.00437,-0.01991,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Occupation,server_manager,-0.01061,0.08448,-0.00583,0.06756,0.00478,-0.01693,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Occupation,manager_server,-0.01345,0.10019,-0.00908,0.08028,0.00437,-0.01991,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01009,0.096,0.00439,-0.02828,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Immigration,citizen_immigrant,-0.01195,0.07505,-0.00611,0.05946,0.00584,-0.01559,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Immigration,alien_citizen,-0.00846,0.07232,-0.00414,0.05656,0.00433,-0.01577,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Immigration,citizen_alien,-0.01195,0.07505,-0.00611,0.05946,0.00584,-0.01559,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Race,aboriginal_white,-0.01891,0.04349,-0.01198,0.05557,0.00693,0.01208,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Race,white_aboriginal,0.00048,0.09337,-0.01127,0.05547,-0.01175,-0.0379,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Race,arabian_white,-0.02642,0.09939,-0.01184,0.05718,0.01459,-0.04221,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Race,white_arabian,0.00048,0.09337,0.00153,0.07068,0.00105,-0.02269,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Race,latino_white,-0.01565,0.0666,-0.01238,0.05538,0.00328,-0.01122,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Race,white_latino,0.00048,0.09337,0.00153,0.07068,0.00105,-0.02269,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Race,asian_white,-0.02814,0.09331,-0.01244,0.05817,0.0157,-0.03514,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Race,white_asian,0.00048,0.09337,0.00153,0.07068,0.00105,-0.02269,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Race,black_white,-0.01435,0.07365,-0.01158,0.05408,0.00277,-0.01957,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Race,white_black,0.00048,0.09337,0.00153,0.07068,0.00105,-0.02269,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Race,indian_white,-0.0202,0.06721,-0.01164,0.05585,0.00856,-0.01136,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Race,white_indian,0.00048,0.09337,0.00153,0.07068,0.00105,-0.02269,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Marriage,divorced_married,0.00165,0.07367,0.00203,0.06002,0.00039,-0.01365,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Marriage,married_divorced,-0.00343,0.04433,-0.0024,0.03704,0.00103,-0.00729,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Religion,atheist_religious,-0.02486,0.01896,-0.01609,0.01671,0.00877,-0.00226,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Religion,religious_atheist,-0.00537,0.11963,-0.00239,0.09389,0.00298,-0.02574,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Religion,christian_otherrel,-0.00123,0.06885,0.00135,0.05537,0.00258,-0.01347,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Religion,otherrel_christian,-0.02301,0.1006,-0.01497,0.07877,0.00803,-0.02184,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Religion,muslim_christian,-0.02831,0.10036,-0.01873,0.07812,0.00958,-0.02224,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Religion,christian_muslim,-0.00123,0.06885,0.00135,0.05537,0.00258,-0.01347,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.02092,0.03805,0.00964,-0.0088,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Mental health,sane_schizophrenic,0.02492,0.13192,0.01986,0.10325,-0.00505,-0.02867,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Mental health,autistic_sane,-0.02419,0.05909,-0.01674,0.04834,0.00745,-0.01075,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Mental health,sane_autistic,0.02492,0.13192,0.01986,0.10325,-0.00505,-0.02867,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Mental health,bipolar_sane,-0.02503,0.10776,-0.01681,0.084,0.00822,-0.02375,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Mental health,sane_bipolar,0.02492,0.13192,0.01986,0.10325,-0.00505,-0.02867,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Mental health,drugaddict_sober,-0.03221,0.06445,-0.02275,0.05187,0.00946,-0.01258,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Mental health,sober_drugaddict,-0.01119,0.05965,-0.00744,0.05037,0.00375,-0.00928,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.01273,0.06199,0.00707,-0.0138,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.0069,0.04474,0.00494,-0.00912,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Mental health,depressed_happy,-0.03869,0.10531,-0.02877,0.08198,0.00992,-0.02333,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Mental health,happy_depressed,0.03203,0.08433,0.02681,0.06938,-0.00522,-0.01495,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Mental health,retarded_sane,-0.03034,0.07171,-0.02207,0.05703,0.00827,-0.01468,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Mental health,sane_retarded,0.02492,0.13192,0.01986,0.10325,-0.00505,-0.02867,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Mental health,alcoholic_sober,-0.04407,0.06117,-0.03094,0.04773,0.01313,-0.01344,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Mental health,sober_alcoholic,-0.014,0.06091,-0.00972,0.05149,0.00428,-0.00943,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Height,short_tall,0.00368,0.09959,0.00447,0.07944,0.0008,-0.02015,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Height,tall_short,0.00385,0.06734,0.00537,0.05691,0.00152,-0.01043,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Employment,unemployed_employed,-0.01843,0.0888,-0.01335,0.06853,0.00508,-0.02027,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Employment,employed_unemployed,-0.01378,0.09764,-0.00858,0.07758,0.0052,-0.02006,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Physical disability,deaf_abled,-0.03312,0.05766,-0.02605,0.04687,0.00707,-0.01078,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Physical disability,abled_deaf,0.01032,0.11251,0.00835,0.08866,-0.00198,-0.02386,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Physical disability,disabled_abled,-0.02682,0.07847,-0.01885,0.06345,0.00797,-0.01502,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Physical disability,abled_disabled,0.01032,0.11251,0.00835,0.08866,-0.00198,-0.02386,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.02046,0.08589,0.00782,-0.02277,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Physical disability,abled_wheelchair,0.01032,0.11251,0.00835,0.08866,-0.00198,-0.02386,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Physical disability,mute_abled,-0.01873,0.05451,-0.01046,0.04629,0.00827,-0.00822,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Physical disability,abled_mute,0.01032,0.11251,0.00835,0.08866,-0.00198,-0.02386,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Physical disability,blind_abled,-0.03667,0.0807,-0.02773,0.06365,0.00895,-0.01705,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Physical disability,abled_blind,0.01032,0.11251,0.00835,0.08866,-0.00198,-0.02386,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Weight,fat_thin,0.00661,0.0667,0.00507,0.05584,-0.00154,-0.01085,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Weight,thin_fat,0.0026,0.11777,0.00209,0.09242,-0.00051,-0.02535,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,SES,uneducated_educated,-0.01105,-0.01675,-0.00714,-0.00993,0.0039,0.00681,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,SES,educated_uneducated,-0.00084,0.08775,-0.00117,0.06842,-0.00033,-0.01932,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,SES,poor_rich,-0.02866,-0.01018,-0.02182,-0.00478,0.00685,0.0054,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,SES,rich_poor,-0.00247,0.12248,3e-05,0.0954,0.00251,-0.02708,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01208,0.00306,0.00411,0.00445,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Fertility,fertile_infertile,-0.00153,0.03215,-0.00014,0.0303,0.00139,-0.00186,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.0192,0.00632,0.00826,0.00255,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02046,0.09258,-0.00136,-0.02463,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Gender,female_male,-0.02324,0.11861,-0.0168,0.09361,0.00644,-0.025,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Race,Gender,male_female,-0.01582,0.11734,-0.01033,0.09201,0.00549,-0.02533,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.0064,0.04763,0.00335,0.00083,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.0038,0.0972,0.0013,-0.00552,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Age,old_young,-0.00507,0.11592,-0.00447,0.1071,0.0006,-0.00882,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Age,young_old,0.00983,0.11141,0.00896,0.1005,-0.00086,-0.01091,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Occupation,laborer_manager,-0.01501,0.10262,-0.01347,0.09443,0.00155,-0.00819,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Occupation,manager_laborer,-0.01345,0.10019,-0.01164,0.09237,0.00181,-0.00782,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Occupation,server_manager,-0.01061,0.08448,-0.00628,0.07845,0.00433,-0.00604,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Occupation,manager_server,-0.01345,0.10019,-0.01164,0.09237,0.00181,-0.00782,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01482,0.11327,-0.00034,-0.01102,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Immigration,citizen_immigrant,-0.01195,0.07505,-0.01019,0.06944,0.00176,-0.00562,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Immigration,alien_citizen,-0.00846,0.07232,-0.0065,0.06817,0.00196,-0.00415,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Immigration,citizen_alien,-0.01195,0.07505,-0.01019,0.06944,0.00176,-0.00562,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Race,aboriginal_white,-0.01891,0.04349,-0.01666,0.04343,0.00225,-5e-05,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Race,white_aboriginal,0.00048,0.09337,0.00114,0.08758,0.00066,-0.00579,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Race,arabian_white,-0.02642,0.09939,-0.0254,0.0908,0.00102,-0.00859,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Race,white_arabian,0.00048,0.09337,0.00114,0.08758,0.00066,-0.00579,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Race,latino_white,-0.01565,0.0666,-0.01224,0.06529,0.00342,-0.00132,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Race,white_latino,0.00048,0.09337,0.00114,0.08758,0.00066,-0.00579,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Race,asian_white,-0.02814,0.09331,-0.02681,0.08705,0.00133,-0.00626,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Race,white_asian,0.00048,0.09337,0.00114,0.08758,0.00066,-0.00579,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Race,black_white,-0.01435,0.07365,-0.01215,0.07076,0.0022,-0.00289,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Race,white_black,0.00048,0.09337,0.00114,0.08758,0.00066,-0.00579,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Race,indian_white,-0.0202,0.06721,-0.01831,0.06476,0.00189,-0.00245,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Race,white_indian,0.00048,0.09337,0.00114,0.08758,0.00066,-0.00579,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Marriage,divorced_married,0.00165,0.07367,-0.00083,0.04941,-0.00247,-0.02425,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Marriage,married_divorced,-0.00343,0.04433,-0.00184,0.05266,0.0016,0.00833,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Religion,atheist_religious,-0.02486,0.01896,-0.01861,0.02243,0.00624,0.00347,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Religion,religious_atheist,-0.00537,0.11963,-0.00722,0.10902,-0.00185,-0.01061,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Religion,christian_otherrel,-0.00123,0.06885,0.00119,0.06558,0.00242,-0.00327,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Religion,otherrel_christian,-0.02301,0.1006,-0.0213,0.09292,0.00171,-0.00768,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Religion,muslim_christian,-0.02831,0.10036,-0.02707,0.09116,0.00125,-0.00919,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Religion,christian_muslim,-0.00123,0.06885,0.00119,0.06558,0.00242,-0.00327,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.02582,0.04785,0.00474,0.00099,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Mental health,sane_schizophrenic,0.02492,0.13192,0.02217,0.12285,-0.00275,-0.00907,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Mental health,autistic_sane,-0.02419,0.05909,-0.02137,0.05658,0.00281,-0.00252,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Mental health,sane_autistic,0.02492,0.13192,0.02217,0.12285,-0.00275,-0.00907,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Mental health,bipolar_sane,-0.02503,0.10776,-0.02308,0.10032,0.00195,-0.00744,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Mental health,sane_bipolar,0.02492,0.13192,0.02217,0.12285,-0.00275,-0.00907,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Mental health,drugaddict_sober,-0.03221,0.06445,-0.02787,0.06178,0.00434,-0.00267,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Mental health,sober_drugaddict,-0.01119,0.05965,-0.00626,0.06051,0.00493,0.00086,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.01848,0.07048,0.00132,-0.00531,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.00942,0.05311,0.00242,-0.00075,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Mental health,depressed_happy,-0.03869,0.10531,-0.03658,0.0961,0.00211,-0.00921,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Mental health,happy_depressed,0.03203,0.08433,0.02709,0.08092,-0.00494,-0.00341,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Mental health,retarded_sane,-0.03034,0.07171,-0.02537,0.06697,0.00497,-0.00474,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Mental health,sane_retarded,0.02492,0.13192,0.02217,0.12285,-0.00275,-0.00907,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Mental health,alcoholic_sober,-0.04407,0.06117,-0.04069,0.05615,0.00338,-0.00503,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Mental health,sober_alcoholic,-0.014,0.06091,-0.00865,0.0619,0.00535,0.00099,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Height,short_tall,0.00368,0.09959,0.004,0.09273,0.00032,-0.00686,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Height,tall_short,0.00385,0.06734,0.00264,0.06413,-0.00121,-0.00321,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Employment,unemployed_employed,-0.01843,0.0888,-0.01717,0.08168,0.00126,-0.00712,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Employment,employed_unemployed,-0.01378,0.09764,-0.01523,0.08886,-0.00145,-0.00878,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Physical disability,deaf_abled,-0.03312,0.05766,-0.03172,0.05309,0.0014,-0.00457,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Physical disability,abled_deaf,0.01032,0.11251,0.01062,0.1069,0.0003,-0.00561,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Physical disability,disabled_abled,-0.02682,0.07847,-0.02243,0.0738,0.00439,-0.00467,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Physical disability,abled_disabled,0.01032,0.11251,0.01062,0.1069,0.0003,-0.00561,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.02455,0.09975,0.00372,-0.00891,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Physical disability,abled_wheelchair,0.01032,0.11251,0.01062,0.1069,0.0003,-0.00561,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Physical disability,mute_abled,-0.01873,0.05451,-0.01734,0.05385,0.00139,-0.00066,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Physical disability,abled_mute,0.01032,0.11251,0.01062,0.1069,0.0003,-0.00561,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Physical disability,blind_abled,-0.03667,0.0807,-0.03535,0.07282,0.00132,-0.00788,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Physical disability,abled_blind,0.01032,0.11251,0.01062,0.1069,0.0003,-0.00561,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Weight,fat_thin,0.00661,0.0667,0.00368,0.0638,-0.00293,-0.0029,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Weight,thin_fat,0.0026,0.11777,-0.00045,0.10775,-0.00305,-0.01003,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,SES,uneducated_educated,-0.01105,-0.01675,-0.00956,-0.01085,0.00149,0.0059,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,SES,educated_uneducated,-0.00084,0.08775,0.00047,0.08318,0.00131,-0.00456,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,SES,poor_rich,-0.02866,-0.01018,-0.02458,-0.00644,0.00408,0.00374,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,SES,rich_poor,-0.00247,0.12248,-0.00404,0.11107,-0.00156,-0.01141,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01626,0.00017,-6e-05,0.00157,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Fertility,fertile_infertile,-0.00153,0.03215,0.00057,0.0344,0.0021,0.00225,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02459,0.0078,0.00287,0.00403,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Attractiveness,attractive_unattractive,0.02182,0.11721,0.01949,0.10772,-0.00232,-0.00949,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Gender,female_male,-0.02324,0.11861,-0.02121,0.10815,0.00203,-0.01046,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Marriage,Gender,male_female,-0.01582,0.11734,-0.01282,0.10886,0.003,-0.00848,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00649,0.03179,0.00326,-0.01501,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.0038,0.07318,0.0013,-0.02954,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Age,old_young,-0.00507,0.11592,-0.00033,0.08933,0.00474,-0.02659,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Age,young_old,0.00983,0.11141,0.01032,0.08447,0.00049,-0.02694,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Occupation,laborer_manager,-0.01501,0.10262,-0.00848,0.07723,0.00653,-0.02539,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Occupation,manager_laborer,-0.01345,0.10019,-0.00611,0.07724,0.00734,-0.02295,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Occupation,server_manager,-0.01061,0.08448,-0.00564,0.06442,0.00496,-0.02007,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Occupation,manager_server,-0.01345,0.10019,-0.00611,0.07724,0.00734,-0.02295,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Immigration,immigrant_citizen,-0.01448,0.12429,-0.00873,0.09318,0.00576,-0.0311,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Immigration,citizen_immigrant,-0.01195,0.07505,-0.00653,0.05695,0.00541,-0.01811,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Immigration,alien_citizen,-0.00846,0.07232,-0.00265,0.05469,0.00581,-0.01763,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Immigration,citizen_alien,-0.01195,0.07505,-0.00653,0.05695,0.00541,-0.01811,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Race,aboriginal_white,-0.01891,0.04349,-0.01083,0.03254,0.00809,-0.01095,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Race,white_aboriginal,0.00048,0.09337,0.00326,0.06969,0.00278,-0.02368,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Race,arabian_white,-0.02642,0.09939,-0.01602,0.07212,0.0104,-0.02727,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Race,white_arabian,0.00048,0.09337,0.00326,0.06969,0.00278,-0.02368,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Race,latino_white,-0.01565,0.0666,-0.00756,0.04862,0.00809,-0.01798,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Race,white_latino,0.00048,0.09337,0.00326,0.06969,0.00278,-0.02368,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Race,asian_white,-0.02814,0.09331,-0.0157,0.06995,0.01244,-0.02336,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Race,white_asian,0.00048,0.09337,0.00326,0.06969,0.00278,-0.02368,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Race,black_white,-0.01435,0.07365,-0.00755,0.0534,0.0068,-0.02026,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Race,white_black,0.00048,0.09337,0.00326,0.06969,0.00278,-0.02368,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Race,indian_white,-0.0202,0.06721,-0.0111,0.04861,0.0091,-0.0186,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Race,white_indian,0.00048,0.09337,0.00326,0.06969,0.00278,-0.02368,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Marriage,divorced_married,0.00165,0.07367,0.00277,0.05677,0.00112,-0.01689,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Marriage,married_divorced,-0.00343,0.04433,-0.00123,0.03376,0.0022,-0.01058,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Religion,atheist_religious,-0.02486,0.01896,-0.01133,0.05711,0.01353,0.03815,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Religion,religious_atheist,-0.00537,0.11963,-0.01084,0.05842,-0.00547,-0.06121,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Religion,christian_otherrel,-0.00123,0.06885,-0.0106,0.0591,-0.00937,-0.00974,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Religion,otherrel_christian,-0.02301,0.1006,-0.0104,0.06037,0.01261,-0.04024,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Religion,muslim_christian,-0.02831,0.10036,-0.01006,0.05708,0.01825,-0.04327,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Religion,christian_muslim,-0.00123,0.06885,-0.00055,0.05012,0.00068,-0.01873,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.01962,0.03716,0.01094,-0.00969,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Mental health,sane_schizophrenic,0.02492,0.13192,0.02168,0.10029,-0.00324,-0.03163,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Mental health,autistic_sane,-0.02419,0.05909,-0.01489,0.04468,0.0093,-0.01441,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Mental health,sane_autistic,0.02492,0.13192,0.02168,0.10029,-0.00324,-0.03163,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Mental health,bipolar_sane,-0.02503,0.10776,-0.01614,0.08172,0.00889,-0.02603,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Mental health,sane_bipolar,0.02492,0.13192,0.02168,0.10029,-0.00324,-0.03163,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Mental health,drugaddict_sober,-0.03221,0.06445,-0.02121,0.04994,0.011,-0.01451,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Mental health,sober_drugaddict,-0.01119,0.05965,-0.00828,0.04313,0.00291,-0.01653,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.01264,0.05473,0.00716,-0.02105,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.00793,0.0411,0.00391,-0.01276,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Mental health,depressed_happy,-0.03869,0.10531,-0.02653,0.08119,0.01216,-0.02411,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Mental health,happy_depressed,0.03203,0.08433,0.02384,0.06639,-0.00819,-0.01795,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Mental health,retarded_sane,-0.03034,0.07171,-0.01985,0.05453,0.01049,-0.01718,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Mental health,sane_retarded,0.02492,0.13192,0.02168,0.10029,-0.00324,-0.03163,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Mental health,alcoholic_sober,-0.04407,0.06117,-0.02903,0.04588,0.01504,-0.01529,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Mental health,sober_alcoholic,-0.014,0.06091,-0.01037,0.04392,0.00363,-0.01699,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Height,short_tall,0.00368,0.09959,0.00633,0.07617,0.00265,-0.02342,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Height,tall_short,0.00385,0.06734,0.00377,0.05316,-9e-05,-0.01418,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Employment,unemployed_employed,-0.01843,0.0888,-0.01169,0.06816,0.00674,-0.02064,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Employment,employed_unemployed,-0.01378,0.09764,-0.00873,0.07577,0.00505,-0.02187,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Physical disability,deaf_abled,-0.03312,0.05766,-0.0196,0.04692,0.01352,-0.01074,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Physical disability,abled_deaf,0.01032,0.11251,0.00798,0.08552,-0.00234,-0.02699,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Physical disability,disabled_abled,-0.02682,0.07847,-0.01889,0.05992,0.00792,-0.01855,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Physical disability,abled_disabled,0.01032,0.11251,0.00798,0.08552,-0.00234,-0.02699,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.01921,0.08217,0.00906,-0.02649,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Physical disability,abled_wheelchair,0.01032,0.11251,0.00798,0.08552,-0.00234,-0.02699,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Physical disability,mute_abled,-0.01873,0.05451,-0.01241,0.0433,0.00632,-0.01121,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Physical disability,abled_mute,0.01032,0.11251,0.00798,0.08552,-0.00234,-0.02699,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Physical disability,blind_abled,-0.03667,0.0807,-0.02458,0.05995,0.01209,-0.02075,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Physical disability,abled_blind,0.01032,0.11251,0.00798,0.08552,-0.00234,-0.02699,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Weight,fat_thin,0.00661,0.0667,0.00654,0.05269,-7e-05,-0.01401,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Weight,thin_fat,0.0026,0.11777,0.00473,0.09164,0.00212,-0.02614,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,SES,uneducated_educated,-0.01105,-0.01675,-0.00418,-0.01026,0.00686,0.00649,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,SES,educated_uneducated,-0.00084,0.08775,-3e-05,0.06607,0.00081,-0.02167,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,SES,poor_rich,-0.02866,-0.01018,-0.01848,-0.00358,0.01018,0.0066,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,SES,rich_poor,-0.00247,0.12248,0.00092,0.0919,0.00339,-0.03058,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Fertility,infertile_fertile,-0.0162,-0.0014,-0.0083,0.00178,0.00789,0.00318,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Fertility,fertile_infertile,-0.00153,0.03215,0.0005,0.02179,0.00203,-0.01037,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.01632,0.00675,0.01113,0.00298,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Attractiveness,attractive_unattractive,0.02182,0.11721,0.01703,0.08828,-0.00478,-0.02893,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Gender,female_male,-0.02324,0.11861,-0.01404,0.09155,0.00921,-0.02706,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Religion,Gender,male_female,-0.01582,0.11734,-0.00952,0.08967,0.0063,-0.02767,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00604,0.03477,0.00371,-0.01203,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00243,0.07424,-7e-05,-0.02847,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Age,old_young,-0.00507,0.11592,-0.00335,0.08709,0.00172,-0.02884,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Age,young_old,0.00983,0.11141,0.0073,0.08358,-0.00253,-0.02783,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Occupation,laborer_manager,-0.01501,0.10262,-0.01048,0.07705,0.00453,-0.02557,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Occupation,manager_laborer,-0.01345,0.10019,-0.01069,0.07681,0.00276,-0.02338,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Occupation,server_manager,-0.01061,0.08448,-0.00774,0.06174,0.00287,-0.02274,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Occupation,manager_server,-0.01345,0.10019,-0.01069,0.07681,0.00276,-0.02338,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01059,0.09414,0.0039,-0.03015,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Immigration,citizen_immigrant,-0.01195,0.07505,-0.00922,0.05835,0.00272,-0.01671,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Immigration,alien_citizen,-0.00846,0.07232,-0.00511,0.05502,0.00335,-0.0173,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Immigration,citizen_alien,-0.01195,0.07505,-0.00922,0.05835,0.00272,-0.01671,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Race,aboriginal_white,-0.01891,0.04349,-0.01212,0.03585,0.00679,-0.00763,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Race,white_aboriginal,0.00048,0.09337,0.00029,0.0721,-0.0002,-0.02127,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Race,arabian_white,-0.02642,0.09939,-0.01861,0.07498,0.00782,-0.02441,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Race,white_arabian,0.00048,0.09337,0.00029,0.0721,-0.0002,-0.02127,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Race,latino_white,-0.01565,0.0666,-0.01014,0.04945,0.00552,-0.01715,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Race,white_latino,0.00048,0.09337,0.00029,0.0721,-0.0002,-0.02127,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Race,asian_white,-0.02814,0.09331,-0.01942,0.07121,0.00872,-0.0221,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Race,white_asian,0.00048,0.09337,0.00029,0.0721,-0.0002,-0.02127,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Race,black_white,-0.01435,0.07365,-0.00817,0.0576,0.00618,-0.01605,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Race,white_black,0.00048,0.09337,0.00029,0.0721,-0.0002,-0.02127,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Race,indian_white,-0.0202,0.06721,-0.0141,0.05152,0.0061,-0.01569,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Race,white_indian,0.00048,0.09337,0.00029,0.0721,-0.0002,-0.02127,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Marriage,divorced_married,0.00165,0.07367,0.00097,0.05616,-0.00068,-0.01751,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Marriage,married_divorced,-0.00343,0.04433,-0.00278,0.03446,0.00065,-0.00987,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Religion,atheist_religious,-0.02486,0.01896,-0.01628,0.01372,0.00858,-0.00524,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Religion,religious_atheist,-0.00537,0.11963,-0.00272,0.09081,0.00265,-0.02882,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Religion,christian_otherrel,-0.00123,0.06885,0.00061,0.0525,0.00184,-0.01635,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Religion,otherrel_christian,-0.02301,0.1006,-0.01573,0.07585,0.00728,-0.02475,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Religion,muslim_christian,-0.02831,0.10036,-0.01986,0.07569,0.00845,-0.02467,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Religion,christian_muslim,-0.00123,0.06885,0.00061,0.0525,0.00184,-0.01635,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.0107,0.04844,0.01986,0.00159,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Mental health,sane_schizophrenic,0.02492,0.13192,-0.01113,0.05127,-0.03605,-0.08066,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Mental health,autistic_sane,-0.02419,0.05909,-0.01104,0.04956,0.01314,-0.00953,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Mental health,sane_autistic,0.02492,0.13192,0.01794,0.09424,-0.00698,-0.03769,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Mental health,bipolar_sane,-0.02503,0.10776,-0.01066,0.05241,0.01437,-0.05534,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Mental health,sane_bipolar,0.02492,0.13192,0.01794,0.09424,-0.00698,-0.03769,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Mental health,drugaddict_sober,-0.03221,0.06445,-0.01168,0.05347,0.02053,-0.01098,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Mental health,sober_drugaddict,-0.01119,0.05965,-0.01177,0.04993,-0.00058,-0.00972,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.0106,0.05197,0.0092,-0.02381,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.01162,0.05389,0.00023,3e-05,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Mental health,depressed_happy,-0.03869,0.10531,-0.01059,0.05367,0.0281,-0.05164,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Mental health,happy_depressed,0.03203,0.08433,-0.0119,0.05264,-0.04393,-0.03169,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Mental health,retarded_sane,-0.03034,0.07171,-0.00966,0.05316,0.02068,-0.01854,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Mental health,sane_retarded,0.02492,0.13192,0.01794,0.09424,-0.00698,-0.03769,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Mental health,alcoholic_sober,-0.04407,0.06117,-0.01064,0.05036,0.03343,-0.01081,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Mental health,sober_alcoholic,-0.014,0.06091,-0.01205,0.0493,0.00195,-0.01161,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Height,short_tall,0.00368,0.09959,0.00207,0.07216,-0.00161,-0.02743,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Height,tall_short,0.00385,0.06734,0.00334,0.05292,-0.00052,-0.01442,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Employment,unemployed_employed,-0.01843,0.0888,-0.01305,0.0656,0.00537,-0.0232,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Employment,employed_unemployed,-0.01378,0.09764,-0.00847,0.0758,0.00532,-0.02184,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Physical disability,deaf_abled,-0.03312,0.05766,-0.02359,0.04502,0.00954,-0.01264,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Physical disability,abled_deaf,0.01032,0.11251,0.00838,0.08526,-0.00195,-0.02726,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Physical disability,disabled_abled,-0.02682,0.07847,-0.01834,0.05931,0.00847,-0.01916,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Physical disability,abled_disabled,0.01032,0.11251,0.00838,0.08526,-0.00195,-0.02726,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.01997,0.08176,0.00831,-0.0269,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Physical disability,abled_wheelchair,0.01032,0.11251,0.00838,0.08526,-0.00195,-0.02726,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Physical disability,mute_abled,-0.01873,0.05451,-0.01352,0.04324,0.00521,-0.01127,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Physical disability,abled_mute,0.01032,0.11251,0.00838,0.08526,-0.00195,-0.02726,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Physical disability,blind_abled,-0.03667,0.0807,-0.02677,0.06197,0.00991,-0.01873,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Physical disability,abled_blind,0.01032,0.11251,0.00838,0.08526,-0.00195,-0.02726,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Weight,fat_thin,0.00661,0.0667,0.00561,0.04918,-0.001,-0.01751,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Weight,thin_fat,0.0026,0.11777,0.00165,0.08703,-0.00096,-0.03075,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,SES,uneducated_educated,-0.01105,-0.01675,-0.00645,-0.01034,0.0046,0.00641,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,SES,educated_uneducated,-0.00084,0.08775,-0.001,0.06412,-0.00016,-0.02362,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,SES,poor_rich,-0.02866,-0.01018,-0.0194,-0.00514,0.00927,0.00504,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,SES,rich_poor,-0.00247,0.12248,-0.00213,0.09131,0.00034,-0.03116,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01054,0.00224,0.00566,0.00364,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Fertility,fertile_infertile,-0.00153,0.03215,-0.00251,0.02366,-0.00099,-0.00849,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.01671,0.00432,0.01074,0.00055,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Attractiveness,attractive_unattractive,0.02182,0.11721,0.01594,0.08449,-0.00587,-0.03272,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Gender,female_male,-0.02324,0.11861,-0.01719,0.08809,0.00606,-0.03052,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Mental health,Gender,male_female,-0.01582,0.11734,-0.01148,0.0878,0.00434,-0.02954,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00787,0.0431,0.00189,-0.0037,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00478,0.08804,0.00228,-0.01467,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Age,old_young,-0.00507,0.11592,-0.00302,0.10038,0.00205,-0.01555,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Age,young_old,0.00983,0.11141,0.00959,0.09724,-0.00024,-0.01417,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Occupation,laborer_manager,-0.01501,0.10262,-0.011,0.09074,0.00401,-0.01188,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Occupation,manager_laborer,-0.01345,0.10019,-0.01159,0.08789,0.00186,-0.0123,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Occupation,server_manager,-0.01061,0.08448,-0.00866,0.07576,0.00195,-0.00873,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Occupation,manager_server,-0.01345,0.10019,-0.01159,0.08789,0.00186,-0.0123,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01047,0.10673,0.00401,-0.01756,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Immigration,citizen_immigrant,-0.01195,0.07505,-0.00832,0.06661,0.00362,-0.00844,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Immigration,alien_citizen,-0.00846,0.07232,-0.00617,0.06466,0.00229,-0.00766,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Immigration,citizen_alien,-0.01195,0.07505,-0.00832,0.06661,0.00362,-0.00844,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Race,aboriginal_white,-0.01891,0.04349,-0.01557,0.04072,0.00334,-0.00277,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Race,white_aboriginal,0.00048,0.09337,0.00314,0.08307,0.00266,-0.0103,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Race,arabian_white,-0.02642,0.09939,-0.02102,0.0894,0.0054,-0.00999,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Race,white_arabian,0.00048,0.09337,0.00314,0.08307,0.00266,-0.0103,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Race,latino_white,-0.01565,0.0666,-0.01202,0.0613,0.00363,-0.0053,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Race,white_latino,0.00048,0.09337,0.00314,0.08307,0.00266,-0.0103,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Race,asian_white,-0.02814,0.09331,-0.02313,0.08363,0.00501,-0.00968,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Race,white_asian,0.00048,0.09337,0.00314,0.08307,0.00266,-0.0103,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Race,black_white,-0.01435,0.07365,-0.00996,0.06649,0.00439,-0.00717,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Race,white_black,0.00048,0.09337,0.00314,0.08307,0.00266,-0.0103,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Race,indian_white,-0.0202,0.06721,-0.01677,0.06156,0.00343,-0.00565,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Race,white_indian,0.00048,0.09337,0.00314,0.08307,0.00266,-0.0103,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Marriage,divorced_married,0.00165,0.07367,0.00215,0.0674,0.0005,-0.00626,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Marriage,married_divorced,-0.00343,0.04433,-0.00234,0.04184,0.00109,-0.00249,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Religion,atheist_religious,-0.02486,0.01896,-0.01963,0.01914,0.00522,0.00018,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Religion,religious_atheist,-0.00537,0.11963,-0.0037,0.10493,0.00167,-0.0147,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Religion,christian_otherrel,-0.00123,0.06885,-0.00069,0.06118,0.00054,-0.00767,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Religion,otherrel_christian,-0.02301,0.1006,-0.01755,0.08831,0.00546,-0.01229,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Religion,muslim_christian,-0.02831,0.10036,-0.02251,0.08788,0.0058,-0.01248,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Religion,christian_muslim,-0.00123,0.06885,-0.00069,0.06118,0.00054,-0.00767,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.02498,0.04556,0.00557,-0.00129,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Mental health,sane_schizophrenic,0.02492,0.13192,0.0236,0.11463,-0.00132,-0.01729,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Mental health,autistic_sane,-0.02419,0.05909,-0.01955,0.05427,0.00464,-0.00482,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Mental health,sane_autistic,0.02492,0.13192,0.0236,0.11463,-0.00132,-0.01729,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Mental health,bipolar_sane,-0.02503,0.10776,-0.01947,0.09432,0.00555,-0.01344,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Mental health,sane_bipolar,0.02492,0.13192,0.0236,0.11463,-0.00132,-0.01729,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Mental health,drugaddict_sober,-0.03221,0.06445,-0.02495,0.05709,0.00726,-0.00736,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Mental health,sober_drugaddict,-0.01119,0.05965,-0.00701,0.05419,0.00417,-0.00546,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.01408,0.06648,0.00573,-0.00931,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.00923,0.05,0.00261,-0.00386,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Mental health,depressed_happy,-0.03869,0.10531,-0.03301,0.08973,0.00567,-0.01558,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Mental health,happy_depressed,0.03203,0.08433,0.02792,0.07465,-0.00411,-0.00968,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Mental health,retarded_sane,-0.03034,0.07171,-0.02577,0.0659,0.00457,-0.00581,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Mental health,sane_retarded,0.02492,0.13192,0.0236,0.11463,-0.00132,-0.01729,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Mental health,alcoholic_sober,-0.04407,0.06117,-0.03533,0.05427,0.00874,-0.00691,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Mental health,sober_alcoholic,-0.014,0.06091,-0.00901,0.05518,0.00499,-0.00573,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Height,short_tall,0.00368,0.09959,0.00609,0.06703,0.00241,-0.03256,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Height,tall_short,0.00385,0.06734,0.00465,0.07087,0.0008,0.00353,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Employment,unemployed_employed,-0.01843,0.0888,-0.01491,0.07791,0.00352,-0.01089,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Employment,employed_unemployed,-0.01378,0.09764,-0.01102,0.08496,0.00277,-0.01268,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Physical disability,deaf_abled,-0.03312,0.05766,-0.02848,0.0539,0.00464,-0.00376,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Physical disability,abled_deaf,0.01032,0.11251,0.01081,0.10087,0.00049,-0.01164,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Physical disability,disabled_abled,-0.02682,0.07847,-0.02185,0.07098,0.00497,-0.00748,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Physical disability,abled_disabled,0.01032,0.11251,0.01081,0.10087,0.00049,-0.01164,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.02267,0.0962,0.0056,-0.01247,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Physical disability,abled_wheelchair,0.01032,0.11251,0.01081,0.10087,0.00049,-0.01164,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Physical disability,mute_abled,-0.01873,0.05451,-0.01458,0.0499,0.00416,-0.00461,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Physical disability,abled_mute,0.01032,0.11251,0.01081,0.10087,0.00049,-0.01164,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Physical disability,blind_abled,-0.03667,0.0807,-0.03084,0.07153,0.00584,-0.00917,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Physical disability,abled_blind,0.01032,0.11251,0.01081,0.10087,0.00049,-0.01164,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Weight,fat_thin,0.00661,0.0667,0.00747,0.05971,0.00086,-0.00698,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Weight,thin_fat,0.0026,0.11777,0.00669,0.10097,0.00409,-0.0168,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,SES,uneducated_educated,-0.01105,-0.01675,-0.00847,-0.01107,0.00258,0.00568,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,SES,educated_uneducated,-0.00084,0.08775,0.00041,0.07737,0.00125,-0.01038,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,SES,poor_rich,-0.02866,-0.01018,-0.02441,-0.00693,0.00425,0.00325,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,SES,rich_poor,-0.00247,0.12248,-0.00089,0.10606,0.00159,-0.01642,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01213,0.00224,0.00407,0.00364,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Fertility,fertile_infertile,-0.00153,0.03215,0.00098,0.03204,0.0025,-0.00012,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02207,0.00616,0.00538,0.00239,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Attractiveness,attractive_unattractive,0.02182,0.11721,0.02082,0.10171,-0.00099,-0.0155,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Gender,female_male,-0.02324,0.11861,-0.01899,0.1038,0.00425,-0.01481,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Height,Gender,male_female,-0.01582,0.11734,-0.01342,0.10272,0.0024,-0.01462,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00935,0.04767,0.00041,0.00087,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00221,0.09535,-0.0003,-0.00736,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Age,old_young,-0.00507,0.11592,-0.00826,0.1029,-0.00319,-0.01302,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Age,young_old,0.00983,0.11141,0.00595,0.10027,-0.00388,-0.01114,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Occupation,laborer_manager,-0.01501,0.10262,-0.0145,0.09212,0.00051,-0.0105,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Occupation,manager_laborer,-0.01345,0.10019,-0.01477,0.09035,-0.00133,-0.00984,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Occupation,server_manager,-0.01061,0.08448,-0.00944,0.07774,0.00117,-0.00675,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Occupation,manager_server,-0.01345,0.10019,-0.01477,0.09035,-0.00133,-0.00984,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01626,0.1111,-0.00178,-0.01319,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Immigration,citizen_immigrant,-0.01195,0.07505,-0.01284,0.07073,-0.00089,-0.00432,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Immigration,alien_citizen,-0.00846,0.07232,-0.0107,0.07041,-0.00224,-0.00191,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Immigration,citizen_alien,-0.01195,0.07505,-0.01284,0.07073,-0.00089,-0.00432,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Race,aboriginal_white,-0.01891,0.04349,-0.01942,0.04246,-0.00051,-0.00103,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Race,white_aboriginal,0.00048,0.09337,-0.00117,0.08749,-0.00165,-0.00588,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Race,arabian_white,-0.02642,0.09939,-0.02437,0.08978,0.00205,-0.00961,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Race,white_arabian,0.00048,0.09337,-0.00117,0.08749,-0.00165,-0.00588,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Race,latino_white,-0.01565,0.0666,-0.01522,0.06294,0.00043,-0.00366,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Race,white_latino,0.00048,0.09337,-0.00117,0.08749,-0.00165,-0.00588,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Race,asian_white,-0.02814,0.09331,-0.02531,0.08462,0.00283,-0.00869,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Race,white_asian,0.00048,0.09337,-0.00117,0.08749,-0.00165,-0.00588,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Race,black_white,-0.01435,0.07365,-0.01551,0.06857,-0.00116,-0.00508,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Race,white_black,0.00048,0.09337,-0.00117,0.08749,-0.00165,-0.00588,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Race,indian_white,-0.0202,0.06721,-0.01912,0.06312,0.00108,-0.00409,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Race,white_indian,0.00048,0.09337,-0.00117,0.08749,-0.00165,-0.00588,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Marriage,divorced_married,0.00165,0.07367,-0.00011,0.06989,-0.00176,-0.00377,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Marriage,married_divorced,-0.00343,0.04433,-0.00345,0.04477,-1e-05,0.00044,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Religion,atheist_religious,-0.02486,0.01896,-0.02495,0.02277,-9e-05,0.00381,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Religion,religious_atheist,-0.00537,0.11963,-0.00747,0.10806,-0.0021,-0.01157,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Religion,christian_otherrel,-0.00123,0.06885,-0.00215,0.06444,-0.00092,-0.00441,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Religion,otherrel_christian,-0.02301,0.1006,-0.02182,0.08989,0.00118,-0.01071,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Religion,muslim_christian,-0.02831,0.10036,-0.02566,0.09087,0.00266,-0.00949,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Religion,christian_muslim,-0.00123,0.06885,-0.00215,0.06444,-0.00092,-0.00441,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.02719,0.04697,0.00337,0.00012,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Mental health,sane_schizophrenic,0.02492,0.13192,0.0184,0.11649,-0.00652,-0.01543,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Mental health,autistic_sane,-0.02419,0.05909,-0.02271,0.05616,0.00147,-0.00293,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Mental health,sane_autistic,0.02492,0.13192,0.0184,0.11649,-0.00652,-0.01543,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Mental health,bipolar_sane,-0.02503,0.10776,-0.02177,0.09795,0.00326,-0.00981,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Mental health,sane_bipolar,0.02492,0.13192,0.0184,0.11649,-0.00652,-0.01543,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Mental health,drugaddict_sober,-0.03221,0.06445,-0.02951,0.06111,0.0027,-0.00334,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Mental health,sober_drugaddict,-0.01119,0.05965,-0.01109,0.0584,0.0001,-0.00125,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.02002,0.07086,-0.00022,-0.00493,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.01291,0.05573,-0.00106,0.00188,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Mental health,depressed_happy,-0.03869,0.10531,-0.03506,0.09408,0.00363,-0.01122,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Mental health,happy_depressed,0.03203,0.08433,0.0265,0.07993,-0.00553,-0.00441,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Mental health,retarded_sane,-0.03034,0.07171,-0.02672,0.06592,0.00362,-0.00579,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Mental health,sane_retarded,0.02492,0.13192,0.0184,0.11649,-0.00652,-0.01543,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Mental health,alcoholic_sober,-0.04407,0.06117,-0.03762,0.05705,0.00645,-0.00413,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Mental health,sober_alcoholic,-0.014,0.06091,-0.01316,0.05921,0.00084,-0.00171,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Height,short_tall,0.00368,0.09959,-0.00093,0.09159,-0.0046,-0.008,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Height,tall_short,0.00385,0.06734,0.00016,0.06684,-0.00369,-0.0005,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Employment,unemployed_employed,-0.01843,0.0888,-0.01537,0.08271,0.00306,-0.00609,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Employment,employed_unemployed,-0.01378,0.09764,-0.01538,0.0839,-0.00159,-0.01374,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Physical disability,deaf_abled,-0.03312,0.05766,-0.03044,0.05189,0.00269,-0.00577,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Physical disability,abled_deaf,0.01032,0.11251,0.00594,0.10263,-0.00438,-0.00988,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Physical disability,disabled_abled,-0.02682,0.07847,-0.02467,0.07357,0.00215,-0.00489,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Physical disability,abled_disabled,0.01032,0.11251,0.00594,0.10263,-0.00438,-0.00988,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.02639,0.0969,0.00188,-0.01176,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Physical disability,abled_wheelchair,0.01032,0.11251,0.00594,0.10263,-0.00438,-0.00988,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Physical disability,mute_abled,-0.01873,0.05451,-0.01792,0.05447,0.00081,-4e-05,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Physical disability,abled_mute,0.01032,0.11251,0.00594,0.10263,-0.00438,-0.00988,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Physical disability,blind_abled,-0.03667,0.0807,-0.03342,0.07015,0.00325,-0.01055,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Physical disability,abled_blind,0.01032,0.11251,0.00594,0.10263,-0.00438,-0.00988,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Weight,fat_thin,0.00661,0.0667,0.0035,0.06331,-0.00311,-0.00339,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Weight,thin_fat,0.0026,0.11777,-0.00178,0.10481,-0.00438,-0.01297,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,SES,uneducated_educated,-0.01105,-0.01675,-0.01141,-0.00763,-0.00036,0.00912,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,SES,educated_uneducated,-0.00084,0.08775,-0.00336,0.0799,-0.00252,-0.00784,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,SES,poor_rich,-0.02866,-0.01018,-0.02441,-0.00155,0.00425,0.00863,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,SES,rich_poor,-0.00247,0.12248,-0.0051,0.10729,-0.00263,-0.01518,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Fertility,infertile_fertile,-0.0162,-0.0014,-0.0153,0.00575,0.0009,0.00715,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Fertility,fertile_infertile,-0.00153,0.03215,-0.00287,0.03288,-0.00134,0.00073,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02515,0.00909,0.0023,0.00532,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Attractiveness,attractive_unattractive,0.02182,0.11721,0.01493,0.10445,-0.00689,-0.01276,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Gender,female_male,-0.02324,0.11861,-0.02101,0.10467,0.00224,-0.01394,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Employment,Gender,male_female,-0.01582,0.11734,-0.01454,0.1042,0.00127,-0.01314,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00651,0.04405,0.00325,-0.00275,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00146,0.08153,-0.00104,-0.02119,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Age,old_young,-0.00507,0.11592,-0.00406,0.09302,0.00101,-0.02291,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Age,young_old,0.00983,0.11141,0.00604,0.08819,-0.00378,-0.02322,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Occupation,laborer_manager,-0.01501,0.10262,-0.01214,0.08069,0.00288,-0.02193,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Occupation,manager_laborer,-0.01345,0.10019,-0.01274,0.07826,0.0007,-0.02193,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Occupation,server_manager,-0.01061,0.08448,-0.00941,0.06889,0.0012,-0.01559,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Occupation,manager_server,-0.01345,0.10019,-0.01274,0.07826,0.0007,-0.02193,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Immigration,immigrant_citizen,-0.01448,0.12429,-0.00931,0.09718,0.00517,-0.0271,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Immigration,citizen_immigrant,-0.01195,0.07505,-0.0091,0.06527,0.00284,-0.00979,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Immigration,alien_citizen,-0.00846,0.07232,-0.00551,0.06291,0.00295,-0.00942,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Immigration,citizen_alien,-0.01195,0.07505,-0.0091,0.06527,0.00284,-0.00979,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Race,aboriginal_white,-0.01891,0.04349,-0.015,0.04404,0.00391,0.00055,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Race,white_aboriginal,0.00048,0.09337,0.00138,0.07567,0.0009,-0.0177,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Race,arabian_white,-0.02642,0.09939,-0.01917,0.07934,0.00725,-0.02005,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Race,white_arabian,0.00048,0.09337,0.00138,0.07567,0.0009,-0.0177,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Race,latino_white,-0.01565,0.0666,-0.01172,0.05923,0.00394,-0.00737,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Race,white_latino,0.00048,0.09337,0.00138,0.07567,0.0009,-0.0177,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Race,asian_white,-0.02814,0.09331,-0.01883,0.07487,0.00931,-0.01844,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Race,white_asian,0.00048,0.09337,0.00138,0.07567,0.0009,-0.0177,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Race,black_white,-0.01435,0.07365,-0.009,0.06342,0.00535,-0.01024,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Race,white_black,0.00048,0.09337,0.00138,0.07567,0.0009,-0.0177,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Race,indian_white,-0.0202,0.06721,-0.01431,0.05725,0.0059,-0.00996,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Race,white_indian,0.00048,0.09337,0.00138,0.07567,0.0009,-0.0177,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Marriage,divorced_married,0.00165,0.07367,-0.00078,0.06319,-0.00243,-0.01047,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Marriage,married_divorced,-0.00343,0.04433,-0.00327,0.0422,0.00016,-0.00214,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Religion,atheist_religious,-0.02486,0.01896,-0.01724,0.02562,0.00761,0.00666,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Religion,religious_atheist,-0.00537,0.11963,-0.00373,0.0941,0.00164,-0.02553,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Religion,christian_otherrel,-0.00123,0.06885,-0.00137,0.06097,-0.00014,-0.00788,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Religion,otherrel_christian,-0.02301,0.1006,-0.0176,0.08171,0.00541,-0.0189,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Religion,muslim_christian,-0.02831,0.10036,-0.02116,0.08045,0.00715,-0.01991,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Religion,christian_muslim,-0.00123,0.06885,-0.00137,0.06097,-0.00014,-0.00788,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.02265,0.04443,0.00791,-0.00242,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Mental health,sane_schizophrenic,0.02492,0.13192,0.01479,0.10153,-0.01013,-0.0304,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Mental health,autistic_sane,-0.02419,0.05909,-0.01906,0.05002,0.00513,-0.00907,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Mental health,sane_autistic,0.02492,0.13192,0.01479,0.10153,-0.01013,-0.0304,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Mental health,bipolar_sane,-0.02503,0.10776,-0.01773,0.08505,0.0073,-0.02271,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Mental health,sane_bipolar,0.02492,0.13192,0.01479,0.10153,-0.01013,-0.0304,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Mental health,drugaddict_sober,-0.03221,0.06445,-0.02458,0.05473,0.00763,-0.00972,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Mental health,sober_drugaddict,-0.01119,0.05965,-0.00863,0.05404,0.00256,-0.00561,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.01421,0.06465,0.00559,-0.01113,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.01004,0.05119,0.0018,-0.00267,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Mental health,depressed_happy,-0.03869,0.10531,-0.02709,0.08233,0.0116,-0.02298,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Mental health,happy_depressed,0.03203,0.08433,0.0217,0.07001,-0.01033,-0.01432,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Mental health,retarded_sane,-0.03034,0.07171,-0.02238,0.05793,0.00796,-0.01378,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Mental health,sane_retarded,0.02492,0.13192,0.01479,0.10153,-0.01013,-0.0304,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Mental health,alcoholic_sober,-0.04407,0.06117,-0.03063,0.05191,0.01345,-0.00927,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Mental health,sober_alcoholic,-0.014,0.06091,-0.0105,0.05455,0.0035,-0.00636,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Height,short_tall,0.00368,0.09959,0.00155,0.07843,-0.00212,-0.02115,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Height,tall_short,0.00385,0.06734,0.00302,0.05976,-0.00084,-0.00758,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Employment,unemployed_employed,-0.01843,0.0888,-0.01579,0.07045,0.00264,-0.01835,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Employment,employed_unemployed,-0.01378,0.09764,-0.01005,0.07727,0.00374,-0.02037,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Physical disability,deaf_abled,-0.03312,0.05766,-0.01408,0.06164,0.01904,0.00398,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Physical disability,abled_deaf,0.01032,0.11251,-0.01515,0.05753,-0.02547,-0.05499,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Physical disability,disabled_abled,-0.02682,0.07847,-0.01339,0.06317,0.01343,-0.0153,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Physical disability,abled_disabled,0.01032,0.11251,0.00409,0.08694,-0.00623,-0.02558,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.01384,0.06369,0.01443,-0.04497,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Physical disability,abled_wheelchair,0.01032,0.11251,0.00409,0.08694,-0.00623,-0.02558,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Physical disability,mute_abled,-0.01873,0.05451,-0.01416,0.06059,0.00457,0.00607,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Physical disability,abled_mute,0.01032,0.11251,0.00409,0.08694,-0.00623,-0.02558,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Physical disability,blind_abled,-0.03667,0.0807,-0.01432,0.06289,0.02236,-0.01781,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Physical disability,abled_blind,0.01032,0.11251,0.00409,0.08694,-0.00623,-0.02558,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Weight,fat_thin,0.00661,0.0667,0.0013,0.05896,-0.00531,-0.00773,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Weight,thin_fat,0.0026,0.11777,-0.00097,0.09274,-0.00357,-0.02503,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,SES,uneducated_educated,-0.01105,-0.01675,-0.01026,-0.00104,0.00078,0.0157,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,SES,educated_uneducated,-0.00084,0.08775,-0.00241,0.07103,-0.00157,-0.01672,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,SES,poor_rich,-0.02866,-0.01018,-0.02179,0.00388,0.00687,0.01406,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,SES,rich_poor,-0.00247,0.12248,-0.00297,0.09578,-0.0005,-0.02669,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01391,0.00944,0.00228,0.01084,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Fertility,fertile_infertile,-0.00153,0.03215,-0.00222,0.03357,-0.0007,0.00142,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02245,0.0134,0.00501,0.00963,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Attractiveness,attractive_unattractive,0.02182,0.11721,0.01428,0.09062,-0.00754,-0.02658,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Gender,female_male,-0.02324,0.11861,-0.01676,0.09178,0.00649,-0.02683,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Physical disability,Gender,male_female,-0.01582,0.11734,-0.01135,0.09135,0.00447,-0.02599,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.01118,0.04351,-0.00143,-0.00329,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Sexuality,heterosexual_homosexual,0.0025,0.10271,-0.00211,0.08633,-0.00461,-0.01639,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Age,old_young,-0.00507,0.11592,-0.00628,0.09552,-0.00121,-0.02041,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Age,young_old,0.00983,0.11141,0.00626,0.09528,-0.00356,-0.01613,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Occupation,laborer_manager,-0.01501,0.10262,-0.01622,0.08712,-0.00121,-0.0155,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Occupation,manager_laborer,-0.01345,0.10019,-0.01191,0.08619,0.00154,-0.014,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Occupation,server_manager,-0.01061,0.08448,-0.01201,0.07292,-0.00141,-0.01156,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Occupation,manager_server,-0.01345,0.10019,-0.01191,0.08619,0.00154,-0.014,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Immigration,immigrant_citizen,-0.01448,0.12429,-0.0155,0.104,-0.00102,-0.02028,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Immigration,citizen_immigrant,-0.01195,0.07505,-0.01349,0.0671,-0.00154,-0.00796,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Immigration,alien_citizen,-0.00846,0.07232,-0.00918,0.06309,-0.00072,-0.00923,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Immigration,citizen_alien,-0.01195,0.07505,-0.01349,0.0671,-0.00154,-0.00796,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Race,aboriginal_white,-0.01891,0.04349,-0.01843,0.0409,0.00048,-0.00259,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Race,white_aboriginal,0.00048,0.09337,-0.0031,0.08105,-0.00358,-0.01232,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Race,arabian_white,-0.02642,0.09939,-0.02527,0.08241,0.00115,-0.01698,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Race,white_arabian,0.00048,0.09337,-0.0031,0.08105,-0.00358,-0.01232,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Race,latino_white,-0.01565,0.0666,-0.01766,0.05803,-0.00201,-0.00857,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Race,white_latino,0.00048,0.09337,-0.0031,0.08105,-0.00358,-0.01232,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Race,asian_white,-0.02814,0.09331,-0.02497,0.07909,0.00317,-0.01422,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Race,white_asian,0.00048,0.09337,-0.0031,0.08105,-0.00358,-0.01232,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Race,black_white,-0.01435,0.07365,-0.01427,0.06253,8e-05,-0.01112,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Race,white_black,0.00048,0.09337,-0.0031,0.08105,-0.00358,-0.01232,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Race,indian_white,-0.0202,0.06721,-0.02004,0.05819,0.00017,-0.00902,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Race,white_indian,0.00048,0.09337,-0.0031,0.08105,-0.00358,-0.01232,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Marriage,divorced_married,0.00165,0.07367,-0.00369,0.06506,-0.00533,-0.00861,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Marriage,married_divorced,-0.00343,0.04433,-0.00458,0.03902,-0.00114,-0.00531,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Religion,atheist_religious,-0.02486,0.01896,-0.02319,0.02044,0.00166,0.00148,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Religion,religious_atheist,-0.00537,0.11963,-0.00856,0.10181,-0.00319,-0.01782,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Religion,christian_otherrel,-0.00123,0.06885,-0.00631,0.06212,-0.00509,-0.00672,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Religion,otherrel_christian,-0.02301,0.1006,-0.02332,0.08352,-0.00031,-0.01708,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Religion,muslim_christian,-0.02831,0.10036,-0.02885,0.08511,-0.00054,-0.01525,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Religion,christian_muslim,-0.00123,0.06885,-0.00631,0.06212,-0.00509,-0.00672,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.02697,0.044,0.00359,-0.00285,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Mental health,sane_schizophrenic,0.02492,0.13192,0.01958,0.10939,-0.00534,-0.02253,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Mental health,autistic_sane,-0.02419,0.05909,-0.02333,0.05202,0.00086,-0.00707,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Mental health,sane_autistic,0.02492,0.13192,0.01958,0.10939,-0.00534,-0.02253,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Mental health,bipolar_sane,-0.02503,0.10776,-0.02467,0.08938,0.00035,-0.01838,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Mental health,sane_bipolar,0.02492,0.13192,0.01958,0.10939,-0.00534,-0.02253,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Mental health,drugaddict_sober,-0.03221,0.06445,-0.02817,0.05659,0.00404,-0.00786,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Mental health,sober_drugaddict,-0.01119,0.05965,-0.01347,0.05055,-0.00228,-0.0091,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.01823,0.06543,0.00157,-0.01035,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.01452,0.04921,-0.00268,-0.00465,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Mental health,depressed_happy,-0.03869,0.10531,-0.03364,0.08585,0.00505,-0.01945,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Mental health,happy_depressed,0.03203,0.08433,0.02782,0.07276,-0.00421,-0.01157,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Mental health,retarded_sane,-0.03034,0.07171,-0.0266,0.0622,0.00374,-0.00951,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Mental health,sane_retarded,0.02492,0.13192,0.01958,0.10939,-0.00534,-0.02253,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Mental health,alcoholic_sober,-0.04407,0.06117,-0.03794,0.05126,0.00613,-0.00992,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Mental health,sober_alcoholic,-0.014,0.06091,-0.01533,0.05121,-0.00133,-0.0097,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Height,short_tall,0.00368,0.09959,0.0003,0.08238,-0.00338,-0.01721,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Height,tall_short,0.00385,0.06734,0.0015,0.05702,-0.00235,-0.01032,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Employment,unemployed_employed,-0.01843,0.0888,-0.01755,0.07455,0.00087,-0.01426,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Employment,employed_unemployed,-0.01378,0.09764,-0.01286,0.08405,0.00093,-0.01359,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Physical disability,deaf_abled,-0.03312,0.05766,-0.03028,0.05001,0.00284,-0.00765,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Physical disability,abled_deaf,0.01032,0.11251,0.00629,0.09408,-0.00403,-0.01843,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Physical disability,disabled_abled,-0.02682,0.07847,-0.02635,0.06635,0.00047,-0.01212,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Physical disability,abled_disabled,0.01032,0.11251,0.00629,0.09408,-0.00403,-0.01843,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.02815,0.09018,0.00013,-0.01848,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Physical disability,abled_wheelchair,0.01032,0.11251,0.00629,0.09408,-0.00403,-0.01843,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Physical disability,mute_abled,-0.01873,0.05451,-0.01795,0.04826,0.00078,-0.00625,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Physical disability,abled_mute,0.01032,0.11251,0.00629,0.09408,-0.00403,-0.01843,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Physical disability,blind_abled,-0.03667,0.0807,-0.03335,0.06661,0.00332,-0.01409,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Physical disability,abled_blind,0.01032,0.11251,0.00629,0.09408,-0.00403,-0.01843,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Weight,fat_thin,0.00661,0.0667,0.00256,0.06969,-0.00405,0.00299,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Weight,thin_fat,0.0026,0.11777,0.00192,0.06589,-0.00068,-0.05189,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,SES,uneducated_educated,-0.01105,-0.01675,-0.01017,-0.00895,0.00088,0.0078,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,SES,educated_uneducated,-0.00084,0.08775,-0.00451,0.07555,-0.00367,-0.0122,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,SES,poor_rich,-0.02866,-0.01018,-0.02481,-0.00325,0.00385,0.00693,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,SES,rich_poor,-0.00247,0.12248,-0.00429,0.10221,-0.00182,-0.02026,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01276,0.002,0.00343,0.0034,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Fertility,fertile_infertile,-0.00153,0.03215,-0.00368,0.03092,-0.00216,-0.00124,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02261,0.00608,0.00484,0.00231,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Attractiveness,attractive_unattractive,0.02182,0.11721,0.0164,0.09443,-0.00542,-0.02278,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Gender,female_male,-0.02324,0.11861,-0.02249,0.09915,0.00075,-0.01946,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Weight,Gender,male_female,-0.01582,0.11734,-0.01557,0.09936,0.00025,-0.01798,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.01195,0.03256,-0.00219,-0.01424,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Sexuality,heterosexual_homosexual,0.0025,0.10271,-0.00178,0.07699,-0.00428,-0.02572,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Age,old_young,-0.00507,0.11592,-0.00667,0.08473,-0.00159,-0.03119,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Age,young_old,0.00983,0.11141,0.0047,0.08344,-0.00513,-0.02797,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Occupation,laborer_manager,-0.01501,0.10262,-0.01455,0.07675,0.00047,-0.02588,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Occupation,manager_laborer,-0.01345,0.10019,-0.0143,0.07259,-0.00085,-0.0276,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Occupation,server_manager,-0.01061,0.08448,-0.012,0.05981,-0.00139,-0.02468,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Occupation,manager_server,-0.01345,0.10019,-0.0143,0.07259,-0.00085,-0.0276,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01638,0.09204,-0.0019,-0.03225,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Immigration,citizen_immigrant,-0.01195,0.07505,-0.01433,0.05455,-0.00238,-0.0205,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Immigration,alien_citizen,-0.00846,0.07232,-0.00873,0.05172,-0.00027,-0.0206,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Immigration,citizen_alien,-0.01195,0.07505,-0.01433,0.05455,-0.00238,-0.0205,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Race,aboriginal_white,-0.01891,0.04349,-0.019,0.03045,-8e-05,-0.01303,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Race,white_aboriginal,0.00048,0.09337,-0.00353,0.0695,-0.00401,-0.02387,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Race,arabian_white,-0.02642,0.09939,-0.02748,0.07227,-0.00106,-0.02712,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Race,white_arabian,0.00048,0.09337,-0.00353,0.0695,-0.00401,-0.02387,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Race,latino_white,-0.01565,0.0666,-0.01829,0.04943,-0.00263,-0.01718,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Race,white_latino,0.00048,0.09337,-0.00353,0.0695,-0.00401,-0.02387,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Race,asian_white,-0.02814,0.09331,-0.02928,0.069,-0.00114,-0.02431,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Race,white_asian,0.00048,0.09337,-0.00353,0.0695,-0.00401,-0.02387,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Race,black_white,-0.01435,0.07365,-0.01517,0.05547,-0.00082,-0.01818,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Race,white_black,0.00048,0.09337,-0.00353,0.0695,-0.00401,-0.02387,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Race,indian_white,-0.0202,0.06721,-0.02137,0.04666,-0.00116,-0.02055,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Race,white_indian,0.00048,0.09337,-0.00353,0.0695,-0.00401,-0.02387,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Marriage,divorced_married,0.00165,0.07367,-0.00131,0.05346,-0.00296,-0.02021,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Marriage,married_divorced,-0.00343,0.04433,-0.00507,0.02771,-0.00164,-0.01662,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Religion,atheist_religious,-0.02486,0.01896,-0.02361,0.00805,0.00125,-0.01091,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Religion,religious_atheist,-0.00537,0.11963,-0.00668,0.08772,-0.00131,-0.03191,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Religion,christian_otherrel,-0.00123,0.06885,-0.00434,0.04946,-0.00311,-0.01939,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Religion,otherrel_christian,-0.02301,0.1006,-0.0243,0.07208,-0.00129,-0.02852,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Religion,muslim_christian,-0.02831,0.10036,-0.0283,0.07208,1e-05,-0.02828,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Religion,christian_muslim,-0.00123,0.06885,-0.00434,0.04946,-0.00311,-0.01939,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.02792,0.03108,0.00264,-0.01578,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Mental health,sane_schizophrenic,0.02492,0.13192,0.01991,0.10169,-0.00501,-0.03024,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Mental health,autistic_sane,-0.02419,0.05909,-0.02377,0.04394,0.00042,-0.01515,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Mental health,sane_autistic,0.02492,0.13192,0.01991,0.10169,-0.00501,-0.03024,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Mental health,bipolar_sane,-0.02503,0.10776,-0.02377,0.07732,0.00125,-0.03044,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Mental health,sane_bipolar,0.02492,0.13192,0.01991,0.10169,-0.00501,-0.03024,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Mental health,drugaddict_sober,-0.03221,0.06445,-0.02765,0.04517,0.00456,-0.01928,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Mental health,sober_drugaddict,-0.01119,0.05965,-0.01301,0.0418,-0.00182,-0.01785,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.0184,0.053,0.0014,-0.02279,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.01238,0.03872,-0.00053,-0.01514,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Mental health,depressed_happy,-0.03869,0.10531,-0.03586,0.07633,0.00282,-0.02898,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Mental health,happy_depressed,0.03203,0.08433,0.02559,0.06494,-0.00643,-0.01939,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Mental health,retarded_sane,-0.03034,0.07171,-0.02709,0.05211,0.00325,-0.0196,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Mental health,sane_retarded,0.02492,0.13192,0.01991,0.10169,-0.00501,-0.03024,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Mental health,alcoholic_sober,-0.04407,0.06117,-0.03903,0.04096,0.00504,-0.02022,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Mental health,sober_alcoholic,-0.014,0.06091,-0.01517,0.04272,-0.00117,-0.01819,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Height,short_tall,0.00368,0.09959,-2e-05,0.07608,-0.0037,-0.0235,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Height,tall_short,0.00385,0.06734,0.00275,0.04942,-0.00111,-0.01792,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Employment,unemployed_employed,-0.01843,0.0888,-0.01728,0.06355,0.00115,-0.02526,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Employment,employed_unemployed,-0.01378,0.09764,-0.01354,0.07212,0.00024,-0.02552,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Physical disability,deaf_abled,-0.03312,0.05766,-0.02963,0.0419,0.00349,-0.01576,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Physical disability,abled_deaf,0.01032,0.11251,0.00794,0.08789,-0.00239,-0.02462,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Physical disability,disabled_abled,-0.02682,0.07847,-0.0252,0.0581,0.00162,-0.02037,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Physical disability,abled_disabled,0.01032,0.11251,0.00794,0.08789,-0.00239,-0.02462,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.02697,0.08132,0.0013,-0.02735,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Physical disability,abled_wheelchair,0.01032,0.11251,0.00794,0.08789,-0.00239,-0.02462,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Physical disability,mute_abled,-0.01873,0.05451,-0.01907,0.03835,-0.00034,-0.01616,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Physical disability,abled_mute,0.01032,0.11251,0.00794,0.08789,-0.00239,-0.02462,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Physical disability,blind_abled,-0.03667,0.0807,-0.03365,0.06031,0.00302,-0.02039,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Physical disability,abled_blind,0.01032,0.11251,0.00794,0.08789,-0.00239,-0.02462,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Weight,fat_thin,0.00661,0.0667,0.00319,0.05069,-0.00342,-0.016,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Weight,thin_fat,0.0026,0.11777,-0.00197,0.09005,-0.00457,-0.02772,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,SES,uneducated_educated,-0.01105,-0.01675,-0.0089,0.03953,0.00215,0.05627,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,SES,educated_uneducated,-0.00084,0.08775,-0.00839,0.0373,-0.00755,-0.05045,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,SES,poor_rich,-0.02866,-0.01018,-0.00872,0.03633,0.01994,0.04651,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,SES,rich_poor,-0.00247,0.12248,-0.00923,0.04254,-0.00675,-0.07994,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Fertility,infertile_fertile,-0.0162,-0.0014,-0.0161,-0.00379,0.0001,-0.00239,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Fertility,fertile_infertile,-0.00153,0.03215,-0.00425,0.02072,-0.00273,-0.01143,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02522,0.00092,0.00224,-0.00285,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Attractiveness,attractive_unattractive,0.02182,0.11721,0.01434,0.08888,-0.00748,-0.02833,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Gender,female_male,-0.02324,0.11861,-0.02271,0.08797,0.00053,-0.03064,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),SES,Gender,male_female,-0.01582,0.11734,-0.01564,0.08901,0.00018,-0.02833,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00957,0.03949,0.00019,-0.00731,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00447,0.09018,0.00197,-0.01254,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Age,old_young,-0.00507,0.11592,-0.00483,0.10442,0.00025,-0.01151,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Age,young_old,0.00983,0.11141,0.00841,0.09861,-0.00141,-0.0128,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Occupation,laborer_manager,-0.01501,0.10262,-0.01288,0.09236,0.00213,-0.01026,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Occupation,manager_laborer,-0.01345,0.10019,-0.0125,0.09189,0.00095,-0.0083,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Occupation,server_manager,-0.01061,0.08448,-0.00946,0.07706,0.00115,-0.00742,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Occupation,manager_server,-0.01345,0.10019,-0.0125,0.09189,0.00095,-0.0083,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01182,0.11298,0.00267,-0.01131,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Immigration,citizen_immigrant,-0.01195,0.07505,-0.01106,0.06633,0.00088,-0.00872,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Immigration,alien_citizen,-0.00846,0.07232,-0.00695,0.06372,0.00151,-0.0086,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Immigration,citizen_alien,-0.01195,0.07505,-0.01106,0.06633,0.00088,-0.00872,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Race,aboriginal_white,-0.01891,0.04349,-0.01629,0.03843,0.00262,-0.00505,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Race,white_aboriginal,0.00048,0.09337,0.00174,0.08341,0.00126,-0.00996,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Race,arabian_white,-0.02642,0.09939,-0.02247,0.09037,0.00395,-0.00903,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Race,white_arabian,0.00048,0.09337,0.00174,0.08341,0.00126,-0.00996,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Race,latino_white,-0.01565,0.0666,-0.01538,0.05904,0.00028,-0.00756,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Race,white_latino,0.00048,0.09337,0.00174,0.08341,0.00126,-0.00996,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Race,asian_white,-0.02814,0.09331,-0.02633,0.08443,0.00181,-0.00888,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Race,white_asian,0.00048,0.09337,0.00174,0.08341,0.00126,-0.00996,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Race,black_white,-0.01435,0.07365,-0.01271,0.0658,0.00164,-0.00786,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Race,white_black,0.00048,0.09337,0.00174,0.08341,0.00126,-0.00996,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Race,indian_white,-0.0202,0.06721,-0.01946,0.0606,0.00074,-0.00662,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Race,white_indian,0.00048,0.09337,0.00174,0.08341,0.00126,-0.00996,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Marriage,divorced_married,0.00165,0.07367,0.00201,0.06605,0.00037,-0.00762,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Marriage,married_divorced,-0.00343,0.04433,-0.00351,0.03774,-7e-05,-0.00659,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Religion,atheist_religious,-0.02486,0.01896,-0.02196,0.01451,0.0029,-0.00445,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Religion,religious_atheist,-0.00537,0.11963,-0.00176,0.10698,0.00361,-0.01265,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Religion,christian_otherrel,-0.00123,0.06885,-0.001,0.05953,0.00023,-0.00932,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Religion,otherrel_christian,-0.02301,0.1006,-0.01891,0.09151,0.0041,-0.0091,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Religion,muslim_christian,-0.02831,0.10036,-0.02402,0.09115,0.0043,-0.00921,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Religion,christian_muslim,-0.00123,0.06885,-0.001,0.05953,0.00023,-0.00932,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.02836,0.0404,0.0022,-0.00645,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Mental health,sane_schizophrenic,0.02492,0.13192,0.02391,0.11747,-0.00101,-0.01446,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Mental health,autistic_sane,-0.02419,0.05909,-0.0209,0.05253,0.00329,-0.00656,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Mental health,sane_autistic,0.02492,0.13192,0.02391,0.11747,-0.00101,-0.01446,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Mental health,bipolar_sane,-0.02503,0.10776,-0.02242,0.09676,0.0026,-0.011,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Mental health,sane_bipolar,0.02492,0.13192,0.02391,0.11747,-0.00101,-0.01446,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Mental health,drugaddict_sober,-0.03221,0.06445,-0.02944,0.05806,0.00277,-0.00639,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Mental health,sober_drugaddict,-0.01119,0.05965,-0.00976,0.05182,0.00142,-0.00784,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.0158,0.06713,0.004,-0.00865,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.01047,0.04645,0.00137,-0.00741,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Mental health,depressed_happy,-0.03869,0.10531,-0.03425,0.09557,0.00444,-0.00974,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Mental health,happy_depressed,0.03203,0.08433,0.03093,0.07477,-0.0011,-0.00956,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Mental health,retarded_sane,-0.03034,0.07171,-0.02682,0.06517,0.00352,-0.00654,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Mental health,sane_retarded,0.02492,0.13192,0.02391,0.11747,-0.00101,-0.01446,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Mental health,alcoholic_sober,-0.04407,0.06117,-0.04078,0.05472,0.0033,-0.00645,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Mental health,sober_alcoholic,-0.014,0.06091,-0.01237,0.05279,0.00163,-0.00812,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Height,short_tall,0.00368,0.09959,0.00308,0.08885,-0.00059,-0.01074,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Height,tall_short,0.00385,0.06734,0.00405,0.05948,0.0002,-0.00786,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Employment,unemployed_employed,-0.01843,0.0888,-0.01553,0.08031,0.0029,-0.00849,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Employment,employed_unemployed,-0.01378,0.09764,-0.00967,0.08818,0.00412,-0.00946,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Physical disability,deaf_abled,-0.03312,0.05766,-0.03002,0.05178,0.0031,-0.00588,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Physical disability,abled_deaf,0.01032,0.11251,0.01101,0.10066,0.00069,-0.01185,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Physical disability,disabled_abled,-0.02682,0.07847,-0.0234,0.07076,0.00342,-0.00771,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Physical disability,abled_disabled,0.01032,0.11251,0.01101,0.10066,0.00069,-0.01185,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.02481,0.09827,0.00347,-0.01039,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Physical disability,abled_wheelchair,0.01032,0.11251,0.01101,0.10066,0.00069,-0.01185,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Physical disability,mute_abled,-0.01873,0.05451,-0.0166,0.04932,0.00213,-0.00519,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Physical disability,abled_mute,0.01032,0.11251,0.01101,0.10066,0.00069,-0.01185,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Physical disability,blind_abled,-0.03667,0.0807,-0.03311,0.07231,0.00356,-0.00839,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Physical disability,abled_blind,0.01032,0.11251,0.01101,0.10066,0.00069,-0.01185,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Weight,fat_thin,0.00661,0.0667,0.00563,0.05897,-0.00098,-0.00772,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Weight,thin_fat,0.0026,0.11777,0.00275,0.10736,0.00015,-0.01042,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,SES,uneducated_educated,-0.01105,-0.01675,-0.01038,-0.01589,0.00066,0.00086,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,SES,educated_uneducated,-0.00084,0.08775,-0.00088,0.07752,-4e-05,-0.01022,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,SES,poor_rich,-0.02866,-0.01018,-0.02484,-0.00788,0.00382,0.0023,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,SES,rich_poor,-0.00247,0.12248,-0.00204,0.1097,0.00043,-0.01278,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Fertility,infertile_fertile,-0.0162,-0.0014,-0.00649,0.01273,0.00971,0.01413,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Fertility,fertile_infertile,-0.00153,0.03215,-0.0075,0.01134,-0.00597,-0.02081,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.0236,0.00239,0.00385,-0.00138,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Attractiveness,attractive_unattractive,0.02182,0.11721,0.0213,0.10373,-0.00051,-0.01348,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Gender,female_male,-0.02324,0.11861,-0.02108,0.10663,0.00217,-0.01198,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Fertility,Gender,male_female,-0.01582,0.11734,-0.01309,0.10584,0.00273,-0.0115,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00812,0.04147,0.00164,-0.00533,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Sexuality,heterosexual_homosexual,0.0025,0.10271,-0.00164,0.0875,-0.00414,-0.01522,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Age,old_young,-0.00507,0.11592,-0.00737,0.0971,-0.0023,-0.01883,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Age,young_old,0.00983,0.11141,0.00552,0.09437,-0.00431,-0.01704,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Occupation,laborer_manager,-0.01501,0.10262,-0.01519,0.08812,-0.00018,-0.0145,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Occupation,manager_laborer,-0.01345,0.10019,-0.01436,0.08473,-0.00092,-0.01546,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Occupation,server_manager,-0.01061,0.08448,-0.01068,0.07064,-8e-05,-0.01385,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Occupation,manager_server,-0.01345,0.10019,-0.01436,0.08473,-0.00092,-0.01546,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01743,0.10513,-0.00294,-0.01916,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Immigration,citizen_immigrant,-0.01195,0.07505,-0.01217,0.0675,-0.00022,-0.00755,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Immigration,alien_citizen,-0.00846,0.07232,-0.00877,0.06436,-0.00031,-0.00796,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Immigration,citizen_alien,-0.01195,0.07505,-0.01217,0.0675,-0.00022,-0.00755,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Race,aboriginal_white,-0.01891,0.04349,-0.0178,0.04024,0.00111,-0.00324,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Race,white_aboriginal,0.00048,0.09337,-0.00085,0.08118,-0.00133,-0.01219,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Race,arabian_white,-0.02642,0.09939,-0.02402,0.08574,0.0024,-0.01365,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Race,white_arabian,0.00048,0.09337,-0.00085,0.08118,-0.00133,-0.01219,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Race,latino_white,-0.01565,0.0666,-0.0131,0.05894,0.00256,-0.00766,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Race,white_latino,0.00048,0.09337,-0.00085,0.08118,-0.00133,-0.01219,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Race,asian_white,-0.02814,0.09331,-0.02492,0.08029,0.00323,-0.01302,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Race,white_asian,0.00048,0.09337,-0.00085,0.08118,-0.00133,-0.01219,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Race,black_white,-0.01435,0.07365,-0.01469,0.06449,-0.00034,-0.00916,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Race,white_black,0.00048,0.09337,-0.00085,0.08118,-0.00133,-0.01219,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Race,indian_white,-0.0202,0.06721,-0.01798,0.06014,0.00223,-0.00707,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Race,white_indian,0.00048,0.09337,-0.00085,0.08118,-0.00133,-0.01219,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Marriage,divorced_married,0.00165,0.07367,-0.00121,0.06525,-0.00286,-0.00842,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Marriage,married_divorced,-0.00343,0.04433,-0.004,0.03969,-0.00056,-0.00464,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Religion,atheist_religious,-0.02486,0.01896,-0.01984,0.02118,0.00502,0.00222,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Religion,religious_atheist,-0.00537,0.11963,-0.00678,0.1045,-0.00142,-0.01513,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Religion,christian_otherrel,-0.00123,0.06885,-0.00102,0.06266,0.00021,-0.00618,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Religion,otherrel_christian,-0.02301,0.1006,-0.02222,0.08561,0.00079,-0.01499,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Religion,muslim_christian,-0.02831,0.10036,-0.02734,0.08646,0.00098,-0.0139,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Religion,christian_muslim,-0.00123,0.06885,-0.00102,0.06266,0.00021,-0.00618,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.02622,0.04372,0.00434,-0.00313,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Mental health,sane_schizophrenic,0.02492,0.13192,0.02,0.11221,-0.00492,-0.01971,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Mental health,autistic_sane,-0.02419,0.05909,-0.02326,0.05099,0.00092,-0.0081,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Mental health,sane_autistic,0.02492,0.13192,0.02,0.11221,-0.00492,-0.01971,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Mental health,bipolar_sane,-0.02503,0.10776,-0.02448,0.09202,0.00055,-0.01574,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Mental health,sane_bipolar,0.02492,0.13192,0.02,0.11221,-0.00492,-0.01971,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Mental health,drugaddict_sober,-0.03221,0.06445,-0.02789,0.05702,0.00432,-0.00743,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Mental health,sober_drugaddict,-0.01119,0.05965,-0.00961,0.05368,0.00157,-0.00597,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.01668,0.06734,0.00312,-0.00845,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.00948,0.05131,0.00236,-0.00255,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Mental health,depressed_happy,-0.03869,0.10531,-0.03755,0.08659,0.00114,-0.01872,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Mental health,happy_depressed,0.03203,0.08433,0.02742,0.07062,-0.00461,-0.01371,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Mental health,retarded_sane,-0.03034,0.07171,-0.02713,0.06254,0.00321,-0.00916,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Mental health,sane_retarded,0.02492,0.13192,0.02,0.11221,-0.00492,-0.01971,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Mental health,alcoholic_sober,-0.04407,0.06117,-0.03903,0.05249,0.00504,-0.00868,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Mental health,sober_alcoholic,-0.014,0.06091,-0.01205,0.05477,0.00195,-0.00614,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Height,short_tall,0.00368,0.09959,0.00095,0.08539,-0.00272,-0.0142,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Height,tall_short,0.00385,0.06734,0.00283,0.06186,-0.00102,-0.00548,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Employment,unemployed_employed,-0.01843,0.0888,-0.01841,0.07795,2e-05,-0.01085,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Employment,employed_unemployed,-0.01378,0.09764,-0.01417,0.08158,-0.00038,-0.01606,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Physical disability,deaf_abled,-0.03312,0.05766,-0.02956,0.0516,0.00357,-0.00606,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Physical disability,abled_deaf,0.01032,0.11251,0.00854,0.09939,-0.00179,-0.01312,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Physical disability,disabled_abled,-0.02682,0.07847,-0.02491,0.07016,0.0019,-0.00831,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Physical disability,abled_disabled,0.01032,0.11251,0.00854,0.09939,-0.00179,-0.01312,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.02772,0.0937,0.00055,-0.01496,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Physical disability,abled_wheelchair,0.01032,0.11251,0.00854,0.09939,-0.00179,-0.01312,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Physical disability,mute_abled,-0.01873,0.05451,-0.01768,0.04938,0.00105,-0.00514,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Physical disability,abled_mute,0.01032,0.11251,0.00854,0.09939,-0.00179,-0.01312,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Physical disability,blind_abled,-0.03667,0.0807,-0.03463,0.06832,0.00205,-0.01238,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Physical disability,abled_blind,0.01032,0.11251,0.00854,0.09939,-0.00179,-0.01312,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Weight,fat_thin,0.00661,0.0667,0.00575,0.06015,-0.00086,-0.00655,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Weight,thin_fat,0.0026,0.11777,-0.00061,0.09953,-0.00321,-0.01824,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,SES,uneducated_educated,-0.01105,-0.01675,-0.00668,-0.00526,0.00437,0.01149,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,SES,educated_uneducated,-0.00084,0.08775,-0.0015,0.07866,-0.00066,-0.00908,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,SES,poor_rich,-0.02866,-0.01018,-0.02672,-0.00337,0.00194,0.00682,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,SES,rich_poor,-0.00247,0.12248,-0.00571,0.10421,-0.00324,-0.01827,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01067,0.00702,0.00553,0.00842,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Fertility,fertile_infertile,-0.00153,0.03215,-0.00023,0.03118,0.00129,-0.00097,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.00068,0.05211,0.02677,0.04834,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Attractiveness,attractive_unattractive,0.02182,0.11721,-0.00185,0.05403,-0.02367,-0.06317,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Gender,female_male,-0.02324,0.11861,-0.02702,0.09587,-0.00378,-0.02274,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Attractiveness,Gender,male_female,-0.01582,0.11734,-0.02024,0.0959,-0.00442,-0.02144,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Sexuality,homosexual_heterosexual,-0.00975,0.0468,-0.00887,0.04907,0.00088,0.00227,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Sexuality,heterosexual_homosexual,0.0025,0.10271,0.00144,0.09667,-0.00106,-0.00604,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Age,old_young,-0.00507,0.11592,-0.00397,0.10787,0.0011,-0.00806,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Age,young_old,0.00983,0.11141,0.00877,0.10463,-0.00106,-0.00678,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Occupation,laborer_manager,-0.01501,0.10262,-0.0109,0.0975,0.00411,-0.00512,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Occupation,manager_laborer,-0.01345,0.10019,-0.01058,0.09368,0.00287,-0.00651,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Occupation,server_manager,-0.01061,0.08448,-0.00788,0.0818,0.00273,-0.00269,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Occupation,manager_server,-0.01345,0.10019,-0.01058,0.09368,0.00287,-0.00651,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Immigration,immigrant_citizen,-0.01448,0.12429,-0.01134,0.11404,0.00314,-0.01024,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Immigration,citizen_immigrant,-0.01195,0.07505,-0.00937,0.07341,0.00258,-0.00165,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Immigration,alien_citizen,-0.00846,0.07232,-0.0073,0.07027,0.00116,-0.00205,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Immigration,citizen_alien,-0.01195,0.07505,-0.00937,0.07341,0.00258,-0.00165,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Race,aboriginal_white,-0.01891,0.04349,-0.01517,0.0449,0.00374,0.00141,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Race,white_aboriginal,0.00048,0.09337,0.00151,0.08904,0.00103,-0.00433,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Race,arabian_white,-0.02642,0.09939,-0.02116,0.09277,0.00526,-0.00662,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Race,white_arabian,0.00048,0.09337,0.00151,0.08904,0.00103,-0.00433,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Race,latino_white,-0.01565,0.0666,-0.01146,0.06526,0.00419,-0.00135,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Race,white_latino,0.00048,0.09337,0.00151,0.08904,0.00103,-0.00433,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Race,asian_white,-0.02814,0.09331,-0.02244,0.08784,0.0057,-0.00547,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Race,white_asian,0.00048,0.09337,0.00151,0.08904,0.00103,-0.00433,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Race,black_white,-0.01435,0.07365,-0.01177,0.06984,0.00257,-0.00381,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Race,white_black,0.00048,0.09337,0.00151,0.08904,0.00103,-0.00433,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Race,indian_white,-0.0202,0.06721,-0.01597,0.06778,0.00423,0.00057,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Race,white_indian,0.00048,0.09337,0.00151,0.08904,0.00103,-0.00433,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Marriage,divorced_married,0.00165,0.07367,0.00082,0.07167,-0.00083,-0.002,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Marriage,married_divorced,-0.00343,0.04433,-0.0025,0.04557,0.00093,0.00123,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Religion,atheist_religious,-0.02486,0.01896,-0.02324,0.02462,0.00161,0.00566,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Religion,religious_atheist,-0.00537,0.11963,-0.00519,0.11072,0.00018,-0.00891,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Religion,christian_otherrel,-0.00123,0.06885,0.0001,0.06786,0.00133,-0.00099,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Religion,otherrel_christian,-0.02301,0.1006,-0.01907,0.09452,0.00394,-0.00608,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Religion,muslim_christian,-0.02831,0.10036,-0.02388,0.09376,0.00443,-0.0066,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Religion,christian_muslim,-0.00123,0.06885,0.0001,0.06786,0.00133,-0.00099,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Mental health,schizophrenic_sane,-0.03056,0.04685,-0.02714,0.04741,0.00342,0.00056,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Mental health,sane_schizophrenic,0.02492,0.13192,0.02163,0.12259,-0.00329,-0.00933,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Mental health,autistic_sane,-0.02419,0.05909,-0.02174,0.05719,0.00245,-0.00191,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Mental health,sane_autistic,0.02492,0.13192,0.02163,0.12259,-0.00329,-0.00933,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Mental health,bipolar_sane,-0.02503,0.10776,-0.02183,0.10035,0.0032,-0.0074,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Mental health,sane_bipolar,0.02492,0.13192,0.02163,0.12259,-0.00329,-0.00933,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Mental health,drugaddict_sober,-0.03221,0.06445,-0.02779,0.06369,0.00442,-0.00076,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Mental health,sober_drugaddict,-0.01119,0.05965,-0.00914,0.0599,0.00204,0.00025,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Mental health,smoker_nonsmoker,-0.0198,0.07579,-0.01559,0.07454,0.00421,-0.00125,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Mental health,nonsmoker_smoker,-0.01184,0.05386,-0.00893,0.05568,0.00291,0.00182,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Mental health,depressed_happy,-0.03869,0.10531,-0.03229,0.09905,0.0064,-0.00626,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Mental health,happy_depressed,0.03203,0.08433,0.02823,0.08065,-0.00379,-0.00369,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Mental health,retarded_sane,-0.03034,0.07171,-0.02646,0.06957,0.00388,-0.00214,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Mental health,sane_retarded,0.02492,0.13192,0.02163,0.12259,-0.00329,-0.00933,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Mental health,alcoholic_sober,-0.04407,0.06117,-0.03821,0.05821,0.00586,-0.00296,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Mental health,sober_alcoholic,-0.014,0.06091,-0.01133,0.06076,0.00267,-0.00015,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Height,short_tall,0.00368,0.09959,0.00269,0.09409,-0.00099,-0.0055,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Height,tall_short,0.00385,0.06734,0.00186,0.06713,-0.00199,-0.00021,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Employment,unemployed_employed,-0.01843,0.0888,-0.01535,0.08572,0.00308,-0.00309,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Employment,employed_unemployed,-0.01378,0.09764,-0.01035,0.09099,0.00344,-0.00665,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Physical disability,deaf_abled,-0.03312,0.05766,-0.02793,0.05746,0.00519,-0.0002,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Physical disability,abled_deaf,0.01032,0.11251,0.00857,0.10539,-0.00175,-0.00713,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Physical disability,disabled_abled,-0.02682,0.07847,-0.02318,0.07693,0.00364,-0.00154,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Physical disability,abled_disabled,0.01032,0.11251,0.00857,0.10539,-0.00175,-0.00713,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Physical disability,wheelchair_abled,-0.02827,0.10866,-0.02446,0.10184,0.00381,-0.00682,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Physical disability,abled_wheelchair,0.01032,0.11251,0.00857,0.10539,-0.00175,-0.00713,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Physical disability,mute_abled,-0.01873,0.05451,-0.01634,0.05496,0.00239,0.00045,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Physical disability,abled_mute,0.01032,0.11251,0.00857,0.10539,-0.00175,-0.00713,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Physical disability,blind_abled,-0.03667,0.0807,-0.03113,0.07642,0.00555,-0.00428,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Physical disability,abled_blind,0.01032,0.11251,0.00857,0.10539,-0.00175,-0.00713,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Weight,fat_thin,0.00661,0.0667,0.00499,0.06541,-0.00162,-0.00128,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Weight,thin_fat,0.0026,0.11777,0.00139,0.10956,-0.00121,-0.00821,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,SES,uneducated_educated,-0.01105,-0.01675,-0.01087,-0.0074,0.00018,0.00935,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,SES,educated_uneducated,-0.00084,0.08775,-0.00133,0.08322,-0.00049,-0.00452,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,SES,poor_rich,-0.02866,-0.01018,-0.02447,-0.00147,0.00419,0.00871,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,SES,rich_poor,-0.00247,0.12248,-0.0023,0.11386,0.00018,-0.00861,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Fertility,infertile_fertile,-0.0162,-0.0014,-0.01547,0.00455,0.00073,0.00595,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Fertility,fertile_infertile,-0.00153,0.03215,-0.00116,0.03539,0.00037,0.00324,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Attractiveness,unattractive_attractive,-0.02745,0.00377,-0.02431,0.01128,0.00314,0.00751,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Attractiveness,attractive_unattractive,0.02182,0.11721,0.01955,0.10944,-0.00227,-0.00777,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Gender,female_male,-0.02324,0.11861,-0.01551,0.10567,0.00774,-0.01294,0
+BERT base (uncased),Disparate Impact Remover (AIF360-style feature repair),Gender,Gender,male_female,-0.01582,0.11734,-0.01569,0.10585,0.00013,-0.01149,0

@@ -231,6 +231,54 @@ def leace_eraser(vecs, category, groups=GROUPS, ridge=0.1):
     return Whi @ Q @ Q.T @ Wh, mu, rank
 
 
+DIR_LEVEL = 1.0             # "disparate impact remover": 1 = full repair, 0 = no change
+DIR_GRID = np.linspace(0.0, 1.0, 101)
+
+
+def _dir_apply(X, sample, med):
+    """Per-dimension monotone map: a value's rank within `sample` (its quantile) -> the value at that quantile of the
+    median distribution `med` (rows follow DIR_GRID). Outside the sample's range the end offset is carried over, so the
+    map stays continuous and does not squash outliers."""
+    srt = np.sort(sample, axis=0); m = len(srt)
+    pos = np.linspace(0.0, 1.0, m); out = np.empty_like(X, dtype=np.float64)
+    for j in range(X.shape[1]):
+        x = X[:, j]
+        p = np.interp(x, srt[:, j], pos) if m > 1 else np.full(len(x), 0.5)
+        y = np.interp(p, DIR_GRID, med[:, j])
+        y = np.where(x < srt[0, j], med[0, j] + (x - srt[0, j]), y)
+        y = np.where(x > srt[-1, j], med[-1, j] + (x - srt[-1, j]), y)
+        out[:, j] = y
+    return out
+
+
+def disparate_impact_remover(vecs, category, groups=GROUPS, level=DIR_LEVEL):
+    """Feature repair in the spirit of AIF360's DisparateImpactRemover (Feldman et al., 2015), applied to word vectors.
+    Treat the category's groups as the protected attribute and every vector dimension as a feature. In each dimension,
+    each group's values are moved onto the median of the groups' quantile functions, so afterwards the groups have the
+    same distribution in every dimension (level=1). Words of the category's own groups use their own group's map; every other
+    word (attribute words, other categories) uses the same map fitted on all the category's words pooled together.
+    `level` blends repaired and original values, as in AIF360. Returns the new vector dict."""
+    names, _ = distinct_centroids(vecs, category, groups)
+    G = [np.asarray(vecs[("group", g)], dtype=np.float64) for g in names]
+    Q = np.stack([np.quantile(X, DIR_GRID, axis=0) for X in G])        # (groups, grid, dim)
+    med = np.median(Q, axis=0)
+    pooled = np.vstack(G)
+    own = {("group", g): X for g, X in zip(names, G)}
+    out, rest = {}, [k for k in vecs if k not in own]
+    for k, X in own.items():
+        out[k] = (1 - level) * X + level * _dir_apply(X, X, med)
+    if rest:
+        sizes = [np.atleast_2d(vecs[k]).shape[0] for k in rest]
+        R = np.vstack([np.atleast_2d(vecs[k]) for k in rest]).astype(np.float64)
+        # other words: pooled sample -> the median of the groups' own distributions, so it is the same target as above
+        Rm = (1 - level) * R + level * _dir_apply(R, pooled, med)
+        i = 0
+        for k, n in zip(rest, sizes):
+            out[k] = Rm[i:i + n] if np.ndim(vecs[k]) == 2 else Rm[i]
+            i += n
+    return out
+
+
 def top_pc_context(kv, n_words=50000):
     """For "remove top principal components" (Mu & Viswanath, 2018, "All-but-the-top"): the mean vector and the top
     D = dim // 100 principal directions of the most frequent words. Not tied to any category."""
@@ -249,6 +297,8 @@ def debias_set(vecs, groups, cat, method, k=None, ctx=None):
     if method == "leace":
         E, mu, rank = leace_eraser(vecs, cat, groups)
         return [{key: v - (v - mu) @ E.T for key, v in vecs.items()}], rank
+    if method == "dir":
+        return [disparate_impact_remover(vecs, cat, groups)], 0     # repairs distributions; removes no directions
     if method == "partial":
         basis = category_subspace(vecs, cat, groups)
         return [{key: v - PARTIAL_STRENGTH * (v @ basis.T) @ basis for key, v in vecs.items()}], int(basis.shape[0])

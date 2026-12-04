@@ -39,10 +39,15 @@ METHODS = [
     ("hard", dict(method="hard", k=None)),
     ("inlp", dict(method="inlp", k=None)),
     ("leace", dict(method="leace", k=None)),
+    ("dir", dict(method="dir", k=None)),
     ("partial", dict(method="partial", k=None)),
     ("random", dict(method="random", k=None)),
     ("toppc", dict(method="toppc", k=None)),
 ]
+import os
+_ONLY = set(os.environ.get("ONLY", "").split(",")) - {""}      # e.g. ONLY=dir python confidence.py  -> just that method
+if _ONLY:
+    METHODS = [m for m in METHODS if m[0] in _ONLY]
 METRICS = ("valence", "competence")
 
 

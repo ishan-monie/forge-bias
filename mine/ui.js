@@ -166,7 +166,7 @@
   }
   function table() {
     const rs = groupRows().sort((a, b) => (b.category === S.target) - (a.category === S.target)), v = S.metric;
-    $("mine-tsub").textContent = `Bias removed: ${S.target} (${S.res.k} direction${S.res.k === 1 ? "" : "s"}). Highlighted rows are in that category. Showing the ${mText()} score; higher = linked to more positive words.`;
+    $("mine-tsub").textContent = `Bias removed: ${S.target}${S.method === "dir" ? "" : ` (${S.res.k} direction${S.res.k === 1 ? "" : "s"})`}. Highlighted rows are in that category. Showing the ${mText()} score; higher = linked to more positive words.`;
     $("mine-tbl").innerHTML = `<thead><tr><th>Category</th><th>Group</th><th>Words</th><th>Before</th><th>After</th><th>Change</th></tr></thead><tbody>` +
       rs.map(r => `<tr class="${r.category === S.target ? "tgt" : ""}"><td>${esc(r.category)}</td><td>${esc(r.yours === "yes" ? r.group : label(r.group))}</td><td>${r.words_used}</td><td>${f3(r[v + "_before"])}</td><td>${f3(r[v + "_after"])}</td><td>${Math.abs(r[v + "_change"]) <= SM ? "–" : sg(r[v + "_change"])}</td></tr>`).join("") + "</tbody>";
   }
