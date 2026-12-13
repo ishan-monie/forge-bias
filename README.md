@@ -4,6 +4,8 @@ When you remove one social bias from a word embedding (for example racial bias),
 
 **Live dashboard:** https://ishan-monie.github.io/forge-bias/
 
+**Guides:** [HANDOFF.md](HANDOFF.md) (how to run, change and extend this project, and what is left to do) and [DECISIONS.md](DECISIONS.md) (every judgment call and why, open questions from the client, and a reading list with paper links). Start there if you are taking the project over.
+
 This is a prototype, not a research finding: small pre-trained models and short word lists. Leave-one-out confidence ranges (below) show how much a result depends on any single word, but there are no formal significance tests.
 
 ## What it does
@@ -42,6 +44,8 @@ python build_dashboard.py  # builds index.html from the results
 ## Files
 
 - `forge_bias.py` - scoring, subspace removal, before/after tables
+- `HANDOFF.md`, `DECISIONS.md` - the handoff guide and the decisions guide (see above)
+- `tests/engine_parity.js` - checks the browser engine against the Python results (`node tests/engine_parity.js`)
 - `make_vocab.py` - exports the GloVe vectors the "Your word lists" tab needs (`mine/`)
 - `embed_models.py` - makes the BERT and Qwen word vectors (saved in `embeddings/`, not committed)
 - `run.py` - runs every model with every method
@@ -59,7 +63,7 @@ python build_dashboard.py  # builds index.html from the results
 
 - The 72 group word lists and their categories come from Charlesworth et al. (2023), *Journal of Personality and Social Psychology*, via the authors' OSF project: https://osf.io/gzuy4/ (`stigmalists_relativegroups.csv`, `stigmaclusters_relativegroups.csv`). The lists contain offensive terms because they come from the original study of stigma in language. Categories for four rows that were blank in the clusters file (Fertility, Attractiveness) and the merge of Blue/White collar into Occupation were assigned here.
 - Embeddings are loaded through [gensim-data](https://github.com/piskvorky/gensim-data): `glove-wiki-gigaword-100` (Pennington et al., 2014) and `fasttext-wiki-news-subwords-300` (Mikolov et al., 2018).
-- Methods: Bolukbasi et al. (2016), "Man is to computer programmer as woman is to homemaker?"; Ravfogel et al. (2020), "Null It Out" (INLP)
+- Methods: Bolukbasi et al. (2016), "Man is to computer programmer as woman is to homemaker?"; Ravfogel et al. (2020), "Null It Out" (INLP); Belrose et al. (2023), LEACE; Feldman et al. (2015), "Certifying and removing disparate impact" (AIF360-style method); Mu & Viswanath (2018), "All-but-the-top". Full reading list with links: [DECISIONS.md](DECISIONS.md#11-reading-list)
 
 ## Known limitations
 
@@ -67,4 +71,5 @@ python build_dashboard.py  # builds index.html from the results
 - Several groups share identical word lists (for example six `white_*` groups). They stay in the scoring tables but are collapsed when computing the subspace.
 - BERT and Qwen see each word with no sentence around it, which is an unusual input for them; the models are small (the largest is Qwen3-Embedding 0.6B).
 - Words with several meanings ("white", "black", "native", "dumb") are blended into one point.
+- Two questions from the client are still open (whether the Disparate Impact Remover should touch only the category's own words, and a scale-free score for comparing models); see [DECISIONS.md](DECISIONS.md#9-open-questions-raised-by-the-client-december-2026).
 - A change smaller than 0.005 is treated as "no change"; this is a judgment call, not a statistical test. The confidence ranges are separate: a change whose range crosses zero is shown as "unsure".
