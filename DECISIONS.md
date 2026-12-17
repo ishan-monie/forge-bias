@@ -170,7 +170,7 @@ Methods we implemented:
 
 Data and models:
 
-- Charlesworth, T. E. S., et al. (2023). Stigma in language (the 72 word lists), *Journal of Personality and Social Psychology*. OSF project: https://osf.io/gzuy4/
+- Charlesworth, T. E. S., Sanjeev, N., Hatzenbuehler, M. L., & Banaji, M. R. (2023). *Identifying and predicting stereotype change in large language corpora: 72 groups, 115 years (1900-2015), and four text sources.* Journal of Personality and Social Psychology, 125(5), 969-990. https://doi.org/10.1037/pspa0000354 (the 72 groups and their word lists). OSF project: https://osf.io/gzuy4/
 - Pennington, J., Socher, R., & Manning, C. (2014). *GloVe: Global vectors for word representation.* EMNLP.
 - Mikolov, T., Grave, E., Bojanowski, P., Puhrsch, C., & Joulin, A. (2018). *Advances in pre-training distributed word representations.* LREC. arXiv:1712.09405. (fastText)
 - Devlin, J., Chang, M.-W., Lee, K., & Toutanova, K. (2019). *BERT: Pre-training of deep bidirectional transformers for language understanding.* NAACL. arXiv:1810.04805.
@@ -184,4 +184,6 @@ Background on measuring and interpreting embedding bias:
 - Ethayarajh, K. (2019). *How contextual are contextualized word representations? Comparing the geometry of BERT, ELMo, and GPT-2 embeddings.* EMNLP. arXiv:1909.00512. (anisotropy: why BERT's vectors are all alike)
 - Timkey, W., & van Schijndel, M. (2021). *All bark and no bite: Rogue dimensions in transformer language models obscure representational quality.* EMNLP. arXiv:2109.04404.
 
-Check the arXiv numbers and venues before citing them in a paper; they were written from memory.
+**Verification (18 December 2026).** The arXiv numbers, titles and authors of every arXiv entry, and the journal or proceedings details of Charlesworth et al. (2023), Caliskan et al. (2017), Pennington et al. (2014), Bellamy et al. (2019), Feldman et al. (2015), Ravfogel et al. (2020), Gonen & Goldberg (2019), Blodgett et al. (2020), Ethayarajh (2019), Timkey & van Schijndel (2021), Devlin et al. (2019) and Mikolov et al. (2018), were checked against the arXiv and Crossref records. Not checkable that way (no DOI), so listed from memory: the NeurIPS venues of Bolukbasi et al. (2016) and Belrose et al. (2023), and the ICLR venue of Mu & Viswanath (2018; the arXiv version also lists Suma Bhat as an author, the ICLR paper lists two). Bellamy et al. also appeared as a journal paper: IBM Journal of Research and Development, 63(4/5), 2019, https://doi.org/10.1147/JRD.2019.2942287. Qwen3 Embedding is an arXiv preprint (2025), with 12 authors; cite it as Zhang et al.
+
+The first draft of this list had the Charlesworth et al. (2023) title wrong; it is corrected above.
